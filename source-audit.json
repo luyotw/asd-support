@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -1827,7 +1827,7 @@
       "id": "S79",
       "title": "面對自閉症類群兒童 令人頭疼的行為表現",
       "url": "https://www.femh.org.tw/magazine/viewmag.aspx?ID=11029",
-      "checked": "2026-11-26",
+      "checked": "2026-12-02",
       "researchRound": "2026-11-26-attributed-sources",
       "decision": "source-note",
       "scope": "asd",
@@ -1845,7 +1845,8 @@
       "currency": "可用（限已查範圍及資料年代）",
       "articles": [
         "sensory-context-notes",
-        "understanding-unmet-needs"
+        "understanding-unmet-needs",
+        "describe-stomach-discomfort"
       ],
       "taiwanSource": true,
       "priorDecision": {
@@ -1955,7 +1956,7 @@
       "id": "S84",
       "title": "The school environment and bullying victimization among seventh graders with autism spectrum disorder: a cohort study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8925143/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-02",
       "researchRound": "2026-11-25-Taiwan-30",
       "decision": "adapt",
       "scope": "asd",
@@ -1969,7 +1970,10 @@
       "reason": "資料來自 2011 年臺灣特教長期追蹤資料庫；在地關聯研究可供背景，無法判定因果、介入效果或個別學生缺席原因。",
       "readScope": "方法、結果與討論，限 2011 年資料的國一樣本、友誼品質、同儕協助、課室氣氛與被排斥的關聯。排除測量題項、圖表及其他族群的推論。",
       "evidenceType": "臺灣資料庫觀察研究",
-      "taiwanSource": true
+      "taiwanSource": true,
+      "articles": [
+        "school-bullying-support"
+      ]
     },
     {
       "id": "S85",
@@ -3479,7 +3483,399 @@
         "disability-certificate-available-services"
       ],
       "taiwanSource": true
+    },
+    {
+      "id": "S156",
+      "title": "Sensory Adaptations to Improve Physiological and Behavioral Distress During Dental Visits in Autistic Children: A Randomized Crossover Trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238943/",
+      "authors": "Leah I. Stein Duker、Dominique H. Como、Caitlin Jolette、Cheryl Vigen、Cynthia L. Gong、Marian E. Williams、José C. Polido、Lucía I. Floríndez-Cox、Sharon A. Cermak",
+      "date": "2023-06-02",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "6–12 歲、至少接受過一次洗牙的自閉症兒童。",
+      "readScope": "摘要、方法、結果和限制，限洗牙時調整感官環境與壓力反應。",
+      "sections": "摘要、方法、結果和限制，限洗牙時調整感官環境與壓力反應。",
+      "reason": "隨機交叉試驗只在同一兒童牙科場域比較洗牙。排除器材圖、量表、其他療程推論及第三方素材。",
+      "taiwanSource": false,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "prepare-dental-visit"
+      ],
+      "permission": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2805513"
+    },
+    {
+      "id": "S157",
+      "title": "守護特需孩童的牙齒健康：從居家潔牙、看牙挑戰到牙科全身麻醉",
+      "url": "https://epaper.ntuh.gov.tw/health/202509/child_1.html",
+      "authors": "沈智慧",
+      "date": "2025 年 9 月",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "限看牙章節中明確提及自閉症孩子的感官與溝通需求。",
+      "readScope": "看牙挑戰與準備，限熟悉流程、先詢問溝通方式、分步驟。",
+      "sections": "看牙挑戰與準備，限熟悉流程、先詢問溝通方式、分步驟。",
+      "reason": "只以獨立文字概述指定觀點。手冊不採潔牙固定、藥物或麻醉操作。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "prepare-dental-visit"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S158",
+      "title": "障礙者醫療要平權 牙醫出診心收穫",
+      "url": "https://www.cna.com.tw/news/ahel/201908280118.aspx",
+      "authors": "陳偉婷",
+      "date": "2019-08-28",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣自閉症孩子家長受訪談就診。",
+      "readScope": "限家長敘述幾次先到診所認識空間、牙醫及看診流程。",
+      "sections": "限家長敘述幾次先到診所認識空間、牙醫及看診流程。",
+      "reason": "單一家庭的公開訪談，省略姓名、個別治療操作和其他非 ASD 案例。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "prepare-dental-visit"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S159",
+      "title": "Wandering (Elopement)",
+      "url": "https://www.cdc.gov/child-development/disability-safety/wandering.html",
+      "authors": "美國疾病管制與預防中心 CDC",
+      "date": "2026-01-28",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "自閉症及其他障礙兒少，僅用自閉症相關背景及可適用的安全安排。",
+      "readScope": "限 About wandering、Safety tips 的自有文字，涵蓋預先交接、識別和應變。",
+      "sections": "限 About wandering、Safety tips 的自有文字，涵蓋預先交接、識別和應變。",
+      "reason": "網站自有文字適用 CDC 政府作品政策。排除第三方研究摘句、相片、圖卡與機關識別，報案流程另依臺灣規定。",
+      "taiwanSource": false,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "wandering-safety-plan"
+      ],
+      "permission": "依美國政府作品公有領域整理指定正文並標示來源與改寫。",
+      "license": "https://www.cdc.gov/other/agencymaterials.html",
+      "permissionEvidence": "https://www.cdc.gov/other/agencymaterials.html"
+    },
+    {
+      "id": "S160",
+      "title": "失蹤人口查尋作業要點",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000200",
+      "authors": "內政部警政署",
+      "date": "現行版",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "本案僅採自閉症兒少走失時可用的報案規定。",
+      "readScope": "第 3、4、9 點，限立即受理、報案人及緊急查尋的正式文字。",
+      "sections": "第 3、4、9 點，限立即受理、報案人及緊急查尋的正式文字。",
+      "reason": "一般報案規定用於臺灣在地程序；辨識與支持內容另依自閉症資料。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "wandering-safety-plan"
+      ],
+      "permission": "依臺灣《著作權法》第 9 條整理指定正文並標示來源與改寫。",
+      "license": "https://www.tipo.gov.tw/tw/copyright/694-17733.html",
+      "permissionEvidence": "https://www.tipo.gov.tw/tw/copyright/694-17733.html"
+    },
+    {
+      "id": "S161",
+      "title": "預防走失手鍊",
+      "url": "https://service.ntpc.gov.tw/eservice/CaseData.action?itemId=110012",
+      "authors": "新北市政府",
+      "date": "現行申辦頁",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "官方頁明列自閉症，內容限新北市。",
+      "readScope": "服務說明及窗口，限自閉症可詢問及手鍊編號的用途。",
+      "sections": "服務說明及窗口，限自閉症可詢問及手鍊編號的用途。",
+      "reason": "地方申辦方式用於示範，其他縣市資格以當地公告為準。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "wandering-safety-plan"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S162",
+      "title": "如何申請預防走失愛的手鍊？可否跨區申請？",
+      "url": "https://sab.tycg.gov.tw/News_Content.aspx?n=7467&s=1469789&sms=12017",
+      "authors": "桃園市政府社會局",
+      "date": "現行申辦頁",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "官方頁明列未滿 65 歲的自閉症申請對象，限桃園市。",
+      "readScope": "限受理窗口及未滿 65 歲的文件條件。",
+      "sections": "限受理窗口及未滿 65 歲的文件條件。",
+      "reason": "地方文件要求與新北不同，個別申請條件以承辦單位為準。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "wandering-safety-plan"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S163",
+      "title": "弱智少女走失 家屬獲警通知撇愁容",
+      "url": "https://www.taichung.gov.tw/947328/post",
+      "authors": "臺中市政府／警察局",
+      "date": "2013 年個案",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "一位臺灣自閉症青少年及其母親的個案。",
+      "readScope": "只取母親描述出門、家人尋找及由警方聯繫接回的經過。",
+      "sections": "只取母親描述出門、家人尋找及由警方聯繫接回的經過。",
+      "reason": "歷史個案，省略可辨識細節及同頁舊申請資訊。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "wandering-safety-plan"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S164",
+      "title": "校園霸凌防制準則",
+      "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000683",
+      "authors": "教育部",
+      "date": "現行版",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "本案限臺灣自閉症學童疑似生對生霸凌時，家長可用的程序。",
+      "readScope": "第 17–19 條檢舉與受理、第 36 條避免重複訪談、第 38 條保護支持措施，限法規正文。",
+      "sections": "第 17–19 條檢舉與受理、第 36 條避免重複訪談、第 38 條保護支持措施，限法規正文。",
+      "reason": "程序適用一般學生及自閉症學生，本文的溝通調整另依自閉症研究。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "school-bullying-support"
+      ],
+      "permission": "依臺灣《著作權法》第 9 條整理指定正文並標示來源與改寫。",
+      "license": "https://www.tipo.gov.tw/tw/copyright/694-17733.html",
+      "permissionEvidence": "https://www.tipo.gov.tw/tw/copyright/694-17733.html"
+    },
+    {
+      "id": "S165",
+      "title": "The Role of the Broader Autism Phenotype and Environmental Stressors in the Adjustment of Siblings of Children with Autism Spectrum Disorders in Taiwan and the United Kingdom",
+      "url": "https://link.springer.com/article/10.1007/s10803-017-3134-0",
+      "authors": "Hsiao-Wei Joy Tsai、Katie Cebula、Sue Fletcher-Watson",
+      "date": "2017",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "臺灣與英國家庭，非自閉症手足為 7–18 歲。",
+      "readScope": "限方法、結果及討論中母親與手足的回報差異、問卷研究局限。",
+      "sections": "限方法、結果及討論中母親與手足的回報差異、問卷研究局限。",
+      "reason": "觀察資料可說明兩種資訊來源的重要性，排除量表、個別手足診斷、因果與療效推論。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "listen-to-siblings"
+      ],
+      "permission": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://link.springer.com/article/10.1007/s10803-017-3134-0"
+    },
+    {
+      "id": "S166",
+      "title": "Siblings’ experiences of growing up with children with autism in Taiwan and the United Kingdom",
+      "url": "https://www.pure.ed.ac.uk/ws/files/75587476/CebulaK2018RDDSiblingsExperience.pdf",
+      "authors": "Hsiao-Wei Joy Tsai、Katie Cebula、S. H. Liang、Sue Fletcher-Watson",
+      "date": "2018",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣與英國共 14 組母親及手足。",
+      "readScope": "限 Results 中關於共玩、照顧責任、母親和孩子敘述差異。",
+      "sections": "限 Results 中關於共玩、照顧責任、母親和孩子敘述差異。",
+      "reason": "以自有文字概述兩地家庭經驗，不轉載訪談引句，不推論某文化或每戶家庭情形。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "listen-to-siblings"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S167",
+      "title": "A longitudinal evaluation of gastrointestinal symptoms in children with autism spectrum disorder",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12404668/",
+      "authors": "Bibiana Restrepo、Sandra L Taylor、Matthew Dominic Ponzini、Kathleen Angkustsiri、Marjorie Solomon、Sally J Rogers、Paul Ashwood、Daphne S Say、Sonny Caceres、Shayan Alavynejad、Brianna Heath、David G Amaral、Christine Wu Nordahl",
+      "date": "2025",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "美國幼兒至學齡早期的自閉症與一般發展兒童。",
+      "readScope": "摘要、方法、結果與討論，限家長觀察的腸胃症狀與追蹤差異。",
+      "sections": "摘要、方法、結果與討論，限家長觀察的腸胃症狀與追蹤差異。",
+      "reason": "研究聚焦沒有辨明醫療病因的症狀。排除量表、病因、治療和個案診斷推論。",
+      "taiwanSource": false,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "describe-stomach-discomfort"
+      ],
+      "permission": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://journals.sagepub.com/doi/full/10.1177/13623613251362349"
+    },
+    {
+      "id": "S168",
+      "title": "Identification, Evaluation, and Management of Children With Autism Spectrum Disorder",
+      "url": "https://publications.aap.org/pediatrics/article-lookup/doi/10.1542/peds.2019-3447",
+      "authors": "Susan L. Hyman、Susan E. Levy、Scott M. Myers",
+      "date": "2020 年卷期",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "自閉症兒少，限腸胃不適與表達差異。",
+      "readScope": "Gastrointestinal Symptoms，限症狀表達和醫療評估的背景。",
+      "sections": "Gastrointestinal Symptoms，限症狀表達和醫療評估的背景。",
+      "reason": "以獨立中文概述觀點，保留診療前提。排除劑量、療程、飲食治療及原文圖表。",
+      "taiwanSource": false,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "describe-stomach-discomfort"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S169",
+      "title": "Gastrointestinal Concerns in Children with Autism Spectrum Disorder: A Qualitative Study of Family Experiences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9192824/",
+      "authors": "Calliope Holingue、Ohemaa Poku、Danika Pfeiffer、Sarah Murray、M. Daniele Fallin",
+      "date": "2022 年卷期",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "曾因自閉症孩子腸胃不適而準備求助的家庭訪談。",
+      "readScope": "Results 的 Indicators of GI symptoms/pain，限家長觀察孩子指向身體、排便與作息變化。",
+      "sections": "Results 的 Indicators of GI symptoms/pain，限家長觀察孩子指向身體、排便與作息變化。",
+      "reason": "家長經驗可說明值得帶進診間的線索；不重製受訪者原句、特殊飲食或治療方法。",
+      "taiwanSource": false,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "describe-stomach-discomfort"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S170",
+      "title": "Autistic Adolescent Perspectives on Internet Threats: Findings from an Exploratory Pilot Study",
+      "url": "https://link.springer.com/article/10.1007/s10566-026-09939-y",
+      "authors": "Bessie G. Stone、Christine Yates、Beth Saggers、Rachel Aberdein",
+      "date": "2026",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "6 位 16–19 歲自閉症青少年。",
+      "readScope": "Methods、Results 與 Limitations，限受訪者描述網路接觸與線上遊戲的相關風險。",
+      "sections": "Methods、Results 與 Limitations，限受訪者描述網路接觸與線上遊戲的相關風險。",
+      "reason": "探索性小樣本訪談，排除外引材料、逐字內容、跨年齡及各平台風險比例推論。",
+      "taiwanSource": false,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "game-chat"
+      ],
+      "permission": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://link.springer.com/article/10.1007/s10566-026-09939-y"
+    },
+    {
+      "id": "S171",
+      "title": "Online gaming for autistic youth: Exploring the impact on participation from the perspectives of autistic adolescents and their caregivers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686341/",
+      "authors": "Maya Hayden-Evans、Tahlia Inkster、Isabella Fimmano、Zoe Smith、Jessica Leamon、Sonya Girdler、Ben Milbourn",
+      "date": "2026",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "自閉症青少年及照顧者的網路問卷，45 位回覆。",
+      "readScope": "Results 限線上安全、社交連結與家長實際擔心的事。",
+      "sections": "Results 限線上安全、社交連結與家長實際擔心的事。",
+      "reason": "僅概述自陳結果及不同立場，無法證明遊戲本身改善能力或哪些做法有保護效果。",
+      "taiwanSource": false,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "game-chat"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S172",
+      "title": "自閉生疑遭霸凌還被拒直升國中　父親控訴：受教權受損",
+      "url": "https://news.tvbs.com.tw/local/1551250",
+      "authors": "何宜信",
+      "date": "2021-07-23",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣自閉症學童的父親受訪。",
+      "readScope": "限父親描述孩子不喝水、原因答覆及請學校留意的經過。",
+      "sections": "限父親描述孩子不喝水、原因答覆及請學校留意的經過。",
+      "reason": "保留敘述由家長提供，省略當事人資訊、其他爭議及調查結論。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "school-bullying-support"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S173",
+      "title": "家人疑似失智該怎麼辦？帶您看失智症諮詢、照護與服務資源，以及各縣市防走失愛心手鍊！",
+      "url": "https://www.gov.tw/News_Content_26_855729",
+      "authors": "我的 E 政府",
+      "date": "現行網站",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-six-guides",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "篇中有面向多種障礙的縣市查詢表，限可供自閉症家庭查到官方窗口的部分。",
+      "readScope": "第三節「各縣市防走失愛心手鍊」的地方主管機關連結。",
+      "sections": "第三節「各縣市防走失愛心手鍊」的地方主管機關連結。",
+      "reason": "以原站指引作為查詢入口，各地年齡、資格及文件依地方承辦的最新公告。",
+      "taiwanSource": true,
+      "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
+      "articles": [
+        "wandering-safety-plan"
+      ],
+      "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
     }
   ],
-  "lastResearchRound": "2026-12-01-parent-experiences"
+  "lastResearchRound": "2026-12-02-six-guides"
 }

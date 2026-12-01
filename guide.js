@@ -1539,7 +1539,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "auditId": "S84",
       "reuseStatus": "adaptation-permitted",
       "permissionEvidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8925143/",
-      "reviewChecked": "2026-11-25",
+      "reviewChecked": "2026-12-02",
       "reviewScope": "方法、結果與討論，限 2011 年資料的國一樣本、友誼品質、同儕協助、課室氣氛與被排斥的關聯。排除測量題項、圖表及其他族群的推論。",
       "currencyStatus": "usable",
       "currencyEvidence": "資料來自 2011 年臺灣特教長期追蹤資料庫；在地關聯研究可供背景，無法判定因果、介入效果或個別學生缺席原因。",
@@ -1611,7 +1611,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "scopeChecked": "2026-11-26",
       "auditId": "S79",
       "reuseStatus": "attributed-summary",
-      "reviewChecked": "2026-11-26",
+      "reviewChecked": "2026-12-02",
       "reviewScope": "自閉症孩子最常見的行為出現原因分析及評估行為所對應的場合。",
       "currencyStatus": "usable",
       "currencyEvidence": "限觀察重複行為與不適情境。排除按固定功能診斷、行為矯正流程與治療效益。",
@@ -2997,6 +2997,441 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
       "sourceAudience": "臺灣自閉症青少女持身障證明入場的家庭經歷。",
       "taiwanSource": true
+    },
+    "stein-duker-autistic-dental-visit": {
+      "name": "自閉症兒童的牙科感官調整試驗",
+      "originalTitle": "Sensory Adaptations to Improve Physiological and Behavioral Distress During Dental Visits in Autistic Children: A Randomized Crossover Trial",
+      "publisher": "JAMA Network Open",
+      "authors": "Leah I. Stein Duker、Dominique H. Como、Caitlin Jolette、Cheryl Vigen、Cynthia L. Gong、Marian E. Williams、José C. Polido、Lucía I. Floríndez-Cox、Sharon A. Cermak",
+      "version": "2023-06-02",
+      "description": "6–12 歲、至少接受過一次洗牙的自閉症兒童。",
+      "rights": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "attribution": "Leah I. Stein Duker、Dominique H. Como、Caitlin Jolette、Cheryl Vigen、Cynthia L. Gong、Marian E. Williams、José C. Polido、Lucía I. Floríndez-Cox、Sharon A. Cermak，《Sensory Adaptations to Improve Physiological and Behavioral Distress During Dental Visits in Autistic Children: A Randomized Crossover Trial》（2023-06-02）。星泊整理指定段落。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238943/",
+      "auditId": "S156",
+      "scope": "asd",
+      "scopeEvidence": "摘要、方法、結果和限制，限洗牙時調整感官環境與壓力反應。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "摘要、方法、結果和限制，限洗牙時調整感官環境與壓力反應。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "隨機交叉試驗只在同一兒童牙科場域比較洗牙。排除器材圖、量表、其他療程推論及第三方素材。",
+      "sourceAudience": "6–12 歲、至少接受過一次洗牙的自閉症兒童。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2805513",
+      "taiwanSource": false
+    },
+    "ntuh-autistic-dental-preparation": {
+      "name": "臺大醫院沈智慧醫師談特需兒童看牙準備",
+      "originalTitle": "守護特需孩童的牙齒健康：從居家潔牙、看牙挑戰到牙科全身麻醉",
+      "publisher": "臺大醫院健康電子報",
+      "authors": "沈智慧",
+      "version": "2025 年 9 月",
+      "description": "限看牙章節中明確提及自閉症孩子的感官與溝通需求。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "沈智慧，《守護特需孩童的牙齒健康：從居家潔牙、看牙挑戰到牙科全身麻醉》（2025 年 9 月）。",
+      "url": "https://epaper.ntuh.gov.tw/health/202509/child_1.html",
+      "auditId": "S157",
+      "scope": "asd",
+      "scopeEvidence": "看牙挑戰與準備，限熟悉流程、先詢問溝通方式、分步驟。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "看牙挑戰與準備，限熟悉流程、先詢問溝通方式、分步驟。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "只以獨立文字概述指定觀點。手冊不採潔牙固定、藥物或麻醉操作。",
+      "sourceAudience": "限看牙章節中明確提及自閉症孩子的感官與溝通需求。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
+    },
+    "parent-taiwan-dental-familiarization": {
+      "name": "臺灣家長談陪孩子熟悉牙科診間",
+      "originalTitle": "障礙者醫療要平權 牙醫出診心收穫",
+      "publisher": "中央社",
+      "authors": "陳偉婷",
+      "version": "2019-08-28",
+      "description": "臺灣自閉症孩子家長受訪談就診。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "陳偉婷，《障礙者醫療要平權 牙醫出診心收穫》（2019-08-28）。",
+      "url": "https://www.cna.com.tw/news/ahel/201908280118.aspx",
+      "auditId": "S158",
+      "scope": "asd",
+      "scopeEvidence": "限家長敘述幾次先到診所認識空間、牙醫及看診流程。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限家長敘述幾次先到診所認識空間、牙醫及看診流程。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "單一家庭的公開訪談，省略姓名、個別治療操作和其他非 ASD 案例。",
+      "sourceAudience": "臺灣自閉症孩子家長受訪談就診。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
+    },
+    "cdc-autistic-wandering": {
+      "name": "美國 CDC 的自閉症兒少走失與安全安排",
+      "originalTitle": "Wandering (Elopement)",
+      "publisher": "美國疾病管制與預防中心 CDC",
+      "authors": "",
+      "version": "2026-01-28",
+      "description": "自閉症及其他障礙兒少，僅用自閉症相關背景及可適用的安全安排。",
+      "rights": "依美國政府作品公有領域整理指定正文並標示來源與改寫。",
+      "attribution": "美國疾病管制與預防中心 CDC，《Wandering (Elopement)》（2026-01-28）。星泊整理指定段落。",
+      "url": "https://www.cdc.gov/child-development/disability-safety/wandering.html",
+      "auditId": "S159",
+      "scope": "asd",
+      "scopeEvidence": "限 About wandering、Safety tips 的自有文字，涵蓋預先交接、識別和應變。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限 About wandering、Safety tips 的自有文字，涵蓋預先交接、識別和應變。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "網站自有文字適用 CDC 政府作品政策。排除第三方研究摘句、相片、圖卡與機關識別，報案流程另依臺灣規定。",
+      "sourceAudience": "自閉症及其他障礙兒少，僅用自閉症相關背景及可適用的安全安排。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "美國政府作品公有領域",
+      "license": "https://www.cdc.gov/other/agencymaterials.html",
+      "permissionEvidence": "https://www.cdc.gov/other/agencymaterials.html",
+      "taiwanSource": false
+    },
+    "taiwan-police-missing-person": {
+      "name": "警政署失蹤人口報案與查尋規定",
+      "originalTitle": "失蹤人口查尋作業要點",
+      "publisher": "內政部警政署",
+      "authors": "",
+      "version": "現行版",
+      "description": "本案僅採自閉症兒少走失時可用的報案規定。",
+      "rights": "依臺灣《著作權法》第 9 條整理指定正文並標示來源與改寫。",
+      "attribution": "內政部警政署，《失蹤人口查尋作業要點》（現行版）。星泊整理指定段落。",
+      "url": "https://ou3.npa.gov.tw/law/Law/LawDetailAll/F1000200",
+      "auditId": "S160",
+      "scope": "asd",
+      "scopeEvidence": "第 3、4、9 點，限立即受理、報案人及緊急查尋的正式文字。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "第 3、4、9 點，限立即受理、報案人及緊急查尋的正式文字。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "一般報案規定用於臺灣在地程序；辨識與支持內容另依自閉症資料。",
+      "sourceAudience": "本案僅採自閉症兒少走失時可用的報案規定。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "臺灣《著作權法》第 9 條",
+      "license": "https://www.tipo.gov.tw/tw/copyright/694-17733.html",
+      "permissionEvidence": "https://www.tipo.gov.tw/tw/copyright/694-17733.html",
+      "taiwanSource": true
+    },
+    "new-taipei-wandering-id-bracelet": {
+      "name": "新北市預防走失手鍊申辦說明",
+      "originalTitle": "預防走失手鍊",
+      "publisher": "新北市政府",
+      "authors": "",
+      "version": "現行申辦頁",
+      "description": "官方頁明列自閉症，內容限新北市。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "新北市政府，《預防走失手鍊》（現行申辦頁）。",
+      "url": "https://service.ntpc.gov.tw/eservice/CaseData.action?itemId=110012",
+      "auditId": "S161",
+      "scope": "asd",
+      "scopeEvidence": "服務說明及窗口，限自閉症可詢問及手鍊編號的用途。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "服務說明及窗口，限自閉症可詢問及手鍊編號的用途。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "地方申辦方式用於示範，其他縣市資格以當地公告為準。",
+      "sourceAudience": "官方頁明列自閉症，內容限新北市。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
+    },
+    "taoyuan-wandering-id-bracelet": {
+      "name": "桃園市預防走失手鍊申辦說明",
+      "originalTitle": "如何申請預防走失愛的手鍊？可否跨區申請？",
+      "publisher": "桃園市政府社會局",
+      "authors": "",
+      "version": "現行申辦頁",
+      "description": "官方頁明列未滿 65 歲的自閉症申請對象，限桃園市。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "桃園市政府社會局，《如何申請預防走失愛的手鍊？可否跨區申請？》（現行申辦頁）。",
+      "url": "https://sab.tycg.gov.tw/News_Content.aspx?n=7467&s=1469789&sms=12017",
+      "auditId": "S162",
+      "scope": "asd",
+      "scopeEvidence": "限受理窗口及未滿 65 歲的文件條件。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限受理窗口及未滿 65 歲的文件條件。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "地方文件要求與新北不同，個別申請條件以承辦單位為準。",
+      "sourceAudience": "官方頁明列未滿 65 歲的自閉症申請對象，限桃園市。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
+    },
+    "taichung-parent-wandering-case": {
+      "name": "臺中市政府記錄自閉症青少年走失及家人接回",
+      "originalTitle": "弱智少女走失 家屬獲警通知撇愁容",
+      "publisher": "臺中市政府／警察局",
+      "authors": "",
+      "version": "2013 年個案",
+      "description": "一位臺灣自閉症青少年及其母親的個案。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "臺中市政府／警察局，《弱智少女走失 家屬獲警通知撇愁容》（2013 年個案）。",
+      "url": "https://www.taichung.gov.tw/947328/post",
+      "auditId": "S163",
+      "scope": "asd",
+      "scopeEvidence": "只取母親描述出門、家人尋找及由警方聯繫接回的經過。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "只取母親描述出門、家人尋找及由警方聯繫接回的經過。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "歷史個案，省略可辨識細節及同頁舊申請資訊。",
+      "sourceAudience": "一位臺灣自閉症青少年及其母親的個案。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
+    },
+    "taiwan-school-bullying-rules": {
+      "name": "教育部校園霸凌防制準則",
+      "originalTitle": "校園霸凌防制準則",
+      "publisher": "教育部",
+      "authors": "",
+      "version": "現行版",
+      "description": "本案限臺灣自閉症學童疑似生對生霸凌時，家長可用的程序。",
+      "rights": "依臺灣《著作權法》第 9 條整理指定正文並標示來源與改寫。",
+      "attribution": "教育部，《校園霸凌防制準則》（現行版）。星泊整理指定段落。",
+      "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000683",
+      "auditId": "S164",
+      "scope": "asd",
+      "scopeEvidence": "第 17–19 條檢舉與受理、第 36 條避免重複訪談、第 38 條保護支持措施，限法規正文。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "第 17–19 條檢舉與受理、第 36 條避免重複訪談、第 38 條保護支持措施，限法規正文。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "程序適用一般學生及自閉症學生，本文的溝通調整另依自閉症研究。",
+      "sourceAudience": "本案限臺灣自閉症學童疑似生對生霸凌時，家長可用的程序。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "臺灣《著作權法》第 9 條",
+      "license": "https://www.tipo.gov.tw/tw/copyright/694-17733.html",
+      "permissionEvidence": "https://www.tipo.gov.tw/tw/copyright/694-17733.html",
+      "taiwanSource": true
+    },
+    "tsai-taiwan-uk-sibling-adjustment": {
+      "name": "臺灣與英國自閉症孩子的手足適應研究",
+      "originalTitle": "The Role of the Broader Autism Phenotype and Environmental Stressors in the Adjustment of Siblings of Children with Autism Spectrum Disorders in Taiwan and the United Kingdom",
+      "publisher": "Journal of Autism and Developmental Disorders",
+      "authors": "Hsiao-Wei Joy Tsai、Katie Cebula、Sue Fletcher-Watson",
+      "version": "2017",
+      "description": "臺灣與英國家庭，非自閉症手足為 7–18 歲。",
+      "rights": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "attribution": "Hsiao-Wei Joy Tsai、Katie Cebula、Sue Fletcher-Watson，《The Role of the Broader Autism Phenotype and Environmental Stressors in the Adjustment of Siblings of Children with Autism Spectrum Disorders in Taiwan and the United Kingdom》（2017）。星泊整理指定段落。",
+      "url": "https://link.springer.com/article/10.1007/s10803-017-3134-0",
+      "auditId": "S165",
+      "scope": "asd",
+      "scopeEvidence": "限方法、結果及討論中母親與手足的回報差異、問卷研究局限。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限方法、結果及討論中母親與手足的回報差異、問卷研究局限。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "觀察資料可說明兩種資訊來源的重要性，排除量表、個別手足診斷、因果與療效推論。",
+      "sourceAudience": "臺灣與英國家庭，非自閉症手足為 7–18 歲。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://link.springer.com/article/10.1007/s10803-017-3134-0",
+      "taiwanSource": true
+    },
+    "tsai-taiwan-uk-sibling-interviews": {
+      "name": "臺英手足與母親談一起長大的經驗",
+      "originalTitle": "Siblings’ experiences of growing up with children with autism in Taiwan and the United Kingdom",
+      "publisher": "Research in Developmental Disabilities／愛丁堡大學典藏",
+      "authors": "Hsiao-Wei Joy Tsai、Katie Cebula、S. H. Liang、Sue Fletcher-Watson",
+      "version": "2018",
+      "description": "臺灣與英國共 14 組母親及手足。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "Hsiao-Wei Joy Tsai、Katie Cebula、S. H. Liang、Sue Fletcher-Watson，《Siblings’ experiences of growing up with children with autism in Taiwan and the United Kingdom》（2018）。",
+      "url": "https://www.pure.ed.ac.uk/ws/files/75587476/CebulaK2018RDDSiblingsExperience.pdf",
+      "auditId": "S166",
+      "scope": "asd",
+      "scopeEvidence": "限 Results 中關於共玩、照顧責任、母親和孩子敘述差異。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限 Results 中關於共玩、照顧責任、母親和孩子敘述差異。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "以自有文字概述兩地家庭經驗，不轉載訪談引句，不推論某文化或每戶家庭情形。",
+      "sourceAudience": "臺灣與英國共 14 組母親及手足。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
+    },
+    "restrepo-autism-gut-followup": {
+      "name": "自閉症兒童腸胃症狀的追蹤研究",
+      "originalTitle": "A longitudinal evaluation of gastrointestinal symptoms in children with autism spectrum disorder",
+      "publisher": "Autism",
+      "authors": "Bibiana Restrepo、Sandra L Taylor、Matthew Dominic Ponzini、Kathleen Angkustsiri、Marjorie Solomon、Sally J Rogers、Paul Ashwood、Daphne S Say、Sonny Caceres、Shayan Alavynejad、Brianna Heath、David G Amaral、Christine Wu Nordahl",
+      "version": "2025",
+      "description": "美國幼兒至學齡早期的自閉症與一般發展兒童。",
+      "rights": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "attribution": "Bibiana Restrepo、Sandra L Taylor、Matthew Dominic Ponzini、Kathleen Angkustsiri、Marjorie Solomon、Sally J Rogers、Paul Ashwood、Daphne S Say、Sonny Caceres、Shayan Alavynejad、Brianna Heath、David G Amaral、Christine Wu Nordahl，《A longitudinal evaluation of gastrointestinal symptoms in children with autism spectrum disorder》（2025）。星泊整理指定段落。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12404668/",
+      "auditId": "S167",
+      "scope": "asd",
+      "scopeEvidence": "摘要、方法、結果與討論，限家長觀察的腸胃症狀與追蹤差異。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "摘要、方法、結果與討論，限家長觀察的腸胃症狀與追蹤差異。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "研究聚焦沒有辨明醫療病因的症狀。排除量表、病因、治療和個案診斷推論。",
+      "sourceAudience": "美國幼兒至學齡早期的自閉症與一般發展兒童。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://journals.sagepub.com/doi/full/10.1177/13623613251362349",
+      "taiwanSource": false
+    },
+    "aap-autism-gastrointestinal-section": {
+      "name": "美國兒科學會自閉症臨床報告的腸胃段落",
+      "originalTitle": "Identification, Evaluation, and Management of Children With Autism Spectrum Disorder",
+      "publisher": "American Academy of Pediatrics",
+      "authors": "Susan L. Hyman、Susan E. Levy、Scott M. Myers",
+      "version": "2020 年卷期",
+      "description": "自閉症兒少，限腸胃不適與表達差異。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "Susan L. Hyman、Susan E. Levy、Scott M. Myers，《Identification, Evaluation, and Management of Children With Autism Spectrum Disorder》（2020 年卷期）。",
+      "url": "https://publications.aap.org/pediatrics/article-lookup/doi/10.1542/peds.2019-3447",
+      "auditId": "S168",
+      "scope": "asd",
+      "scopeEvidence": "Gastrointestinal Symptoms，限症狀表達和醫療評估的背景。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "Gastrointestinal Symptoms，限症狀表達和醫療評估的背景。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "以獨立中文概述觀點，保留診療前提。排除劑量、療程、飲食治療及原文圖表。",
+      "sourceAudience": "自閉症兒少，限腸胃不適與表達差異。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": false
+    },
+    "parent-autism-gi-interviews": {
+      "name": "自閉症孩子腸胃不適時的家長觀察",
+      "originalTitle": "Gastrointestinal Concerns in Children with Autism Spectrum Disorder: A Qualitative Study of Family Experiences",
+      "publisher": "Journal of Developmental & Behavioral Pediatrics",
+      "authors": "Calliope Holingue、Ohemaa Poku、Danika Pfeiffer、Sarah Murray、M. Daniele Fallin",
+      "version": "2022 年卷期",
+      "description": "曾因自閉症孩子腸胃不適而準備求助的家庭訪談。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "Calliope Holingue、Ohemaa Poku、Danika Pfeiffer、Sarah Murray、M. Daniele Fallin，《Gastrointestinal Concerns in Children with Autism Spectrum Disorder: A Qualitative Study of Family Experiences》（2022 年卷期）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9192824/",
+      "auditId": "S169",
+      "scope": "asd",
+      "scopeEvidence": "Results 的 Indicators of GI symptoms/pain，限家長觀察孩子指向身體、排便與作息變化。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "Results 的 Indicators of GI symptoms/pain，限家長觀察孩子指向身體、排便與作息變化。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "家長經驗可說明值得帶進診間的線索；不重製受訪者原句、特殊飲食或治療方法。",
+      "sourceAudience": "曾因自閉症孩子腸胃不適而準備求助的家庭訪談。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": false
+    },
+    "autistic-teen-internet-threats": {
+      "name": "自閉症青少年談遊戲與網路互動風險",
+      "originalTitle": "Autistic Adolescent Perspectives on Internet Threats: Findings from an Exploratory Pilot Study",
+      "publisher": "Child & Youth Care Forum",
+      "authors": "Bessie G. Stone、Christine Yates、Beth Saggers、Rachel Aberdein",
+      "version": "2026",
+      "description": "6 位 16–19 歲自閉症青少年。",
+      "rights": "依CC BY 4.0整理指定正文並標示來源與改寫。",
+      "attribution": "Bessie G. Stone、Christine Yates、Beth Saggers、Rachel Aberdein，《Autistic Adolescent Perspectives on Internet Threats: Findings from an Exploratory Pilot Study》（2026）。星泊整理指定段落。",
+      "url": "https://link.springer.com/article/10.1007/s10566-026-09939-y",
+      "auditId": "S170",
+      "scope": "asd",
+      "scopeEvidence": "Methods、Results 與 Limitations，限受訪者描述網路接觸與線上遊戲的相關風險。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "Methods、Results 與 Limitations，限受訪者描述網路接觸與線上遊戲的相關風險。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "探索性小樣本訪談，排除外引材料、逐字內容、跨年齡及各平台風險比例推論。",
+      "sourceAudience": "6 位 16–19 歲自閉症青少年。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://link.springer.com/article/10.1007/s10566-026-09939-y",
+      "taiwanSource": false
+    },
+    "autistic-adolescent-online-gaming-survey": {
+      "name": "青少年及家長談自閉症孩子的線上遊戲經驗",
+      "originalTitle": "Online gaming for autistic youth: Exploring the impact on participation from the perspectives of autistic adolescents and their caregivers",
+      "publisher": "Australian Occupational Therapy Journal",
+      "authors": "Maya Hayden-Evans、Tahlia Inkster、Isabella Fimmano、Zoe Smith、Jessica Leamon、Sonya Girdler、Ben Milbourn",
+      "version": "2026",
+      "description": "自閉症青少年及照顧者的網路問卷，45 位回覆。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "Maya Hayden-Evans、Tahlia Inkster、Isabella Fimmano、Zoe Smith、Jessica Leamon、Sonya Girdler、Ben Milbourn，《Online gaming for autistic youth: Exploring the impact on participation from the perspectives of autistic adolescents and their caregivers》（2026）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686341/",
+      "auditId": "S171",
+      "scope": "asd",
+      "scopeEvidence": "Results 限線上安全、社交連結與家長實際擔心的事。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "Results 限線上安全、社交連結與家長實際擔心的事。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "僅概述自陳結果及不同立場，無法證明遊戲本身改善能力或哪些做法有保護效果。",
+      "sourceAudience": "自閉症青少年及照顧者的網路問卷，45 位回覆。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": false
+    },
+    "parent-taiwan-school-peer-concern": {
+      "name": "臺灣爸爸談孩子因同儕困擾而不想喝水",
+      "originalTitle": "自閉生疑遭霸凌還被拒直升國中　父親控訴：受教權受損",
+      "publisher": "TVBS 新聞網",
+      "authors": "何宜信",
+      "version": "2021-07-23",
+      "description": "臺灣自閉症學童的父親受訪。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "何宜信，《自閉生疑遭霸凌還被拒直升國中　父親控訴：受教權受損》（2021-07-23）。",
+      "url": "https://news.tvbs.com.tw/local/1551250",
+      "auditId": "S172",
+      "scope": "asd",
+      "scopeEvidence": "限父親描述孩子不喝水、原因答覆及請學校留意的經過。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限父親描述孩子不喝水、原因答覆及請學校留意的經過。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "保留敘述由家長提供，省略當事人資訊、其他爭議及調查結論。",
+      "sourceAudience": "臺灣自閉症學童的父親受訪。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
+    },
+    "taiwan-local-wandering-bracelet-directory": {
+      "name": "我的 E 政府各縣市愛心手鍊查詢",
+      "originalTitle": "家人疑似失智該怎麼辦？帶您看失智症諮詢、照護與服務資源，以及各縣市防走失愛心手鍊！",
+      "publisher": "我的 E 政府",
+      "authors": "",
+      "version": "現行網站",
+      "description": "篇中有面向多種障礙的縣市查詢表，限可供自閉症家庭查到官方窗口的部分。",
+      "rights": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。",
+      "attribution": "我的 E 政府，《家人疑似失智該怎麼辦？帶您看失智症諮詢、照護與服務資源，以及各縣市防走失愛心手鍊！》（現行網站）。",
+      "url": "https://www.gov.tw/News_Content_26_855729",
+      "auditId": "S173",
+      "scope": "asd",
+      "scopeEvidence": "第三節「各縣市防走失愛心手鍊」的地方主管機關連結。",
+      "scopeChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "第三節「各縣市防走失愛心手鍊」的地方主管機關連結。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "以原站指引作為查詢入口，各地年齡、資格及文件依地方承辦的最新公告。",
+      "sourceAudience": "篇中有面向多種障礙的縣市查詢表，限可供自閉症家庭查到官方窗口的部分。",
+      "reuseStatus": "attributed-summary",
+      "taiwanSource": true
     }
   },
   "articles": [
@@ -3733,9 +4168,10 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
         }
       ],
       "relatedArticles": [
-        "next"
+        "next",
+        "wandering-safety-plan"
       ],
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "wait-for-answer",
@@ -4645,9 +5081,10 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
         }
       ],
       "relatedArticles": [
-        "body-boundaries"
+        "body-boundaries",
+        "game-chat"
       ],
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     {
       "status": "trial",
@@ -4754,9 +5191,10 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
         }
       ],
       "relatedArticles": [
-        "sound"
+        "sound",
+        "prepare-dental-visit"
       ],
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     {
       "status": "trial",
@@ -5156,9 +5594,10 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
         }
       ],
       "relatedArticles": [
-        "choose-parent-support"
+        "choose-parent-support",
+        "listen-to-siblings"
       ],
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "choose-parent-support",
@@ -5365,9 +5804,10 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
         }
       ],
       "relatedArticles": [
-        "sensory-context-notes"
+        "sensory-context-notes",
+        "describe-stomach-discomfort"
       ],
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "boys-puberty-privacy",
@@ -5897,9 +6337,10 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
         }
       ],
       "relatedArticles": [
-        "school-adjustment"
+        "school-adjustment",
+        "school-bullying-support"
       ],
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "early-intervention-first-steps",
@@ -8148,6 +8589,581 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
         "disability-certificate-and-school-label"
       ],
       "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "prepare-dental-visit",
+      "category": "sensory",
+      "title": "孩子怕看牙，掛號前可以先和診所談什麼",
+      "ages": [
+        "6–8 歲",
+        "9–12 歲"
+      ],
+      "summary": "先找出孩子最難受的一步，掛號時交代孩子怎麼表達不舒服，再一起約好可以暫停的方式。",
+      "related": "stein-duker-autistic-dental-visit",
+      "situations": [
+        "sensory",
+        "communication",
+        "changes"
+      ],
+      "keywords": [
+        "看牙",
+        "牙醫",
+        "牙科",
+        "牙齒",
+        "潔牙",
+        "候診",
+        "特需牙科",
+        "器械",
+        "感官"
+      ],
+      "sourceSection": "隨機交叉試驗的洗牙情境、感官調整與壓力結果。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "以 6–12 歲就診情境整理，與洗牙試驗樣本相符。家長分享是另一戶家庭的經歷，診療安排依孩子需要和牙醫評估。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "依各來源的核准範圍整理；文中的步驟和對話是供家庭討論的例子。",
+      "sections": [
+        {
+          "heading": "孩子最難受的是哪一步",
+          "list": {
+            "items": [
+              "從到診所、等候、坐上診療椅到器械碰到嘴巴，每一步都可能有不同困擾。孩子若說「不想看牙」，可以問他最想先改哪一件事。",
+              "把孩子比較能接受的做法一起告訴診所，例如先示範、每次只說一步、聽到器械聲之前先讓孩子準備。"
+            ]
+          },
+          "evidence": [
+            {
+              "text": "Stein Duker 等研究發現，同一批 6–12 歲自閉症兒童洗牙時，調整診間的視覺、聲音和觸感後，部分生理及行為壓力指標較低。牙醫回報的行為評分及孩子自陳的疼痛或感官不適未出現顯著差異，研究也只比較特定環境下的洗牙。",
+              "sourceIds": [
+                "stein-duker-autistic-dental-visit"
+              ]
+            }
+          ],
+          "sourceNotes": [
+            {
+              "id": "ntuh-autistic-dental-preparation",
+              "section": "看牙挑戰與準備，限感官、溝通和事前熟悉。",
+              "text": "臺大醫院沈智慧醫師指出，強光、牙科器械聲和躺椅角度都有可能讓孩子不舒服；部分自閉症孩子也需要以熟悉的方式接收說明。醫師建議在看診前先了解孩子的溝通方式，並把流程分成幾個小步驟。"
+            }
+          ]
+        },
+        {
+          "heading": "打電話時可以怎麼開口",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>先說一個具體困難。</strong> 例如「他能坐上椅子，但椅背往後時會緊張。我們可以先看您操作一次嗎？」",
+              "<strong>問第一次可以怎麼安排。</strong> 可以詢問能否減少等候、先認識診間和流程，或在器械靠近前先告知。也可問診所是否有服務自閉症孩子的經驗，必要時請它說明特需牙科轉介方式。",
+              "<strong>和孩子及牙醫約好暫停訊號。</strong> 孩子可以比手勢、舉圖卡或用溝通裝置。開始前請牙醫說明哪一刻能安全停下，並先練習一次。"
+            ]
+          },
+          "paragraphs": [
+            "若孩子已經牙痛或臉部腫脹，掛號時先說明症狀與何時開始，讓診所評估就診時機。"
+          ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-dental-familiarization",
+              "title": "爸爸先陪孩子到診所認識環境",
+              "preview": "一位臺灣爸爸以前帶孩子看牙，孩子連診間都很難走進去。",
+              "text": "家長在中央社訪問中回憶，後來先帶孩子去看環境、認識牙醫。有時孩子也在旁邊看診療怎麼進行。對這個家庭來說，先熟悉地方和人是開始就診的一步。",
+              "section": "中央社 2019 年家長受訪，限熟悉診所的經過。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "sensory-context-notes",
+        "ask-for-break"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "wandering-safety-plan",
+      "category": "routines",
+      "title": "孩子出門容易突然跑開，家人可以先準備什麼",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "先約好容易走散時由誰陪，並準備能讓旁人聯絡家長的資訊。找不到孩子時立即請警方協助。",
+      "related": "cdc-autistic-wandering",
+      "situations": [
+        "changes",
+        "transitions",
+        "communication",
+        "local-support"
+      ],
+      "keywords": [
+        "走失",
+        "跑走",
+        "走散",
+        "離開",
+        "協尋",
+        "愛心手鍊",
+        "愛的手鍊",
+        "辨識",
+        "外出安全"
+      ],
+      "sourceSection": "CDC 的 ASD 相關走失情境及照顧者外出分工、識別和應變。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–17 歲是外出陪伴的閱讀情境分組，依孩子是否能辨識環境、求助及使用聯絡方式來調整。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "依各來源的核准範圍整理；文中的步驟和對話是供家庭討論的例子。",
+      "additionalSources": [
+        {
+          "id": "taiwan-police-missing-person",
+          "section": "第 3 點立即受理、第 4 點報案人及第 9 點緊急查尋條件。"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "先看孩子容易在哪個時候離開",
+          "list": {
+            "items": [
+              "孩子可能往感興趣的地方走，也可能想離開讓他難受的地方。先確認最常發生在哪一段，例如入口排隊、轉乘或大人忙著結帳時。",
+              "一起出門的人越多，越需要說清楚現在由誰陪。孩子也可能需要一個能用的說法或訊號，告訴大人想換地方或先休息。"
+            ]
+          },
+          "evidence": [
+            {
+              "text": "美國 CDC 的走失安全資料提醒，先觀察孩子常離開的情境，再和所有照顧者討論預防及應變安排。本文的報案資訊依臺灣警政署的程序整理。",
+              "sourceIds": [
+                "cdc-autistic-wandering"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "出門前把三件事說清楚",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>把容易走散的那一段交給一位大人。</strong> 例如進場時由一人陪孩子，另一人去排隊。換人時當面確認。若孩子常想離開吵雜處，可先一起找到能休息的位置。",
+              "<strong>帶上孩子用得上的聯絡方式。</strong> 依孩子的意願和感官需要，選擇聯絡卡、衣物標示或地方政府提供的辨識手鍊。可先和孩子練習怎麼向服務台出示資訊。",
+              "<strong>留一份走散時可以立刻說出的資料。</strong> 例如近期照片、衣著、最後看到的時間地點、孩子可能去的地方和使用的溝通方式。若已找不到孩子，立即打 110 或就近向警察報案，並說明是否鄰近車流、水域等風險。"
+            ]
+          },
+          "taiwanEvidence": [
+            {
+              "text": "臺灣警政署的作業要點規定，警察機關對失蹤報案應立即受理，並按情況啟動緊急查尋。",
+              "sourceIds": [
+                "taiwan-police-missing-person"
+              ]
+            }
+          ],
+          "sourceNotes": [
+            {
+              "id": "taiwan-local-wandering-bracelet-directory",
+              "section": "第三節「各縣市防走失愛心手鍊」，限找地方受理窗口。",
+              "text": "「我的 E 政府」第三節有各縣市的查詢入口。往下找到孩子設籍或實際居住的地方，點進地方政府公告確認自閉症孩子的適用條件與文件。"
+            },
+            {
+              "id": "new-taipei-wandering-id-bracelet",
+              "section": "申辦說明，限自閉症、聯絡和申辦窗口。",
+              "text": "新北市的手鍊上有供社會局查詢家屬聯絡方式的編號。若孩子有需要，可以先向所在縣市的社會局或區公所問是否提供，以及要準備哪些文件。"
+            },
+            {
+              "id": "taoyuan-wandering-id-bracelet",
+              "section": "申辦方式，限桃園市未滿 65 歲的自閉症申請條件。",
+              "text": "桃園市也有預防走失手鍊，由區公所社會課受理。該市對未滿 65 歲的申請者列有身障證明等文件要求，可先向承辦確認孩子適用的文件。"
+            }
+          ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "taichung-parent-wandering-case",
+              "title": "家人接到警方聯繫，才知道孩子在哪裡",
+              "preview": "臺中市政府曾記錄一位母親的經歷。孩子出門後沒回家，家人一時不知道她去了哪裡。",
+              "text": "母親事後向警方說，家人以前也遇過找不到孩子的情況。這一次警方找到孩子並通知家人，母親前往派出所接回。這則經歷發生於 2013 年。",
+              "section": "臺中市政府公布的母親陳述及接回經過。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "plan-change",
+        "ask-for-break"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "school-bullying-support",
+      "category": "school",
+      "title": "孩子疑似被同學排擠或欺負，怎麼跟學校談",
+      "ages": [
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "先聽孩子能說出來的片段，再請學校確認安全安排，以及疑似霸凌接下來怎麼處理。",
+      "related": "lu-taiwan-seventh-grade-peer-support",
+      "situations": [
+        "school",
+        "feelings",
+        "communication"
+      ],
+      "keywords": [
+        "霸凌",
+        "排擠",
+        "欺負",
+        "檢舉",
+        "求助",
+        "安全",
+        "親師溝通",
+        "同儕"
+      ],
+      "sourceSection": "臺灣自閉症國一學生的同儕協助、排除和限制。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "6–17 歲用於小學到高中家庭。臺灣研究樣本是普通班國一學生，法律程序依實際案型與學校階段適用。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "依各來源的核准範圍整理；文中的步驟和對話是供家庭討論的例子。",
+      "additionalSources": [
+        {
+          "id": "taiwan-school-bullying-rules",
+          "section": "第 17–19 條檢舉及受理、第 36 條訪談、第 38 條支持措施，限生對生程序。"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "孩子只說了一小段，也能開始了解",
+          "list": {
+            "items": [
+              "有時孩子先說的是不想去某個地方、不想跟某人同組，或只記得一句話。可以用課表、照片或訊息一起回想，先接住孩子目前願意說的部分。",
+              "家長可以分開記孩子說的、自己看見的，以及希望學校幫忙確認的。這能讓學校知道先去哪個時段、地點或班級活動了解。"
+            ]
+          },
+          "taiwanEvidence": [
+            {
+              "text": "Lu 等用臺灣國一資料發現，自閉症學生遇到困難時有同學協助，與較少遭同儕排斥有關。這是觀察關聯。家長可以具體問：下課或分組時，孩子可以去找誰？",
+              "sourceIds": [
+                "lu-taiwan-seventh-grade-peer-support"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "聯絡學校時，把安全安排和程序一起問清楚",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>先確認孩子今天需要什麼支持。</strong> 例如請孩子願意找的老師在下課接應，或先避開他覺得不安全的地方。若已受傷或有眼前的危險，先處理安全與就醫需要。",
+              "<strong>用書面說明已知經過。</strong> 寫上時間、地點、發生的事和手上已有的訊息，並問學校負責窗口。可以直接寫：「孩子說這週下課有同學連續取笑他。請協助了解，並安排他下課可去的地方。」",
+              "<strong>確認正式檢舉的窗口，也約好怎麼保護孩子。</strong> 若是疑似生對生霸凌，可向行為發生時對方所屬的學校檢舉。檢舉書要載明身分、聯絡方式、日期、孩子就讀班級及已知經過，有證據可以一起附上。也請學校先約定孩子適合的表達方式和等候期間的支持。"
+            ]
+          },
+          "taiwanEvidence": [
+            {
+              "text": "《校園霸凌防制準則》第 18 條列明檢舉人、窗口及書面資料。第 36 條要求調查過程盡量避免重複訪談學生，第 38 條列出處理期間可採取的支持，包括尊重學生意願、減少雙方互動的機會。",
+              "sourceIds": [
+                "taiwan-school-bullying-rules"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-school-peer-concern",
+              "title": "爸爸先從孩子為什麼不喝水問起",
+              "preview": "一位爸爸問孩子為什麼不喝水，這才聽到孩子擔心上廁所時會被同學鬧。",
+              "text": "父親在 2021 年的訪問中回憶，他接著請學校幫忙留意。對這個家庭來說，發現孩子避開了平常會做的事，才有機會問到他在學校遇到的困擾。這段記載是家長談孩子的說法及求助經過。",
+              "section": "TVBS 家長受訪，限喝水、上廁所和請學校留意的經過。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "school-attendance-talk",
+        "school-adjustment",
+        "sharing-autism-information-at-school"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "listen-to-siblings",
+      "category": "caregiver",
+      "title": "家裡其他孩子也需要被聽見，怎麼跟手足談",
+      "ages": [
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "留一段只跟這個孩子說話的時間，聽他怎麼看家裡的安排，也讓他能說哪些忙願意幫、哪些想交回給大人。",
+      "related": "tsai-taiwan-uk-sibling-adjustment",
+      "situations": [
+        "caregiver",
+        "communication",
+        "feelings"
+      ],
+      "keywords": [
+        "手足",
+        "兄弟",
+        "姊妹",
+        "哥哥",
+        "姐姐",
+        "弟弟",
+        "妹妹",
+        "照顧責任",
+        "一對一",
+        "家庭"
+      ],
+      "sourceSection": "臺英母親與手足的問卷資料，限不同回報者的觀察及限制。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "目錄以學齡家庭分組。臺英問卷中接受調查的手足為 7–18 歲，實際對話依手足本人的年齡、理解方式和家庭情境調整。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "依各來源的核准範圍整理；文中的步驟和對話是供家庭討論的例子。",
+      "sections": [
+        {
+          "heading": "手足自己怎麼看家裡的安排",
+          "list": {
+            "items": [
+              "喜歡一起玩、擔心哥哥姊姊被欺負、想有自己的時間，都可能同時存在。把孩子的感受聽完，再一起談哪一件事需要改。",
+              "孩子願意幫一件事，仍可以在下一次改變心意。先問他哪些事想一起做、哪些希望大人處理，讓他知道可以直接提出。"
+            ]
+          },
+          "taiwanEvidence": [
+            {
+              "text": "Tsai 等在臺灣與英國收集母親與手足的問卷，不同回報者看見的適應情況不同。研究提醒，了解孩子的感受時，可以把手足本人的說法也納入。",
+              "sourceIds": [
+                "tsai-taiwan-uk-sibling-adjustment"
+              ]
+            }
+          ],
+          "sourceNotes": [
+            {
+              "id": "tsai-taiwan-uk-sibling-interviews",
+              "section": "訪談限家庭分工、手足看法與想得到的說明。",
+              "text": "Tsai 等訪談臺灣與英國的家庭。兩地都有手足談過分工和感受到的差別，有些孩子也需要大人解釋家裡為什麼這樣安排。這些說法出自少數受訪家庭。"
+            }
+          ]
+        },
+        {
+          "heading": "找一段不用照顧別人的時間",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>單獨問最近哪一次讓他最有感覺。</strong> 例如「上次我請你先等一下，你心裡怎麼想？」聽完可以問他想先被聽，還是想一起改安排。",
+              "<strong>用他遇到的情境解釋。</strong> 例如「聲音太大時，妹妹需要先離開一下。我會陪她出去，你可以繼續玩；如果你也想休息，可以直接說。」涉及另一個孩子的個人資訊時，先和他確認哪些可以分享。",
+              "<strong>約一個他選的時間，再談分工。</strong> 讓他挑一段只和家長做自己想做的事。若他常被請去照看手足，可以把其中一項工作交回大人，過幾天再一起看看有沒有好一點。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "tsai-taiwan-uk-sibling-interviews",
+              "title": "媽媽和孩子一起讀書，再留時間讓他問",
+              "preview": "一位英國媽媽發現，有些家庭安排在手足眼裡很難理解。",
+              "text": "她回憶，家人曾一起看適齡的自閉症書籍和影片，再告訴孩子，日後想到問題也可以回來談。這是臺英研究記錄的一戶家庭經驗。",
+              "section": "訪談結果 Parents’ expectations，英國媽媽的敘述。",
+              "page": 13
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "talk-about-autism",
+        "rest",
+        "choose-parent-support"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "describe-stomach-discomfort",
+      "category": "body",
+      "title": "孩子說不清楚哪裡不舒服，看診前可以記什麼",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲",
+        "9–12 歲"
+      ],
+      "summary": "以肚子不舒服為例，記下和孩子平常不同的變化，連同孩子自己的表達帶去給兒科看。",
+      "related": "restrepo-autism-gut-followup",
+      "situations": [
+        "communication",
+        "meals",
+        "sensory"
+      ],
+      "keywords": [
+        "肚子痛",
+        "腹痛",
+        "腸胃",
+        "便祕",
+        "便秘",
+        "排便",
+        "疼痛",
+        "身體不適",
+        "看診",
+        "兒科"
+      ],
+      "sourceSection": "幼兒自閉症樣本追蹤和腸胃症狀的轉變，限家長觀察與研究限制。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–12 歲是親子溝通與陪同看診的例子。追蹤研究涵蓋幼兒到學齡早期，家長訪談含較廣的童年和青少年經歷。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "依各來源的核准範圍整理；文中的步驟和對話是供家庭討論的例子。",
+      "sections": [
+        {
+          "heading": "先看和平常有什麼不同",
+          "list": {
+            "items": [
+              "孩子有時用手指肚子、帶你到廁所或突然停下喜歡的活動。可以讓他用圖、指一指或使用原本的溝通裝置表達。",
+              "姿勢、表情或比較容易煩躁都可能有多種原因。把發生在什麼時候、排便或飲食有沒有一起改變，交給醫師判斷。"
+            ]
+          },
+          "evidence": [
+            {
+              "text": "Restrepo 等在幼兒期至學齡早期追蹤家長描述的腸胃症狀，孩子在不同時間點的情形會變。這份研究用來說明為什麼要記發生時間和變化，臨床原因需要個別評估。",
+              "sourceIds": [
+                "restrepo-autism-gut-followup"
+              ]
+            }
+          ],
+          "sourceNotes": [
+            {
+              "id": "femh-autism-behavior-context",
+              "section": "評估行為所對應的場合，限重複行為與不適。",
+              "text": "亞東紀念醫院黃思賓臨床心理師提醒，自閉症孩子的重複行為可能出現在感到不適的時候。先把行為放回當時的情境看，家長就能提供更具體的觀察。"
+            },
+            {
+              "id": "aap-autism-gastrointestinal-section",
+              "section": "Gastrointestinal Symptoms，限就醫評估與症狀表達。",
+              "text": "美國兒科學會的自閉症臨床報告提醒，有些孩子不容易指出疼痛或說明腸胃不適。行為或作息的改變可以提供線索，仍需由醫療人員了解原因。"
+            }
+          ]
+        },
+        {
+          "heading": "挑一兩次最清楚的經過帶去看診",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>把時間和當時的變化一起記。</strong> 記哪天、飯前或飯後、最近一次排便、糞便比平常硬或稀，以及飲食和活動有沒有變化。記得多少寫多少。",
+              "<strong>留下孩子有告訴你的線索。</strong> 例如「晚飯後他指肚臍旁邊，放下原本在玩的積木；今天還沒排便。」孩子如果有用文字或 AAC，也可以保留他實際表達的內容。",
+              "<strong>先說最困擾孩子的一件事。</strong> 看診時可以開口：「這週有兩次吃到一半就停下，後來指肚子。」也告訴醫療人員孩子怎麼表達疼痛，問接下來需要留意哪些變化。"
+            ]
+          },
+          "paragraphs": [
+            "孩子若疼痛明顯或持續加重，請先就醫，記錄可以事後補。"
+          ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-autism-gi-interviews",
+              "title": "家長留意孩子指向肚子的動作",
+              "preview": "研究訪談裡，有家庭從孩子指向自己的肚子，察覺他想表達不舒服。",
+              "text": "受訪家長也談到排便和日常活動的變化。這些線索讓家長知道該把什麼告訴醫療人員，孩子當下的原因仍需要評估。",
+              "section": "Results 的非口語表達例，限家長敘述的觀察。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "toilet-support-visit",
+        "needs",
+        "understanding-unmet-needs"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "game-chat",
+      "category": "communication",
+      "title": "線上遊戲有人加好友，怎麼和孩子先約好求助方式",
+      "ages": [
+        "13–17 歲"
+      ],
+      "summary": "先聊孩子和誰一起玩，再約好遇到陌生邀請、索取個資或讓人不舒服的互動時，可以怎麼先停下、找誰幫忙。",
+      "related": "autistic-teen-internet-threats",
+      "situations": [
+        "communication",
+        "feelings"
+      ],
+      "keywords": [
+        "3C",
+        "線上遊戲",
+        "多人遊戲",
+        "加好友",
+        "網路交友",
+        "個資",
+        "求助",
+        "封鎖",
+        "陌生人",
+        "私聊"
+      ],
+      "sourceSection": "16–19 歲自閉症青少年的探索訪談，限線上遊戲、接觸及求助相關情境。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "13–17 歲是家庭閱讀分組。網路風險訪談實際為 16–19 歲，例子供青少年與家長按遊戲和表達方式討論。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "依各來源的核准範圍整理；文中的步驟和對話是供家庭討論的例子。",
+      "sections": [
+        {
+          "heading": "孩子在遊戲裡看重的是什麼",
+          "list": {
+            "items": [
+              "孩子可能和現實認識的人一起組隊，也可能想透過共同興趣認識新朋友。先請他說說哪些互動讓他玩得開心，也一起談他遇過哪些讓人不舒服的事。",
+              "遊戲暱稱或同隊過幾次，很難用來確認對方是誰。可以先約好哪些邀請要一起看，例如對方突然要你換到私人聊天、要學校或照片，或一直催你回覆。"
+            ]
+          },
+          "evidence": [
+            {
+              "text": "Stone 等訪談 6 位自閉症青少年，受訪者提到的接觸和騷擾風險出現在遊戲及其他網路空間。這是小樣本的經驗研究，可用來找討論情境。",
+              "sourceIds": [
+                "autistic-teen-internet-threats"
+              ]
+            }
+          ],
+          "sourceNotes": [
+            {
+              "id": "autistic-adolescent-online-gaming-survey",
+              "section": "Results 的連結、安全與家長經驗。",
+              "text": "Hayden-Evans 等的問卷同時記錄青少年在遊戲裡的連結感，以及照顧者對陌生接觸和霸凌的擔心。這些是受訪者回報，能用來了解雙方在意的事。"
+            }
+          ]
+        },
+        {
+          "heading": "用一次模擬邀請，把求助方式說清楚",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>先練習一個孩子用得上的回應。</strong> 例如收到「加我別的帳號，別跟家長說」時，可以先不回，直接關掉對話，再把畫面拿給信任的大人。",
+              "<strong>讓求助只需要一個動作。</strong> 一起選家長、親友或其他信任的大人。可以講一句「幫我看一下」，也可以傳約好的訊息。家長可以先說：「你來找我，我們會先一起把這件事處理好。」",
+              "<strong>和孩子一起找遊戲裡的工具。</strong> 看哪裡能限制陌生私訊、封鎖或檢舉，讓孩子自己試著指出入口。若已遇到持續騷擾或有人索取個資，請可信任的大人陪同處理。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "autistic-adolescent-online-gaming-survey",
+              "title": "有家長在意隱私，也有人看到孩子交到朋友",
+              "preview": "一位受訪照顧者說，孩子玩線上遊戲時，最先想到的是安全和隱私。",
+              "text": "同一份澳洲調查裡，也有家長覺得一起玩幫孩子維繫關係。兩種經驗都來自自閉症青少年的家庭，家長擔心的問題和孩子從遊戲得到的東西可分開問。",
+              "section": "Results 的 online safety 與 social communication，限家長回報。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "comfortable-friendships",
+        "body-boundaries",
+        "screen-stop"
+      ],
+      "updatedAt": "2026-12-02"
     }
   ],
   "withdrawnArticles": [
@@ -8166,10 +9182,6 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
     {
       "id": "bedtime-phone",
       "title": "睡前還在刷影片，怎麼一起把手機收尾"
-    },
-    {
-      "id": "game-chat",
-      "title": "線上遊戲有人加好友，怎麼練習求助"
     },
     {
       "id": "voice-changing",
