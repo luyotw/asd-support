@@ -238,9 +238,15 @@ a.filter-chip { display: inline-flex; align-items: center; }
 .article-related ul { margin: 0; padding: 0; list-style: none; }
 .article-related li + li { border-top: 1px solid var(--line); }
 .article-related .text-button { text-align: left; justify-content: flex-start; }
-.source-panel { margin-top: 14px; background: var(--surface); padding: 13px 17px 5px; border: 1px solid var(--line); border-radius: 15px; }
-.source-panel h2 { font-size: 1rem; margin-bottom: 4px; }
-.source-count { margin-inline-start: 4px; color: var(--muted); font-size: .8rem; font-weight: 400; }
+.source-panel { margin-top: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 15px; }
+.source-panel-toggle { display: flex; align-items: center; gap: 8px; min-height: 50px; padding: 8px 17px; border-radius: 14px; list-style: none; font-weight: 700; cursor: pointer; }
+.source-panel-toggle::-webkit-details-marker { display: none; }
+.source-panel-toggle:hover { background: #eff2ea; }
+.source-panel-toggle .icon { margin-inline-start: auto; color: var(--green); transform: rotate(90deg); }
+.source-panel[open] > .source-panel-toggle .icon { transform: rotate(-90deg); }
+.source-count { color: var(--muted); font-size: .8rem; font-weight: 400; }
+.source-panel-content { padding-inline: 17px; }
+.source-panel-content > .article-source-links { border-top: 1px solid var(--line); }
 .article-source-links { list-style: none; padding: 0; margin: 0; }
 .article-source-links li + li { border-top: 1px solid var(--line); }
 .article-source-link { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 6px 0; color: var(--green); font-size: .9rem; font-weight: 650; overflow-wrap: anywhere; }
@@ -249,7 +255,6 @@ a.filter-chip { display: inline-flex; align-items: center; }
 .article-source-link .source-authors { font-weight: 400; }
 .source-panel .source-details { margin-top: 0; border-top: 1px solid var(--line); }
 .source-panel .source-details summary { display: list-item; min-height: 44px; padding: 10px 0; }
-.source-more .article-source-links { padding-bottom: 6px; }
 .article-age-note { margin: 10px 0; }
 .source-authors { display: block; margin-top: 2px; color: var(--muted); font-size: .8rem; }
 .source-details { font-size: .85rem; margin-top: 4px; }

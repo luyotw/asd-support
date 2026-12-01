@@ -683,7 +683,6 @@ function articlePage(article) {
     ...(article.additionalSources || []),
     ...sourceNotes,
   ].sort((first, second) => Number(sources[second.id].taiwanSource) - Number(sources[first.id].taiwanSource));
-  const otherSources = references.slice(2);
   const relatedArticles = article.relatedArticles || [];
   const origin = history.state?.articleOrigin || (article.resource ? "resources" : "library");
   const section = origin.split("/")[0];
@@ -698,29 +697,31 @@ function articlePage(article) {
       ${article.resource ? resourceOverview(article) : ""}
       ${article.summaryLink ? `<a class="button secondary article-summary-link" href="#article/${article.summaryLink.articleId}">${article.summaryLink.label}</a>` : ""}
     </header>
-    <section class="source-panel" aria-labelledby="article-sources-title">
-      <h2 id="article-sources-title">${article.status === "demo" ? "延伸閱讀" : "資料來源"} <span class="source-count">共 ${references.length} 筆</span></h2>
-      ${articleSourceLinks(references.slice(0, 2))}
-      ${otherSources.length ? `<details class="source-details source-more">
-        <summary>查看其餘 ${otherSources.length} 筆來源</summary>
-        ${articleSourceLinks(otherSources)}
-      </details>` : ""}
-      <details class="source-details">
-        <summary>引用說明與署名</summary>
-        ${article.status === "demo" ? "<p>文中的做法是用於測試閱讀流程的原創情境示範。</p>" : ""}
-        ${references.map(({ id, section }) => {
-          const source = sources[id];
-          return `<div class="article-source">
-            ${references.length > 1 ? `<strong>${source.name}</strong>` : ""}
-            ${section ? `<p>${section}</p>` : ""}
-            <small>${source.rights}</small>
-            ${source.attribution ? `<small>${source.attribution}</small>` : ""}
-            ${source.reuseStatus === "noncommercial-adaptation-permitted" ? `<small><a href="${source.license}" target="_blank" rel="noopener noreferrer">${source.licenseName}</a></small>` : ""}
-          </div>`;
-        }).join("")}
-        <p class="article-age-note">${article.ageNote.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")}</p>
-      </details>
-    </section>
+    <details class="source-panel">
+      <summary class="source-panel-toggle">
+        <span>${article.status === "demo" ? "延伸閱讀" : "資料來源"}</span>
+        <span class="source-count">共 ${references.length} 筆</span>
+        ${icon("chevron")}
+      </summary>
+      <div class="source-panel-content">
+        ${articleSourceLinks(references)}
+        <details class="source-details">
+          <summary>引用說明與署名</summary>
+          ${article.status === "demo" ? "<p>文中的做法是用於測試閱讀流程的原創情境示範。</p>" : ""}
+          ${references.map(({ id, section }) => {
+            const source = sources[id];
+            return `<div class="article-source">
+              ${references.length > 1 ? `<strong>${source.name}</strong>` : ""}
+              ${section ? `<p>${section}</p>` : ""}
+              <small>${source.rights}</small>
+              ${source.attribution ? `<small>${source.attribution}</small>` : ""}
+              ${source.reuseStatus === "noncommercial-adaptation-permitted" ? `<small><a href="${source.license}" target="_blank" rel="noopener noreferrer">${source.licenseName}</a></small>` : ""}
+            </div>`;
+          }).join("")}
+          <p class="article-age-note">${article.ageNote.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")}</p>
+        </details>
+      </div>
+    </details>
     <div class="article-body">
       ${article.sections.map(section => {
         const listTag = section.list?.ordered ? "ol" : "ul";
