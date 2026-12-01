@@ -532,8 +532,7 @@ function library() {
       <div class="filter-chips" role="group" aria-label="依分類篩選">${filterButton("all", "全部指南")}${visibleCategories.map(category => filterButton(category.id, category.label)).join("")}</div>
     </div>
     <p id="result-count" class="result-count" aria-live="polite"></p>
-    <div id="results"></div>
-    <div class="library-foot"><a class="text-button" href="#sources">${icon("book")} 查看所有資料來源 ${icon("arrow")}</a></div>`);
+    <div id="results"></div>`);
 }
 
 function searchBox(label, hint) {
@@ -783,7 +782,7 @@ function settings() {
         </div></section>
       <section class="settings-card"><h2>${icon("book")} 關於手冊</h2>
         <p>星泊是給自閉症（ASD）孩子照顧者的${handbookTitle}互動原型。</p>
-        <a class="text-button" href="#sources">資料來源與使用方式 ${icon("arrow")}</a></section>
+        <a class="text-button" href="#sources">查看所有資料來源 ${icon("arrow")}</a></section>
     </div>`);
 }
 
@@ -798,7 +797,7 @@ function edit() {
 }
 
 function sourcesPage() {
-  return shell("library", `<div class="page-heading"><a class="text-button back-link" href="#library">${icon("back")} ${guideTitle}</a>
+  return shell("settings", `<div class="page-heading"><a class="text-button back-link" href="#settings">${icon("back")} 回我的設定</a>
     <h1>資料來源</h1><p>查找原文、出處與使用條件。示範情境在文章內另行標示。</p></div>
     <div class="settings-list">${Object.values(sources).map(source => `<article class="settings-card">
       <h2>${source.name}</h2>
