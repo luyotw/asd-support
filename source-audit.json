@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-26",
+  "checked": "2026-12-01",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -2821,7 +2821,112 @@
         "school-attendance-talk"
       ],
       "taiwanSource": false
+    },
+    {
+      "id": "S126",
+      "title": "比較願意開診斷書的身心科醫師？（家長留言）",
+      "url": "https://www.ptt.cc/bbs/Hualien/M.1769854861.A.59D.html",
+      "decision": "source-note",
+      "scope": "asd",
+      "permission": "限獨立表述公開的家庭經歷並附原文連結。依現有署名概述規則使用。",
+      "authors": "公開留言的一位家長",
+      "date": "2026-02-01",
+      "checked": "2026-12-01",
+      "researchRound": "2026-12-01-insurance-parent-experiences",
+      "audience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。",
+      "readScope": "2026 年 2 月 1 日自述孩子持自閉症手冊、申請意外險與手冊到期後投保的家長留言。",
+      "sections": "2026 年 2 月 1 日自述孩子持自閉症手冊、申請意外險與手冊到期後投保的家長留言。",
+      "reason": "只概述自述過程，原文未附正式核保結果，也未交代後一次險種或投保條件。",
+      "currency": "歷史個案或家長自述，限原文已交代的事件及結果。",
+      "articles": [
+        "disability-certificate-and-insurance"
+      ],
+      "taiwanSource": true
+    },
+    {
+      "id": "S127",
+      "title": "我家的自閉症小朋友可以買保險嗎？（家長回覆）",
+      "url": "https://forum.babyhome.com.tw/topic/4119903",
+      "decision": "source-note",
+      "scope": "asd",
+      "permission": "限獨立表述公開的家庭經歷並附原文連結。依現有署名概述規則使用。",
+      "authors": "公開回覆的一位家長",
+      "date": "2013-05",
+      "checked": "2026-12-01",
+      "researchRound": "2026-12-01-insurance-parent-experiences",
+      "audience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。",
+      "readScope": "2013 年 5 月 17 日及 19 日同一家長的回覆，談孩子持自閉症身障手冊、補件、體檢及投保結果。",
+      "sections": "2013 年 5 月 17 日及 19 日同一家長的回覆，談孩子持自閉症身障手冊、補件、體檢及投保結果。",
+      "reason": "個別家庭的歷史自述，未見保單或書面核保條件。排除公司名稱、商品推薦和早療或鑑定的其他主張。",
+      "currency": "歷史個案或家長自述，限原文已交代的事件及結果。",
+      "articles": [
+        "disability-certificate-and-insurance"
+      ],
+      "taiwanSource": true
+    },
+    {
+      "id": "S128",
+      "title": "如何讓新光意外險還能續保",
+      "url": "https://my83.com.tw/question/31418",
+      "decision": "source-note",
+      "scope": "asd",
+      "permission": "限獨立表述公開的家庭經歷並附原文連結。依現有署名概述規則使用。",
+      "authors": "公開發文的一位家長",
+      "date": "2022-03-15",
+      "checked": "2026-12-01",
+      "researchRound": "2026-12-01-insurance-parent-experiences",
+      "audience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。",
+      "readScope": "2022 年 3 月 15 日家長發文和同一發文者的追問，限確診、領證與原有意外險續保的疑慮。",
+      "sections": "2022 年 3 月 15 日家長發文和同一發文者的追問，限確診、領證與原有意外險續保的疑慮。",
+      "reason": "家長發文為續保詢問，未交代續保或新投保結果。排除業務招攬與各種商品建議。",
+      "currency": "歷史個案或家長自述，限原文已交代的事件及結果。",
+      "articles": [
+        "disability-certificate-and-insurance"
+      ],
+      "taiwanSource": true
+    },
+    {
+      "id": "S129",
+      "title": "身心障礙對投保影響",
+      "url": "https://my83.com.tw/question/15537",
+      "decision": "source-note",
+      "scope": "asd",
+      "permission": "限獨立表述公開的家庭經歷並附原文連結。依現有署名概述規則使用。",
+      "authors": "公開發文的一位家長",
+      "date": "2018-08-12",
+      "checked": "2026-12-01",
+      "researchRound": "2026-12-01-insurance-parent-experiences",
+      "audience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。",
+      "readScope": "2018 年 8 月 12 日家長首篇及後續追問，限孩子評估自閉症、未申請手冊時的投保疑問。",
+      "sections": "2018 年 8 月 12 日家長首篇及後續追問，限孩子評估自閉症、未申請手冊時的投保疑問。",
+      "reason": "家長未提到正式送件或核保結果。排除討論串業務員對當年商品或核保的說法。",
+      "currency": "歷史個案或家長自述，限原文已交代的事件及結果。",
+      "articles": [
+        "disability-certificate-and-insurance"
+      ],
+      "taiwanSource": true
+    },
+    {
+      "id": "S130",
+      "title": "我是個過動症母親，而我的孩子有亞斯伯格症",
+      "url": "https://womany.net/articles/24413/amp",
+      "decision": "source-note",
+      "scope": "asd",
+      "permission": "限獨立表述公開的家庭經歷並附原文連結。依現有署名概述規則使用。",
+      "authors": "卓惠珠",
+      "date": "2020-06-04",
+      "checked": "2026-12-01",
+      "researchRound": "2026-12-01-insurance-parent-experiences",
+      "audience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。",
+      "readScope": "公開書摘後段，限自閉症孩子的主要照顧者怎麼為自己的保障做安排。",
+      "sections": "公開書摘後段，限自閉症孩子的主要照顧者怎麼為自己的保障做安排。",
+      "reason": "由寶瓶文化授權原站轉載；星泊只用獨立文字概述個人安排，未採用對孩子是否適合投保的推論。",
+      "currency": "歷史個案或家長自述，限原文已交代的事件及結果。",
+      "articles": [
+        "disability-certificate-and-insurance"
+      ],
+      "taiwanSource": true
     }
   ],
-  "lastResearchRound": "2026-11-25"
+  "lastResearchRound": "2026-12-01-insurance-parent-experiences"
 }

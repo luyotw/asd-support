@@ -217,6 +217,16 @@ a.filter-chip { display: inline-flex; align-items: center; }
   color: var(--muted);
   font-size: .9rem;
 }
+.article-experiences { display: grid; gap: 8px; margin-top: 14px; }
+.article-experience { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.article-experience summary { display: list-item; padding: 12px 14px; color: var(--green); cursor: pointer; }
+.article-experience summary:hover .experience-title { text-decoration: underline; text-underline-offset: 3px; }
+.experience-title { font-weight: 700; }
+.experience-preview { display: block; margin-top: 4px; color: var(--muted); font-size: .9rem; }
+.article-experience:not([open]) .experience-preview { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.experience-detail { padding: 0 14px 12px; font-size: .9rem; }
+.experience-detail a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; }
+.experience-detail a .icon { width: 16px; height: 16px; }
 .county-entry { display: block; }
 .article-part p + p .county-entry { padding-top: 12px; border-top: 1px solid var(--soft-line); }
 .county-name { color: var(--ink); font-size: 1.03rem; }

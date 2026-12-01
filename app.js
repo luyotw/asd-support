@@ -575,6 +575,7 @@ function refreshLibrary() {
       ...(section.taiwanEvidence || []).map(paragraph => paragraph.text),
       ...(section.evidence || []).map(paragraph => paragraph.text),
       ...(section.sourceNotes || []).map(note => `${sources[note.id].authors || sources[note.id].publisher} ${note.text}`),
+      ...(section.experiences || []).map(({ title, preview, text }) => `${title} ${preview} ${text}`),
     ]);
     const content = normalize([article.title, article.summary, category.label, article.resource?.audience, article.resource?.contact,
       ...(article.keywords || []), ...(article.genderTags || []), ...tags.flatMap(tag => [tag.label, tag.prompt]),
@@ -605,12 +606,13 @@ function articleSourceLinks(references) {
   }).join("")}</ul>`;
 }
 
-function inlineSourceLinks(sourceIds) {
+function inlineSourceLinks(sourceIds, page) {
   const multiple = sourceIds.length > 1;
   const links = sourceIds.map(id => {
     const { name, url } = sources[id];
     const label = multiple ? name : `查看原文<span class="sr-only">（${name}）</span>`;
-    return `<a class="article-evidence-source" href="${url}" target="_blank" rel="noopener noreferrer">${label} ${icon("external")}</a>`;
+    const href = page ? `${url}#page=${page}` : url;
+    return `<a class="article-evidence-source" href="${href}" target="_blank" rel="noopener noreferrer">${label} ${icon("external")}</a>`;
   }).join(" · ");
   return multiple ? `查看原文 ${links}` : links;
 }
@@ -626,6 +628,20 @@ function articleEvidence(section) {
   return paragraphs.length ? `<div class="article-evidence">
     ${paragraphs.map(({ id, text, sourceIds }) => `<p${id ? ' class="article-source-note"' : ""}>${text} <span class="article-evidence-references">${inlineSourceLinks(sourceIds)}</span></p>`).join("")}
   </div>` : "";
+}
+
+function articleExperiences(experiences) {
+  if (!experiences?.length) return "";
+  return `<div class="article-experiences">${experiences.map(({ title, preview, text, id, page }) => `<details class="article-experience">
+    <summary>
+      <span class="experience-title">${title}</span>
+      <span class="experience-preview">${preview}</span>
+    </summary>
+    <div class="experience-detail">
+      <p>${text}</p>
+      ${inlineSourceLinks([id], page)}
+    </div>
+  </details>`).join("")}</div>`;
 }
 
 const backToTopButton = `<button class="button secondary back-to-top" type="button" data-action="back-to-top" hidden>${icon("up")} 回到頂端</button>`;
@@ -653,7 +669,10 @@ function resourceOverview(article) {
 function articlePage(article) {
   const category = article.resource ? resourceGroupById[article.resource.group] : categoryById[article.category];
   const dismissed = state.dismissed.includes(article.id);
-  const sourceNotes = article.sections.flatMap(section => section.sourceNotes || []);
+  const sourceNotes = article.sections.flatMap(section => [
+    ...(section.sourceNotes || []),
+    ...(section.experiences || []).filter(({ id }) => sources[id].reuseStatus === "attributed-summary"),
+  ]);
   const references = [
     { id: article.related, section: article.sourceSection },
     ...(article.additionalSources || []),
@@ -707,6 +726,7 @@ function articlePage(article) {
             ${section.list.items.map(item => `<li>${item}</li>`).join("")}
           </${listTag}>` : ""}
           ${articleEvidence(section)}
+          ${articleExperiences(section.experiences)}
         </section>`;
       }).join("")}
     </div>

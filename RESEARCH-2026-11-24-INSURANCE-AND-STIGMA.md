@@ -66,3 +66,16 @@
 | [生活補助辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050189)、[新北申辦](https://welfare.ntpc.gov.tw/viewService/show/22180?actionName=list2&fromOpa=1)、[期間加發辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050216) | 區分地方公布的基本給付與 115 年 1 月至 116 年 1 月的暫時加發。主管機關規劃中的全面調增金額未作為現行給付。 |
 | [所得稅第 17 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0340003&flno=17)、[財政部年度公告](https://www.dot.gov.tw/singlehtml/ch26?cntId=cf5db69f558d42409aa56c70838e8802)、[牌照稅申辦](https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/local/vehicle-license-tax/a3Y10l) | 115 年度綜所稅為 116 年 5 月申報，扣除額按年度。車輛減免依車主、使用及地址等條件審核。 |
 | [就學費用減免辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080043) | 第 2–4、6、11 條，保留家庭所得、學制、申請以及持特教鑑定證明可準用輕度減免。 |
+
+## 2026-12-01 家長經驗分享
+
+保險篇補上兩則調查附表與五則公開的親身自述。以獨立文字概述，保留年份、保障類型、事情到哪個階段，以及原文沒有交代的事項。只把有明確自閉症背景的家庭經歷放進這次更新。
+
+| ID | 來源 | 可採的經過與限制 |
+| --- | --- | --- |
+| S65 | [監察院第 55 頁第 3 案](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/69893#page=55) · [第 62 頁第 62 案](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/69893#page=62) | 分別記錄未領證時的加保詢問，以及已有醫療險、領證後詢問加保的口頭回覆。只概述公開的匿名經過，附表無正式核保結果。 |
+| S126 | [PTT 2026 年 2 月家長留言](https://www.ptt.cc/bbs/Hualien/M.1769854861.A.59D.html) | 家長自述曾買好的醫療險、新申請意外險及手冊到期後的經歷。後一次投保條件未交代，無法推論差異原因。 |
+| S127 | [BabyHome 2013 年家長回覆](https://forum.babyhome.com.tw/topic/4119903) | 同一家長的兩則回覆說明投保成功、補件及體檢，並確認孩子仍持手冊。提供歷史經驗，沒有當前商品依據。 |
+| S128 | [MY83 2022 年家長提問](https://my83.com.tw/question/31418) | 孩子已領證，家長擔心原有意外險能否續保。只取家長公開提問，未見續保結果。 |
+| S129 | [MY83 2018 年家長提問](https://my83.com.tw/question/15537) | 孩子已評估，家長在領證前想了解核保資料。貼文未記載是否送件及結果。 |
+| S130 | [卓惠珠的 2020 年公開書摘](https://womany.net/articles/24413/amp) | 只概述作者為自己投保的照顧安排。原站有書摘轉載授權，孩子是否送件及核保結果未交代。 |

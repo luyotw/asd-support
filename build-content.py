@@ -113,6 +113,20 @@ def main():
                         or "<" in summary or ">" in summary or not note.get("section")):
                     parser.error(f"{article['id']} needs distinct audited notes with plain text and a reference scope.")
                 article_note_sources.add(source_id)
+            for experience in section.get("experiences", []):
+                source_id = experience.get("id")
+                if (not all(isinstance(experience.get(key), str) and experience[key].strip()
+                            and "<" not in experience[key] and ">" not in experience[key]
+                            for key in ("title", "preview", "text", "section"))
+                        or (source_id not in cited and source_id not in note_sources)):
+                    parser.error(f"{article['id']} needs complete experiences with approved sources.")
+                page = experience.get("page")
+                if page is not None and (type(page) is not int or page < 1 or "#" in catalog["sources"][source_id]["url"]):
+                    parser.error(f"{article['id']} needs a positive page number and an unfragmented source URL.")
+                if source_id in note_sources:
+                    if source_id in article_note_sources:
+                        parser.error(f"{article['id']} needs distinct attributed source notes.")
+                    article_note_sources.add(source_id)
         used_note_sources.update(article_note_sources)
         resource = article.get("resource")
         if resource is not None:

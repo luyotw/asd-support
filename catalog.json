@@ -2241,6 +2241,116 @@
       "currencyStatus": "usable",
       "currencyEvidence": "限定位最困難的情境，不援用英國校務流程。",
       "sourceAudience": "自閉症學齡兒童與青少年及照顧者。"
+    },
+    "ptt-parent-autism-insurance-2026": {
+      "name": "家長談已有醫療險與新買意外險的經歷",
+      "originalTitle": "比較願意開診斷書的身心科醫師？（家長留言）",
+      "authors": "公開留言的一位家長",
+      "publisher": "PTT",
+      "version": "2026-02-01",
+      "checked": "2026-12-01",
+      "description": "家長談孩子持手冊時申請意外險的經歷，以及手冊到期後再次投保。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "公開留言的一位家長，《比較願意開診斷書的身心科醫師？（家長留言）》（PTT，2026-02-01）。",
+      "url": "https://www.ptt.cc/bbs/Hualien/M.1769854861.A.59D.html",
+      "scope": "asd",
+      "scopeEvidence": "2026 年 2 月 1 日自述孩子持自閉症手冊、申請意外險與手冊到期後投保的家長留言。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S126",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "2026 年 2 月 1 日自述孩子持自閉症手冊、申請意外險與手冊到期後投保的家長留言。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "只概述自述過程，原文未附正式核保結果，也未交代後一次險種或投保條件。",
+      "sourceAudience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。"
+    },
+    "babyhome-parent-autism-insurance-2013": {
+      "name": "家長自述領證後仍買到醫療險",
+      "originalTitle": "我家的自閉症小朋友可以買保險嗎？（家長回覆）",
+      "authors": "公開回覆的一位家長",
+      "publisher": "BabyHome 親子討論區",
+      "version": "2013-05",
+      "checked": "2026-12-01",
+      "description": "一位家長回顧替領有身障手冊的自閉症孩子投保醫療險的經歷。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "公開回覆的一位家長，《我家的自閉症小朋友可以買保險嗎？（家長回覆）》（BabyHome 親子討論區，2013-05）。",
+      "url": "https://forum.babyhome.com.tw/topic/4119903",
+      "scope": "asd",
+      "scopeEvidence": "2013 年 5 月 17 日及 19 日同一家長的回覆，談孩子持自閉症身障手冊、補件、體檢及投保結果。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S127",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "2013 年 5 月 17 日及 19 日同一家長的回覆，談孩子持自閉症身障手冊、補件、體檢及投保結果。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "個別家庭的歷史自述，未見保單或書面核保條件。排除公司名稱、商品推薦和早療或鑑定的其他主張。",
+      "sourceAudience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。"
+    },
+    "my83-parent-autism-renewal-2022": {
+      "name": "孩子領證後，家長詢問原有意外險能否續保",
+      "originalTitle": "如何讓新光意外險還能續保",
+      "authors": "公開發文的一位家長",
+      "publisher": "MY83 保險討論區",
+      "version": "2022-03-15",
+      "checked": "2026-12-01",
+      "description": "孩子原有意外險，家長在孩子確診、領證後詢問舊保單能否續保。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "公開發文的一位家長，《如何讓新光意外險還能續保》（MY83 保險討論區，2022-03-15）。",
+      "url": "https://my83.com.tw/question/31418",
+      "scope": "asd",
+      "scopeEvidence": "2022 年 3 月 15 日家長發文和同一發文者的追問，限確診、領證與原有意外險續保的疑慮。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S128",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "2022 年 3 月 15 日家長發文和同一發文者的追問，限確診、領證與原有意外險續保的疑慮。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "家長發文為續保詢問，未交代續保或新投保結果。排除業務招攬與各種商品建議。",
+      "sourceAudience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。"
+    },
+    "my83-parent-autism-before-certificate-2018": {
+      "name": "孩子已評估，家長在申請手冊前詢問投保",
+      "originalTitle": "身心障礙對投保影響",
+      "authors": "公開發文的一位家長",
+      "publisher": "MY83 保險討論區",
+      "version": "2018-08-12",
+      "checked": "2026-12-01",
+      "description": "孩子經評估後尚未申請身障手冊，家長公開詢問哪些資料會影響核保。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "公開發文的一位家長，《身心障礙對投保影響》（MY83 保險討論區，2018-08-12）。",
+      "url": "https://my83.com.tw/question/15537",
+      "scope": "asd",
+      "scopeEvidence": "2018 年 8 月 12 日家長首篇及後續追問，限孩子評估自閉症、未申請手冊時的投保疑問。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S129",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "2018 年 8 月 12 日家長首篇及後續追問，限孩子評估自閉症、未申請手冊時的投保疑問。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "家長未提到正式送件或核保結果。排除討論串業務員對當年商品或核保的說法。",
+      "sourceAudience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。"
+    },
+    "zhuo-caregiver-insurance-book-excerpt": {
+      "name": "卓惠珠談替主要照顧者投保的考量",
+      "originalTitle": "我是個過動症母親，而我的孩子有亞斯伯格症",
+      "authors": "卓惠珠",
+      "publisher": "回家吧 I’m home／寶瓶文化書摘",
+      "version": "2020-06-04",
+      "checked": "2026-12-01",
+      "description": "自閉症孩子的媽媽談自己如何考慮主要照顧者的保障。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "卓惠珠，《我是個過動症母親，而我的孩子有亞斯伯格症》（回家吧 I’m home／寶瓶文化書摘，2020-06-04）。",
+      "url": "https://womany.net/articles/24413/amp",
+      "scope": "asd",
+      "scopeEvidence": "公開書摘後段，限自閉症孩子的主要照顧者怎麼為自己的保障做安排。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S130",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "公開書摘後段，限自閉症孩子的主要照顧者怎麼為自己的保障做安排。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "由寶瓶文化授權原站轉載；星泊只用獨立文字概述個人安排，未採用對孩子是否適合投保的推論。",
+      "sourceAudience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。"
     }
   },
   "articles": [
@@ -6431,6 +6541,65 @@
           ]
         },
         {
+          "heading": "家長經驗分享",
+          "paragraphs": [
+            "這些經驗來自不同年份。各家的保單和申請進度不同，家長自述的結果也可能缺少書面資料。"
+          ],
+          "experiences": [
+            {
+              "id": "taiwan-ombudsman-autism-insurance",
+              "title": "還沒領證，詢問加保時被口頭勸退",
+              "preview": "監察院 2020 年的附表記錄，一位家長在孩子曾就醫、但還沒領身障手冊時，詢問能否增加保障。",
+              "text": "家長原本已替孩子買過一份小額保險。想再加保時，兩位業務員分別以口頭回應，家長沒有收到書面結果。報告未記載這次是否正式送件。",
+              "section": "2020 年調查報告附表第 55 頁第 3 案，限未領手冊時的詢問經過。",
+              "page": 55
+            },
+            {
+              "id": "taiwan-ombudsman-autism-insurance",
+              "title": "已有醫療險，領證後詢問加保",
+              "preview": "同一份調查也記錄，另一個孩子在確診前已買醫療險，之後確診自閉症並領有身障手冊。",
+              "text": "家長詢問是否能加保意外險或癌症險。服務人員查詢後口頭回覆無法加保。這則紀錄未交代是否正式送件，也未附書面核保結果。",
+              "section": "2020 年調查報告附表第 62 頁第 62 案，限領證後的加保詢問。",
+              "page": 62
+            },
+            {
+              "id": "ptt-parent-autism-insurance-2026",
+              "title": "新買意外險遇到拒保",
+              "preview": "一位家長在 2026 年留言說，孩子領有身障手冊時，新買意外險遇到拒保。",
+              "text": "家長說先前買好的醫療險沒有遇到問題，也提到手冊到期後再次投保較順利。留言未交代後一次投保的險種和條件，無法判斷結果的差異是否與手冊到期有關。",
+              "section": "限 2026 年 2 月 1 日家長自述的舊醫療險、意外險及後續投保經歷。"
+            },
+            {
+              "id": "babyhome-parent-autism-insurance-2013",
+              "title": "孩子仍領有手冊，家長買到醫療險",
+              "preview": "一位家長在 2013 年回覆，孩子仍持有身障手冊時，家長替他買到了終身醫療險和一般醫療險。",
+              "text": "她說投保時提供了鑑定資料與學校評估，孩子也做了體檢。分享沒有附可核對的保單條款，當年的辦理經過也無法確認今天同類商品的承保條件。",
+              "section": "限 2013 年 5 月同一家長的回覆，涵蓋持證狀態、資料及自述承保結果。"
+            },
+            {
+              "id": "my83-parent-autism-renewal-2022",
+              "title": "擔心原有意外險能不能續保",
+              "preview": "一位家長在 2022 年分享，孩子確診前就買了意外險，確診後則領有身障手冊。",
+              "text": "家長聽說原商品可能停售，想知道能不能續保，若不能，是否能另外申請同類保障。貼文記錄了家長的詢問，沒有交代最後是否續保或買到新保單。",
+              "section": "限家長貼文和追問，未公開續保或另行投保結果。"
+            },
+            {
+              "id": "my83-parent-autism-before-certificate-2018",
+              "title": "領證前先問核保會看哪些資料",
+              "preview": "一位家長在 2018 年發問，孩子經評估有自閉症，當時還沒申請身障手冊。",
+              "text": "家長想知道，將來申請醫療險、壽險或重大疾病險時，保險公司會看身障手冊、孩子的狀況，還是評估報告。貼文未記載家長後來有沒有送件，也沒有核保結果。",
+              "section": "限 2018 年首篇和家長追問，供理解申請前的疑慮。"
+            },
+            {
+              "id": "zhuo-caregiver-insurance-book-excerpt",
+              "title": "先安排主要照顧者自己的保障",
+              "preview": "卓惠珠在 2020 年的公開書摘裡分享，她擔心自己如果出事，孩子的生活可能失去原有的支持。",
+              "text": "她因此選擇替自己投保，作為家庭的一項安排。這段書摘談的是她家的選擇，未交代孩子是否申請保險或收到核保結果。",
+              "section": "限公開書摘提及作者替自己投保的考量。"
+            }
+          ]
+        },
+        {
           "heading": "聽到業務員說「不能保」時",
           "paragraphs": [
             "<strong>還沒交申請資料。</strong>若業務員不協助送件，而家長仍想申請，可向保險公司客服確認這項商品是否有其他受理窗口。",
@@ -6454,7 +6623,7 @@
           "taiwan-ombudsman-autism-insurance"
         ]
       },
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "disability-certificate-and-school-label",
