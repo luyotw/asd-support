@@ -75,7 +75,7 @@ def main():
             parser.error(f"{article['id']} needs an ASD-specific source and support focus.")
         if not article.get("sections") or any(
             not section.get("heading")
-            or not (section.get("paragraphs") or section.get("list", {}).get("items"))
+            or not (section.get("paragraphs") or section.get("list", {}).get("items") or section.get("experiences"))
             for section in article["sections"]
         ):
             parser.error(f"{article['id']} needs headed, nonempty article sections.")
@@ -124,9 +124,7 @@ def main():
                 if page is not None and (type(page) is not int or page < 1 or "#" in catalog["sources"][source_id]["url"]):
                     parser.error(f"{article['id']} needs a positive page number and an unfragmented source URL.")
                 if source_id in note_sources:
-                    if source_id in article_note_sources:
-                        parser.error(f"{article['id']} needs distinct attributed source notes.")
-                    article_note_sources.add(source_id)
+                    used_note_sources.add(source_id)
         used_note_sources.update(article_note_sources)
         resource = article.get("resource")
         if resource is not None:

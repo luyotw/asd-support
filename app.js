@@ -669,10 +669,15 @@ function resourceOverview(article) {
 function articlePage(article) {
   const category = article.resource ? resourceGroupById[article.resource.group] : categoryById[article.category];
   const dismissed = state.dismissed.includes(article.id);
-  const sourceNotes = article.sections.flatMap(section => [
-    ...(section.sourceNotes || []),
-    ...(section.experiences || []).filter(({ id }) => sources[id].reuseStatus === "attributed-summary"),
-  ]);
+  const sourceNotes = article.sections.flatMap(section => section.sourceNotes || []);
+  const listedNoteSources = new Set(sourceNotes.map(({ id }) => id));
+  for (const experience of article.sections.flatMap(section => section.experiences || [])) {
+    const { id } = experience;
+    if (sources[id].reuseStatus === "attributed-summary" && !listedNoteSources.has(id)) {
+      sourceNotes.push(experience);
+      listedNoteSources.add(id);
+    }
+  }
   const references = [
     { id: article.related, section: article.sourceSection },
     ...(article.additionalSources || []),

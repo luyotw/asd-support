@@ -450,8 +450,8 @@
       "auditId": "S32",
       "reuseStatus": "adaptation-permitted",
       "permissionEvidence": "https://www.frontiersin.org/journals/child-and-adolescent-psychiatry/articles/10.3389/frcha.2025.1540147/full",
-      "reviewChecked": "2026-11-21",
-      "reviewScope": "Methods／Table 1、Results Theme 3、Discussion及Limitations中的作者研究敘述；只用內容管理、收尾準備及家長感受背景，不取逐字訪談、圖表或外引療效。",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "Methods／Table 1、Results Theme 3、Discussion及Limitations中的作者研究敘述；只用內容管理、收尾準備及家長感受背景，不取逐字訪談、圖表或外引療效。部份家長用最後一集或接續活動預告收尾，僅概述受訪經歷，不照錄訪談。",
       "currencyStatus": "usable",
       "currencyEvidence": "已讀方法、結果及限制；質性訪談不是策略效果試驗，不能推出統一螢幕時數、獎勵措施有效或3C造成ASD。保留家長同時感受到效益與困難的觀點。",
       "sourceAudience": "南非開普敦7位ASD孩子家長（6母1父）；納入8歲以下，實際孩子2歲10月–7歲11月"
@@ -938,7 +938,7 @@
       "license": "https://creativecommons.org/licenses/by-nc/4.0/",
       "scopeEvidence": "以自閉症兒童及其家長為對象，探索結合遠距教練與家長自行閱讀材料的如廁支持。",
       "auditId": "S52",
-      "reviewScope": "Methods、作者Results、Future Directions and Limitations的研究背景；非商業限定，不取原方案教材、問卷、10–12週療程程序。",
+      "reviewScope": "Methods、作者Results、Future Directions and Limitations的研究背景；非商業限定，不取原方案教材、問卷、10–12週療程程序。另核家長對遠距會談、居家目標及適合家庭做法的回饋。",
       "currencyEvidence": "無真正對照組的初步成效研究，不能確定觀察改善由方案造成。中止者的改變可能和出席、方案是否合適、已有進步等多種情況有關，不能責怪家長不配合。缺乏長期維持驗證。正式出版版明列 CC BY-NC 4.0，限研究背景。",
       "sourceAudience": "34個ASD孩子家庭；摘要2–8歲，內文目的2.5–8歲，數字差異保留，不自行放寬；各孩子起始如廁能力不同",
       "checked": "2026-11-24",
@@ -946,7 +946,7 @@
       "scopeChecked": "2026-11-24",
       "reuseStatus": "noncommercial-adaptation-permitted",
       "permissionEvidence": "https://journals.sagepub.com/doi/10.1177/15394492231159903",
-      "reviewChecked": "2026-11-24",
+      "reviewChecked": "2026-12-01",
       "currencyStatus": "usable"
     },
     "liu-taiwan-youth-diagnosis": {
@@ -1638,12 +1638,12 @@
       "attribution": "黃佳惠、徐敏、孔緹縈、林廷彥、莊博雅，《以作息本位介入提供以家庭為中心服務於自閉症兒童家庭之個案分享》（第十九屆早療大會公開摘要）。",
       "url": "https://www.tacdei.org.tw/post?special_column_classify_sn=41&special_column_sn=1242",
       "scope": "asd",
-      "scopeEvidence": "研究參與者與方法，限團隊和家長共訂家庭目標及運用原有作息。",
+      "scopeEvidence": "研究參與者與方法，限團隊和家長共訂家庭目標及運用原有作息。另限家長關切的溝通、動手與回看生活紀錄，及母親回報的喝水與洗澡經過。",
       "scopeChecked": "2026-11-26",
       "auditId": "S94",
       "reuseStatus": "attributed-summary",
-      "reviewChecked": "2026-11-26",
-      "reviewScope": "研究參與者與方法，限團隊和家長共訂家庭目標及運用原有作息。",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "研究參與者與方法，限團隊和家長共訂家庭目標及運用原有作息。另限家長關切的溝通、動手與回看生活紀錄，及母親回報的喝水與洗澡經過。",
       "currencyStatus": "usable",
       "currencyEvidence": "個案依自身家庭需求設計。不重述療程或推論人人適用。",
       "sourceAudience": "一名 5 歲自閉症兒童及其家庭。"
@@ -1726,12 +1726,12 @@
       "attribution": "林昀潔（童綜合醫院語言治療組），《以家庭為中心的輔助溝通系統介入自閉症孩童主動溝通及情緒行為之成效》（第二十五屆早療大會公開摘要）。",
       "url": "https://www.tacdei.org.tw/posts?special_column_classify_sn=41&special_column_sn=2179",
       "scope": "asd",
-      "scopeEvidence": "方法中的家庭與幼兒園情境、家長一起規劃溝通目標。",
+      "scopeEvidence": "方法中的家庭與幼兒園情境、家長一起規劃溝通目標。另限結果的口語、手指物與圖片表達；摘要報告的是課堂觀察。",
       "scopeChecked": "2026-11-26",
       "auditId": "S103",
       "reuseStatus": "attributed-summary",
-      "reviewChecked": "2026-11-26",
-      "reviewScope": "方法中的家庭與幼兒園情境、家長一起規劃溝通目標。",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "方法中的家庭與幼兒園情境、家長一起規劃溝通目標。另限結果的口語、手指物與圖片表達；摘要報告的是課堂觀察。",
       "currencyStatus": "usable",
       "currencyEvidence": "只取已公布的個案方法事實，排除訓練步驟、兒童逐字內容、成效推論。",
       "sourceAudience": "一名 4 歲 5 個月自閉症女童，有少量口語。"
@@ -1902,12 +1902,12 @@
       "attribution": "連儀（語言治療師），《跟隨兒童的引導–談自閉症兒童的社交溝通》（第 91 期）。",
       "url": "https://www.slh.org.tw/upload/files/%E7%AC%AC91%E6%9C%9F-%E8%B7%9F%E9%9A%A8%E5%85%92%E7%AB%A5%E7%9A%84%E5%BC%95%E5%B0%8E%E2%80%93%E8%AB%87%E8%87%AA%E9%96%89%E7%97%87%E5%85%92%E7%AB%A5%E7%9A%84%E7%A4%BE%E4%BA%A4%E6%BA%9D%E9%80%9A.pdf",
       "scope": "asd",
-      "scopeEvidence": "觀察孩子的興趣、溝通方式及情緒調節兩節；平板案例只取收走時的情境。",
+      "scopeEvidence": "觀察孩子的興趣、溝通方式及情緒調節兩節；平板案例只取收走時的情境。另核母親描述移除聲光玩具後，不知道怎麼引起孩子興趣的經過。",
       "scopeChecked": "2026-11-26",
       "auditId": "S111",
       "reuseStatus": "attributed-summary",
-      "reviewChecked": "2026-11-26",
-      "reviewScope": "觀察孩子的興趣、溝通方式及情緒調節兩節；平板案例只取收走時的情境。",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "觀察孩子的興趣、溝通方式及情緒調節兩節；平板案例只取收走時的情境。另核母親描述移除聲光玩具後，不知道怎麼引起孩子興趣的經過。",
       "currencyStatus": "usable",
       "currencyEvidence": "臺灣學會刊登，文內作者當時服務於上海。排除機制推論、療效敘述及作者的專屬比喻。",
       "sourceAudience": "自閉症兒童，文章以一名 5 歲孩子舉例。"
@@ -2192,8 +2192,8 @@
       "scopeChecked": "2026-11-26",
       "auditId": "A01",
       "reuseStatus": "attributed-summary",
-      "reviewChecked": "2026-11-26",
-      "reviewScope": "When should I tell people I am autistic，限依兒少意願分別決定告知對象和時機。 When and how should I talk to my child about their diagnosis，限依孩子理解分次談。",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "When should I tell people I am autistic，限依兒少意願分別決定告知對象和時機。 When and how should I talk to my child about their diagnosis，限依孩子理解分次談。另核 Tips from parents 的家庭自述，限孩子決定先告訴誰及希望由誰說。",
       "currencyStatus": "usable",
       "currencyEvidence": "只用家庭溝通原則，排除英國法令、當事人原話和泛化揭露成效。",
       "sourceAudience": "自閉症兒少及家庭。涉及向他人告知的內容限較大兒少與照顧者。"
@@ -2214,8 +2214,8 @@
       "scopeChecked": "2026-11-26",
       "auditId": "S124",
       "reuseStatus": "attributed-summary",
-      "reviewChecked": "2026-11-26",
-      "reviewScope": "Case study，限一名 7 歲自閉症孩子的睡前安排。",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "Case study，限一名 7 歲自閉症孩子的睡前安排。另限媽媽提及取消睡前螢幕後孩子不適、家庭重新排睡前作息。",
       "currencyStatus": "usable",
       "currencyEvidence": "限具體案例中的選擇與作息，排除療效推論。",
       "sourceAudience": "自閉症兒童及家庭。"
@@ -2351,6 +2351,534 @@
       "currencyStatus": "usable",
       "currencyEvidence": "由寶瓶文化授權原站轉載；星泊只用獨立文字概述個人安排，未採用對孩子是否適合投保的推論。",
       "sourceAudience": "臺灣自閉症孩子家長的個別經驗，適讀對象為照顧者。"
+    },
+    "parent-liu-early-support": {
+      "name": "一位臺灣媽媽的早療與家庭分工",
+      "originalTitle": "1Y7M知道兒子有自閉症，開始理解自閉症是什麼，以及漫長的早療",
+      "authors": "巴小波",
+      "publisher": "巴小波的新手人妻筆記／痞客邦",
+      "version": "2024",
+      "checked": "2026-12-01",
+      "description": "臺灣自閉症幼兒的母親自述。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "巴小波，《1Y7M知道兒子有自閉症，開始理解自閉症是什麼，以及漫長的早療》（巴小波的新手人妻筆記／痞客邦，2024）。",
+      "url": "https://liububble618.pixnet.net/blog/posts/8234005637",
+      "scope": "asd",
+      "scopeEvidence": "限母親談聯評、轉介、早療補助申請、在家唱洗手歌、父母分擔、幼兒領證的親身經歷。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S131",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限母親談聯評、轉介、早療補助申請、在家唱洗手歌、父母分擔、幼兒領證的親身經歷。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣自閉症幼兒的母親自述。"
+    },
+    "parent-tina-school-cooperation": {
+      "name": "一位臺灣媽媽談就學與特教鑑定",
+      "originalTitle": "親師密切合作　慢飛天使起飛",
+      "authors": "Tina",
+      "publisher": "方格子",
+      "version": "2023",
+      "checked": "2026-12-01",
+      "description": "臺灣自閉症學童的母親自述。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Tina，《親師密切合作　慢飛天使起飛》（方格子，2023）。",
+      "url": "https://vocus.cc/article/653f17edfd8978000100986e",
+      "scope": "asd",
+      "scopeEvidence": "限作者自家孩子的幼兒園與國小經歷，包含轉介、鑑定和接手教師。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S132",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限作者自家孩子的幼兒園與國小經歷，包含轉介、鑑定和接手教師。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣自閉症學童的母親自述。"
+    },
+    "parent-zhuo-school-refusal": {
+      "name": "卓惠珠談孩子拒學與校內休息",
+      "originalTitle": "因兒子拒學而讓我學會的事～2.尊重他的選擇～",
+      "authors": "卓惠珠",
+      "publisher": "花媽卓惠珠部落格",
+      "version": "2011",
+      "checked": "2026-12-01",
+      "description": "臺灣自閉症孩子的母親回顧就學經過。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "卓惠珠，《因兒子拒學而讓我學會的事～2.尊重他的選擇～》（花媽卓惠珠部落格，2011）。",
+      "url": "https://helpasperger.blogspot.com/2011/11/2.html",
+      "scope": "asd",
+      "scopeEvidence": "限校內休息安排、升學時與老師談孩子的需要，以及母子討論求學選擇。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S133",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限校內休息安排、升學時與老師談孩子的需要，以及母子討論求學選擇。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣自閉症孩子的母親回顧就學經過。"
+    },
+    "parent-taiwan-picture-reading": {
+      "name": "臺灣自閉症幼兒和媽媽的共讀紀錄",
+      "originalTitle": "學前自閉兒親子共讀策略之研究",
+      "authors": "游淑燕、林家蕙",
+      "publisher": "臺灣兒童發展早期療育協會／第十屆成果發表會",
+      "version": "原文年份未核實",
+      "checked": "2026-12-01",
+      "description": "一名五歲自閉症幼兒與母親。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "游淑燕、林家蕙，《學前自閉兒親子共讀策略之研究》（臺灣兒童發展早期療育協會／第十屆成果發表會）。",
+      "url": "https://www.tacdei.org.tw/post?special_column_classify_sn=46&special_column_sn=469",
+      "scope": "asd",
+      "scopeEvidence": "限作者公開摘要中的選書、看圖共讀及幼小銜接背景。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S134",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限作者公開摘要中的選書、看圖共讀及幼小銜接背景。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "一名五歲自閉症幼兒與母親。"
+    },
+    "parent-caregiver-sensory-occupations": {
+      "name": "感官差異怎麼改變自閉症家庭的活動",
+      "originalTitle": "How Sensory Experiences of Children With and Without Autism Affect Family Occupations",
+      "authors": "Molly Shields Bagby、Virginia A. Dickie、Grace T. Baranek",
+      "publisher": "American Journal of Occupational Therapy",
+      "version": "2012",
+      "checked": "2026-12-01",
+      "description": "美國質性訪談，僅採自閉症組家長經驗。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Molly Shields Bagby、Virginia A. Dickie、Grace T. Baranek，《How Sensory Experiences of Children With and Without Autism Affect Family Occupations》（American Journal of Occupational Therapy，2012）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3324972/",
+      "scope": "asd",
+      "scopeEvidence": "限 Findings 中自閉症組家長談聲音、外出與預備離場、孩子提出暫停等經歷。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S135",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限 Findings 中自閉症組家長談聲音、外出與預備離場、孩子提出暫停等經歷。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "美國質性訪談，僅採自閉症組家長經驗。"
+    },
+    "parent-child-fluorescent-visit": {
+      "name": "自閉症孩子與家長在診間調整照明",
+      "originalTitle": "‘You can turn off the light if you’d like’: Pediatric healthcare visits for children with Autism Spectrum Disorder as an interactional achievement",
+      "authors": "Olga Solomon、Amber M. Angell、Larry Yin、Mary C. Lawlor",
+      "publisher": "Medical Anthropology Quarterly",
+      "version": "2015",
+      "checked": "2026-12-01",
+      "description": "美國研究記錄同一位自閉症孩子與母親的看診過程。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Olga Solomon、Amber M. Angell、Larry Yin、Mary C. Lawlor，《‘You can turn off the light if you’d like’: Pediatric healthcare visits for children with Autism Spectrum Disorder as an interactional achievement》（Medical Anthropology Quarterly，2015）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4715550/",
+      "scope": "asd",
+      "scopeEvidence": "限診間關燈後，家長與醫師配合在較暗的環境繼續看診。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S136",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限診間關燈後，家長與醫師配合在較暗的環境繼續看診。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "美國研究記錄同一位自閉症孩子與母親的看診過程。"
+    },
+    "parent-nas-morning-forum": {
+      "name": "英國家長談孩子早晨準備上學的困難",
+      "originalTitle": "How to get ready on time",
+      "authors": "",
+      "publisher": "National Autistic Society 公開論壇",
+      "version": "原文年份未核實",
+      "checked": "2026-12-01",
+      "description": "英國自閉症孩子家長的網路自述。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "《How to get ready on time》（National Autistic Society 公開論壇）。",
+      "url": "https://community.autism.org.uk/f/introduce-yourself/39420/how-to-get-ready-on-time/385416",
+      "scope": "asd",
+      "scopeEvidence": "限首則貼文的早上穿衣與出門困難，省略帳號及其他個資。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S137",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限首則貼文的早上穿衣與出門困難，省略帳號及其他個資。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "英國自閉症孩子家長的網路自述。"
+    },
+    "parent-taiwan-sound-question": {
+      "name": "家長描述突發噪音造成的不適",
+      "originalTitle": "自閉症與焦慮：對於較大的聲響所產生的極端反應，家長該如何因應",
+      "authors": "",
+      "publisher": "中華民國發展遲緩兒童基金會／轉載翻譯家長問答",
+      "version": "2019",
+      "checked": "2026-12-01",
+      "description": "臺灣基金會介紹一位國外自閉症孩子家長的來信。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "《自閉症與焦慮：對於較大的聲響所產生的極端反應，家長該如何因應》（中華民國發展遲緩兒童基金會／轉載翻譯家長問答，2019）。",
+      "url": "https://www.fcdd.org.tw/news/3/245",
+      "scope": "asd",
+      "scopeEvidence": "限已公開刊載的家長描述，排除回覆中的介入或治療建議。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S138",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限已公開刊載的家長描述，排除回覆中的介入或治療建議。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣基金會介紹一位國外自閉症孩子家長的來信。"
+    },
+    "parent-clothing-shirt-backing": {
+      "name": "家長訪談裡的衣物觸感經驗",
+      "originalTitle": "Exploring the influence of hyper-reactive responses to clothing on families of children with tactile hyper-reactivity",
+      "authors": "Karin van Niekerk、Lizette Diedericks",
+      "publisher": "South African Journal of Occupational Therapy",
+      "version": "2025",
+      "checked": "2026-12-01",
+      "description": "混合樣本質性研究，僅採明確標記 ASD 的家長受訪經歷。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Karin van Niekerk、Lizette Diedericks，《Exploring the influence of hyper-reactive responses to clothing on families of children with tactile hyper-reactivity》（South African Journal of Occupational Therapy，2025）。",
+      "url": "https://www.scielo.org.za/j/sajot/a/rv5Fd3b5BdPDRBdKtDnJd3N/",
+      "scope": "asd",
+      "scopeEvidence": "限結果中自閉症孩子的媽媽談如何處理刺人的刺繡背面。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S139",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限結果中自閉症孩子的媽媽談如何處理刺人的刺繡背面。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "混合樣本質性研究，僅採明確標記 ASD 的家長受訪經歷。"
+    },
+    "parent-taiwan-family-repair": {
+      "name": "臺灣媽媽談平靜後跟孩子道歉",
+      "originalTitle": "亞斯柏格症的孩子，教養分享-高功能自閉症",
+      "authors": "林燃",
+      "publisher": "udn 女子漾",
+      "version": "2025",
+      "checked": "2026-12-01",
+      "description": "臺灣自閉症孩子的母親自述。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "林燃，《亞斯柏格症的孩子，教養分享-高功能自閉症》（udn 女子漾，2025）。",
+      "url": "https://woman.udn.com/woman/story/123164/8626851",
+      "scope": "asd",
+      "scopeEvidence": "限作者自身在情緒平復後承認錯誤與道歉的例子，以及進診追蹤的回顧。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S140",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限作者自身在情緒平復後承認錯誤與道歉的例子，以及進診追蹤的回顧。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣自閉症孩子的母親自述。"
+    },
+    "parent-malaysia-playdates": {
+      "name": "家長談安排孩子和同學見面的經歷",
+      "originalTitle": "Parents’ Experience in Children’s Friendship Training Programme for Their Children with Autism Spectrum Disorder: A Qualitative Inquiry",
+      "authors": "Sing Yee Ong、Samsilah Roslan、Nor Aniza Ahmad、Ahmad Fauzi Mohd Ayub、Lee Ping Chen、Sahar Mohammed Taresh",
+      "publisher": "International Journal of Environmental Research and Public Health",
+      "version": "2021",
+      "checked": "2026-12-01",
+      "description": "馬來西亞自閉症學童家長的訪談。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Sing Yee Ong、Samsilah Roslan、Nor Aniza Ahmad、Ahmad Fauzi Mohd Ayub、Lee Ping Chen、Sahar Mohammed Taresh，《Parents’ Experience in Children’s Friendship Training Programme for Their Children with Autism Spectrum Disorder: A Qualitative Inquiry》（International Journal of Environmental Research and Public Health，2021）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8466490/",
+      "scope": "asd",
+      "scopeEvidence": "限親子安排見面時遇到的時間、聯繫與同儕選擇。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S141",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限親子安排見面時遇到的時間、聯繫與同儕選擇。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "馬來西亞自閉症學童家長的訪談。"
+    },
+    "parent-boys-privacy-study": {
+      "name": "媽媽談如何和青春期孩子提隱私",
+      "originalTitle": "A qualitative study of mothers’ experiences of supporting the sexual development of their sons with autism and an accompanying intellectual disability",
+      "authors": "Rebecca Pryde、Andrew Jahoda",
+      "publisher": "International Journal of Developmental Disabilities",
+      "version": "2019",
+      "checked": "2026-12-01",
+      "description": "英國五位自閉症合併智能障礙的青少年與年輕成人之母親。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Rebecca Pryde、Andrew Jahoda，《A qualitative study of mothers’ experiences of supporting the sexual development of their sons with autism and an accompanying intellectual disability》（International Journal of Developmental Disabilities，2019）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115447/",
+      "scope": "asd",
+      "scopeEvidence": "限 Findings 的居家隱私及家長試著解釋公開與私下場合，省略可識別與私密細節。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S142",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限 Findings 的居家隱私及家長試著解釋公開與私下場合，省略可識別與私密細節。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "英國五位自閉症合併智能障礙的青少年與年輕成人之母親。"
+    },
+    "parent-menstrual-education-study": {
+      "name": "母親談自閉症女兒的初經準備",
+      "originalTitle": "Investigation of Menstrual Hygiene and Self-Care Skills of Adolescent Girls with Autism Spectrum Disorder: Mother Views",
+      "authors": "Rukiye Arslan、Derya Yanık、Raziye Pekşen Akça",
+      "publisher": "Journal of Autism and Developmental Disorders",
+      "version": "2024",
+      "checked": "2026-12-01",
+      "description": "土耳其自閉症少女的母親訪談。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Rukiye Arslan、Derya Yanık、Raziye Pekşen Akça，《Investigation of Menstrual Hygiene and Self-Care Skills of Adolescent Girls with Autism Spectrum Disorder: Mother Views》（Journal of Autism and Developmental Disorders，2024）。",
+      "url": "https://link.springer.com/article/10.1007/s10803-024-06446-8",
+      "scope": "asd",
+      "scopeEvidence": "限母親談月經前是否先說明身體變化及教女兒使用衛生棉。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S143",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限母親談月經前是否先說明身體變化及教女兒使用衛生棉。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "土耳其自閉症少女的母親訪談。"
+    },
+    "parent-school-placement-forum": {
+      "name": "臺灣家長談普通班、資源班與後續轉班",
+      "originalTitle": "兒子要進國小特教班？還是資源班好呢？",
+      "authors": "",
+      "publisher": "BabyHome 親子討論區",
+      "version": "2013",
+      "checked": "2026-12-01",
+      "description": "臺灣網路公開討論，採明言自己孩子是自閉症的家長自述。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "《兒子要進國小特教班？還是資源班好呢？》（BabyHome 親子討論區，2013）。",
+      "url": "https://forum.babyhome.com.tw/topic/4077970",
+      "scope": "asd",
+      "scopeEvidence": "限選班考量、曾在普通班與資源班就讀及後續更改班型的經過，省略帳號與其他個資。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S144",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限選班考量、曾在普通班與資源班就讀及後續更改班型的經過，省略帳號與其他個資。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣網路公開討論，採明言自己孩子是自閉症的家長自述。"
+    },
+    "parent-taiwan-mainstream-news": {
+      "name": "公視採訪自閉症孩子的轉學與適應",
+      "originalTitle": "自閉男童成「就學人球」？ 家長投訴遭霸凌",
+      "authors": "",
+      "publisher": "公視新聞網",
+      "version": "2019",
+      "checked": "2026-12-01",
+      "description": "臺灣自閉症學童家長受訪與校方回應。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "《自閉男童成「就學人球」？ 家長投訴遭霸凌》（公視新聞網，2019）。",
+      "url": "https://news.pts.org.tw/article/451377",
+      "scope": "asd",
+      "scopeEvidence": "限轉學、班級安排與家長向教育局提出申請特教助理的經過，爭議雙方說法保留歸屬。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S145",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限轉學、班級安排與家長向教育局提出申請特教助理的經過，爭議雙方說法保留歸屬。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣自閉症學童家長受訪與校方回應。"
+    },
+    "parent-taiwan-medical-evaluation": {
+      "name": "臺灣家長受訪談自閉症孩子的聯評",
+      "originalTitle": "特殊幼童家長參與醫療評估之經驗探究",
+      "authors": "李欣芸、鄒庭涵、譚紓珮、楊采媛、林秀錦",
+      "publisher": "溝通障礙教育期刊",
+      "version": "2025",
+      "checked": "2026-12-01",
+      "description": "臺灣質性訪談，限可確認為自閉症孩子的家長受訪內容。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "李欣芸、鄒庭涵、譚紓珮、楊采媛、林秀錦，《特殊幼童家長參與醫療評估之經驗探究》（溝通障礙教育期刊，2025）。",
+      "url": "https://www.tcda.org.tw/wp-content/uploads/%E6%BA%9D%E9%80%9A%E9%9A%9C%E7%A4%99%E6%95%99%E8%82%B2%E6%9C%9F%E5%88%8A_11%E5%8D%B7_202509.pdf",
+      "scope": "asd",
+      "scopeEvidence": "限「研究結果與討論」的評估前資訊尋找、得知診斷與聽取報告，僅概述家長實際回憶。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S147",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限「研究結果與討論」的評估前資訊尋找、得知診斷與聽取報告，僅概述家長實際回憶。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣質性訪談，限可確認為自閉症孩子的家長受訪內容。"
+    },
+    "parent-goodwin-uncertainty": {
+      "name": "家長談行程的不確定感和準備過程",
+      "originalTitle": "Caregiver perspectives on the impact of uncertainty on the everyday lives of autistic children and their families",
+      "authors": "Jane Goodwin、Priyanka Rob、Mark Freeston、Deborah Garland、Victoria Grahame、Ashleigh Kernohan、Marie Labus、Malcolm Osborne、Jeremy R. Parr、Catharine Wright、Jacqui Rodgers",
+      "publisher": "Autism",
+      "version": "2022",
+      "checked": "2026-12-01",
+      "description": "英國自閉症兒少的照顧者訪談。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Jane Goodwin、Priyanka Rob、Mark Freeston、Deborah Garland、Victoria Grahame、Ashleigh Kernohan、Marie Labus、Malcolm Osborne、Jeremy R. Parr、Catharine Wright、Jacqui Rodgers，《Caregiver perspectives on the impact of uncertainty on the everyday lives of autistic children and their families》（Autism，2022）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9014769/",
+      "scope": "asd",
+      "scopeEvidence": "限 Results 的事前準備、活動轉換、處理不確定情境及家長觀察，不採介入效果或診斷推論。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S148",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限 Results 的事前準備、活動轉換、處理不確定情境及家長觀察，不採介入效果或診斷推論。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "英國自閉症兒少的照顧者訪談。"
+    },
+    "parent-ireland-school-transition": {
+      "name": "愛爾蘭學生和家長談到新學校前的準備",
+      "originalTitle": "Student and Parent Perspectives of the Transition From Primary to Secondary School for Students With Autism Spectrum Disorder",
+      "authors": "Karen Stack、Jennifer E. Symonds、William Kinsella",
+      "publisher": "Frontiers in Education",
+      "version": "2020",
+      "checked": "2026-12-01",
+      "description": "愛爾蘭小學升中學的六名自閉症學生及家長。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Karen Stack、Jennifer E. Symonds、William Kinsella，《Student and Parent Perspectives of the Transition From Primary to Secondary School for Students With Autism Spectrum Disorder》（Frontiers in Education，2020）。",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2020.551574/full",
+      "scope": "asd",
+      "scopeEvidence": "限家長與孩子回顧升學前參訪，以及熟悉校園的過程。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S149",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限家長與孩子回顧升學前參訪，以及熟悉校園的過程。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "愛爾蘭小學升中學的六名自閉症學生及家長。"
+    },
+    "parent-child-mind-touch-question": {
+      "name": "家長寫信談孩子碰觸他人的困擾",
+      "originalTitle": "Our 11-year-old has high-functioning autism and can’t keep his hands to himself. He touches family, friends, and strangers. We’re desperate for help.",
+      "authors": "",
+      "publisher": "Child Mind Institute／公開家長問答",
+      "version": "原文年份未核實",
+      "checked": "2026-12-01",
+      "description": "一位自閉症學童家長的公開提問。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "《Our 11-year-old has high-functioning autism and can’t keep his hands to himself. He touches family, friends, and strangers. We’re desperate for help.》（Child Mind Institute／公開家長問答）。",
+      "url": "https://childmind.org/article/our-11-year-old-has-high-functioning-autism-and-cant-keep-his-hands-to-himself-he-touches-family-friends-and-strangers-were-desperate-for-help/",
+      "scope": "asd",
+      "scopeEvidence": "限家長所述接觸情境和向專業人士求助的事實。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S150",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限家長所述接觸情境和向專業人士求助的事實。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "一位自閉症學童家長的公開提問。"
+    },
+    "parent-udn-mainstream-autistic-mother": {
+      "name": "臺灣特教老師以媽媽的身分談就學歷程",
+      "originalTitle": "醫病平台／一個特教媽與兩個自閉症孩子的故事",
+      "authors": "特教媽",
+      "publisher": "元氣網／醫病平台",
+      "version": "2022",
+      "checked": "2026-12-01",
+      "description": "臺灣兩名自閉症孩子的母親自述。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "特教媽，《醫病平台／一個特教媽與兩個自閉症孩子的故事》（元氣網／醫病平台，2022）。",
+      "url": "https://health.udn.com/health/story/6001/6158278",
+      "scope": "asd",
+      "scopeEvidence": "限家長自述對申請身障手冊與標籤的猶豫，以及女兒語文學習優勢與團體困難。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S151",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限家長自述對申請身障手冊與標籤的猶豫，以及女兒語文學習優勢與團體困難。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣兩名自閉症孩子的母親自述。"
+    },
+    "parent-taiwan-preschool-tvbs": {
+      "name": "臺灣家長受訪談學前鑑定與入園",
+      "originalTitle": "推融合教育！　自閉童特教評鑑可讀「普通班」",
+      "authors": "江俊彥",
+      "publisher": "TVBS 新聞網",
+      "version": "2019",
+      "checked": "2026-12-01",
+      "description": "臺灣自閉症學童家長受訪，回顧學前就學。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "江俊彥，《推融合教育！　自閉童特教評鑑可讀「普通班」》（TVBS 新聞網，2019）。",
+      "url": "https://news.tvbs.com.tw/life/1221554",
+      "scope": "asd",
+      "scopeEvidence": "限母親自述學前特教鑑定、普通班建議及入園困難，保留受訪者歸屬。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S152",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限母親自述學前特教鑑定、普通班建議及入園困難，保留受訪者歸屬。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣自閉症學童家長受訪，回顧學前就學。"
+    },
+    "parent-driver-family-listening": {
+      "name": "家長記下在家如何留時間讓孩子接話",
+      "originalTitle": "‘We are listening’ Mother-led research exploring inclusive communication between autistic young people and their families",
+      "authors": "Helen Driver、Joanna Reynolds、Tina Cook、Catherine Bailey",
+      "publisher": "Disability & Society",
+      "version": "2023",
+      "checked": "2026-12-01",
+      "description": "英國五個有自閉症孩子的家庭，母親共同參與研究。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "Helen Driver、Joanna Reynolds、Tina Cook、Catherine Bailey，《‘We are listening’ Mother-led research exploring inclusive communication between autistic young people and their families》（Disability & Society，2023）。",
+      "url": "https://www.careknowledge.com/media/55862/we-are-listening.pdf",
+      "scope": "asd",
+      "scopeEvidence": "限 Findings 的家庭對話調整及家長觀察。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S153",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限 Findings 的家庭對話調整及家長觀察。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "英國五個有自閉症孩子的家庭，母親共同參與研究。"
+    },
+    "parent-taiwan-everyday-accommodations": {
+      "name": "臺灣無障礙協會記錄一個自閉症家庭的生活與就學調整",
+      "originalTitle": "愛心媽媽",
+      "authors": "",
+      "publisher": "台灣無障礙協會",
+      "version": "原文年份未核實",
+      "checked": "2026-12-01",
+      "description": "限文中明載自閉症的家庭。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "《愛心媽媽》（台灣無障礙協會）。",
+      "url": "https://www.tdfa.org.tw/edcontent.php?id=3325&lang=tw&tb=2",
+      "scope": "asd",
+      "scopeEvidence": "限自閉症家庭的衣物標籤、考試環境和日常需要；省略兒少姓名及其他可辨識細節。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S154",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限自閉症家庭的衣物標籤、考試環境和日常需要；省略兒少姓名及其他可辨識細節。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "限文中明載自閉症的家庭。"
+    },
+    "parent-taiwan-certificate-at-venue": {
+      "name": "一位家長談女兒在場館出示身障證明的經歷",
+      "originalTitle": "北市立天文館爆歧視 查驗人員嗆身障童：欺騙社會",
+      "authors": "",
+      "publisher": "民視新聞網",
+      "version": "2026",
+      "checked": "2026-12-01",
+      "description": "臺灣自閉症青少女持身障證明入場的家庭經歷。",
+      "rights": "星泊以自己的文字概述公開經歷，並附上原文連結。",
+      "attribution": "《北市立天文館爆歧視 查驗人員嗆身障童：欺騙社會》（民視新聞網，2026）。",
+      "url": "https://www.youtube.com/watch?v=UduREi1aLVY",
+      "scope": "asd",
+      "scopeEvidence": "限家長公開描述的場館驗證經過及市府回應，不轉述當事人身分資訊。",
+      "scopeChecked": "2026-12-01",
+      "auditId": "S155",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-01",
+      "reviewScope": "限家長公開描述的場館驗證經過及市府回應，不轉述當事人身分資訊。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
+      "sourceAudience": "臺灣自閉症青少女持身障證明入場的家庭經歷。"
     }
   },
   "articles": [
@@ -2417,6 +2945,25 @@
               "<strong>照孩子的回應調整。</strong> 孩子想再放一塊積木，可以約好放完把作品留到飯後。若孩子把照片理解成要立刻過去，改在準備轉換時出示，再看看他是否還有同樣的疑問。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-nas-morning-forum",
+              "title": "有的早上先穿衣服，有的早上想先吃早餐",
+              "preview": "英國一位家長試過排早晨流程，女兒每天在意的順序卻不太一樣。",
+              "text": "這位家長在 National Autistic Society 公開論壇分享，女兒有時想先吃早餐，有時想先換衣服，而且想要家長陪在身邊。家裡試過時程表和計時器，早上的困難仍在。",
+              "section": "首則貼文，家長分享順序變化和曾試過的提示。"
+            },
+            {
+              "id": "parent-goodwin-uncertainty",
+              "title": "玩得開心時，孩子仍一直問下一站",
+              "preview": "一位媽媽說，孩子在遊樂園玩得很開心，換活動時仍會一直問接下來去哪裡。",
+              "text": "Goodwin 等人的英國訪談裡，這位母親回憶，孩子一離開喜歡的遊樂設施，就會想知道下一個能玩什麼、何時能過去。孩子在意的是每次活動之間的空檔。",
+              "section": "Results，母親描述在遊樂園更換活動時的提問。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -2428,7 +2975,7 @@
           "section": "第四節第 2、3 項，限分解活動與文字或圖片提示。"
         }
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "needs",
@@ -2492,6 +3039,25 @@
               "<strong>留下孩子用得上的提示。</strong> 把常用的圖卡放在孩子拿得到的地方。家裡和學校反覆猜同一個手勢時，簡記它出現的情境，方便一起確認。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "tungs-family-aac-case",
+              "title": "孩子用圖片或手勢表達需要",
+              "preview": "家長和治療師一起規劃溝通支持，孩子後來會用圖片、指物和手勢表達。",
+              "text": "林昀潔發表的臺灣個案裡，孩子原先多半等大人給選項。後期一次課堂中，孩子會主動拿圖卡交給大人，也用手指向想要的東西。摘要記載的是課堂觀察。",
+              "section": "公開發表摘要，家長參與及孩子多種表達方式。"
+            },
+            {
+              "id": "pclinic-autism-routine-case",
+              "title": "媽媽把「想要什麼」帶進日常練習",
+              "preview": "母親把玩玩具時說不出需要的情況，列進和復健團隊一起處理的目標。",
+              "text": "屏東基督教醫院婦幼復健團隊在摘要記載，家長和團隊把練習放進原本的作息，並一起看紀錄。後來團隊觀察到，媽媽更能留意孩子的情緒反應，適時協助孩子表達。",
+              "section": "公開發表摘要，家長提到的溝通困難和回看。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -2503,7 +3069,7 @@
           "section": "方法章的樣本與溝通媒介，以及討論的研究限制。"
         }
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "sound",
@@ -2581,12 +3147,31 @@
               "<strong>讓孩子決定要不要回來。</strong> 換位後仍不舒服，可以一起離開。等孩子願意談時，再約下次聚會想坐哪裡、用什麼方式表示需要休息。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-sound-question",
+              "title": "讓孩子難受的是突然出現的大聲響",
+              "preview": "一位家長寫信說，孩子特別害怕警報、雷聲或氣球突然爆開。",
+              "text": "中華民國發展遲緩兒童基金會刊出的家長提問中，家長把讓孩子明顯難受的聲音逐一說出。這些例子都來得突然，包含校園警報和節慶煙火。",
+              "section": "基金會刊載的公開家長提問。"
+            },
+            {
+              "id": "parent-caregiver-sensory-occupations",
+              "title": "手足練琴時，讓孩子到別的房間",
+              "preview": "哥哥或弟弟練小提琴時，這家人會留一個離琴聲比較遠的地方。",
+              "text": "Bagby 等人的美國訪談中，這位媽媽說家人也會先商量誰去聽演出。家中練習和外出演出，他們各自有可以配合的安排。",
+              "section": "Findings，練琴及家人分開參與的受訪經歷。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "sensory-context-notes"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "pause",
@@ -2652,12 +3237,24 @@
               "<strong>等雙方都準備好，再談下次。</strong> 一起回顧哪裡最難、要不要先約個安靜的位置。若反覆出現會受傷的情況，可和熟悉孩子的專業人員討論安全安排。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-goodwin-uncertainty",
+              "title": "孩子越緊張越難接話，爸媽就少說一些",
+              "preview": "一對家長發現，孩子焦慮時，跟上對話變得特別困難。",
+              "text": "Goodwin 等人的受訪家長說，他們那時會減少對孩子說的話，也盡量少在孩子旁邊交談。這是家人依孩子當下的反應做的調整。",
+              "section": "Results，Processing and expressing emotions，家長減少說話的經驗。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "early-pressure"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "bedtime",
@@ -2722,6 +3319,18 @@
               "<strong>隔天問哪一張有用。</strong> 看看孩子有沒有自己回去看，或哪一步還要大人提醒，再決定要留幾張或換個位置。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "nas-sleep-action-bedtime",
+              "title": "爸媽在兩個家接著用同一套睡前安排",
+              "preview": "媽媽和孩子先和睡眠服務人員一起排流程，爸爸也在自己家沿用。",
+              "text": "英國 Sleep Action 的 Alyson O’Brien 記錄一位七歲孩子的經驗。這家人把較活躍的活動往前移，睡前再改做安靜的事，並讓孩子選故事。媽媽回報孩子後來較少半夜醒來。",
+              "section": "Case study，媽媽回報及兩個住處的安排。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -2733,7 +3342,7 @@
           "section": "第四節第 2、3 項，限一般日常活動拆步驟與視覺提示。"
         }
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "table",
@@ -2793,12 +3402,31 @@
               "<strong>用孩子的回饋決定下一餐。</strong> 換位沒差時，再問要不要試熟悉的餐具。若孩子有吞嚥困難、疼痛或飲食量明顯改變，可把觀察帶給兒科或相關專業人員。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "chu-taiwan-autism-mealtime",
+              "title": "媽媽和研究者一起把練習放在家庭用餐",
+              "preview": "臺灣一項個案研究從這戶人家的日常餐桌開始處理拒食困擾。",
+              "text": "朱思穎的研究摘要記載，孩子到了在家吃晚餐的時間，家長與研究者便在這個熟悉的環境觀察孩子，並和家長一起調整支持。",
+              "section": "公開摘要，與家庭合作及用餐場景。"
+            },
+            {
+              "id": "parent-caregiver-sensory-occupations",
+              "title": "媽媽看見反應，仍不確定是哪個感覺",
+              "preview": "一位媽媽看得出某些食物讓孩子很不舒服，卻說自己也不確定原因。",
+              "text": "Bagby 等人的美國訪談中，這個家庭面對孩子吃到某些食物會有強烈不適的情況。媽媽能指出發生在什麼時候，對到底是哪個感覺讓孩子難受仍有疑問。",
+              "section": "Findings，母親對特定食物反應和原因不確定的說明。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "sensory-context-notes"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "school-day",
@@ -2876,12 +3504,24 @@
               "<strong>約好什麼時候回看。</strong> 一週後先問孩子座位是否舒服，再和老師核對哪些時段有幫助，決定保留或調整。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-tina-school-cooperation",
+              "title": "導師先把孩子在班上的情況記下來",
+              "preview": "媽媽同意後，國小導師觀察孩子在校的表現，再和輔導室接上。",
+              "text": "臺灣家長 Tina 回顧，當時她因為工作不容易請假，還沒帶孩子進一步就醫。導師的校內紀錄交到輔導室後，由學校協助安排後續；媽媽也看到，後來接手的老師比較容易掌握孩子的狀況。",
+              "section": "家長自述第二節，校內觀察與轉介。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "plan-change",
@@ -2960,12 +3600,24 @@
               "<strong>留意孩子接下來反覆確認哪一項。</strong> 下次先把那項說清楚，也可以讓孩子挑一個替代活動。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-goodwin-uncertainty",
+              "title": "不熟悉的地方，先讓孩子看看會經過哪裡",
+              "preview": "一對家長分享，孩子會先用街景圖片看路線與附近的店家。",
+              "text": "Goodwin 等人的訪談裡，也有家長會事先把新行程放進孩子的日程安排。這對父母另外談到，準備細節花掉不少心力。",
+              "section": "Results，Preparation，親子一起看街景的受訪經歷。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "next"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "wait-for-answer",
@@ -3024,12 +3676,24 @@
               "<strong>確認他的意思，再決定要不要繼續。</strong> 孩子推開兩本書時，可以問「你現在不想選嗎？」若還沒回應，就先把選擇留著，晚一點再問。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-driver-family-listening",
+              "title": "大人慢一點，孩子有時間找字",
+              "preview": "一位媽媽發現，大人太快幫忙接話，孩子就少了試著把話說完的時間。",
+              "text": "Driver 等人的研究裡，這位媽媽開始提醒自己把速度放慢。她觀察到，孩子找不到字時，有時願意再想一下，試著用自己的話回答。",
+              "section": "Findings，媽媽回看自己的停頓和孩子的回應。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "needs"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "lighting",
@@ -3107,12 +3771,24 @@
               "<strong>依孩子的選擇保留或再調一次。</strong> 可以用指位置或說話來選。若換位沒幫助，再和孩子去另一區看看，或在不同時段確認光從哪裡來。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-child-fluorescent-visit",
+              "title": "孩子把頂燈關了，診間留著檢查燈",
+              "preview": "孩子在看診前自己關掉日光燈，媽媽和醫師就留在較暗的環境。",
+              "text": "Solomon 等人的研究記下，同一名孩子在幾次門診都關掉頂燈。一次醫師只用檢查燈就完成需要照明的部分，整次看診沒有把頂燈開回去。",
+              "section": "診間觀察個案，孩子關燈與成人的回應。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "sensory-context-notes"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "morning-exit",
@@ -3178,6 +3854,18 @@
               "<strong>看孩子是不是用得上。</strong> 若他沒看到紙條，可以放到水壺旁。若孩子知道要拿什麼卻還在收手上的東西，再一起想怎麼多留一點收尾時間。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-nas-morning-forum",
+              "title": "早點叫起床，還是卡在換衣服",
+              "preview": "一位家長把起床時間提早，女兒早上準備上學時仍會卡住。",
+              "text": "英國 National Autistic Society 的公開論壇上，這位家長說，試過讓孩子有更長的時間，也試過給準時穿好的獎勵。問女兒希望怎麼幫時，女兒也說自己不知道。",
+              "section": "首則貼文，家長描述早上換衣與出門。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -3189,7 +3877,7 @@
           "section": "第四節第 2、3 項，限日常活動拆步驟與文字或圖片提示。"
         }
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "ask-for-break",
@@ -3248,12 +3936,31 @@
               "<strong>和常在場的大人約好怎麼回應。</strong> 先說「我看到了，我們先停一下」。若圖卡有時拿不到，再和孩子選一個容易做的手勢。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-zhuo-school-refusal",
+              "title": "輔導老師和孩子找到能喘口氣的地方",
+              "preview": "卓惠珠回顧，孩子在校卡住時，後來有了可以先去休息的地方。",
+              "text": "早先學校常打電話請媽媽處理。後來輔導老師讓孩子先到資源班休息，校內也有了一個能先緩一下的選項。",
+              "section": "家長自述首段，校內有了暫停地點。"
+            },
+            {
+              "id": "parent-caregiver-sensory-occupations",
+              "title": "一家人出門前先想好怎麼暫時離開",
+              "preview": "一位媽媽說，去婚禮或聚會前，他們會先想好孩子需要休息時怎麼離場。",
+              "text": "在 Bagby 等人的家長訪談裡，這位媽媽提到，孩子大一點後，他們也開始和孩子練習先短暫離開，並聽孩子說哪些聲音會讓耳朵不舒服。",
+              "section": "Findings，母親分享離場安排與孩子說出感受。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "pause"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "clothing-texture",
@@ -3321,6 +4028,25 @@
               "<strong>遇到服裝規定就提早問。</strong> 把孩子能接受的選項帶去問老師，例如可否加內搭或穿合適的替代款。若孩子不想試，先看看已習慣的衣物。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-everyday-accommodations",
+              "title": "媽媽得先拆掉衣服上的標籤",
+              "preview": "台灣無障礙協會記錄，一位媽媽習慣先把孩子衣服上貼著皮膚的標籤拆掉。",
+              "text": "協會記下孩子平常不喜歡被碰觸，媽媽因此特別處理衣服上的標籤。這則家庭經驗只提到衣物的調整。",
+              "section": "協會刊載的自閉症家庭個案，母親處理衣物標籤。"
+            },
+            {
+              "id": "parent-clothing-shirt-backing",
+              "title": "刺的是衣服內側那一小塊",
+              "preview": "一位媽媽摸到刺繡背面很粗，便在貼皮膚的那一側加了一層軟布。",
+              "text": "這是南非一項衣著觸感研究中的家長訪談。她分享孩子因那一塊粗糙的內襯穿得不舒服，修改後才穿得住那件衣服。",
+              "section": "研究結果的衣物修改例，限明列 ASD 的一戶家庭。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -3332,7 +4058,7 @@
           "section": "結果與討論，限學齡感官差異及日常活動參與的關聯。"
         }
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-pressure",
@@ -3403,12 +4129,24 @@
               "<strong>一起約一個容易回應的提示。</strong> 下次見到相同訊號，可以先停下提問或一起換路線，再聽孩子怎麼說。若他說這次只是想多看一下，就依當下的意思回應。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-goodwin-uncertainty",
+              "title": "孩子變得不想出門，也是這位媽媽留意的變化",
+              "preview": "一位媽媽說，女兒焦慮時有時會避開平常的家庭活動。",
+              "text": "她在 Goodwin 等人的訪談裡提到，女兒有時會更常用平板，也不想出門或和家人一起玩。另一位媽媽注意到兒子焦慮時會反覆搖晃。這兩個家庭注意到的訊號不同。",
+              "section": "Results，家長回顧孩子在焦慮時的動作與參與變化。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "pause"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "after-hard-moment",
@@ -3467,12 +4205,31 @@
               "<strong>一起選下次可以改的一項安排。</strong> 例如下次讓孩子自己選要不要握手。遇到類似情境後，再問他想繼續這樣做還是想換。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-family-repair",
+              "title": "媽媽等自己平靜後再和孩子說",
+              "preview": "一位臺灣媽媽回顧，自己也會在急的時候說重話，後來才回頭談。",
+              "text": "她在 udn 女子漾發表的文章裡寫到，等自己情緒平靜下來，會跟孩子承認自己做錯的部分，並向孩子道歉。",
+              "section": "母親自述，情緒平靜後承認錯誤。"
+            },
+            {
+              "id": "parent-goodwin-uncertainty",
+              "title": "事情過了，孩子仍想知道自己有沒有做錯",
+              "preview": "有家長回憶，活動結束後，孩子還會反覆想起當時與人的互動。",
+              "text": "Goodwin 等人的英國訪談裡，家長有時會和孩子一起回想當時的情形。有一位媽媽說，他們有時也會讓孩子用寫的或畫的，談起那些仍放在心上的事。",
+              "section": "Results，Providing reassurance 子節中的事後對話與畫寫。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "understanding-unmet-needs"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "school-transition",
@@ -3550,12 +4307,24 @@
               "<strong>說清楚到時怎麼求助。</strong> 一起確認可以找誰、在哪裡找、能用哪個手勢或句子。試走後再問孩子哪個問題還沒回答。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-ireland-school-transition",
+              "title": "到新學校之前先去走一趟",
+              "preview": "愛爾蘭幾名自閉症學生和家長回顧轉學階段，提到正式就讀前先到新校看看很有幫助。",
+              "text": "這項訪談追蹤孩子從小學升中學的經過。研究者記下，入學前的參訪讓孩子和家長有些時間認識新的空間與動線。",
+              "section": "Results／Discussion，孩子和家長回顧入學前參訪。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "school-adjustment",
@@ -3633,12 +4402,24 @@
               "<strong>定一個回看的時間。</strong> 例如週五先問孩子覺得如何，再和老師核對同一時段是否比較容易參與。若原安排不好執行，找一個學校可做、孩子也願意試的選項。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-zhuo-school-refusal",
+              "title": "從打電話請媽媽來，到先在校內休息",
+              "preview": "孩子在校動不了或倒在地上時，學校原先多半請媽媽處理。",
+              "text": "卓惠珠回顧，後來輔導老師教孩子到資源班喘口氣。這是她記下的一項具體變動：遇到困難時，孩子有校內地點可以先去。",
+              "section": "家長自述首段，校內支援安排的改變。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "school-day"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "status": "trial",
@@ -3731,12 +4512,24 @@
               "<strong>之後問孩子感覺怎麼樣。</strong> 例如「你想停時能停嗎？下次還想一起做嗎？」若有被貶低或不被尊重的情況，和孩子討論希望誰提供什麼協助。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-malaysia-playdates",
+              "title": "想約一起玩，先遇到的是聯絡和時間問題",
+              "preview": "馬來西亞一位受訪家長想約孩子的同伴見面，兩家人的時間卻搭不上。",
+              "text": "另一位家長說，她認得住附近的孩子，跟對方的父母卻不熟，開口邀約讓她猶豫。兩位家長談的是安排見面的門檻。",
+              "section": "Results，家長訪談的邀約與時間安排。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "body-boundaries"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "status": "trial",
@@ -3828,12 +4621,24 @@
               "<strong>記下改動和孩子的反應。</strong> 例如離開後，孩子願意改用紙巾。後續在自然遇到的情境再看是否有相同反應，需要釐清時可以帶筆記與熟悉孩子的專業人員討論。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-caregiver-sensory-occupations",
+              "title": "家裡的練琴聲，跟去現場聽演出分開看",
+              "preview": "一位媽媽說，即使都和小提琴有關，在家和去演出要準備的事也不一樣。",
+              "text": "Bagby 等人記錄，她在家能讓孩子待在另一間房，外出演出則會先決定哪些家人去。她也提到孩子後來能告訴家人，大聲會讓耳朵不舒服。",
+              "section": "Findings，媽媽分別描述兩種聲音情境。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "sound"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "status": "trial",
@@ -3914,12 +4719,24 @@
               "<strong>反覆發生或有人受傷時，找熟悉孩子的專業人員一起討論。</strong> 手上已有的經過、孩子的說法、試過的調整或結果，都可以當作討論的起點。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "pclinic-autism-routine-case",
+              "title": "媽媽和團隊每週一起看家裡發生過什麼",
+              "preview": "孩子動手與難以表示需要，都是這位媽媽和復健團隊想弄清楚的日常問題。",
+              "text": "屏東基督教醫院團隊在公開摘要記載，雙方把目標放回作息裡，每週一起討論家中遇到的事和紀錄。媽媽後來回報動手的情況減少。這是單一家庭的回顧。",
+              "section": "公開發表摘要，家中問題、回看紀錄及家長回報。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "after-hard-moment"
       ],
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-12-01",
       "additionalSources": [
         {
           "id": "taiwan-nhrc-behavior-support",
@@ -3992,12 +4809,24 @@
               "<strong>約定要看哪一項變化。</strong> 試過一個調整後，回看相近篇幅與題型、用了哪些提示，以及孩子能不能用自己的方式說出意思。需要進一步評估時，請老師協助安排支持。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-picture-reading",
+              "title": "字多的頁面，媽媽改用圖來說故事",
+              "preview": "這位臺灣媽媽發現，同一種讀法不適合每一本繪本。",
+              "text": "游淑燕與林家蕙記錄一對親子的共讀。遇到文字少的書，孩子有時能自己讀懂；文字密的頁面，媽媽會和他看圖說故事。摘要記錄的是家中的共讀方式。",
+              "section": "公開摘要的共讀策略與觀察。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "talk-about-autism",
@@ -4091,12 +4920,24 @@
               "<strong>一起決定接下來要談什麼、和誰談。</strong> 問孩子希望誰知道、願意分享哪一句話。孩子想先停，可以約好日後用紙條提問，或請診斷團隊陪你們談。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "nas-autistic-disclosure-note",
+              "title": "把是否告訴別人的決定留給孩子",
+              "preview": "一位家長在和女兒談完診斷後，告訴她可以自己決定要不要跟其他人說。",
+              "text": "英國 National Autistic Society 收錄的家長分享裡，這家人後來也會再問女兒，想告訴誰、想怎麼說，以及希望由家長協助到什麼程度。",
+              "section": "Tips from parents，談診斷後再討論分享對象。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "sharing-autism-information-at-school"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "rest",
@@ -4182,12 +5023,24 @@
               "<strong>事後問孩子和親友各想改什麼。</strong> 看看你是否有休息到、孩子是否自在、親友是否做得來。如果直接交接仍很吃力，可以先請親友代買用品或準備餐點。 親友若開始批評孩子，先讓孩子有退出的選擇，再和親友說明可接受的做法。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-liu-early-support",
+              "title": "爸媽把早療接送分開來排",
+              "preview": "媽媽快撐不住時，另一位家長先接手，讓她有時間休息。",
+              "text": "臺灣家長巴小波回顧，伴侶也請她把自己算進長期安排。兩人接著討論哪些早療課由誰帶去、日常接送可以怎麼分。",
+              "section": "家長自述，家人接手及分工。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "choose-parent-support"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "choose-parent-support",
@@ -4284,12 +5137,24 @@
               "<strong>依能負擔的方式試一次，再決定。</strong> 想想你得到什麼、是否受到尊重。如果眼前需要的是自己的心理支持，或問題涉及孩子的健康或教育決定，也可以直接詢問相應的專業人員。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-malaysia-playdates",
+              "title": "有位媽媽在團體裡得到可以回家試的點子",
+              "preview": "一位馬來西亞家長說，和其他家長討論讓她想到以前沒試過的做法。",
+              "text": "Ong 等人的訪談記錄，這位媽媽曾參加有固定活動的家長團體，並從討論找到可以運用在親子活動的點子。同一研究也有家長說，工作和照顧家人的安排會擠壓參加活動的時間。",
+              "section": "Results，家長參與討論得到想法，以及時間負擔。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "rest"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "toilet-support-visit",
@@ -4367,12 +5232,24 @@
               "<strong>帶著最想釐清的一件事去問。</strong> 例如「他在家能走進廁所，在學校常到門口就停住，我們該先了解什麼？」也可以請專業人員告訴你下次哪一項最值得觀察。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "little-telehealth-toileting",
+              "title": "家庭用遠距會談，把家裡如廁的卡點說清楚",
+              "preview": "受訪家長談到，能在家和職能治療師討論孩子的如廁，是這次經驗的一部分。",
+              "text": "Little 等人在美國的研究中，家庭接受遠距會談，和治療師討論自家例行活動與目標。研究的質性回饋提到家長重視和治療師合作，針對自己孩子的情形調整。",
+              "section": "研究方法及家長對遠距合作的回饋。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "sensory-context-notes"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "boys-puberty-privacy",
@@ -4448,12 +5325,24 @@
               "<strong>練一句可以私下問的話。</strong> 例如讓孩子挑一句話或訊息「我有身體的問題想私下問」，在家和學校各選一位他願意找的大人。孩子暫時不想談，可以先約好日後怎麼開口。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-boys-privacy-study",
+              "title": "媽媽試著說清楚，家裡也有不同場合",
+              "preview": "一位媽媽先從家中有其他人在場的情況，和兒子談哪些事應留在私下。",
+              "text": "這篇英國訪談的對象是自閉症合併智能障礙的青少年及年輕成人的母親。有些媽媽覺得「在自己家」和「可以在家人面前做」很難區分，因此會就實際碰到的情境談。",
+              "section": "Findings，家長說明公開及私下場合的經驗。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "body-boundaries"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "first-period",
@@ -4543,12 +5432,24 @@
               "<strong>約一種需要時能開口的方式。</strong> 如果孩子習慣傳訊息，可以先和保健室約好怎麼說「我需要用品」或「我不舒服」。下次再問最想調整的是用品、廁所位置還是求助方式。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-menstrual-education-study",
+              "title": "有的家庭在月經來之前先拿出用品",
+              "preview": "土耳其的一項母親訪談記錄，有家長在女兒初經前先說明會出血，也教怎麼用衛生棉。",
+              "text": "同一篇研究裡，多數受訪母親則回憶自己並未事先說明經血和用品。這些是不同家庭回顧準備經驗時說到的差異。",
+              "section": "Results，母親是否有事先說明及教用品。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "body-boundaries"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "body-boundaries",
@@ -4624,12 +5525,24 @@
               "<strong>事後和孩子確認大人有沒有尊重他的選擇。</strong> 若孩子提過不舒服的碰觸，聽他說、先保護安全，並向可信賴的專業人員求助。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-child-mind-touch-question",
+              "title": "家長發現，問題在家裡和外面都會遇到",
+              "preview": "一位家長求助時，說孩子會伸手碰家人、朋友，也有時會碰不熟悉的人。",
+              "text": "美國 Child Mind Institute 收錄這位家長的提問。家長提到，他們已和醫師、治療師談過，也自行找過資料。公開問答沒有交代後來和孩子試了哪種方式。",
+              "section": "Question，家長敘述親身經歷及求助。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "boys-puberty-privacy"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "screen-stop",
@@ -4718,12 +5631,39 @@
               "<strong>試過再調整提示。</strong> 若倒數讓孩子一直盯著時間，可以改成畫面結束或作品存好的提示。若結束點每次都太遠，下次先挑一個能較快告一段落的活動。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "lian-autistic-social-communication",
+              "title": "媽媽後來發現，孩子是在反覆聽幾個聲音",
+              "preview": "一位媽媽觀察到，孩子拿平板時會重複點特定按鈕，仔細聽喜歡的聲音。",
+              "text": "臺灣語言治療師連儀記錄了這戶家庭。媽媽說，孩子專注聽這些聲音時很難轉移注意力；試過把會發出聲音的東西都收起來，家裡又遇到新的問題，不知道還有哪些事能引起孩子興趣。",
+              "section": "五歲孩子個案的開頭，限媽媽觀察平板用途和收起聲光玩具後的困擾。",
+              "page": 1
+            },
+            {
+              "id": "nas-sleep-action-bedtime",
+              "title": "睡前直接拿掉螢幕，孩子反而更難受",
+              "preview": "媽媽先試過睡前拿掉螢幕，孩子變得更不安，於是全家重新討論睡前安排。",
+              "text": "Alyson O’Brien 記錄，孩子和媽媽一起規劃睡前活動，由較活躍的活動慢慢進入安靜的活動，最後再選一個故事。這個案例發生在睡前。",
+              "section": "Case study，家庭原本的關螢幕嘗試及調整。"
+            },
+            {
+              "id": "ebrahim-screen",
+              "title": "用最後一集當作收尾",
+              "preview": "一位家長在接近睡覺時間時，會讓孩子知道這一集就是最後一集。",
+              "text": "Ebrahim 等人的南非訪談裡，這位家長提到，近來孩子有時會自己說看完了。另一位家長的家庭經驗則是用事前提醒，讓孩子知道放下手機之後要做什麼。",
+              "section": "Results Theme 3，家長描述分段提醒、最後一集及接續活動。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "plan-change"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "school-attendance-talk",
@@ -4824,12 +5764,24 @@
               "<strong>約一個孩子願意試的接應方式。</strong> 確認誰接應、怎麼聯絡、哪天一起回看孩子是否能安心參與。缺席持續或孩子明顯不適時，可請熟悉自閉症的校內外專業人員加入討論。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-zhuo-school-refusal",
+              "title": "媽媽跟老師學著看孩子卡在哪裡",
+              "preview": "從小學到高中，孩子遇到上學困難時，卓惠珠和學校試過不同的安排。",
+              "text": "她回顧，國小時孩子有時會僵在原地，後來輔導老師教他到資源班休息。到高中再遇到拒學，她說資源班老師幫她比較能理解孩子卡住的時候，也開始和孩子一起討論接下來的選擇。",
+              "section": "臺灣家長自述，拒學時的校內支持及對話。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-intervention-first-steps",
@@ -4911,12 +5863,32 @@
               "<strong>離開前確認由誰聯絡下一步。</strong> 若建議聯評，問由門診轉介或要自己聯絡聯評中心。也確認等候時能先找哪個早療通報轉介或家庭支持窗口。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-liu-early-support",
+              "title": "第一次門診之後，醫院接著排聯評和早療",
+              "preview": "一對家長先掛兒童心智科，醫師看診後協助他們安排聯合評估。",
+              "text": "巴小波回顧，家裡原先以交通方便作為選院考量。醫師除了安排聯評，也替他們找到家附近可轉介的療育診所。這是該家庭當時走過的路。",
+              "section": "公開自述，首次掛號、聯合評估與轉介。"
+            },
+            {
+              "id": "parent-taiwan-medical-evaluation",
+              "title": "家長原本不知道該掛哪一科",
+              "preview": "一位臺灣家長回顧，發現孩子的情況時，她先打電話問熟悉的醫師要掛哪一科。",
+              "text": "《溝通障礙教育期刊》記下這位受訪家長的經驗。她後來得到孩子的自閉症診斷，也希望有一份清楚寫出家長第一步能做什麼的指引。",
+              "section": "評估前的資訊尋找，限文中孩子確診自閉症的家長。",
+              "page": 43
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "early-intervention-assessment-report"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-intervention-assessment-report",
@@ -4999,13 +5971,33 @@
               "<strong>確認下一步的人和時間。</strong> 離開前問由誰聯絡轉介、需要帶哪份資料、何時回看。如果一次談不完，先確認最需要掌握的一件事和下次可詢問的人。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-medical-evaluation",
+              "title": "知道診斷後，媽媽最想問的是接下來去哪裡",
+              "preview": "一位臺灣家長回憶，聽到孩子的診斷後，診間留給家長追問的時間很短。",
+              "text": "《溝通障礙教育期刊》的訪談中，家長說想多問一點時，診間外已有其他病人在等。訪談也記下家長還希望知道：診斷在生活中代表什麼、接下來去哪裡找療育。",
+              "section": "研究結果與討論「聽取報告」，限文中可辨識為自閉症幼兒的家長。",
+              "page": 46
+            },
+            {
+              "id": "parent-liu-early-support",
+              "title": "聯評報告拿到了，爸媽仍想知道接下來怎麼做",
+              "preview": "這家人收到結果後，記住的是診斷文字和要做早療，接下來的路仍得摸索。",
+              "text": "臺灣家長巴小波回顧，兩人剛聽到診斷時很錯愕，診間外又同時收到社工說明的資源資訊。她回家後才開始查自閉症，也寫下從等待聯評、拿報告到開始療育的過程。",
+              "section": "家長回顧拿到聯評結果、接收資訊及後續找資源。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "early-intervention-try-at-home",
         "early-intervention-subsidy"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-intervention-subsidy",
@@ -5080,6 +6072,18 @@
             "問療育費和交通費各自的適用條件、健保與自費項目的差別，以及要留哪些收據和紀錄。確認期限從哪一天開始算、能否補件，再把承辦回覆和送件日期寫下來。",
             "翻出現有的文件與收據，記下孩子的戶籍地、早療單位、每筆款項是療育費還是交通費，以及文件效期。"
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-liu-early-support",
+              "title": "問早療補助時，家長手上有診斷書和轉診單",
+              "preview": "一位臺灣媽媽記下家裡在門診、聯評和找療育診所之間拿到哪些文件。",
+              "text": "巴小波在 2024 年分享，醫師找到住家附近可以做早療的診所並開轉診單；家長接著用手上的診斷書和轉診單申請資源，包括政府早療補助。她沒有列出核定項目與補助金額。",
+              "section": "2024 年自述，家庭申請補助所用的文件。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -5098,7 +6102,7 @@
           "tainan-early-intervention-subsidy"
         ]
       },
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-intervention-try-at-home",
@@ -5183,12 +6187,31 @@
               "text": "屏東基督教醫院復健科分享過一個 5 歲自閉症孩子的案例。團隊和家長一起選定目標，放進家裡原有的作息，回到療育課時再一起看哪裡需要調整。"
             }
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-liu-early-support",
+              "title": "治療師示範洗手，孩子後來在家唱洗手歌",
+              "preview": "孩子起初只注意水流，後來才開始看治療師怎麼洗手。",
+              "text": "臺灣家長巴小波回顧，孩子在家開始唱洗手歌時，她也改用孩子自己前後的變化來看這段學習。這是她觀察到的一個生活片段。",
+              "section": "母親描述治療室與家中的不同觀察。"
+            },
+            {
+              "id": "pclinic-autism-routine-case",
+              "title": "把練習放到孩子每天會做的事裡",
+              "preview": "家長和治療師一起挑了喝水、洗澡等原有的活動做練習。",
+              "text": "屏東基督教醫院團隊記錄，媽媽回報孩子後來能自己開水壺喝水，仍有時需要提醒；她也會在洗澡時試試自己想到的調整。",
+              "section": "公開摘要的家庭作息及母親回報。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "early-intervention-aac"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-intervention-aac",
@@ -5275,13 +6298,25 @@
               "text": "童綜合醫院語言治療組的林昀潔分享過一名 4 歲自閉症孩子的案例。治療師請家長一起比較孩子在家和幼兒園怎麼表達，再依兩邊實際需要選溝通目標。"
             }
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "tungs-family-aac-case",
+              "title": "家長和治療師一起規劃，保留手勢和口語",
+              "preview": "這位孩子已經會說少量的字詞，遇到需要時仍常等大人給選項。",
+              "text": "臺灣語言治療師林昀潔的發表摘要記載，家長參與訂定目標；治療師在課堂後期觀察到，孩子除了用圖片，也會指物和比手勢來表達。",
+              "section": "公開發表摘要，家長參與及課堂觀察。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "needs",
         "disability-certificate-available-services"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-intervention-preschool-support",
@@ -5357,12 +6392,24 @@
               "text": "以臺北市為例，早療通報轉介中心的窗口表可用來找學前鑑定安置及幼兒園巡迴輔導。正在找園所時，可以先問入園前由哪個單位接手目前的支持需要。"
             }
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-preschool-tvbs",
+              "title": "鑑定後有普通班建議，入園仍得另找學校",
+              "preview": "一位母親受訪回憶，孩子在學前做過特教鑑定，一度找不到願意收的幼兒園。",
+              "text": "這是 TVBS 在 2019 年的訪問。母親說，他們想讓孩子和一般班級一起學習，曾接連接觸不同幼兒園。她談的是自家孩子實際入園時的困難。",
+              "section": "家長受訪的學前鑑定及入園經歷。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "early-intervention-first-grade-transition"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "early-intervention-first-grade-transition",
@@ -5439,12 +6486,24 @@
               "<strong>跟新學校約定誰做、何時一起看。</strong> 確認第一週求助可以找誰，約個時間聽孩子回饋。若經鑑定安置，請新學校把需求帶進個別化教育計畫（IEP）。已開學的家庭也可以直接約導師和特教承辦談。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-school-placement-forum",
+              "title": "小一先讀普通班搭配資源班",
+              "preview": "一位臺灣家長分享，自閉症孩子剛上小一時選了普通班搭配資源班。",
+              "text": "家長回憶，當時收到過不同的就學建議，所以先試一種安排。孩子升到三年級時，依後來的情況換到特教班。這則是 2013 年的就學經驗。",
+              "section": "2013 年討論串，同一位家長對小一及小三的回顧。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "school-transition"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "special-ed-or-disability-certificate",
@@ -5534,6 +6593,25 @@
             "自閉症診斷與身障證明可供教育鑑定參考。若尚無身障證明，先請園校確認可受理的資料與期程。同一份報告是否可用，由各窗口依當期規定確認。",
             "若兩個窗口都請你找另一邊，問清楚需要的是哪一份文件，以及等候期間是否能先約談或送其他佐證。"
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-tina-school-cooperation",
+              "title": "先從學校看見的困難著手",
+              "preview": "導師和家長談過孩子在班上的情形，接著由輔導室協助安排後續。",
+              "text": "臺灣家長 Tina 寫到，收到鑑輔會通知後，孩子開始接受校內特教服務。她這段回憶寫的是學校特教鑑定。",
+              "section": "家長自述的校內特教鑑定及用到的支持。"
+            },
+            {
+              "id": "parent-liu-early-support",
+              "title": "先從幼兒階段的早療與家庭開銷著手",
+              "preview": "一位臺灣媽媽在幼兒早療期間，因開銷考量辦理了身障證明。",
+              "text": "巴小波回顧，當時主要在處理門診、早療和資源申請，也先後辦了不同的證明。這段自述談的是幼兒療育與身障證明。",
+              "section": "母親自述的療育及身障證明考量。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -5554,7 +6632,7 @@
           "taiwan-disability-assessment"
         ]
       },
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "grades-and-special-ed",
@@ -5637,12 +6715,31 @@
               "<strong>需要更多支持時，問鑑定可以多了解什麼。</strong> 請特教承辦說明會蒐集哪些資料、孩子的意見怎麼納入，以及後續可能討論什麼支持。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-zhuo-school-refusal",
+              "title": "能升上高中，仍會遇到上學卡住的日子",
+              "preview": "卓惠珠回憶，孩子進了高中，仍有一段時間遇到拒學。",
+              "text": "她寫到，孩子有明顯的數學與資訊興趣，也曾在高一不想去學校。資源班老師協助她了解孩子卡住的情況，母子也開始談下一步怎麼走。",
+              "section": "家長自述，高中學習興趣、拒學與資源班支持。"
+            },
+            {
+              "id": "parent-taiwan-everyday-accommodations",
+              "title": "孩子通過資優鑑定，考試過程也需要調整",
+              "preview": "一位孩子在應試時很焦慮，仍通過資優鑑定。",
+              "text": "台灣無障礙協會記錄，老師鼓勵這名孩子試資優鑑定。初試時他得站著寫，複試又另外找了讓他比較安心的位置。這段就學經驗同時記下了孩子的能力和當下的需要。",
+              "section": "協會刊載的自閉症家庭個案，老師鼓勵及考試經過。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "before-school-assessment-consent"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "special-ed-mainstream-class",
@@ -5730,12 +6827,31 @@
               "<strong>把確認的安排和回看日期放進 IEP 討論。</strong> 請孩子說出想保留哪件事，並與園校約什麼時候一起看是否合適。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-school-placement-forum",
+              "title": "在普通班學習，也有資源班課程",
+              "preview": "一位臺灣家長寫到，孩子小一、小二在普通班就讀，同時用到資源班。",
+              "text": "她回顧，前兩年採這種安排，後來才換到特教班。這段 2013 年的經驗呈現同一個孩子在不同階段試過的班型。",
+              "section": "2013 年討論串，普通班搭配資源班及後續轉班。"
+            },
+            {
+              "id": "parent-taiwan-mainstream-news",
+              "title": "家長向教育局提出申請特教助理",
+              "preview": "公視報導，孩子換校後，父母希望普通班上課時有人能協助。",
+              "text": "公視在 2019 年記錄，孩子歷經幾次轉學，家長向教育局提出申請特教助理。這段報導記到提出申請為止。",
+              "section": "家長對外說明轉學及向教育局提出協助需求。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "before-school-assessment-consent",
@@ -5817,12 +6933,24 @@
               "<strong>請承辦說明同意書和還在考慮時的下一步。</strong> 問何時送件、哪些資料會被用到、孩子的意見怎麼進評估。若不同意，請園校說明依法通報主管機關的流程，以及在等候期間可做的事。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-tina-school-cooperation",
+              "title": "學校提起鑑定時，媽媽當時還沒帶孩子就醫",
+              "preview": "導師提醒孩子可能有自閉特質，媽媽回顧自己當時還在消化，也不容易請假。",
+              "text": "家長同意後，導師在校觀察、留下紀錄，再由輔導室接手。Tina 寫到，收到鑑輔會通知後，孩子開始用到特教服務。",
+              "section": "家長回顧同意前的考量及校內轉介。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "special-ed-mainstream-class"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "what-disability-assessment-checks",
@@ -6001,6 +7129,18 @@
             "依該條暫判者，效期最長到滿六歲後第九十日。若核發了證明，先確認上面的日期，再問社會局處何時辦重鑑與等待期間如何銜接服務。",
             "在聯評報告上找出已評估的領域、評估日、建議的支持及追蹤安排。"
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-liu-early-support",
+              "title": "孩子還在早療階段時，家長因經濟考量申請",
+              "preview": "一位臺灣媽媽分享，孩子很小就開始評估和早療，也在學前領到身障證明。",
+              "text": "巴小波在 2024 年回顧，家裡考量經濟負擔而辦理證明，期間跑了幾次門診、處理幾項申請。她沒有寫到是否採暫判、證明何時到期。",
+              "section": "2024 年自述，幼兒領證及家長的申請考量。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -6017,7 +7157,7 @@
           "taiwan-disability-assessment"
         ]
       },
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "disability-certificate-available-services",
@@ -6155,6 +7295,25 @@
               ]
             }
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-liu-early-support",
+              "title": "早療開銷也是一家人考量領證的原因",
+              "preview": "這戶家庭在早療期間考量開銷，陸續申請身障證明與重大傷病證明。",
+              "text": "巴小波在 2024 年寫下家人跑門診、準備各項申請的經過。這篇家庭自述沒有交代實際核定了哪些個別福利。",
+              "section": "2024 年自述，經濟考量與分別申請兩項證明。"
+            },
+            {
+              "id": "parent-taiwan-certificate-at-venue",
+              "title": "女兒去天文館，出示證明時被質疑",
+              "preview": "家長公開分享，孩子帶身障證明參觀天文館，驗票時因照片和當天髮型不同被質疑。",
+              "text": "民視在 2026 年報導家長公開描述的場館驗票經過，也刊出市府會加強第一線人員訓練的回應。",
+              "section": "家長公開描述的場館查驗及市府回應。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -6174,7 +7333,7 @@
           "taiwan-assistive-device-subsidies"
         ]
       },
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "county-disability-transit-cards",
@@ -6408,6 +7567,18 @@
               ]
             }
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-school-placement-forum",
+              "title": "小三換班型時，重新看孩子在班上能做什麼",
+              "preview": "一位臺灣家長回顧，孩子先在普通班搭配資源班兩年，升小三後轉到特教班。",
+              "text": "她提到，選擇之前曾收到不同建議。兩年中，他們觀察孩子跟上課程的情形，也看到孩子能做到抄聯絡簿等事，後來才調整原來的安排。",
+              "section": "2013 年討論串，小一至小三就學及調整班型。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -6427,7 +7598,7 @@
           "taiwan-disability-rights-act"
         ]
       },
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "disability-certificate-and-insurance",
@@ -6722,12 +7893,31 @@
               "<strong>把需要被理解的事說成具體支持。</strong> 例如請班級老師先知道孩子用哪張圖卡、哪裡能安靜休息，再請承辦說明完整報告如何依用途處理。另約定遇到取笑或不當公開，誰處理、何時通知家長。"
             ]
           }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-school-placement-forum",
+              "title": "家長在意的不只有班型，還有同學會怎麼相處",
+              "preview": "一位家長在考慮小一的安排時，擔心兒子在普通班會難和同學交流。",
+              "text": "這串 2013 年的公開討論中，家長提到孩子當時就讀一般幼兒園，平常較少和同伴互動。她在意孩子上小學後是否更容易得到協助、能不能和同學相處。",
+              "section": "2013 年首位發文家長，擔心孩子在班上的互動。"
+            },
+            {
+              "id": "parent-udn-mainstream-autistic-mother",
+              "title": "媽媽做特教，也曾為了標籤猶豫",
+              "preview": "一位同時是特教老師的媽媽回顧，女兒確診後，她也曾猶豫要不要申請身障手冊。",
+              "text": "她在《元氣網》寫下兩件同時存在的事：女兒語文學習能力很強，但在幼兒園和小團體裡都很難參與；她擔心標籤，也看見孩子有實際的療育需要。",
+              "section": "2022 年母親公開自述，申請前的猶豫及團體參與。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "sharing-autism-information-at-school"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "sharing-autism-information-at-school",
@@ -6822,12 +8012,24 @@
               "text": "英國 National Autistic Society 建議，和年紀較大的孩子逐一討論想告訴誰。孩子也許願意讓導師知道，對同學則想再等一等，兩種意願可以分開尊重。"
             }
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "nas-autistic-disclosure-note",
+              "title": "女兒自己選要說給誰聽，也能請家長先開口",
+              "preview": "一家人在知道診斷後，隔一段時間就再問孩子想怎麼分享。",
+              "text": "英國 National Autistic Society 收錄這位家長的經驗。女兒能決定哪些人可以知道，也能決定由自己說，或由父母協助。",
+              "section": "Tips from parents，分享對象及說明方式由孩子參與決定。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
         "disability-certificate-and-school-label"
       ],
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-01"
     }
   ],
   "withdrawnArticles": [
