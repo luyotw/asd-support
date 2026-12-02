@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -1093,7 +1093,12 @@
       "relatedAuditIds": [
         "S39"
       ],
-      "taiwanSource": false
+      "taiwanSource": false,
+      "articles": [
+        "caregiver-overwhelmed",
+        "caregiver-start-counseling",
+        "caregiver-after-asd-diagnosis"
+      ]
     },
     {
       "id": "S48",
@@ -3847,7 +3852,8 @@
       "taiwanSource": false,
       "currency": "限已查範圍，地方服務與法規以發布機關現行頁面為準。",
       "articles": [
-        "game-chat"
+        "game-chat",
+        "prevent-problematic-screen-use"
       ],
       "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
     },
@@ -4279,7 +4285,231 @@
         "early-intervention-plan-frequency"
       ],
       "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S192",
+      "title": "Parenting stress and depressive symptoms in Taiwanese mothers of young children with autism spectrum disorder: Association with children’s behavioural problems",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jar.12471",
+      "authors": "Yuh-Ming Hou、Lydia Stewart、Lai-Sang Iao、Chin-Chin Wu",
+      "date": "2018 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣 51 位自閉症幼兒的母親與 51 位發展遲緩幼兒的母親，兩組孩子平均年齡約兩歲半。",
+      "readScope": "出版者公開摘要中的樣本與親職壓力、憂鬱症狀的組間比較。",
+      "sections": "出版者公開摘要中的樣本與親職壓力、憂鬱症狀的組間比較。",
+      "reason": "限當年研究樣本與測量結果。不同於臨床診斷，也不能外推為所有家長的情形。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-overwhelmed",
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S193",
+      "title": "行政暨家庭資源中心",
+      "url": "https://www.starfamily.org.tw/contents/text?id=37",
+      "authors": "財團法人高雄市私立星星兒社會福利基金會",
+      "date": "網頁未標日期",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "高雄自閉症者和家庭的服務入口，頁面另有各自的年齡、證明及服務區域條件。",
+      "readScope": "我們提供的服務第 01、02 項，自閉症親職教育與家長支持成長團體。",
+      "sections": "我們提供的服務第 01、02 項，自閉症親職教育與家長支持成長團體。",
+      "reason": "只說明機構列有的服務種類。名額及條件依各方案，不能用本頁保證可提供個別心理治療。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-overwhelmed"
+      ],
+      "permission": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S194",
+      "title": "精神醫學部臨床心理室介紹",
+      "url": "https://www.ntuh.gov.tw/PSY/Fpage.action?fid=1043&muid=1269",
+      "authors": "國立臺灣大學醫學院附設醫院精神醫學部臨床心理室",
+      "date": "網頁未標日期",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺大醫院的兒童心理服務明列自閉症兒少及其家長。",
+      "readScope": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+      "sections": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+      "reason": "屬機構服務說明。轉介、費用及當期可約窗口需向院方確認。頁面的家長諮商未必等同服務家長本人的個別心理治療。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-start-counseling",
+        "when-to-consider-child-psychotherapy",
+        "choose-autism-informed-psychologist"
+      ],
+      "permission": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S195",
+      "title": "Caught in the Web of the Net? Part II: A Motivation-Based Developmental Psychopathology Model for the Aberrant Internet Use in (Young) People with Autism Spectrum Disorder",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634782/",
+      "authors": "Peter Muris、Henry Otgaar、Franc Donkers、Thomas H. Ollendick、Anne Deckers",
+      "date": "2025 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "聚焦自閉症及自閉特質族群的網路使用動機，特別討論青少年和家長。",
+      "readScope": "摘要、動機模型與家長調整的討論，排除圖表及轉引。",
+      "sections": "摘要、動機模型與家長調整的討論，排除圖表及轉引。",
+      "reason": "為解釋使用動機的理論模型，適合作為提問線索。本文家庭安排未經該研究證實可預防成癮。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "prevent-problematic-screen-use",
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "原出版頁明列 CC BY 4.0。限核准的作者正文，依條件署名並標示改寫。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634782/"
+    },
+    {
+      "id": "S196",
+      "title": "Autism, Problematic Internet Use and Gaming Disorder: A Systematic Review",
+      "url": "https://link.springer.com/article/10.1007/s40489-021-00243-0",
+      "authors": "Alayna Murray、Beatrix Koronczai、Orsolya Király、Mark D. Griffiths、Arlene Mannion、Geraldine Leader、Zsolt Demetrovics",
+      "date": "2021 年線上出版，2022 年卷期",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "回顧涵蓋正式診斷自閉症者與有自閉特質的研究，含兒少及成人。",
+      "readScope": "結果中的 Clinical Studies 與討論的研究限制，限自閉症樣本及生活功能的概念。",
+      "sections": "結果中的 Clinical Studies 與討論的研究限制，限自閉症樣本及生活功能的概念。",
+      "reason": "多數資料是症狀量表與關聯研究。不可當臨床盛行率、單一時數門檻或治療成效。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "原出版頁明列 CC BY 4.0。限核准的作者正文，依條件署名並標示改寫。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://link.springer.com/article/10.1007/s40489-021-00243-0"
+    },
+    {
+      "id": "S197",
+      "title": "自閉症類群障礙症兒童與青少年之執行功能與網路使用之相關性",
+      "url": "https://www.tscap.org.tw/TW/ImgTscapOrg/20260609113920.pdf#page=18",
+      "authors": "劉義君、張鎔麒、高淑芬",
+      "date": "2026 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣學會摘要納入 191 位自閉症參與者，平均年齡約 11 歲，另含一般發展對照組。",
+      "readScope": "PDF 第 18 頁，壁報編號 008 的方法與不同量表。",
+      "sections": "PDF 第 18 頁，壁報編號 008 的方法與不同量表。",
+      "reason": "限學會公開摘要。量表用於研究，不能由關聯推論因果或個別孩子的診斷。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "prevent-problematic-screen-use",
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S198",
+      "title": "Cognitive behavioural therapy for anxiety in children and young people on the autism spectrum: a systematic review and meta-analysis",
+      "url": "https://link.springer.com/article/10.1186/s40359-021-00658-8",
+      "authors": "Shivani Sharma、Abigail Hucker、Terry Matthews、Dominique Grohmann、Keith R. Laws",
+      "date": "2021 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "納入 19 項自閉症兒少焦慮的認知行為治療隨機試驗，共 833 位參與者。",
+      "readScope": "摘要、Results 與 Discussion 中短期效果、不同評估者與追蹤限制。",
+      "sections": "摘要、Results 與 Discussion 中短期效果、不同評估者與追蹤限制。",
+      "reason": "限焦慮，治療後的評估依回報者而異。只有少數研究有後續追蹤，長期效果仍不確定。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "when-to-consider-child-psychotherapy",
+        "choose-autism-informed-psychologist"
+      ],
+      "permission": "原出版頁明列 CC BY 4.0。限核准的作者正文，依條件署名並標示改寫。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://link.springer.com/article/10.1186/s40359-021-00658-8"
+    },
+    {
+      "id": "S199",
+      "title": "Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders",
+      "url": "https://www.who.int/publications/i/item/9789240084278",
+      "authors": "World Health Organization",
+      "date": "2023 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "WHO 指引第 3.2 項針對伴有焦慮的自閉症兒童與青少年。",
+      "readScope": "第 3.2 項（下載版 PDF 第 65 頁）與同頁執行考量，限焦慮治療及依溝通需求調整方式。",
+      "sections": "第 3.2 項（下載版 PDF 第 65 頁）與同頁執行考量，限焦慮治療及依溝通需求調整方式。",
+      "reason": "屬群體指引，具體形式依孩子語言、理解偏好、照顧者參與與臨床評估決定。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "choose-autism-informed-psychologist"
+      ],
+      "permission": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S200",
+      "title": "亞斯伯格兒童母親求助經驗之探討",
+      "url": "https://thesis.lib.nccu.edu.tw/thesis/detail/7a94c4a9f2a8b6b1704c100f1eeb1b1c/?goto=1&seq=5",
+      "authors": "蕭玉苹",
+      "date": "2025 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "10 位自閉症光譜孩子的臺灣母親，論文沿用亞斯伯格的歷史用語。",
+      "readScope": "學校官方書目頁公開摘要，限求助過程中受訪家長在意的條件和遇到的支持。",
+      "sections": "學校官方書目頁公開摘要，限求助過程中受訪家長在意的條件和遇到的支持。",
+      "reason": "質性訪談。原摘要未逐一區分受訪者接受的服務方式，不推定為心理諮商案例或療效。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-start-counseling",
+        "caregiver-overwhelmed"
+      ],
+      "permission": "以獨立文字概述已核對的原文事實或經歷，並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S201",
+      "title": "Parent-Led Cognitive Behavioral Teletherapy for Anxiety in Autistic Youth: A Randomized Trial Comparing Two Levels of Therapist Support",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38670664/",
+      "authors": "Andrew G. Guzick、Sophie C. Schneider、Minjee Kook、Julia Rose Iacono、Saira A. Weinzimmer、Troy Quast、Sean M. Olsen、Killian Rainey Hughes、Emily Jellinek-Russo、Amanda Perozo Garcia、Abigail Candelari、Leandra N. Berry、Robin P. Goin-Kochel、Wayne K. Goodman、Eric A. Storch",
+      "date": "2024 年卷期",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-caregiver-media-psychotherapy",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "87 位 7–13 歲、有焦慮困擾的自閉症兒少及其家長。兩組都接受心理師指導的遠距 CBT，頻率不同。",
+      "readScope": "公開摘要的方法、家長滿意度與焦慮結果，另核對作者稿 Discussion 的家長滿意度比較。",
+      "sections": "公開摘要的方法、家長滿意度與焦慮結果，另核對作者稿 Discussion 的家長滿意度比較。",
+      "reason": "家長滿意度是群體回報。兩組焦慮變化沒有顯示明確差異，不據此推薦固定時數或自行依教材治療。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "choose-autism-informed-psychologist",
+        "when-to-consider-child-psychotherapy"
+      ],
+      "permission": "以獨立文字概述已核對的原文事實或經歷，並附原文連結。未確認改作授權。"
     }
   ],
-  "lastResearchRound": "2026-12-02-eight-early-intervention-topics"
+  "lastResearchRound": "2026-12-03-caregiver-media-psychotherapy"
 }

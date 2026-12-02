@@ -27,7 +27,7 @@
       "label": "情緒與壓力",
       "icon": "heart",
       "color": "rose",
-      "description": "陪伴情緒、察覺壓力與事後回顧"
+      "description": "陪伴情緒、察覺壓力與事後回顧、心理治療"
     },
     {
       "id": "body",
@@ -55,7 +55,7 @@
       "label": "照顧者支持",
       "icon": "hands",
       "color": "mint",
-      "description": "照顧分工、家長支持與手足陪伴"
+      "description": "照顧分工、家長的心理支持與手足陪伴"
     }
   ],
   "situations": [
@@ -3705,6 +3705,235 @@
       "currencyStatus": "usable",
       "currencyEvidence": "時數未隨機分派，不能推論因果或換算成臺灣療育堂數。多數作者曾任或仍任該類介入督導。",
       "sourceAudience": "39 名符合納入條件、接受同一類早期密集行為介入的自閉症兒童，追蹤 18 個月。"
+    },
+    "hou-taiwan-autism-parenting-stress": {
+      "name": "臺灣自閉症幼兒母親的親職壓力與憂鬱症狀",
+      "originalTitle": "Parenting stress and depressive symptoms in Taiwanese mothers of young children with autism spectrum disorder: Association with children’s behavioural problems",
+      "authors": "Yuh-Ming Hou、Lydia Stewart、Lai-Sang Iao、Chin-Chin Wu",
+      "publisher": "Journal of Applied Research in Intellectual Disabilities",
+      "version": "2018 年",
+      "description": "臺灣 51 位自閉症幼兒的母親與 51 位發展遲緩幼兒的母親，兩組孩子平均年齡約兩歲半。",
+      "rights": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。",
+      "attribution": "Yuh-Ming Hou、Lydia Stewart、Lai-Sang Iao、Chin-Chin Wu，《Parenting stress and depressive symptoms in Taiwanese mothers of young children with autism spectrum disorder: Association with children’s behavioural problems》（2018 年）。",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jar.12471",
+      "auditId": "S192",
+      "scope": "asd",
+      "scopeEvidence": "臺灣 51 位自閉症幼兒的母親與 51 位發展遲緩幼兒的母親，兩組孩子平均年齡約兩歲半。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "出版者公開摘要中的樣本與親職壓力、憂鬱症狀的組間比較。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "限當年研究樣本與測量結果。不同於臨床診斷，也不能外推為所有家長的情形。",
+      "sourceAudience": "臺灣 51 位自閉症幼兒的母親與 51 位發展遲緩幼兒的母親，兩組孩子平均年齡約兩歲半。",
+      "reuseStatus": "attributed-summary"
+    },
+    "kaohsiung-starfamily-autism-caregiver-support": {
+      "name": "高雄星星兒基金會的自閉症親職與家長支持",
+      "originalTitle": "行政暨家庭資源中心",
+      "authors": "財團法人高雄市私立星星兒社會福利基金會",
+      "publisher": "星星兒社會福利基金會",
+      "version": "網頁未標日期",
+      "description": "高雄自閉症者和家庭的服務入口，頁面另有各自的年齡、證明及服務區域條件。",
+      "rights": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。",
+      "attribution": "財團法人高雄市私立星星兒社會福利基金會，《行政暨家庭資源中心》（網頁未標日期）。",
+      "url": "https://www.starfamily.org.tw/contents/text?id=37",
+      "auditId": "S193",
+      "scope": "asd",
+      "scopeEvidence": "高雄自閉症者和家庭的服務入口，頁面另有各自的年齡、證明及服務區域條件。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "我們提供的服務第 01、02 項，自閉症親職教育與家長支持成長團體。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "只說明機構列有的服務種類。名額及條件依各方案，不能用本頁保證可提供個別心理治療。",
+      "sourceAudience": "高雄自閉症者和家庭的服務入口，頁面另有各自的年齡、證明及服務區域條件。",
+      "reuseStatus": "attributed-summary"
+    },
+    "ntuh-autism-clinical-psychology": {
+      "name": "臺大醫院的自閉症兒少與家長心理服務",
+      "originalTitle": "精神醫學部臨床心理室介紹",
+      "authors": "國立臺灣大學醫學院附設醫院精神醫學部臨床心理室",
+      "publisher": "臺大醫院",
+      "version": "網頁未標日期",
+      "description": "臺大醫院的兒童心理服務明列自閉症兒少及其家長。",
+      "rights": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。",
+      "attribution": "國立臺灣大學醫學院附設醫院精神醫學部臨床心理室，《精神醫學部臨床心理室介紹》（網頁未標日期）。",
+      "url": "https://www.ntuh.gov.tw/PSY/Fpage.action?fid=1043&muid=1269",
+      "auditId": "S194",
+      "scope": "asd",
+      "scopeEvidence": "臺大醫院的兒童心理服務明列自閉症兒少及其家長。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "屬機構服務說明。轉介、費用及當期可約窗口需向院方確認。頁面的家長諮商未必等同服務家長本人的個別心理治療。",
+      "sourceAudience": "臺大醫院的兒童心理服務明列自閉症兒少及其家長。",
+      "reuseStatus": "attributed-summary"
+    },
+    "muris-autism-digital-use-model": {
+      "name": "自閉症青少年的遊戲、影片與使用動機",
+      "originalTitle": "Caught in the Web of the Net? Part II: A Motivation-Based Developmental Psychopathology Model for the Aberrant Internet Use in (Young) People with Autism Spectrum Disorder",
+      "authors": "Peter Muris、Henry Otgaar、Franc Donkers、Thomas H. Ollendick、Anne Deckers",
+      "publisher": "Clinical Child and Family Psychology Review",
+      "version": "2025 年",
+      "description": "聚焦自閉症及自閉特質族群的網路使用動機，特別討論青少年和家長。",
+      "rights": "原文採 CC BY 4.0。星泊以繁體中文整理指定段落，示例由編輯撰寫。",
+      "attribution": "Peter Muris、Henry Otgaar、Franc Donkers、Thomas H. Ollendick、Anne Deckers，《Caught in the Web of the Net? Part II: A Motivation-Based Developmental Psychopathology Model for the Aberrant Internet Use in (Young) People with Autism Spectrum Disorder》（2025 年）。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634782/",
+      "auditId": "S195",
+      "scope": "asd",
+      "scopeEvidence": "聚焦自閉症及自閉特質族群的網路使用動機，特別討論青少年和家長。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "摘要、動機模型與家長調整的討論，排除圖表及轉引。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "為解釋使用動機的理論模型，適合作為提問線索。本文家庭安排未經該研究證實可預防成癮。",
+      "sourceAudience": "聚焦自閉症及自閉特質族群的網路使用動機，特別討論青少年和家長。",
+      "reuseStatus": "adaptation-permitted",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "permissionEvidence": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12634782/"
+    },
+    "murray-autism-problematic-internet-gaming": {
+      "name": "自閉症與問題性上網、遊戲使用的研究回顧",
+      "originalTitle": "Autism, Problematic Internet Use and Gaming Disorder: A Systematic Review",
+      "authors": "Alayna Murray、Beatrix Koronczai、Orsolya Király、Mark D. Griffiths、Arlene Mannion、Geraldine Leader、Zsolt Demetrovics",
+      "publisher": "Review Journal of Autism and Developmental Disorders",
+      "version": "2021 年線上出版，2022 年卷期",
+      "description": "回顧涵蓋正式診斷自閉症者與有自閉特質的研究，含兒少及成人。",
+      "rights": "原文採 CC BY 4.0。星泊以繁體中文整理指定段落，示例由編輯撰寫。",
+      "attribution": "Alayna Murray、Beatrix Koronczai、Orsolya Király、Mark D. Griffiths、Arlene Mannion、Geraldine Leader、Zsolt Demetrovics，《Autism, Problematic Internet Use and Gaming Disorder: A Systematic Review》（2021 年線上出版，2022 年卷期）。",
+      "url": "https://link.springer.com/article/10.1007/s40489-021-00243-0",
+      "auditId": "S196",
+      "scope": "asd",
+      "scopeEvidence": "回顧涵蓋正式診斷自閉症者與有自閉特質的研究，含兒少及成人。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "結果中的 Clinical Studies 與討論的研究限制，限自閉症樣本及生活功能的概念。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "多數資料是症狀量表與關聯研究。不可當臨床盛行率、單一時數門檻或治療成效。",
+      "sourceAudience": "回顧涵蓋正式診斷自閉症者與有自閉特質的研究，含兒少及成人。",
+      "reuseStatus": "adaptation-permitted",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "permissionEvidence": "https://link.springer.com/article/10.1007/s40489-021-00243-0"
+    },
+    "liu-taiwan-autism-digital-use-poster": {
+      "name": "臺灣自閉症兒少的手機、遊戲與上網使用研究摘要",
+      "originalTitle": "自閉症類群障礙症兒童與青少年之執行功能與網路使用之相關性",
+      "authors": "劉義君、張鎔麒、高淑芬",
+      "publisher": "台灣兒童青少年精神醫學會第 28 週年年會暨學術研討會",
+      "version": "2026 年",
+      "description": "臺灣學會摘要納入 191 位自閉症參與者，平均年齡約 11 歲，另含一般發展對照組。",
+      "rights": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。",
+      "attribution": "劉義君、張鎔麒、高淑芬，《自閉症類群障礙症兒童與青少年之執行功能與網路使用之相關性》（2026 年）。",
+      "url": "https://www.tscap.org.tw/TW/ImgTscapOrg/20260609113920.pdf#page=18",
+      "auditId": "S197",
+      "scope": "asd",
+      "scopeEvidence": "臺灣學會摘要納入 191 位自閉症參與者，平均年齡約 11 歲，另含一般發展對照組。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "PDF 第 18 頁，壁報編號 008 的方法與不同量表。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "限學會公開摘要。量表用於研究，不能由關聯推論因果或個別孩子的診斷。",
+      "sourceAudience": "臺灣學會摘要納入 191 位自閉症參與者，平均年齡約 11 歲，另含一般發展對照組。",
+      "reuseStatus": "attributed-summary"
+    },
+    "sharma-autistic-youth-anxiety-cbt": {
+      "name": "自閉症兒少焦慮的認知行為治療統合分析",
+      "originalTitle": "Cognitive behavioural therapy for anxiety in children and young people on the autism spectrum: a systematic review and meta-analysis",
+      "authors": "Shivani Sharma、Abigail Hucker、Terry Matthews、Dominique Grohmann、Keith R. Laws",
+      "publisher": "BMC Psychology",
+      "version": "2021 年",
+      "description": "納入 19 項自閉症兒少焦慮的認知行為治療隨機試驗，共 833 位參與者。",
+      "rights": "原文採 CC BY 4.0。星泊以繁體中文整理指定段落，示例由編輯撰寫。",
+      "attribution": "Shivani Sharma、Abigail Hucker、Terry Matthews、Dominique Grohmann、Keith R. Laws，《Cognitive behavioural therapy for anxiety in children and young people on the autism spectrum: a systematic review and meta-analysis》（2021 年）。",
+      "url": "https://link.springer.com/article/10.1186/s40359-021-00658-8",
+      "auditId": "S198",
+      "scope": "asd",
+      "scopeEvidence": "納入 19 項自閉症兒少焦慮的認知行為治療隨機試驗，共 833 位參與者。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "摘要、Results 與 Discussion 中短期效果、不同評估者與追蹤限制。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "限焦慮，治療後的評估依回報者而異。只有少數研究有後續追蹤，長期效果仍不確定。",
+      "sourceAudience": "納入 19 項自閉症兒少焦慮的認知行為治療隨機試驗，共 833 位參與者。",
+      "reuseStatus": "adaptation-permitted",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseName": "CC BY 4.0",
+      "permissionEvidence": "https://link.springer.com/article/10.1186/s40359-021-00658-8"
+    },
+    "who-mhgap-autistic-children-anxiety": {
+      "name": "WHO 自閉症兒少焦慮與心理治療調整建議",
+      "originalTitle": "Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders",
+      "authors": "World Health Organization",
+      "publisher": "世界衛生組織",
+      "version": "2023 年",
+      "description": "WHO 指引第 3.2 項針對伴有焦慮的自閉症兒童與青少年。",
+      "rights": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。",
+      "attribution": "World Health Organization，《Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders》（2023 年）。",
+      "url": "https://www.who.int/publications/i/item/9789240084278",
+      "auditId": "S199",
+      "scope": "asd",
+      "scopeEvidence": "WHO 指引第 3.2 項針對伴有焦慮的自閉症兒童與青少年。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "第 3.2 項（下載版 PDF 第 65 頁）與同頁執行考量，限焦慮治療及依溝通需求調整方式。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "屬群體指引，具體形式依孩子語言、理解偏好、照顧者參與與臨床評估決定。",
+      "sourceAudience": "WHO 指引第 3.2 項針對伴有焦慮的自閉症兒童與青少年。",
+      "reuseStatus": "attributed-summary"
+    },
+    "hsiao-taiwan-asperger-mothers-help-seeking": {
+      "name": "臺灣家長談照顧自閉症孩子時怎麼求助",
+      "originalTitle": "亞斯伯格兒童母親求助經驗之探討",
+      "authors": "蕭玉苹",
+      "publisher": "國立政治大學",
+      "version": "2025 年",
+      "description": "10 位自閉症光譜孩子的臺灣母親，論文沿用亞斯伯格的歷史用語。",
+      "rights": "以獨立文字概述已核對的原文事實或經歷，並附原文連結。未確認改作授權。",
+      "attribution": "蕭玉苹，《亞斯伯格兒童母親求助經驗之探討》（2025 年）。",
+      "url": "https://thesis.lib.nccu.edu.tw/thesis/detail/7a94c4a9f2a8b6b1704c100f1eeb1b1c/?goto=1&seq=5",
+      "auditId": "S200",
+      "scope": "asd",
+      "scopeEvidence": "10 位自閉症光譜孩子的臺灣母親，論文沿用亞斯伯格的歷史用語。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "學校官方書目頁公開摘要，限求助過程中受訪家長在意的條件和遇到的支持。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "質性訪談。原摘要未逐一區分受訪者接受的服務方式，不推定為心理諮商案例或療效。",
+      "sourceAudience": "10 位自閉症光譜孩子的臺灣母親，論文沿用亞斯伯格的歷史用語。",
+      "reuseStatus": "attributed-summary"
+    },
+    "guzick-autism-anxiety-parent-therapy-experience": {
+      "name": "家長參與自閉症孩子焦慮治療的遠距研究",
+      "originalTitle": "Parent-Led Cognitive Behavioral Teletherapy for Anxiety in Autistic Youth: A Randomized Trial Comparing Two Levels of Therapist Support",
+      "authors": "Andrew G. Guzick、Sophie C. Schneider、Minjee Kook、Julia Rose Iacono、Saira A. Weinzimmer、Troy Quast、Sean M. Olsen、Killian Rainey Hughes、Emily Jellinek-Russo、Amanda Perozo Garcia、Abigail Candelari、Leandra N. Berry、Robin P. Goin-Kochel、Wayne K. Goodman、Eric A. Storch",
+      "publisher": "Behavior Therapy",
+      "version": "2024 年卷期",
+      "description": "87 位 7–13 歲、有焦慮困擾的自閉症兒少及其家長。兩組都接受心理師指導的遠距 CBT，頻率不同。",
+      "rights": "以獨立文字概述已核對的原文事實或經歷，並附原文連結。未確認改作授權。",
+      "attribution": "Andrew G. Guzick、Sophie C. Schneider、Minjee Kook、Julia Rose Iacono、Saira A. Weinzimmer、Troy Quast、Sean M. Olsen、Killian Rainey Hughes、Emily Jellinek-Russo、Amanda Perozo Garcia、Abigail Candelari、Leandra N. Berry、Robin P. Goin-Kochel、Wayne K. Goodman、Eric A. Storch，《Parent-Led Cognitive Behavioral Teletherapy for Anxiety in Autistic Youth: A Randomized Trial Comparing Two Levels of Therapist Support》（2024 年卷期）。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38670664/",
+      "auditId": "S201",
+      "scope": "asd",
+      "scopeEvidence": "87 位 7–13 歲、有焦慮困擾的自閉症兒少及其家長。兩組都接受心理師指導的遠距 CBT，頻率不同。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "公開摘要的方法、家長滿意度與焦慮結果，另核對作者稿 Discussion 的家長滿意度比較。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "家長滿意度是群體回報。兩組焦慮變化沒有顯示明確差異，不據此推薦固定時數或自行依教材治療。",
+      "sourceAudience": "87 位 7–13 歲、有焦慮困擾的自閉症兒少及其家長。兩組都接受心理師指導的遠距 CBT，頻率不同。",
+      "reuseStatus": "attributed-summary"
     }
   },
   "articles": [
@@ -4972,7 +5201,9 @@
         }
       ],
       "relatedArticles": [
-        "pause"
+        "when-to-consider-child-psychotherapy",
+        "pause",
+        "choose-autism-informed-psychologist"
       ],
       "updatedAt": "2026-12-01"
     },
@@ -5765,6 +5996,7 @@
         }
       ],
       "relatedArticles": [
+        "caregiver-after-asd-diagnosis",
         "sharing-autism-information-at-school"
       ],
       "updatedAt": "2026-12-01"
@@ -5868,8 +6100,10 @@
         }
       ],
       "relatedArticles": [
+        "caregiver-overwhelmed",
         "choose-parent-support",
-        "listen-to-siblings"
+        "listen-to-siblings",
+        "caregiver-start-counseling"
       ],
       "updatedAt": "2026-12-02"
     },
@@ -5983,8 +6217,10 @@
         }
       ],
       "relatedArticles": [
+        "caregiver-start-counseling",
         "rest",
-        "early-intervention-caregiver-skills-taiwan"
+        "early-intervention-caregiver-skills-taiwan",
+        "caregiver-after-asd-diagnosis"
       ],
       "updatedAt": "2026-12-01"
     },
@@ -6494,6 +6730,8 @@
         }
       ],
       "relatedArticles": [
+        "prevent-problematic-screen-use",
+        "respond-to-problematic-screen-use",
         "plan-change"
       ],
       "updatedAt": "2026-12-01"
@@ -10319,11 +10557,635 @@
         }
       ],
       "relatedArticles": [
+        "prevent-problematic-screen-use",
+        "respond-to-problematic-screen-use",
         "comfortable-friendships",
         "body-boundaries",
         "screen-stop"
       ],
       "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "caregiver-overwhelmed",
+      "category": "caregiver",
+      "title": "照顧到快撐不住，今天可以先找誰",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "如果今天只能做一件事，先請一個人接手一小段照顧，或陪你打一通電話。這篇整理不同困難可以找的第一個窗口。",
+      "related": "reach-asd-summary",
+      "situations": [
+        "caregiver",
+        "feelings"
+      ],
+      "keywords": [
+        "照顧者壓力",
+        "無助",
+        "情緒耗竭",
+        "心理支持",
+        "社工",
+        "喘息",
+        "求助"
+      ],
+      "sourceSection": "僅核KCL所收錄的作者完整摘要：研究目的、對照、樣本、主要結果及限制；不放行正文、治療課程、手冊或量表。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "目錄年齡按自閉症孩子的家庭階段標示。臺灣壓力研究以幼兒母親為樣本，家長求助方式可按家庭情況選用。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "sections": [
+        {
+          "heading": "先想今天最缺哪一種幫忙",
+          "list": {
+            "items": [
+              "如果你最缺的是睡覺、吃飯或一段安靜時間，優先找人接手一段具體的照顧。可以從熟悉孩子作息或表達方式的人開始。",
+              "如果你希望有人聽你說、又怕親友急著勸你，可以先找一個信任的人，明說你希望他陪一下。想找懂自閉症家庭處境的人，也可問在地家長團體或協會。",
+              "如果壓力已反覆影響睡眠、工作或照顧，這週就可以約家長自己的心理諮商或就醫評估。你可以先只說最難的那一段。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "hou-taiwan-autism-parenting-stress",
+              "section": "出版者公開摘要中的樣本與親職壓力、憂鬱症狀的組間比較。",
+              "text": "侯育銘等研究發現，研究中自閉症幼兒的母親回報較高的親職壓力及憂鬱症狀。這是臺灣特定樣本的比較，提供理解壓力的背景。"
+            },
+            {
+              "id": "kaohsiung-starfamily-autism-caregiver-support",
+              "section": "我們提供的服務第 01、02 項，自閉症親職教育與家長支持成長團體。",
+              "text": "高雄星星兒基金會列有自閉症親職教育與家長支持團體。可以先問首次聯絡怎麼開始、目前是否有符合家庭需求的方案。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Leadbitter 等研究一項給近期確診孩子照顧者的專業團體方案，52 週時參與組的心理健康量表結果較佳。這個結果來自特定英國方案。",
+              "sourceIds": [
+                "reach-asd-summary"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "今天先讓下一個人知道",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>從一件事開口。</strong> 例如傳訊息「我今天真的沒力了，你今晚六點能來陪孩子半小時嗎？他要安靜時會指耳機。」",
+              "<strong>手邊沒有親友，就從已經認識的窗口問。</strong> 問孩子的聯評、兒童心智門診或學校社工，能否協助連結家庭支持。也可從<a href=\"https://dep.mohw.gov.tw/DOMHAOH/cp-7412-70356-107.html\" target=\"_blank\" rel=\"noopener noreferrer\">衛福部社區心理衛生中心名單</a>找所在地窗口，詢問如何約一次談話。",
+              "<strong>眼前有立即的安全風險時，先找人到場。</strong> 請可信任的大人陪同、接手孩子的照顧，並聯絡緊急服務或就近到急診。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "hsiao-taiwan-asperger-mothers-help-seeking",
+              "title": "有人陪著找資源，也有人得自己跑很多趟",
+              "preview": "蕭玉苹訪談十位臺灣家長。有家長在尋求協助時受到家人或其他家長陪伴。",
+              "text": "也有受訪者談到缺少家人支持，或在不同窗口間遇到阻礙。這些是家庭的求助經驗。當第一個人無法接手，可以改問熟悉孩子的專業人員有哪些在地窗口。",
+              "section": "學校書目頁公開摘要，限受訪母親的求助經驗。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "caregiver-start-counseling",
+        "rest",
+        "choose-parent-support"
+      ],
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "caregiver-start-counseling",
+      "category": "caregiver",
+      "title": "想為自己找心理諮商，第一次可以怎麼開口",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "孩子的療育已排得很滿，你也可以約一個時段只談自己。從預約時怎麼說、第一次談什麼，到怎麼判斷這位心理師是否適合你。",
+      "related": "reach-asd-summary",
+      "situations": [
+        "caregiver",
+        "feelings"
+      ],
+      "keywords": [
+        "心理諮商",
+        "心理輔導",
+        "親職諮詢",
+        "照顧者心理",
+        "家長支持",
+        "心理師"
+      ],
+      "sourceSection": "僅核KCL所收錄的作者完整摘要：研究目的、對照、樣本、主要結果及限制；不放行正文、治療課程、手冊或量表。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–17 歲是照顧者的閱讀分組，本文談的是家長本人的求助。成人諮商的受理條件由服務端確認。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "sections": [
+        {
+          "heading": "你可以選擇這次要談的是誰的需要",
+          "list": {
+            "items": [
+              "想弄清楚怎麼跟孩子溝通、怎麼陪他度過難熬的晚上，可以問親職諮詢。想談自己的疲憊、失眠、孤單，或每次都只能先忍住的情緒，可以約給自己的一對一心理諮商。",
+              "如果最難的是一直沒有人能接手，約談之外也可以請社工一起找照顧資源。你可以同時處理自己的感受和實際需要的幫手。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "ntuh-autism-clinical-psychology",
+              "section": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+              "text": "臺大醫院臨床心理室的兒童服務列有家長諮商和親職支持。若你想以自己為主要服務對象，預約時可再問是否由成人服務承接或轉介。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Leadbitter 等的研究將照顧者自己的心理健康列為主要結果。其試驗是專業團體方案，可支持把家長的需要納入照顧安排。",
+              "sourceIds": [
+                "reach-asd-summary"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "從預約到第一次談完",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>用一句話預約。</strong> 可以說「我是自閉症孩子的家長。最近常睡不好、想到下週就很慌，我想談我自己的狀態。」先問費用、等候時間、頻率和保密範圍。",
+              "<strong>帶一個最近最難熬的時刻。</strong> 例如「晚上孩子睡了，我還是不敢躺下，怕他又起來。」如果不知道從哪講，先把這句給心理師看就可以。",
+              "<strong>談完確認自己的感受。</strong> 你可以問「我們接下來會先談哪件事？」回想心理師有沒有理解你照顧 ASD 孩子的日常。若感覺不合適，可以提出調整或請對方協助轉介。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "hsiao-taiwan-asperger-mothers-help-seeking",
+              "title": "選求助窗口時，看重能不能放心說話",
+              "preview": "臺灣一份訪談中，受訪家長選擇求助管道時，會考量對方的專業、信任感及能否理解自己的處境。",
+              "text": "有受訪者感覺被專業人員理解，也有人遇到不夠友善的回應。這些經驗涵蓋不同求助管道，提供家長評估第一次談話是否適合的角度。",
+              "section": "學校書目頁公開摘要，限求助管道決策與受訪母親回報。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "caregiver-overwhelmed",
+        "caregiver-after-asd-diagnosis",
+        "choose-parent-support"
+      ],
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "caregiver-after-asd-diagnosis",
+      "category": "caregiver",
+      "title": "確診後一直怪自己，下一步可以先做什麼",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "看完評估報告，可能一下子很想把所有事安排好，也可能腦中反覆想著自己哪裡做錯。先把情緒、待辦和需要幫忙的事分開。",
+      "related": "reach-asd-summary",
+      "situations": [
+        "caregiver",
+        "feelings",
+        "early-intervention"
+      ],
+      "keywords": [
+        "自責",
+        "確診",
+        "心理調適",
+        "家長情緒",
+        "心理支持",
+        "親職壓力",
+        "心理建設"
+      ],
+      "sourceSection": "僅核KCL所收錄的作者完整摘要：研究目的、對照、樣本、主要結果及限制；不放行正文、治療課程、手冊或量表。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–17 歲是確診後家庭的閱讀分組。英國團體試驗納入時孩子為 2–15 歲，臺灣壓力研究聚焦幼兒母親。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "sections": [
+        {
+          "heading": "報告帶來的心情，可以先有個地方放",
+          "list": {
+            "items": [
+              "得到診斷後，有人先感到踏實，有人一下子只想到未知的事，也有人兩種感受都有。可以給自己時間，把現在最需要知道的事留給專業人員一起確認。",
+              "冒出「是不是我太晚發現」時，先問自己這句話背後最擔心的是什麼。例如擔心孩子在學校沒有支持，就把它改成一個可以問的問題。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "hou-taiwan-autism-parenting-stress",
+              "section": "出版者公開摘要中的樣本與親職壓力、憂鬱症狀的組間比較。",
+              "text": "侯育銘等比較臺灣兩組幼兒的母親，發現自閉症幼兒組回報較多親職壓力與憂鬱症狀。研究測量的是當時的感受，無法判定每個家庭會有的反應。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Leadbitter 等研究在孩子近期確診後提供照顧者心理支持。特定線上方案參與者的心理健康量表在一年後較佳，適用於該試驗情境。",
+              "sourceIds": [
+                "reach-asd-summary"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "把今天做得到的事寫成兩欄",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>一欄寫我現在很在意什麼。</strong> 例如「我怕孩子上學時遇到困難，我還不知道怎麼幫他。」",
+              "<strong>另一欄只寫一個下一步。</strong> 例如把評估報告放進袋子，下次問「他在吵的地方很難表達，需要老師怎麼協助？」其他未決的事留到下一次。",
+              "<strong>替自己的感受留一個出口。</strong> 可以找熟人聽你說一次，或是問孩子的醫療團隊有沒有家長支持服務。若心情反覆干擾作息，可以直接約自己的心理諮商。"
+            ]
+          }
+        }
+      ],
+      "relatedArticles": [
+        "caregiver-start-counseling",
+        "caregiver-overwhelmed",
+        "early-intervention-assessment-report",
+        "talk-about-autism"
+      ],
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "prevent-problematic-screen-use",
+      "category": "routines",
+      "title": "先約好怎麼用 3C，避免休閒螢幕擠掉日常",
+      "ages": [
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "先分清楚裝置在幫孩子做什麼，再一起保住睡眠、吃飯和上學的時段。這篇用一個簡單的家中約定，說明如何降低 3C 使用失控的風險。",
+      "related": "muris-autism-digital-use-model",
+      "situations": [
+        "routines",
+        "transitions",
+        "communication"
+      ],
+      "keywords": [
+        "3C",
+        "螢幕時間",
+        "預防成癮",
+        "手機",
+        "網路",
+        "電玩",
+        "遊戲",
+        "家長控制",
+        "3C成癮",
+        "避免3C成癮"
+      ],
+      "sourceSection": "摘要、動機模型與家長調整的討論，排除圖表及轉引。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "6–17 歲是能和家長討論裝置用途與家中規則的閱讀分組。文獻多談學齡與青少年，沒有測出家庭通用的預防時數。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "sections": [
+        {
+          "heading": "先分用途，再談家裡要保住的事",
+          "list": {
+            "items": [
+              "可以分開談輔助溝通、學校作業、聯絡朋友，以及看短影片或玩遊戲。孩子用平板表達需要時，把溝通工具持續留給他使用。",
+              "問孩子遊戲最有意思的是什麼。若遊戲是他和同學一起做的事，保留這段互動，再一起找吃飯、睡眠和出門上學能維持的安排。",
+              "家裡的約定可以先用「什麼時候開始、怎麼知道快結束、下一件事是什麼」這三件事談起。按孩子理解的方式，用圖、文字或口頭先說好。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "liu-taiwan-autism-digital-use-poster",
+              "section": "PDF 第 18 頁，壁報編號 008 的方法與不同量表。",
+              "text": "成大與臺大團隊在 2026 年學會摘要分別使用不同量表研究上網、手機與行動遊戲。這提醒我們先分清楚哪一種使用出現困擾，量表也有各自的研究用途。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Muris 等提出，自閉症青少年可能從數位活動得到共同興趣、社交連結或放鬆。這是可用來開啟對話的理論，家庭約定可依孩子的回應調整。",
+              "sourceIds": [
+                "muris-autism-digital-use-model"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "先試一個平日約定",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>挑一段最想保護的作息。</strong> 例如最近睡得晚，先處理睡前那段遊戲。先跟孩子確認哪個時間還能和朋友一起玩。",
+              "<strong>把結束點說成看得見的事。</strong> 例如「晚餐後玩到這局結束，下一局改明天。按存檔之後，就一起挑睡前要聽的故事。」如果倒數讓孩子更緊張，可以改用他看得懂的提示。",
+              "<strong>幾天後一起回看。</strong> 哄睡、早上起床、結束遊戲哪一項變順了？還卡住時，先改一個環節。若睡眠、到校或生活已反覆受影響，接著看失控後的處理篇。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "autistic-adolescent-online-gaming-survey",
+              "title": "家長看到孩子在遊戲裡跟同伴保持聯絡",
+              "preview": "澳洲問卷裡，有照顧者看到孩子透過一起玩，和同伴持續互動。",
+              "text": "同一份問卷也有家長在意安全與隱私。這些自閉症青少年家庭的回報，可以用來分開談「孩子想保留什麼」和「家長擔心什麼」。",
+              "section": "Results 的社交溝通與網路安全段，限照顧者回報。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "respond-to-problematic-screen-use",
+        "screen-stop",
+        "game-chat"
+      ],
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "respond-to-problematic-screen-use",
+      "category": "routines",
+      "title": "3C 使用已影響生活，怎麼判斷和求助",
+      "ages": [
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "孩子反覆因遊戲睡不夠、到校困難，或明知有後果仍很難停下時，可以先辨認受影響的生活，再帶著具體情況找專業評估。",
+      "related": "murray-autism-problematic-internet-gaming",
+      "situations": [
+        "routines",
+        "transitions",
+        "feelings",
+        "school"
+      ],
+      "keywords": [
+        "3C成癮",
+        "網路成癮",
+        "手機成癮",
+        "遊戲障礙",
+        "遊戲成癮",
+        "睡眠",
+        "拒學",
+        "兒童心智科"
+      ],
+      "sourceSection": "結果中的 Clinical Studies 與討論的研究限制，限自閉症樣本及生活功能的概念。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "6–17 歲是家長和孩子一起回顧作息與求助的情境分組。原研究包含不同年齡、量表與用途；年齡標示不等於診斷條件。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "sections": [
+        {
+          "heading": "看日常受影響的程度和頻率",
+          "list": {
+            "items": [
+              "家長常說的「3C 成癮」可能指遊戲、短影片或其他上網活動。世界衛生組織 ICD-11 的<a href=\"https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder\" target=\"_blank\" rel=\"noopener noreferrer\">遊戲障礙</a>特指遊戲，評估時會看控制困難、遊戲優先於其他活動、出現後果仍持續，以及生活功能是否明顯受影響。",
+              "可以先分辨孩子是遇到一次難轉換，還是已連續因使用而睡不夠、起不來、錯過上學或很多原本會做的事。把使用情境和影響帶給專業人員，有助於確認什麼最需要處理。",
+              "問問孩子是想接著跟朋友玩、放鬆，還是白天在學校很難熬。溝通、學習和求助功能可以保留，先處理造成困擾的休閒使用。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "liu-taiwan-autism-digital-use-poster",
+              "section": "PDF 第 18 頁，壁報編號 008 的方法與不同量表。",
+              "text": "劉義君、張鎔麒、高淑芬的臺灣學會摘要有分開研究上網、手機與行動遊戲。不同量表下看到的關聯未必相同，研究分組也不等於臨床確診。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Murray 等回顧發現，部分研究中的自閉症組回報較多問題性遊戲症狀；各研究量表、年齡及比較組不同，判斷個別孩子仍需了解使用情境和生活影響。",
+              "sourceIds": [
+                "murray-autism-problematic-internet-gaming"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "先保住一個生活環節，再決定要不要就醫",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>只記會影響下一步的資訊。</strong> 例如兩三個晚上各記「在玩什麼、何時開始睡、隔天出門有什麼困難」。這能幫你分出要先談睡前時段、遊戲隊友約定，或是學校壓力。",
+              "<strong>在平靜時先改一件事。</strong> 例如先和孩子談把組隊時間提早，保住隔天要起床的時間。把他的困難一起寫進約定，之後回看睡眠或到校有沒有變化。",
+              "<strong>生活反覆受影響時約專業評估。</strong> 可先找原來追蹤的兒童心智科、兒童青少年精神科，或有 ASD 與問題性網路使用經驗的心理師。可以說「孩子是自閉症，最近兩週因晚上玩遊戲多次起不來。我想一起評估睡眠、情緒和網路使用。」若受影響已很明顯，可直接預約。",
+              "<strong>和專業人員約好怎麼分工。</strong> 例如由醫療團隊釐清睡眠和情緒，由家長和孩子選一項要調整的休閒使用，約定下次怎麼判斷有沒有好轉。也可詢問心理師，家長或老師能怎麼配合孩子的溝通和轉換需求。"
+            ]
+          },
+          "evidence": [
+            {
+              "text": "Muris 等的模型建議一併理解網路活動對孩子的功能，例如放鬆或與同伴相處。這有助於選擇要問的問題，尚未證實某一種家庭調整能治療成癮。",
+              "sourceIds": [
+                "muris-autism-digital-use-model"
+              ]
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "prevent-problematic-screen-use",
+        "when-to-consider-child-psychotherapy",
+        "choose-autism-informed-psychologist",
+        "screen-stop"
+      ],
+      "updatedAt": "2026-12-03",
+      "additionalSources": [
+        {
+          "id": "muris-autism-digital-use-model",
+          "section": "摘要、動機模型與家長調整的討論，排除圖表及轉引。"
+        }
+      ]
+    },
+    {
+      "id": "when-to-consider-child-psychotherapy",
+      "category": "feelings",
+      "title": "孩子一直焦慮或很難上學，心理治療能幫什麼",
+      "ages": [
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "心理治療可以和孩子一起理解焦慮、找出他能用的因應方式。先知道哪些變化值得評估，以及第一次就診可以帶什麼。",
+      "related": "sharma-autistic-youth-anxiety-cbt",
+      "situations": [
+        "feelings",
+        "school",
+        "communication"
+      ],
+      "keywords": [
+        "心理治療",
+        "心理諮商",
+        "臨床心理師",
+        "焦慮",
+        "拒學",
+        "憂鬱",
+        "認知行為治療",
+        "CBT",
+        "心理輔導"
+      ],
+      "sourceSection": "摘要、Results 與 Discussion 中短期效果、不同評估者與追蹤限制。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "6–17 歲是學齡兒少在生活受到焦慮影響的閱讀分組。焦慮治療形式需依年齡、溝通、理解與身心狀態評估。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "sections": [
+        {
+          "heading": "當擔心開始妨礙孩子想做的事",
+          "list": {
+            "items": [
+              "如果孩子一直想去上課，卻在出門前反覆很害怕，或常因擔心而睡不好，可以約一次評估。孩子也可能用肚子痛、避開某個地方或突然變得很安靜來表達，實際原因要一起查。",
+              "第一次可以先談評估。心理衡鑑可協助釐清困難與需要。若評估後安排心理治療，心理師會和孩子一起定目標、試孩子用得上的因應方式，再回看生活中的變化。",
+              "心理治療的目標可以是比較能說出不舒服、在緊張時能求助，或把原本想做的事慢慢找回來。選目標時，可以先問孩子哪一段最折磨他、希望哪裡變容易。",
+              "若困擾和霸凌、教室太吵、疼痛或睡眠問題有關，可請學校或醫療團隊同步處理。生活環境調整與心理治療可以一起進行。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "ntuh-autism-clinical-psychology",
+              "section": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+              "text": "臺大醫院臨床心理室列有自閉症學齡兒少的個別心理治療。可向原醫療團隊詢問心理衡鑑、治療與學校端支持如何搭配。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Sharma 等整合 19 項試驗，發現認知行為治療（CBT）可減輕部分自閉症兒少的短期焦慮。孩子自評、家長與臨床人員的結果幅度不同，長期效果仍待研究。",
+              "sourceIds": [
+                "sharma-autistic-youth-anxiety-cbt"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "第一次先帶兩個例子去談",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>用孩子熟悉的方式找出一段經過。</strong> 可以說、畫、指選項或用輔助溝通。問例如「上學哪一段最難？路上、進教室，還是午休？」",
+              "<strong>把困擾和希望的變化說清楚。</strong> 例如「這兩週星期天一直睡不著。他想回去上自然課，但害怕午餐時間。想先找到他最擔心的事。」",
+              "<strong>用生活中的改變回看是否有進展。</strong> 可以一起問孩子是否比較能求助、睡得較穩，或較願意做他在意的活動。也詢問心理師何時回顧目標、是否需要其他專業協助。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "guzick-autism-anxiety-parent-therapy-experience",
+              "section": "摘要的方法與 Discussion 的家長支持說明。",
+              "text": "Guzick 等以兩種遠距安排研究家長在心理師指導下參與自閉症孩子的焦慮治療。家庭可以詢問專業人員，自己的角色是提供日常資訊、陪同練習，還是一起調整環境。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "choose-autism-informed-psychologist",
+        "early-pressure",
+        "respond-to-problematic-screen-use",
+        "understanding-unmet-needs"
+      ],
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "choose-autism-informed-psychologist",
+      "category": "feelings",
+      "title": "怎麼替自閉症孩子選合適的心理師",
+      "ages": [
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "找有相近年齡和 ASD 經驗的心理師。預約時問清楚他會怎麼調整談話、怎麼和孩子一起定目標，以及會如何回看進展。",
+      "related": "sharma-autistic-youth-anxiety-cbt",
+      "situations": [
+        "feelings",
+        "communication",
+        "caregiver"
+      ],
+      "keywords": [
+        "心理治療師",
+        "心理師",
+        "臨床心理師",
+        "諮商心理師",
+        "兒童心理治療",
+        "焦慮",
+        "執業查詢",
+        "轉介"
+      ],
+      "sourceSection": "摘要、Results 與 Discussion 中短期效果、不同評估者與追蹤限制。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "6–17 歲對應本文的學齡心理治療例子。對使用輔助溝通、有認知或語言支持需求的孩子，需另問心理師如何評估與調整。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "sections": [
+        {
+          "heading": "從孩子能不能參與開始挑",
+          "list": {
+            "items": [
+              "先描述孩子的年齡、常用的溝通方式和當前困擾，再找接過相近情況的心理師。第一次聯絡就可以問對方會如何讓孩子表達拒絕、想休息或暫時說不出來。",
+              "請心理師用具體例子說明會怎麼做。例如孩子需要圖片或打字，可以問能否用這些方式一起談焦慮。也可以先詢問場地的聲音、燈光或等候安排。",
+              "孩子的意見也能提供線索。談完可以問哪一段讓他放心，哪一段讓他聽不懂或太累，再決定要改節奏、換方法或尋求轉介。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "ntuh-autism-clinical-psychology",
+              "section": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+              "text": "臺大醫院臨床心理室列有自閉症兒少的評估與治療，也列各心理師的臨床專長。機構有自閉症服務時，還可以進一步問合適的專業和預約流程。"
+            },
+            {
+              "id": "who-mhgap-autistic-children-anxiety",
+              "section": "第 3.2 項（下載版 PDF 第 65 頁）與同頁執行考量，限焦慮治療及依溝通需求調整方式。",
+              "text": "WHO 指引對伴有焦慮的自閉症兒少建議認知行為治療，並談到可依需要選用視覺資訊、安排短休息或規劃家長如何參與。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "Sharma 等發現，自閉症兒少焦慮的 CBT 在短期可有幫助，不同人回報的幅度並不一致。家長可以與心理師約好如何同時納入孩子的感受與日常變化。",
+              "sourceIds": [
+                "sharma-autistic-youth-anxiety-cbt"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "預約前後可以問的幾句話",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>確認是合法執業的心理師。</strong> 請機構提供姓名和執業機構，到<a href=\"https://ma.mohw.gov.tw/masearch/\" target=\"_blank\" rel=\"noopener noreferrer\">衛福部醫事查詢系統</a>查醫事人員或機構。如果找不到合適窗口，可請原兒童心智科或身心科提供轉介。",
+              "<strong>問清楚如何調整和家長怎麼參與。</strong> 可以問「他緊張時會很難開口，可以先用圖卡選嗎？您會怎麼知道他想停一下？哪些內容會和家長討論？」也可先問費用和保密界線。",
+              "<strong>約一個孩子也在意的目標。</strong> 例如「上學前比較能說出今天最擔心的事」。談過幾次後，一起看孩子能不能表達、練習是否能用在生活。若仍講不清目標，或孩子多次表達不舒服，可以提出具體調整或換一位。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "guzick-autism-anxiety-parent-therapy-experience",
+              "title": "家長也會在意平常能和心理師談幾次",
+              "preview": "一項自閉症兒少焦慮的遠距研究中，由家長陪同孩子練習，心理師提供指導。",
+              "text": "有較多次專業聯繫的一組，家長平均滿意度較高。兩組孩子的焦慮結果沒有顯示明確差異。可在預約時詢問，如果家長需要在家協助，遇到問題要怎麼跟心理師討論。",
+              "section": "Discussion 的家長滿意度比較，為兩組回報，不是單一家庭見證。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "when-to-consider-child-psychotherapy",
+        "caregiver-start-counseling",
+        "early-pressure"
+      ],
+      "updatedAt": "2026-12-03"
     }
   ],
   "withdrawnArticles": [
