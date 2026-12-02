@@ -494,7 +494,7 @@ function recommendationCard(article, hasMore) {
         ${hasMore ? '<button class="button secondary" data-action="next-recommendation" aria-describedby="featured-article-title">下一則</button>' : ""}
       </div>
     </div>
-    ${article.id === "next" ? photo("feature-photo") : `<div class="feature-scene ${group.color}">${icon(group.icon)}</div>`}
+    <div class="feature-scene ${group.color}">${icon(group.icon)}</div>
   </article>`;
 }
 
