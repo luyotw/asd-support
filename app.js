@@ -57,7 +57,7 @@ const noteTemplates = {
 };
 const noteTemplateDrafts = new WeakMap();
 const articleDate = new Intl.DateTimeFormat("zh-TW", { dateStyle: "long", timeZone: "UTC" });
-const storageVersion = 2;
+const storageVersion = 3;
 const ages = ["0–1 歲", "2–5 歲", "6–8 歲", "9–12 歲", "13–17 歲"];
 const genders = ["女孩", "男孩", "其他"];
 const handbookTitle = "家庭支持手冊";
@@ -76,7 +76,10 @@ const withdrawnById = Object.fromEntries(withdrawnArticles.map(article => [artic
 const guideArticles = articles.filter(article => !article.resource);
 const resourceArticles = articles.filter(article => article.resource);
 const visibleCategories = categories.filter(category => guideArticles.some(article => article.category === category.id));
-const emptyProfile = () => ({ age: "", gender: "", situations: [] });
+const resourceTopic = { id: "resources", label: "資源與申請", icon: "folder", color: "blue" };
+const topics = [...visibleCategories, resourceTopic];
+const topicById = Object.fromEntries(topics.map(topic => [topic.id, topic]));
+const emptyProfile = () => ({ age: "", gender: "", topics: [] });
 const emptyState = () => ({ version: storageVersion, profile: null, saved: [], dismissed: [] });
 
 let state = loadState();
@@ -94,23 +97,33 @@ try {
   storageAvailable = false;
 }
 
+function loadProfileTopics(profile, version) {
+  if (Array.isArray(profile.topics)) {
+    return [...new Set(profile.topics.filter(id => Object.hasOwn(topicById, id)))];
+  }
+
+  const legacyIds = Array.isArray(profile.situations) ? [...profile.situations] : [];
+  // The original school preference also included finding nearby services.
+  if (!version && legacyIds.includes("school")) legacyIds.push("local-support");
+
+  const topicIds = legacyIds.filter(id => Object.hasOwn(situationById, id)).map(id => {
+    if (id === "local-support" || situationById[id].resourceInterest) return resourceTopic.id;
+    if (["transitions", "changes", "meals"].includes(id)) return "routines";
+    return id;
+  });
+  return [...new Set(topicIds.filter(id => Object.hasOwn(topicById, id)))];
+}
+
 function loadState() {
   try {
     const savedState = JSON.parse(localStorage.getItem(key));
     if (!savedState) return emptyState();
-    const savedSituations = savedState.profile?.situations;
-    const knownSituations = Array.isArray(savedSituations)
-      ? savedSituations.filter(id => Object.hasOwn(situationById, id)) : [];
-    // The original school choice also covered finding local services.
-    if (!savedState.version && knownSituations.includes("school") && !knownSituations.includes("local-support")) {
-      knownSituations.push("local-support");
-    }
     return {
       version: storageVersion,
       profile: savedState.profile ? {
         age: ages.includes(savedState.profile.age) ? savedState.profile.age : "",
         gender: genders.includes(savedState.profile.gender) ? savedState.profile.gender : "",
-        situations: knownSituations,
+        topics: loadProfileTopics(savedState.profile, savedState.version),
       } : null,
       saved: Array.isArray(savedState.saved) ? savedState.saved.filter(id => Object.hasOwn(articleById, id) || Object.hasOwn(withdrawnById, id)) : [],
       dismissed: Array.isArray(savedState.dismissed) ? savedState.dismissed.filter(id => Object.hasOwn(articleById, id) || Object.hasOwn(withdrawnById, id)) : [],
@@ -341,18 +354,14 @@ function basics() {
   </div>`;
 }
 
-function situationOptions() {
-  const choice = situation => `<label class="situation">
-      <input type="checkbox" value="${situation.id}" ${draft.situations.includes(situation.id) ? "checked" : ""}>
-      <span class="category-icon ${situation.color}">${icon(situation.icon)}</span>
-      <span><strong>${situation.prompt}</strong></span>
+function topicOptions() {
+  return `<fieldset class="topic-grid"><legend class="sr-only">可複選的主題</legend>
+    ${topics.map(topic => `<label class="topic">
+      <input type="checkbox" data-topic value="${topic.id}" ${draft.topics.includes(topic.id) ? "checked" : ""}>
+      ${categoryIcon(topic)}
+      <strong>${topic.label}</strong>
       <i aria-hidden="true">${icon("check")}</i>
-    </label>`;
-  return `<fieldset class="situation-grid"><legend class="sr-only">可複選的照顧情境</legend>
-    ${situations.filter(situation => !situation.resourceInterest).map(choice).join("")}
-  </fieldset>
-  <fieldset class="situation-grid"><legend>想查哪些資源？</legend>
-    ${situations.filter(situation => situation.resourceInterest).map(choice).join("")}
+    </label>`).join("")}
   </fieldset>`;
 }
 
@@ -360,18 +369,18 @@ function profileSummary(profile) {
   return `<dl class="profile-summary">
     <div><dt>年齡區間</dt><dd>${profile.age || "暫不提供"}</dd></div>
     <div><dt>性別</dt><dd>${profile.gender || "暫不提供"}</dd></div>
-    <div><dt>想優先看的情境與資源</dt><dd>${profile.situations.length ? profile.situations.map(id => situationById[id].label).join("、") : "先看入門主題"}</dd></div>
+    <div><dt>想優先看的主題</dt><dd>${profile.topics.length ? profile.topics.map(id => topicById[id].label).join("、") : "先看入門主題"}</dd></div>
   </dl>`;
 }
 
 function onboarding(step) {
-  const titles = ["先認識你照顧的孩子", '哪些時刻，<wbr><span class="nowrap">你想多一點支持？</span>', "看看你的設定"];
+  const titles = ["先認識你照顧的孩子", "你想先了解哪些主題", "看看你的設定"];
   const descriptions = [
     "年齡區間能幫你找到較接近孩子生活階段的主題。每個欄位都可以略過。",
-    "選幾個你想先了解的日常情境，之後隨時可以調整。",
-    "首頁會依你選的情境與資源需求推薦內容。",
+    "可選多個主題，之後隨時可以調整。",
+    "首頁會依你選的主題推薦內容。",
   ];
-  const steps = ["孩子資料", "照顧情境", "確認設定"];
+  const steps = ["孩子資料", "選擇主題", "確認設定"];
   return `<div class="onboarding">
     <header class="onboarding-top">${brand()}<a class="button plain" href="#library" data-action="open-library">${guideTitle} ${icon("arrow")}</a></header>
     <main id="main" tabindex="-1" class="setup">
@@ -381,7 +390,7 @@ function onboarding(step) {
       <section class="setup-card">
         <h1>${titles[step - 1]}</h1>
         <p class="muted">${descriptions[step - 1]}</p>
-        ${[basics, situationOptions, () => profileSummary(draft)][step - 1]()}
+        ${[basics, topicOptions, () => profileSummary(draft)][step - 1]()}
         <div class="setup-actions">
           <a class="button secondary" href="${step > 1 ? `#setup/${step - 1}` : "#"}">${icon("back")} 上一步</a>
           ${step === 3 ? `<button class="button primary" data-action="finish">看看我的首頁 ${icon("arrow")}</button>` : `<a class="button primary" href="#setup/${step + 1}">下一步 ${icon("arrow")}</a>`}
@@ -428,9 +437,9 @@ function articleCard(article, origin) {
   </article>`;
 }
 
-function matchingSituations(article, profile) {
-  const situations = article.resource?.interests || article.situations;
-  return profile.situations.filter(id => situations.includes(id));
+function matchingTopic(article, profile) {
+  const id = article.resource ? resourceTopic.id : article.category;
+  return profile.topics.includes(id) ? topicById[id] : null;
 }
 
 function shuffled(items) {
@@ -445,14 +454,15 @@ function shuffled(items) {
 function recommendationOrder(profile) {
   const { dismissed } = state;
   const guides = shuffled(guideArticles.filter(article => !dismissed.includes(article.id)));
-  const priority = article => (matchingSituations(article, profile).length ? 2 : 0) + (article.ages.includes(profile.age) ? 1 : 0);
+  const priority = article => (matchingTopic(article, profile) ? 2 : 0) + (article.ages.includes(profile.age) ? 1 : 0);
   guides.sort((left, right) => priority(right) - priority(left));
   const resources = shuffled(resourceArticles.filter(article =>
-    !dismissed.includes(article.id) && (!profile.age || article.ages.includes(profile.age)) && matchingSituations(article, profile).length
+    !dismissed.includes(article.id) && (!profile.age || article.ages.includes(profile.age)) && matchingTopic(article, profile)
   ));
 
-  // Give relevant resources a place near the start even when there are many guides.
-  const [first, second] = Math.random() < 0.5 ? [guides, resources] : [resources, guides];
+  // Lead with resources when they are the only selected topic.
+  const wantsGuides = profile.topics.some(id => id !== resourceTopic.id);
+  const [first, second] = wantsGuides && Math.random() < 0.5 ? [guides, resources] : [resources, guides];
   const order = [];
   for (let index = 0; index < Math.max(first.length, second.length); index += 1) {
     if (first[index]) order.push(first[index]);
@@ -462,8 +472,8 @@ function recommendationOrder(profile) {
 }
 
 function recommendationReason(article, profile) {
-  const [match] = matchingSituations(article, profile);
-  if (match) return `因為你選了「${situationById[match].label}」`;
+  const topic = matchingTopic(article, profile);
+  if (topic) return `因為你選了「${topic.label}」`;
   if (article.ages.includes(profile.age)) return `依據你選的年齡區間「${profile.age}」`;
   return "從日常的小步驟開始";
 }
@@ -486,8 +496,8 @@ function recommendationCard(article, hasMore) {
 
 function home() {
   const profile = state.profile;
-  if (!profile) return shell("home", `<div class="page-heading"><h1>我的首頁</h1><p>選幾個你想先了解的照顧情境，首頁就會顯示相關主題。</p></div>
-    <div class="empty">${icon("leaf")}<h2>從一個生活情境開始</h2><button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button><a class="button plain" href="#library">瀏覽${guideTitle}</a></div>`);
+  if (!profile) return shell("home", `<div class="page-heading"><h1>我的首頁</h1><p>選幾個你想先了解的主題，首頁就會推薦相關文章。</p></div>
+    <div class="empty">${icon("leaf")}<h2>從你想了解的主題開始</h2><button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button><a class="button plain" href="#library">瀏覽${guideTitle}</a></div>`);
 
   recommendationRound ??= { order: recommendationOrder(profile), index: 0 };
   const { order, index } = recommendationRound;
@@ -768,11 +778,11 @@ function withdrawnArticlePage(article) {
 
 function settings() {
   const profile = state.profile;
-  return shell("settings", `<div class="page-heading"><h1>我的設定</h1><p>管理孩子的基本資料、照顧情境和本機資料。</p></div>
+  return shell("settings", `<div class="page-heading"><h1>我的設定</h1><p>管理孩子的基本資料、主題偏好和本機資料。</p></div>
     <div class="settings-list">
       <section class="settings-card"><div class="section-heading"><h2>孩子資料與照顧偏好</h2>
         ${profile ? '<a class="button secondary" href="#edit" data-action="edit">編輯偏好</a>' : '<button class="button primary" data-action="start">開始設定</button>'}</div>
-        ${profile ? profileSummary(profile) : '<p>完成簡單設定，首頁就會依情境推薦內容。</p>'}</section>
+        ${profile ? profileSummary(profile) : '<p>完成簡單設定，首頁就會依你選的主題推薦內容。</p>'}</section>
       <section class="settings-card"><h2>${icon("lock")} 這個瀏覽器的資料</h2>
         <p>${storageAvailable ? "孩子資料、偏好、收藏和筆記儲存在這個瀏覽器。" : "這個瀏覽器目前無法儲存資料。"}</p>
         <div class="settings-data-actions">
@@ -788,10 +798,10 @@ function settings() {
 
 function edit() {
   return shell("settings", `<div class="page-heading"><a class="text-button back-link" href="#settings">${icon("back")} 我的設定</a>
-    <h1>調整照顧偏好</h1><p>更新孩子的生活階段，或換幾個你目前想了解的情境。</p></div>
+    <h1>調整照顧偏好</h1><p>更新孩子的生活階段，或調整你想優先看的主題。</p></div>
     <div class="settings-list">
       <section class="settings-card"><h2>孩子基本資料</h2>${basics()}</section>
-      <section class="settings-card"><h2>想優先看的照顧情境</h2>${situationOptions()}</section>
+      <section class="settings-card"><h2>想優先看的主題</h2>${topicOptions()}</section>
       <div class="setup-actions"><a href="#settings" class="button secondary">取消</a><button class="button primary" data-action="save-edit">儲存設定 ${icon("check")}</button></div>
     </div>`);
 }
@@ -827,7 +837,7 @@ function privacyPage() {
     </header>
     <div class="settings-list">
       <section class="settings-card"><h2>這個瀏覽器會保存什麼</h2>
-        <p>孩子的年齡區間、性別、照顧情境和想查的資源都可以略過。首頁依年齡區間和勾選的情境、資源安排推薦，性別供你在設定中查看。收藏、不再推薦的文章，以及筆記內容和建立時間，也會留在這個瀏覽器。</p>
+        <p>孩子的年齡區間、性別和想了解的主題都可以略過。首頁依年齡區間和勾選的主題安排推薦，性別供你在設定中查看。收藏、不再推薦的文章，以及筆記內容和建立時間，也會留在這個瀏覽器。</p>
         <p>這些資料只留在本機，通常會保留到你刪除或瀏覽器清除為止。共用同一個瀏覽器設定檔的人可能看得到已存的資料。</p>
       </section>
       <section class="settings-card"><h2>怎麼修改或清除資料</h2>
@@ -891,8 +901,8 @@ function render(focus = false) {
 document.addEventListener("change", event => {
   const field = event.target;
   if (field.matches("[data-profile]")) draft[field.dataset.profile] = field.value;
-  if (field.matches(".situation input")) {
-    draft.situations = [...app.querySelectorAll(".situation input:checked")].map(input => input.value);
+  if (field.matches("[data-topic]")) {
+    draft.topics = [...app.querySelectorAll("[data-topic]:checked")].map(input => input.value);
   }
 });
 
