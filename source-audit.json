@@ -1096,8 +1096,7 @@
       "taiwanSource": false,
       "articles": [
         "caregiver-overwhelmed",
-        "caregiver-start-counseling",
-        "caregiver-after-asd-diagnosis"
+        "caregiver-start-counseling"
       ]
     },
     {
@@ -1398,8 +1397,7 @@
       "topics": [
         "T16",
         "T33",
-        "T34",
-        "T51"
+        "T34"
       ],
       "readScope": "樣本、訪談方法、作者主題整理、討論與權利段。",
       "evidenceType": "小樣本質性訪談",
@@ -4563,8 +4561,8 @@
       "scope": "asd",
       "decision": "source-note",
       "audience": "臺灣母親公開回顧照顧自閉症孩子至成年，及自己尋求家長支持的經歷。",
-      "readScope": "限口述故事中接受陪伴、家長休息和重新保留興趣的經過。排除照片、原句、醫療照護及處置。",
-      "sections": "限口述故事中接受陪伴、家長休息和重新保留興趣的經過。排除照片、原句、醫療照護及處置。",
+      "readScope": "限口述故事中責怪自己、接受諮商、參加喘息活動與重新保留休息的經過。排除照片、原句、醫療照護及處置。",
+      "sections": "限口述故事中責怪自己、接受諮商、參加喘息活動與重新保留休息的經過。排除照片、原句、醫療照護及處置。",
       "reason": "回顧的是一個家庭的經過，並非所有家庭都有相同資源或改變。原站保留權利，未確認改作授權。",
       "taiwanSource": true,
       "currency": "可用（限指定範圍）。",
@@ -4572,7 +4570,93 @@
         "caregiver-after-asd-diagnosis"
       ],
       "permission": "以原創文字獨立概述已核對的觀點或經歷，署名並附原文連結。"
+    },
+    {
+      "id": "S205",
+      "title": "Cultivating self-compassion as a parent of an Autistic child",
+      "url": "https://www.aspect.org.au/uploads/documents/Research/Cultivating-self-compassion-as-a-parent-of-an-Autistic-child.pdf",
+      "authors": "Autism Spectrum Australia（Aspect）",
+      "date": "PDF 未標發布日",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-post-diagnosis-self-blame",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "專為自閉症孩子家長所寫，內容參考家庭參與自我關懷工作坊後的回饋。",
+      "readScope": "PDF 第 1–2 頁作者主文，限辨認自我批評和改用較溫和的說法，另查原機構公布的工作坊背景。",
+      "sections": "PDF 第 1–2 頁作者主文，限辨認自我批評和改用較溫和的說法，另查原機構公布的工作坊背景。",
+      "reason": "以一個重點獨立概述並連回指南；排除原句、音檔、受訪者引言、表列練習和版面。原創對話非研究測試的療程。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "以原創文字獨立概述已核對的觀點或研究事實，署名並附原文連結。改作授權未確認。"
+    },
+    {
+      "id": "S206",
+      "title": "On My Own: A Qualitative Phenomenological Study of Mothers of Young Children with Autism Spectrum Disorder in Taiwan",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jar.12229",
+      "authors": "Yu-Chien Hsu、Shu-Ling Tsai、Mei-Hui Hsieh、Michael S. Jenks、Chang-Hsiung Tsai、Min-Tao Hsu",
+      "date": "2015 年線上，2017 年卷期",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-post-diagnosis-self-blame",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "七位以自己為主要照顧者的臺灣學齡自閉症孩子的母親。",
+      "readScope": "出版者公開摘要的方法與結果，限受訪者及承受責怪的主題。",
+      "sections": "出版者公開摘要的方法與結果，限受訪者及承受責怪的主題。",
+      "reason": "歷史質性樣本，用於說明有家長經歷責怪。範圍限摘要，不能判斷普遍程度或如何介入才有效。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "以原創文字獨立概述已核對的觀點或研究事實，署名並附原文連結。改作授權未確認。"
+    },
+    {
+      "id": "S207",
+      "title": "Factors associated with parental resolution of a child's autism diagnosis: A systematic review",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.1079371/full",
+      "authors": "Vrinda V. Naicker、Simon M. Bury、Darren Hedley",
+      "date": "2023-01-05",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-post-diagnosis-self-blame",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "納入 14 項自閉症孩子家長面對診斷的研究，多數為質性研究。",
+      "readScope": "第 3.4.3、3.4.4、3.4.6 和第 4.1 節的作者綜整，限不確定、內疚、自責及支持，排除引言及表格。",
+      "sections": "第 3.4.3、3.4.4、3.4.6 和第 4.1 節的作者綜整，限不確定、內疚、自責及支持，排除引言及表格。",
+      "reason": "原文觀察包含關聯與家長回報，不能推出自責的固定歷程、個別練習療效或同儕支持必然改善自責。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "CC BY 4.0，限已核作者正文，須署名、附授權並標示整理。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.1079371/full"
+    },
+    {
+      "id": "S208",
+      "title": "The Effectiveness of Group Based Acceptance and Commitment Therapy (ACT) on Emotion Cognitive Regulation Strategies in Mothers of Children with Autism Spectrum",
+      "url": "https://www.maedica.ro/the-effectiveness-of-group-based-acceptance-and-commitment-therapy-act-on-emotion-cognitive-regulation-strategies-in-mothers-of-children-with-autism-spectrum/",
+      "authors": "Masoumeh Salimi、Abed Mahdavi、Shahrbanoo Sepehr Yeghaneh、Maryam Abedin、Mansoureh Hajhosseini",
+      "date": "2019 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-post-diagnosis-self-blame",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "伊朗德黑蘭 30 位自閉症學生的母親參與前後測，介入組接受團體 ACT，對照組未介入。",
+      "readScope": "原站公開摘要與原文 Methods、Results、Discussion、Limitations，限自責和反芻分量表的不同結果。",
+      "sections": "原站公開摘要與原文 Methods、Results、Discussion、Limitations，限自責和反芻分量表的不同結果。",
+      "reason": "作者報告短期自責指標有組間差異、反芻未見明確差異。樣本小，未驗證長期效果或本篇居家練習；不引用原文有歧義的顯著性數字。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "以原創文字獨立概述已核對的觀點或研究事實，署名並附原文連結。改作授權未確認。"
     }
   ],
-  "lastResearchRound": "2026-12-03-positive-post-diagnosis-support"
+  "lastResearchRound": "2026-12-03-post-diagnosis-self-blame"
 }

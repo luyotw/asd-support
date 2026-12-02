@@ -3995,10 +3995,101 @@
       "scopeChecked": "2026-12-03",
       "checked": "2026-12-03",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "限口述故事中接受陪伴、家長休息和重新保留興趣的經過。排除照片、原句、醫療照護及處置。",
+      "reviewScope": "限口述故事中責怪自己、接受諮商、參加喘息活動與重新保留休息的經過。排除照片、原句、醫療照護及處置。",
       "currencyStatus": "usable",
       "currencyEvidence": "回顧的是一個家庭的經過，並非所有家庭都有相同資源或改變。原站保留權利，未確認改作授權。",
       "sourceAudience": "臺灣母親公開回顧照顧自閉症孩子至成年，及自己尋求家長支持的經歷。",
+      "reuseStatus": "attributed-summary"
+    },
+    "aspect-autistic-child-parent-self-compassion": {
+      "name": "澳洲 Aspect 給自閉症孩子家長的自我關懷指南",
+      "originalTitle": "Cultivating self-compassion as a parent of an Autistic child",
+      "authors": "Autism Spectrum Australia（Aspect）",
+      "publisher": "Autism Spectrum Australia（Aspect）",
+      "version": "PDF 未標發布日",
+      "description": "專為自閉症孩子家長所寫，內容參考家庭參與自我關懷工作坊後的回饋。",
+      "rights": "以原創文字獨立概述已核對的觀點或研究事實，署名並附原文連結。改作授權未確認。",
+      "attribution": "Autism Spectrum Australia（Aspect），《Cultivating self-compassion as a parent of an Autistic child》（PDF 未標發布日）。",
+      "url": "https://www.aspect.org.au/uploads/documents/Research/Cultivating-self-compassion-as-a-parent-of-an-Autistic-child.pdf",
+      "auditId": "S205",
+      "scope": "asd",
+      "scopeEvidence": "專為自閉症孩子家長所寫，內容參考家庭參與自我關懷工作坊後的回饋。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "PDF 第 1–2 頁作者主文，限辨認自我批評和改用較溫和的說法，另查原機構公布的工作坊背景。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "以一個重點獨立概述並連回指南；排除原句、音檔、受訪者引言、表列練習和版面。原創對話非研究測試的療程。",
+      "sourceAudience": "專為自閉症孩子家長所寫，內容參考家庭參與自我關懷工作坊後的回饋。",
+      "reuseStatus": "attributed-summary"
+    },
+    "hsu-taiwan-autism-mothers-blame": {
+      "name": "臺灣自閉症孩子的母親談承受責怪",
+      "originalTitle": "On My Own: A Qualitative Phenomenological Study of Mothers of Young Children with Autism Spectrum Disorder in Taiwan",
+      "authors": "Yu-Chien Hsu、Shu-Ling Tsai、Mei-Hui Hsieh、Michael S. Jenks、Chang-Hsiung Tsai、Min-Tao Hsu",
+      "publisher": "Journal of Applied Research in Intellectual Disabilities",
+      "version": "2015 年線上，2017 年卷期",
+      "description": "七位以自己為主要照顧者的臺灣學齡自閉症孩子的母親。",
+      "rights": "以原創文字獨立概述已核對的觀點或研究事實，署名並附原文連結。改作授權未確認。",
+      "attribution": "Yu-Chien Hsu、Shu-Ling Tsai、Mei-Hui Hsieh、Michael S. Jenks、Chang-Hsiung Tsai、Min-Tao Hsu，《On My Own: A Qualitative Phenomenological Study of Mothers of Young Children with Autism Spectrum Disorder in Taiwan》（2015 年線上，2017 年卷期）。",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jar.12229",
+      "auditId": "S206",
+      "scope": "asd",
+      "scopeEvidence": "七位以自己為主要照顧者的臺灣學齡自閉症孩子的母親。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "出版者公開摘要的方法與結果，限受訪者及承受責怪的主題。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "歷史質性樣本，用於說明有家長經歷責怪。範圍限摘要，不能判斷普遍程度或如何介入才有效。",
+      "sourceAudience": "七位以自己為主要照顧者的臺灣學齡自閉症孩子的母親。",
+      "reuseStatus": "attributed-summary"
+    },
+    "naicker-autism-diagnosis-parental-guilt-review": {
+      "name": "自閉症孩子確診後家長的自責與調適研究回顧",
+      "originalTitle": "Factors associated with parental resolution of a child's autism diagnosis: A systematic review",
+      "authors": "Vrinda V. Naicker、Simon M. Bury、Darren Hedley",
+      "publisher": "Frontiers in Psychiatry",
+      "version": "2023-01-05",
+      "description": "納入 14 項自閉症孩子家長面對診斷的研究，多數為質性研究。",
+      "rights": "CC BY 4.0，限已核作者正文，須署名、附授權並標示整理。",
+      "attribution": "Vrinda V. Naicker、Simon M. Bury、Darren Hedley，《Factors associated with parental resolution of a child's autism diagnosis: A systematic review》（2023-01-05）。",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.1079371/full",
+      "auditId": "S207",
+      "scope": "asd",
+      "scopeEvidence": "納入 14 項自閉症孩子家長面對診斷的研究，多數為質性研究。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "第 3.4.3、3.4.4、3.4.6 和第 4.1 節的作者綜整，限不確定、內疚、自責及支持，排除引言及表格。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "原文觀察包含關聯與家長回報，不能推出自責的固定歷程、個別練習療效或同儕支持必然改善自責。",
+      "sourceAudience": "納入 14 項自閉症孩子家長面對診斷的研究，多數為質性研究。",
+      "reuseStatus": "adaptation-permitted",
+      "licenseName": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.1079371/full"
+    },
+    "salimi-autism-parent-self-blame-and-rumination": {
+      "name": "自閉症家長的自責與反芻分開測量的小型研究",
+      "originalTitle": "The Effectiveness of Group Based Acceptance and Commitment Therapy (ACT) on Emotion Cognitive Regulation Strategies in Mothers of Children with Autism Spectrum",
+      "authors": "Masoumeh Salimi、Abed Mahdavi、Shahrbanoo Sepehr Yeghaneh、Maryam Abedin、Mansoureh Hajhosseini",
+      "publisher": "MÆDICA – a Journal of Clinical Medicine",
+      "version": "2019 年",
+      "description": "伊朗德黑蘭 30 位自閉症學生的母親參與前後測，介入組接受團體 ACT，對照組未介入。",
+      "rights": "以原創文字獨立概述已核對的觀點或研究事實，署名並附原文連結。改作授權未確認。",
+      "attribution": "Masoumeh Salimi、Abed Mahdavi、Shahrbanoo Sepehr Yeghaneh、Maryam Abedin、Mansoureh Hajhosseini，《The Effectiveness of Group Based Acceptance and Commitment Therapy (ACT) on Emotion Cognitive Regulation Strategies in Mothers of Children with Autism Spectrum》（2019 年）。",
+      "url": "https://www.maedica.ro/the-effectiveness-of-group-based-acceptance-and-commitment-therapy-act-on-emotion-cognitive-regulation-strategies-in-mothers-of-children-with-autism-spectrum/",
+      "auditId": "S208",
+      "scope": "asd",
+      "scopeEvidence": "伊朗德黑蘭 30 位自閉症學生的母親參與前後測，介入組接受團體 ACT，對照組未介入。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "原站公開摘要與原文 Methods、Results、Discussion、Limitations，限自責和反芻分量表的不同結果。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "作者報告短期自責指標有組間差異、反芻未見明確差異。樣本小，未驗證長期效果或本篇居家練習；不引用原文有歧義的顯著性數字。",
+      "sourceAudience": "伊朗德黑蘭 30 位自閉症學生的母親參與前後測，介入組接受團體 ACT，對照組未介入。",
       "reuseStatus": "attributed-summary"
     }
   },
@@ -10813,15 +10904,15 @@
     {
       "id": "caregiver-after-asd-diagnosis",
       "category": "caregiver",
-      "title": "孩子確診自閉症後，可以慢慢來",
+      "title": "確診後一直怪自己，下一步可以先做什麼",
       "ages": [
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
         "13–17 歲"
       ],
-      "summary": "拿到診斷後，心裡可能一下子有很多問題。孩子喜歡的事、讓他心安的習慣，以及你們熟悉的相處都還在。先從一件你們喜歡的日常開始，其他問題可以一個一個問。",
-      "related": "reach-asd-summary",
+      "summary": "就算知道自閉症和教養無關，你可能還是一直想「如果我早一點發現就好了」。可以先分開當時知道的事、現在才明白的事，以及今天能做的一件事。",
+      "related": "naicker-autism-diagnosis-parental-guilt-review",
       "situations": [
         "caregiver",
         "feelings",
@@ -10838,60 +10929,77 @@
         "接納孩子",
         "孩子的長處",
         "家庭調適",
-        "診斷後支持"
+        "診斷後支持",
+        "內耗",
+        "反芻",
+        "罪惡感",
+        "自己害的",
+        "太晚發現",
+        "自我關懷"
       ],
-      "sourceSection": "僅核KCL所收錄的作者完整摘要：研究目的、對照、樣本、主要結果及限制；不放行正文、治療課程、手冊或量表。",
+      "sourceSection": "第 3.4.3、3.4.4、3.4.6 和第 4.1 節的作者綜整，限不確定、內疚、自責及支持，排除引言及表格。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "2–17 歲是確診後家庭的閱讀分組。臺灣診斷訪談的青少年在受訪時為 14–18 歲，英國家長支持試驗的孩子在納入時為 2–15 歲。日常示例可依孩子的年齡和表達方式調整。",
+      "ageNote": "2–17 歲是自閉症孩子家庭的閱讀分組。臺灣訪談主要為學齡自閉症孩子的母親。本文的關懷練習面向家長，適用情境依個人狀況調整。",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "依來源說明自閉症家庭的確診後感受、青少年的自我理解與照顧者支持。文中生活小事和提問為原創示例。",
+      "reviewScope": "日常段落聚焦確診後的自責與反覆回想，並呈現自我關懷的觀點與研究限制。文中的示例句與向專業求助的說法為編輯原創。",
       "sections": [
         {
-          "heading": "報告之外，你熟悉的孩子還在",
-          "paragraphs": [
-            "如果你一下子很擔心，或終於鬆了一口氣，這些感受都可以先留在這裡。想再多一點時間消化，也沒關係。 陪孩子走到這次評估，已經是你替他找支持的一步。眼前一時沒有答案的事，可以等到下次和熟悉孩子的人再談。",
-            "回想一個你們最近相處得很舒服的時刻。也許是他把最喜歡的書拿到你身邊，也許是你唱到熟悉的一句，他笑著等你唱下去。這些細節都在告訴你，他喜歡什麼、怎麼和你分享，或在什麼時候覺得安心。帶著這些發現去聊評估結果，你也能讓老師或治療師更認識平常的他。"
-          ],
+          "heading": "先分清楚，你正在怪自己哪一件事",
+          "list": {
+            "items": [
+              "<strong>「是不是我教養不好，才讓孩子有自閉症」</strong> 自閉症與父母的教養方式無關。你陪他去評估、聽懂他的需要，是在找他接下來可以得到的支持。",
+              "<strong>「是不是我早一點發現，孩子就能少辛苦一點」</strong> 有些孩子在家能自在說話，進團體後才顯現不同的需要。現在知道的資訊多了，很容易覺得當時也應該看得懂。可以先回到當時，想想那時候你實際知道什麼。",
+              "<strong>「家人說都是我害的，我聽久了也開始相信」</strong> 家人的話會讓人受傷。若再被追問，可以把話說短一點，例如「我查了醫院的資料，教養不會造成自閉症。我現在想談的是大家怎麼支持他。」"
+            ]
+          },
           "sourceNotes": [
             {
               "id": "hch-autism-understanding-and-support",
-              "section": "院方網頁正文，自閉症的發展與理解支持。",
-              "text": "新竹臺大分院鄭庭昀臨床心理師說明，家長的教養方式不會造成自閉症。孩子的表現和需要各不相同，可以從理解他怎麼溝通和生活開始。"
+              "text": "新竹臺大分院鄭庭昀臨床心理師說明，父母的教養不會造成自閉症。有些孩子的需要在進入團體後才比較明顯。",
+              "section": "院方衛教正文，自閉症和教養方式，以及不同孩子的發展歷程。"
+            },
+            {
+              "id": "hsu-taiwan-autism-mothers-blame",
+              "text": "Hsu 等訪談七位臺灣家長，發現承受責怪是這些母親談到的經驗之一。這份訪談提供臺灣家庭經驗的背景。",
+              "section": "作者摘要中的質性結果。"
+            },
+            {
+              "id": "nas-family-emotional-support-after-autism-diagnosis",
+              "text": "英國 National Autistic Society 特別回應過家長覺得自己應該更早察覺的愧疚。機構說明，幼年時的特徵可能不明顯，評估等候也會影響確診時間。",
+              "section": "Family members’ reactions 中家長擔心晚發現的段落。"
             }
           ],
-          "taiwanEvidence": [
+          "evidence": [
             {
-              "text": "Liu 等訪談八位臺灣自閉症青少年。有些人用診斷理解過去的困難、少一些自責，也有人用它來說明自己在學校需要怎樣的協助。這是受訪青少年的經驗。",
+              "text": "Naicker 等回顧 14 項研究，整理出有些家長在確診過程中感到內疚或責怪自己。部分受訪者說，知道自己能找到支持後，責怪自己的感覺有減輕。這些結果多來自訪談。",
               "sourceIds": [
-                "liu-taiwan-youth-diagnosis"
+                "naicker-autism-diagnosis-parental-guilt-review"
               ]
             }
           ]
         },
         {
-          "heading": "這幾天，可以從一件喜歡的事開始",
+          "heading": "同一幕又在腦中重播時，可以試著這樣回應",
           "list": {
             "ordered": true,
             "items": [
-              "<strong>留一個和平常一樣的片刻。</strong> 今天可以讀他點的那本書、去看他喜歡的車，或坐在旁邊陪他摺紙。由孩子選要玩多久，或只要你陪在旁邊。這段時間可以單純拿來享受相處。",
-              "<strong>把一個發現帶去下次討論。</strong> 例如跟老師說「他在安靜的角落比較願意把東西拿給我看。午休後能留一個安靜的地方，讓他準備好再進教室嗎？」從已經對孩子有幫助的事出發，就有一個方向可以一起試。",
-              "<strong>替自己留一個能說話的人。</strong> 你可以傳訊息說「我今天還在消化，可以陪我聊十分鐘嗎？」也可以問孩子的醫療團隊有沒有家長支持，或找家長團體聽聽別人是怎麼走過來的。"
+              "<strong>讓那個念頭先有個名字。</strong> 睡前又想起老師第一次提醒你的情景，可以只說一句「我又在想，那時我怎麼沒有聽懂。」先辨認自己正在反覆回想，這一刻可以暫停檢討。",
+              "<strong>用當時的資訊，把那句責備說得公平一點。</strong> 例如「我很心疼他那時候那麼難受。我在家看到他能把話說清楚，現在才知道一群人一起說話時他很難跟上。」也可以想想，如果一位朋友遇到一樣的事，你會怎麼回他。",
+              "<strong>有一件事想做，就只留那一件。</strong> 比如，下次和老師確認孩子最需要協助的時段。如果眼前已經沒有新問題要問，可以把回想留到白天，先做原本要做的事。念頭再回來時，可以再用同一句回應。",
+              "<strong>如果它一直打斷睡眠、工作或照顧，可以找心理師一起談。</strong> 預約時可以直接說「我知道教養不會造成自閉症，可是每天晚上還是反覆想我是不是太晚發現，我想談怎麼處理這個自責。」"
             ]
           },
           "sourceNotes": [
             {
-              "id": "nas-family-emotional-support-after-autism-diagnosis",
-              "section": "確診後的家庭感受及情緒與同儕支持。",
-              "text": "英國 National Autistic Society 提到，有些家長在理解孩子的興趣、能力和需要，並找到同路人的過程中，對診斷的感受慢慢改變。每個家庭所需的時間和支持都可能不同。"
-            }
-          ],
-          "evidence": [
+              "id": "aspect-autistic-child-parent-self-compassion",
+              "text": "澳洲 Aspect 給自閉症孩子家長的指南建議，先辨認腦中在責備自己的話，再用較體諒、比較貼近當下處境的說法回應自己。原文另有簡短練習。",
+              "section": "PDF 第 2 頁關於回應自我批評的段落。"
+            },
             {
-              "text": "Leadbitter 等針對近期確診孩子的照顧者研究一項英國專業團體方案，參與組在一年後的心理健康量表表現較佳。這是特定方案的結果，也提供了照顧者能有自己支持空間的例子。",
-              "sourceIds": [
-                "reach-asd-summary"
-              ]
+              "id": "salimi-autism-parent-self-blame-and-rumination",
+              "text": "Salimi 等在 30 位母親的小型團體研究中分開測量自責與反芻（反覆回想）。研究報告自責指標有短期改善，反芻未見明確改善。持續被同一個念頭打斷，值得和心理師談這個具體困擾。",
+              "section": "Methods、Results、Discussion 及 Limitations。"
             }
           ]
         },
@@ -10900,28 +11008,21 @@
           "experiences": [
             {
               "id": "right-plus-hsiao-chi-autism-caregiving",
-              "title": "重新留一點時間給自己，母子仍有喜歡的日常",
-              "preview": "小琪照顧自閉症兒子多年，後來在天使心家族的喘息活動遇到其他照顧者，也慢慢找回看書和聽音樂的時間。",
-              "text": "兒子成年後有了合適的日間照顧，小琪白天多了一點可以休息的時間。她仍會和兒子去搭公車或游泳，也按自己的體力留幾天休息。她回顧，兩個人有多一點空間，晚上仍會抱抱孩子，告訴他自己愛他。",
-              "section": "原文口述中重新安排休息、恢復興趣和延續相處的生活回顧。"
+              "title": "小琪以前把照顧全扛起來，後來也願意讓人幫忙",
+              "preview": "臺灣家長小琪回顧，孩子還小時，她曾因為已經用盡力氣、照顧仍很艱難而責怪自己。",
+              "text": "她參加天使心家族的喘息活動後，發現其他照顧者懂她的處境，也願意在孩子不舒服時搭把手。她說，那段經歷讓她開始肯定自己已經付出的心力。後來她也說起自己接受諮商和替生活空出休息的經過。",
+              "section": "原文口述的自責、接受諮商，以及在喘息活動得到同行家長支持的經過。"
             }
           ]
         }
       ],
       "relatedArticles": [
-        "choose-parent-support",
         "caregiver-start-counseling",
-        "early-intervention-assessment-report",
-        "talk-about-autism",
-        "caregiver-overwhelmed"
+        "caregiver-overwhelmed",
+        "choose-parent-support",
+        "early-intervention-assessment-report"
       ],
-      "updatedAt": "2026-12-03",
-      "additionalSources": [
-        {
-          "id": "liu-taiwan-youth-diagnosis",
-          "section": "Results 與 Discussion 中自我理解與學校求助的作者綜整。"
-        }
-      ]
+      "updatedAt": "2026-12-03"
     },
     {
       "id": "prevent-problematic-screen-use",

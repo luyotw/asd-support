@@ -1,6 +1,6 @@
 # 星泊｜來源盤點
 
-更新日期為 2026-12-03。現行 71 篇文章引用 166 筆經查核的 ASD 來源。各筆按適用授權或署名概述規則使用。
+更新日期為 2026-12-03。現行 71 篇文章引用 170 筆經查核的 ASD 來源。各筆按適用授權或署名概述規則使用。
 
 全部收集紀錄集中在[資料整理索引](RESEARCH-INDEX.md)；依需求配對來源、適齡與觀點差異見[題目整理與觀點對照](TOPIC-BRIEFS.md)。索引記錄每筆來源可使用的範圍，以及未通過查核的理由。
 
@@ -262,7 +262,7 @@ Rhythmic Relating原文屬Hypothesis and Theory類型；S30亦含研究整合與
 | sharing-autism-information-at-school | S67、S60、S55 | 學齡研究較多，學前的孩子可以先用簡單選項及日常支持對話。公開後的影響因場域、同儕和老師做法而異。 |
 | caregiver-overwhelmed | S47、S192、S193、S200 | 區分臨時接手、傾聽與專業支持。臺灣研究限幼兒母親樣本，機構服務依方案條件。 |
 | caregiver-start-counseling | S47、S194、S200 | 分開詢問成人個別諮商與親職諮詢。臺灣訪談呈現求助條件，涵蓋不同管道。 |
-| caregiver-after-asd-diagnosis | S47、S60、S202–S204 | 鄭庭昀臨床心理師的衛教、臺灣青少年及照顧者經驗、確診後可找的支持。保留喜歡的日常與提問為編輯示例。 |
+| caregiver-after-asd-diagnosis | S202–S208 | 診斷後的自責與反覆回想。臺灣家長經驗、Aspect 自我關懷、研究回顧及小型團體研究分別標示適用範圍。回應念頭的話為編輯示例。 |
 | prevent-problematic-screen-use | S171、S195、S197 | 分開溝通、學校與休閒用途，從一段要保留的作息開始。動機模型與家長回報不作預防療效證據。 |
 | respond-to-problematic-screen-use | S195、S196、S197 | 問題性使用以生活影響啟動評估。遊戲障礙的定義連到 WHO，作為診斷名詞查詢。 |
 | when-to-consider-child-psychotherapy | S194、S198、S201 | 自閉症學齡兒少焦慮時的心理評估與治療。CBT 綜整限焦慮，短期結果依回報者有差異。 |
