@@ -78,6 +78,7 @@ const withdrawnById = Object.fromEntries(withdrawnArticles.map(article => [artic
 const guideArticles = articles.filter(article => !article.resource);
 const resourceArticles = articles.filter(article => article.resource);
 const visibleCategories = categories.filter(category => guideArticles.some(article => article.category === category.id));
+const guideTopicOrder = new Map(visibleCategories.map((category, index) => [category.id, index]));
 const resourceTopic = { id: "resources", label: "資源與申請", icon: "folder", color: "blue" };
 const topics = [...visibleCategories, resourceTopic];
 const topicById = Object.fromEntries(topics.map(topic => [topic.id, topic]));
@@ -88,6 +89,7 @@ let state = app ? loadState() : emptyState();
 let draft = emptyProfile();
 let libraryFilter = "all";
 let libraryQuery = "";
+let librarySort = "topic";
 let searchQuery = "";
 let renderedUrl;
 let recommendationRound = null;
@@ -560,14 +562,31 @@ function filterButton(id, label) {
   return `<button class="filter-chip" data-filter="${id}" aria-pressed="${libraryFilter === id}">${label}</button>`;
 }
 
+function minimumGuideAge(article) {
+  return Math.min(...article.ages.map(age => age === underTwoAge ? 0 : Number.parseInt(age, 10)).filter(Number.isFinite));
+}
+
+function sortGuideArticles(items, sort = "topic") {
+  const sortKey = sort === "age" ? minimumGuideAge : article => guideTopicOrder.get(article.category);
+  return [...items].sort((first, second) => sortKey(first) - sortKey(second));
+}
+
 function library() {
   return shell("library", `<div class="page-heading"><h1>${guideTitle}</h1><p>依分類瀏覽，或搜尋你遇到的生活情境。</p></div>
     ${app ? `<div class="filter-area">
       ${searchBox(`搜尋${guideTitle}`, "搜尋收玩具、聲音、親師溝通⋯⋯")}
       <div class="filter-chips" role="group" aria-label="依分類篩選">${filterButton("all", "全部指南")}${visibleCategories.map(category => filterButton(category.id, category.label)).join("")}</div>
     </div>
-    <p id="result-count" class="result-count" aria-live="polite"></p>` : ""}
-    <div id="results">${app ? "" : `<div class="card-grid">${guideArticles.map(article => articleCard(article, "library")).join("")}</div>`}</div>`);
+    <div class="library-results-heading">
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <label class="library-sort">排序
+        <select id="library-sort">
+          <option value="topic" ${librarySort === "topic" ? "selected" : ""}>按主題</option>
+          <option value="age" ${librarySort === "age" ? "selected" : ""}>按適用年齡</option>
+        </select>
+      </label>
+    </div>` : ""}
+    <div id="results">${app ? "" : `<div class="card-grid">${sortGuideArticles(guideArticles).map(article => articleCard(article, "library")).join("")}</div>`}</div>`);
 }
 
 function searchBox(label, hint) {
@@ -624,8 +643,9 @@ function refreshLibrary() {
   for (const chip of document.querySelectorAll("[data-filter]")) {
     chip.setAttribute("aria-pressed", chip.dataset.filter === libraryFilter);
   }
-  document.querySelector("#results").innerHTML = matches.length
-    ? `<div class="card-grid">${matches.map(article => articleCard(article, global ? "search" : "library")).join("")}</div>`
+  const ordered = global ? matches : sortGuideArticles(matches, librarySort);
+  document.querySelector("#results").innerHTML = ordered.length
+    ? `<div class="card-grid">${ordered.map(article => articleCard(article, global ? "search" : "library")).join("")}</div>`
     : `<div class="empty">${icon("search")}<h2>目前找不到符合的結果</h2><p>試試其他關鍵字。</p><button class="button secondary" data-action="clear-search">${global ? "清除搜尋" : "清除篩選"}</button></div>`;
   if (search.value !== query) search.value = query;
 }
@@ -955,6 +975,11 @@ function render(focus = false) {
 
 function handleChange(event) {
   const field = event.target;
+  if (field.id === "library-sort") {
+    librarySort = field.value;
+    refreshLibrary();
+    return;
+  }
   if (field.matches('[data-profile="age"]')) draft.age = field.value;
   if (field.matches("[data-topic]")) {
     draft.topics = [...app.querySelectorAll("[data-topic]:checked")].map(input => input.value);
@@ -1158,6 +1183,7 @@ function handleClick(event) {
       draft = emptyProfile();
       libraryFilter = "all";
       libraryQuery = "";
+      librarySort = "topic";
       searchQuery = "";
       resetDialog.close();
       go("welcome");

@@ -141,6 +141,10 @@ a.filter-chip { display: inline-flex; align-items: center; }
 .filter-chip[aria-pressed="true"], .filter-chip[aria-current="page"] { background: var(--selected); color: var(--green); border-color: #b6c7b5; }
 .filter-chip:hover { border-color: #849d85; }
 .result-count { margin-bottom: 9px; font-size: .86rem; color: var(--muted); }
+.library-results-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 9px; }
+.library-results-heading .result-count { margin-bottom: 0; }
+.library-sort { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; color: var(--muted); font-size: .86rem; }
+.library-sort select { min-height: 44px; padding: 0 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font-size: 16px; }
 .empty { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 40px 18px; text-align: center; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); }
 .empty > .icon { width: 34px; height: 34px; color: #56775d; margin-bottom: 4px; }
 .empty p { color: var(--muted); }
