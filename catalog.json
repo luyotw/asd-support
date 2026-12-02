@@ -1678,26 +1678,26 @@
       "sourceAudience": "4–6 歲，35 名自閉症兒童及同齡對照組。"
     },
     "cg-autism-assessment-children": {
-      "name": "長庚兒童心智科的跨專業自閉症評估",
+      "name": "長庚兒童心智科的自閉症評估與分齡團體",
       "originalTitle": "自閉症類群障礙",
       "authors": "長庚紀念醫院",
       "publisher": "長庚紀念醫院",
       "version": "院方衛教，頁面未標正文發布日",
-      "checked": "2026-11-26",
-      "description": "長庚公開說明如何合併不同專業的觀察，形成診斷與功能資料。",
+      "checked": "2026-12-03",
+      "description": "長庚公開說明自閉症早期警訊、跨專業評估及學齡前到青少年團體的不同目標。",
       "rights": "星泊以自己的文字整理指定觀點或事實，並連回原文。",
       "attribution": "長庚紀念醫院，《自閉症類群障礙》（院方衛教，頁面未標正文發布日）。",
       "url": "https://www.changgung.hospital/featured-1.aspx?bid=5&id=2022071913572083890",
       "scope": "asd",
-      "scopeEvidence": "「診斷評估」與前段所說的個別支持需求。",
-      "scopeChecked": "2026-11-26",
+      "scopeEvidence": "限自閉症的早期警訊、診斷評估及分齡社會情緒團體治療的服務說明。",
+      "scopeChecked": "2026-12-03",
       "auditId": "S101",
       "reuseStatus": "attributed-summary",
-      "reviewChecked": "2026-11-26",
-      "reviewScope": "「診斷評估」與前段所說的個別支持需求。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "限自閉症的早期警訊、診斷評估及分齡社會情緒團體治療的服務說明。",
       "currencyStatus": "usable",
-      "currencyEvidence": "限這家院所的評估範例，不把特定工具當必要流程或通用診斷門檻。",
-      "sourceAudience": "自閉症疑慮或確診的兒少，限該院臨床評估說明。"
+      "currencyEvidence": "早期警訊限語言、手勢和互動發展。評估及分齡團體為院方服務範例，團體合適性由專業評估；不用院方自評數字推估效果。",
+      "sourceAudience": "有自閉症發展疑慮或確診的幼兒、學齡兒童及青少年。"
     },
     "diyi-autism-express-needs": {
       "name": "特教教師王俊凱談日常情境中的輔助溝通",
@@ -3766,7 +3766,7 @@
       "scopeChecked": "2026-12-03",
       "checked": "2026-12-03",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+      "reviewScope": "臨床心理室簡介的兒童服務段，限自閉症評估、家長諮詢、個別心理治療與人際互動團體；另核服務團隊專長。",
       "currencyStatus": "usable",
       "currencyEvidence": "屬機構服務說明。轉介、費用及當期可約窗口需向院方確認。頁面的家長諮商未必等同服務家長本人的個別心理治療。",
       "sourceAudience": "臺大醫院的兒童心理服務明列自閉症兒少及其家長。",
@@ -4174,6 +4174,27 @@
       "reviewScope": "限 More media use tips for parents of children with ASD 中的視覺計時與行程提示。",
       "currencyStatus": "usable",
       "currencyEvidence": "提供可在平靜時安排的轉換輔助。來源未評估視覺計時能否處理已經動手的情況。",
+      "reuseStatus": "attributed-summary"
+    },
+    "hsiao-taiwan-autism-adolescent-peers": {
+      "name": "臺灣自閉症青少年的 PEERS 人際互動團體研究",
+      "originalTitle": "A preliminary randomized controlled study of the PEERS® program for Taiwanese autistic adolescents: The effectiveness on reducing school bullying and enhancing social function",
+      "authors": "Mei-Ni Hsiao、Yi-Ling Chien、Yueh-Ming Tai、Heng-Man Chen、Hsien-Hsueh Shih、Li-Wei Chen、Yu-Ying Chen、Wei-Tsuen Soong、Yen-Nan Chiu、Wen-Che Tsai、Elizabeth Laugeson、Mei-Hui Tseng、Susan Shur-Fen Gau",
+      "publisher": "Autism Research",
+      "version": "2024 年",
+      "description": "臺灣跨專業團隊以小型隨機試驗研究青少年的社交知識與同儕互動。",
+      "rights": "以獨立文字概述已核對的研究事實，署名並附原文連結。未確認改作授權。",
+      "attribution": "Mei-Ni Hsiao、Yi-Ling Chien、Yueh-Ming Tai、Heng-Man Chen、Hsien-Hsueh Shih、Li-Wei Chen、Yu-Ying Chen、Wei-Tsuen Soong、Yen-Nan Chiu、Wen-Che Tsai、Elizabeth Laugeson、Mei-Hui Tseng、Susan Shur-Fen Gau，《A preliminary randomized controlled study of the PEERS® program for Taiwanese autistic adolescents: The effectiveness on reducing school bullying and enhancing social function》（2024 年）。",
+      "url": "https://www.semel.ucla.edu/sites/default/files/users/user-293/a_preliminary_randomized_controlled_study_of_the_peers_program_for_taiwanese_autistic.pdf",
+      "auditId": "S213",
+      "scope": "asd",
+      "scopeEvidence": "21 位臺灣自閉症青少年。納入年齡為 12–18 歲，需能用華語參與、願意參與且有家長陪同，並有同儕互動及被通報或自述涉及校園霸凌的經驗。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "摘要、Methods 的納入條件與帶領團隊，以及 Discussion 的同儕衝突、社交知識和研究限制。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "小型候補對照試驗，參與者無智能障礙，結果多依孩子或家長回報。團體由受訓職能治療師與跨專業團隊帶領。研究結果限該方案和樣本。",
       "reuseStatus": "attributed-summary"
     }
   },
@@ -11315,12 +11336,13 @@
       "category": "feelings",
       "title": "孩子動手打家人，怎麼保護自己和求助",
       "ages": [
+        "未滿 2 歲",
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
         "13–17 歲"
       ],
-      "summary": "自閉症孩子動手打人、追打或讓家人擔心受傷時，先拉開距離、找人幫忙。等大家安全後，可以請醫療或社工一起想下一次怎麼應對。",
+      "summary": "孩子動手讓人可能受傷時，先讓大家安全。若是未滿 2 歲的孩子反覆揮手、抓人或咬人，也能從當時發生的事判斷要問兒科或原本的早療團隊什麼。",
       "related": "aifs-needs",
       "situations": [
         "feelings",
@@ -11339,12 +11361,15 @@
         "情緒失控",
         "家庭安全",
         "113保護專線",
-        "兒童心智科"
+        "兒童心智科",
+        "未滿2歲",
+        "幼兒打人",
+        "幼兒咬人"
       ],
       "sourceSection": "Overview、需求辨識及 Nature of the evidence，限事後理解需要的背景。現場安全與家庭安全計畫另見對應的自閉症衛教。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "2–17 歲為學前至青少年孩子家長的閱讀分組。現場求助依受傷與安全情況判斷，後續支持依孩子的溝通和家庭需要調整。",
+      "ageNote": "0–17 歲是家長閱讀的年齡分組。未滿 2 歲有獨立段落，談揮手或咬人時怎麼處理和詢問發展；任何年齡的緊急求助都依受傷與安全情況。",
       "reviewChecked": "2026-12-03",
       "reviewScope": "現場安全與家庭安全計畫採自閉症兒少衛教，臺灣段落限衛福部專業說明及求助管道。AIFS 只用於事後理解需求，文中的求助說法為原創示例。",
       "sections": [
@@ -11355,7 +11380,7 @@
             "items": [
               "<strong>先停下正在拉扯的事。</strong> 孩子已揮手、追人或動手時，先拉開距離，暫停講道理、催促或要求他交出東西。可以只說一句「我先退開」。",
               "<strong>護住自己和其他家人。</strong> 有安全路線就帶其他孩子離開衝突現場，請附近可信任的大人來協助。讓孩子有空間，避免圍住或自行壓制。",
-              "<strong>有立即人身危險就打 <a href=\"https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html\" target=\"_blank\" rel=\"noopener noreferrer\">110</a>。</strong> 有人重傷或需要緊急救護時打 <a href=\"https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf#page=6\" target=\"_blank\" rel=\"noopener noreferrer\">119</a>。說清楚地址、誰可能受傷，並告知孩子是自閉症和他能理解的溝通方式。"
+              "<strong>有立即人身危險就打 <a href=\"https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html\" target=\"_blank\" rel=\"noopener noreferrer\">110</a>。</strong> 有人重傷或需要緊急救護時打 <a href=\"https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf#page=6\" target=\"_blank\" rel=\"noopener noreferrer\">119</a>。說清楚地址、誰可能受傷，並告知孩子能理解的溝通方式。若已確診自閉症，也可以一併告知。"
             ]
           },
           "sourceNotes": [
@@ -11363,6 +11388,22 @@
               "id": "raising-children-autistic-meltdown-safety",
               "section": "限 What to do during a meltdown 與 Getting professional support。",
               "text": "澳洲 Raising Children Network 的自閉症兒少衛教，將安全放在情緒失控時的第一位，建議減少周圍的聲音與交談，留空間並避免碰觸孩子。"
+            }
+          ]
+        },
+        {
+          "heading": "未滿 2 歲反覆揮手或咬人，可以先問誰",
+          "list": {
+            "items": [
+              "<strong>先暫停當下的互動，看看有沒有人受傷。</strong> 等安全後再回想，例如是換尿布時碰到某處就揮手，還是玩具被拿走時咬人。這兩種經過可以幫醫師了解要問身體不適、當時想表達什麼，或其他狀況。",
+              "<strong>反覆發生、有人受傷或家長很難應付，可以聯絡兒科或原本的早療團隊。</strong> 如果同時擔心孩子的語言、手勢或跟人互動，可以一併詢問發展評估，有疑慮就可以先問。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "cg-autism-assessment-children",
+              "section": "早期警訊與診斷評估，限低齡幼兒的語言、手勢、互動發展及就醫。",
+              "text": "長庚兒童心智科建議，幼兒若已出現語言或社交互動的發展疑慮，可以及早讓專業人員評估，包括未滿 2 歲的孩子。"
             }
           ]
         },
@@ -11403,20 +11444,22 @@
       "relatedArticles": [
         "understanding-unmet-needs",
         "respond-to-problematic-screen-use",
-        "caregiver-overwhelmed"
+        "caregiver-overwhelmed",
+        "early-intervention-first-steps"
       ],
       "updatedAt": "2026-12-03"
     },
     {
       "id": "when-to-consider-child-psychotherapy",
       "category": "feelings",
-      "title": "孩子一直焦慮或很難上學，心理治療能幫什麼",
+      "title": "自閉症孩子的心理治療，可以幫上什麼",
       "ages": [
+        "2–5 歲",
         "6–8 歲",
         "9–12 歲",
         "13–17 歲"
       ],
-      "summary": "心理治療可以和孩子一起理解焦慮、找出他能用的因應方式。先知道哪些變化值得評估，以及第一次就診可以帶什麼。",
+      "summary": "心理治療可以陪自閉症孩子練習人際互動，也可以處理影響生活的焦慮。先從孩子想參與、卻卡住的一個情境，和心理師談目標與方法。",
       "related": "sharma-autistic-youth-anxiety-cbt",
       "situations": [
         "feelings",
@@ -11432,17 +11475,50 @@
         "憂鬱",
         "認知行為治療",
         "CBT",
-        "心理輔導"
+        "心理輔導",
+        "社會化",
+        "人際互動",
+        "社交技巧",
+        "同儕互動",
+        "團體心理治療",
+        "PEERS"
       ],
       "sourceSection": "摘要、Results 與 Discussion 中短期效果、不同評估者與追蹤限制。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "6–17 歲是學齡兒少在生活受到焦慮影響的閱讀分組。焦慮治療形式需依年齡、溝通、理解與身心狀態評估。",
+      "ageNote": "2–17 歲對應學齡前到青少年的閱讀情境。學齡前可問遊戲團體；本文的 PEERS 試驗限符合條件的 12–18 歲青少年。團體與個別治療形式依孩子的溝通、需要與意願評估。",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "reviewScope": "人際互動團體採臺灣院方服務介紹及 PEERS 初步研究，焦慮採自閉症兒少 CBT 的研究，文中目標及提問為原創示例。",
       "sections": [
         {
-          "heading": "當擔心開始妨礙孩子想做的事",
+          "heading": "想跟同伴互動，可以練習哪些事",
+          "list": {
+            "items": [
+              "<strong>從孩子想做的事開始。</strong> 例如孩子想加入遊戲卻不知道怎麼開口，或同學的玩笑讓他不舒服、想知道怎麼拒絕。治療目標可以是「有一種自己用得上的加入方式」或「知道不舒服時能怎麼求助」。",
+              "<strong>個別和團體有不同的練習機會。</strong> 個別時可以先拆解一段對話、試幾種說法或用圖卡演練。團體可以在有人協助的情況下和同伴實際練習，例如學齡前從一起玩、輪流開始；學齡後依孩子需要練習加入話題、處理意見不同或表達界線。",
+              "<strong>把練習帶回孩子在意的情境。</strong> 例如跟老師商量讓孩子從有共同興趣的兩人活動開始，或先用圖示說明遊戲規則。回看時問孩子有沒有比較容易參與、能不能自在地拒絕或請人幫忙。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "ntuh-autism-clinical-psychology",
+              "section": "臨床心理室簡介的兒童服務段，限自閉症學齡兒少的個別心理治療與人際互動團體。",
+              "text": "臺大醫院臨床心理室列有自閉症學齡兒少的個別心理治療和人際互動團體，服務目標涵蓋社交、理解自己的反應，以及因應壓力。"
+            },
+            {
+              "id": "cg-autism-assessment-children",
+              "section": "分齡分層社會情緒團體治療，限院方學齡前、學齡與青少年服務的做法。",
+              "text": "長庚兒童心智科的自閉症團體依發展階段安排不同練習。學齡前從互動遊戲開始，學齡兒童在團體裡練習輪流和表達，青少年可能加入不同社交情境的演練。"
+            },
+            {
+              "id": "hsiao-taiwan-autism-adolescent-peers",
+              "section": "摘要、Methods 的納入條件與帶領團隊，以及 Discussion 的同儕衝突、社交知識和研究限制。",
+              "text": "Hsiao 等的臺灣 PEERS 小型研究中，21 位自閉症青少年分成團體組和候補組。團體組的社交知識與同儕衝突指標有較大改善。結果多來自自述與家長回報，且參與者是符合特定條件的青少年；該研究團體由職能治療師與跨專業團隊帶領。"
+            }
+          ]
+        },
+        {
+          "heading": "焦慮也可以是心理治療的目標",
           "list": {
             "items": [
               "如果孩子一直想去上課，卻在出門前反覆很害怕，或常因擔心而睡不好，可以約一次評估。孩子也可能用肚子痛、避開某個地方或突然變得很安靜來表達，實際原因要一起查。",
@@ -11451,13 +11527,6 @@
               "若困擾和霸凌、教室太吵、疼痛或睡眠問題有關，可請學校或醫療團隊同步處理。生活環境調整與心理治療可以一起進行。"
             ]
           },
-          "sourceNotes": [
-            {
-              "id": "ntuh-autism-clinical-psychology",
-              "section": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
-              "text": "臺大醫院臨床心理室列有自閉症學齡兒少的個別心理治療。可向原醫療團隊詢問心理衡鑑、治療與學校端支持如何搭配。"
-            }
-          ],
           "evidence": [
             {
               "text": "Sharma 等整合 19 項試驗，發現認知行為治療（CBT）可減輕部分自閉症兒少的短期焦慮。孩子自評、家長與臨床人員的結果幅度不同，長期效果仍待研究。",
@@ -11468,13 +11537,13 @@
           ]
         },
         {
-          "heading": "第一次先帶兩個例子去談",
+          "heading": "第一次可以帶一個真實情境去談",
           "list": {
             "ordered": true,
             "items": [
-              "<strong>用孩子熟悉的方式找出一段經過。</strong> 可以說、畫、指選項或用輔助溝通。問例如「上學哪一段最難？路上、進教室，還是午休？」",
-              "<strong>把困擾和希望的變化說清楚。</strong> 例如「這兩週星期天一直睡不著。他想回去上自然課，但害怕午餐時間。想先找到他最擔心的事。」",
-              "<strong>用生活中的改變回看是否有進展。</strong> 可以一起問孩子是否比較能求助、睡得較穩，或較願意做他在意的活動。也詢問心理師何時回顧目標、是否需要其他專業協助。"
+              "<strong>用孩子熟悉的方式了解他想改變什麼。</strong> 可以說、畫、指選項或用輔助溝通。問例如「你想一起玩時，哪一段最難？」或「上學哪一段最不舒服？」",
+              "<strong>說一段具體經過，約一個孩子在意的目標。</strong> 例如「他想在下課加進桌遊，但常站一旁等，沒人知道他想玩」，可以一起談孩子想用什麼方法表示，和同學、老師怎麼幫忙。",
+              "<strong>約好何時回看生活變化。</strong> 一起問孩子，上次練的方式有沒有用、在什麼情況用得上、還想要誰幫忙。若目標是焦慮，也可以看孩子較能求助、睡得較穩，或較願意回去做在意的事。"
             ]
           },
           "sourceNotes": [
@@ -11490,7 +11559,8 @@
         "choose-autism-informed-psychologist",
         "early-pressure",
         "respond-to-problematic-screen-use",
-        "understanding-unmet-needs"
+        "understanding-unmet-needs",
+        "early-intervention-individual-or-group"
       ],
       "updatedAt": "2026-12-03"
     },
@@ -11499,11 +11569,12 @@
       "category": "feelings",
       "title": "怎麼替自閉症孩子選合適的心理師",
       "ages": [
+        "2–5 歲",
         "6–8 歲",
         "9–12 歲",
         "13–17 歲"
       ],
-      "summary": "找有相近年齡和 ASD 經驗的心理師。預約時問清楚他會怎麼調整談話、怎麼和孩子一起定目標，以及會如何回看進展。",
+      "summary": "從孩子想改善的人際互動、焦慮或日常困難出發。預約時問心理師怎麼安排個別或團體、孩子能怎麼參與，以及進展會怎麼回看。",
       "related": "sharma-autistic-youth-anxiety-cbt",
       "situations": [
         "feelings",
@@ -11518,12 +11589,15 @@
         "兒童心理治療",
         "焦慮",
         "執業查詢",
-        "轉介"
+        "轉介",
+        "人際互動",
+        "社交技巧",
+        "團體心理治療"
       ],
       "sourceSection": "摘要、Results 與 Discussion 中短期效果、不同評估者與追蹤限制。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "6–17 歲對應本文的學齡心理治療例子。對使用輔助溝通、有認知或語言支持需求的孩子，需另問心理師如何評估與調整。",
+      "ageNote": "2–17 歲對應學齡前到青少年的閱讀情境。團體形式與參與方式依孩子年齡、溝通和支持需求評估。",
       "reviewChecked": "2026-12-03",
       "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
       "sections": [
@@ -11531,6 +11605,7 @@
           "heading": "從孩子能不能參與開始挑",
           "list": {
             "items": [
+              "<strong>先說明孩子想練什麼。</strong> 如果目標是跟同伴互動，可以問心理師帶過哪些自閉症孩子的個別治療或人際團體，會如何評估團體的年齡、溝通方式、活動和孩子是否想參加。",
               "先描述孩子的年齡、常用的溝通方式和當前困擾，再找接過相近情況的心理師。第一次聯絡就可以問對方會如何讓孩子表達拒絕、想休息或暫時說不出來。",
               "請心理師用具體例子說明會怎麼做。例如孩子需要圖片或打字，可以問能否用這些方式一起談焦慮。也可以先詢問場地的聲音、燈光或等候安排。",
               "孩子的意見也能提供線索。談完可以問哪一段讓他放心，哪一段讓他聽不懂或太累，再決定要改節奏、換方法或尋求轉介。"
@@ -11539,8 +11614,8 @@
           "sourceNotes": [
             {
               "id": "ntuh-autism-clinical-psychology",
-              "section": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
-              "text": "臺大醫院臨床心理室列有自閉症兒少的評估與治療，也列各心理師的臨床專長。機構有自閉症服務時，還可以進一步問合適的專業和預約流程。"
+              "section": "臨床心理室簡介的兒童服務段，限自閉症評估、家長諮詢、個別心理治療與人際互動團體；另核服務團隊專長。",
+              "text": "臺大醫院臨床心理室列有個別心理治療與人際互動團體。預約時可詢問目前提供哪些形式、由哪位專業人員帶領，以及是否適合孩子的年齡和支持需求。"
             },
             {
               "id": "who-mhgap-autistic-children-anxiety",
@@ -11564,7 +11639,7 @@
             "items": [
               "<strong>確認是合法執業的心理師。</strong> 請機構提供姓名和執業機構，到<a href=\"https://ma.mohw.gov.tw/masearch/\" target=\"_blank\" rel=\"noopener noreferrer\">衛福部醫事查詢系統</a>查醫事人員或機構。如果找不到合適窗口，可請原兒童心智科或身心科提供轉介。",
               "<strong>問清楚如何調整和家長怎麼參與。</strong> 可以問「他緊張時會很難開口，可以先用圖卡選嗎？您會怎麼知道他想停一下？哪些內容會和家長討論？」也可先問費用和保密界線。",
-              "<strong>約一個孩子也在意的目標。</strong> 例如「上學前比較能說出今天最擔心的事」。談過幾次後，一起看孩子能不能表達、練習是否能用在生活。若仍講不清目標，或孩子多次表達不舒服，可以提出具體調整或換一位。"
+              "<strong>約一個孩子也在意的目標。</strong> 例如下課想加入活動時，能用自己習慣的方式表示，或覺得不舒服時能先退出。約好幾次後一起問孩子，他在平常的情境裡有沒有用得上、希望團體或環境怎麼調整。"
             ]
           }
         },

@@ -2319,16 +2319,18 @@
       "permission": "限獨立表述已公開觀點、研究事實或案例並署名連結原文。未將本項判定作為改作授權。",
       "authors": "長庚紀念醫院",
       "date": "院方衛教，頁面未標正文發布日",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "researchRound": "2026-11-26-attributed-sources",
-      "audience": "自閉症疑慮或確診的兒少，限該院臨床評估說明。",
-      "readScope": "「診斷評估」與前段所說的個別支持需求。",
-      "sections": "「診斷評估」與前段所說的個別支持需求。",
-      "reason": "限這家院所的評估範例，不把特定工具當必要流程或通用診斷門檻。",
+      "audience": "有自閉症發展疑慮或確診的幼兒、學齡兒童及青少年。",
+      "readScope": "限自閉症的早期警訊、診斷評估及分齡社會情緒團體治療的服務說明。",
+      "sections": "限自閉症的早期警訊、診斷評估及分齡社會情緒團體治療的服務說明。",
+      "reason": "早期警訊限語言、手勢和互動發展。評估及分齡團體為院方服務範例，團體合適性由專業評估；不用院方自評數字推估效果。",
       "currency": "可用（限已查範圍及資料年代）",
       "articles": [
         "early-intervention-assessment-report",
-        "disability-assessment-under-six"
+        "disability-assessment-under-six",
+        "when-child-hits-family",
+        "when-to-consider-child-psychotherapy"
       ],
       "taiwanSource": true
     },
@@ -4338,8 +4340,8 @@
       "scope": "asd",
       "decision": "source-note",
       "audience": "臺大醫院的兒童心理服務明列自閉症兒少及其家長。",
-      "readScope": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
-      "sections": "臨床心理室簡介的兒童服務段及服務團隊中自閉症評估、情緒治療與家長諮詢的專長。",
+      "readScope": "臨床心理室簡介的兒童服務段，限自閉症評估、家長諮詢、個別心理治療與人際互動團體；另核服務團隊專長。",
+      "sections": "臨床心理室簡介的兒童服務段，限自閉症評估、家長諮詢、個別心理治療與人際互動團體；另核服務團隊專長。",
       "reason": "屬機構服務說明。轉介、費用及當期可約窗口需向院方確認。頁面的家長諮商未必等同服務家長本人的個別心理治療。",
       "taiwanSource": true,
       "currency": "可用（限指定範圍）。",
@@ -4740,7 +4742,28 @@
         "respond-to-problematic-screen-use"
       ],
       "permission": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。本篇未依改作授權使用。"
+    },
+    {
+      "id": "S213",
+      "title": "A preliminary randomized controlled study of the PEERS® program for Taiwanese autistic adolescents: The effectiveness on reducing school bullying and enhancing social function",
+      "url": "https://www.semel.ucla.edu/sites/default/files/users/user-293/a_preliminary_randomized_controlled_study_of_the_peers_program_for_taiwanese_autistic.pdf",
+      "authors": "Mei-Ni Hsiao、Yi-Ling Chien、Yueh-Ming Tai、Heng-Man Chen、Hsien-Hsueh Shih、Li-Wei Chen、Yu-Ying Chen、Wei-Tsuen Soong、Yen-Nan Chiu、Wen-Che Tsai、Elizabeth Laugeson、Mei-Hui Tseng、Susan Shur-Fen Gau",
+      "date": "2024 年",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-social-psychotherapy-and-under-two",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "21 位臺灣自閉症青少年。納入年齡為 12–18 歲，需能用華語參與、願意參與且有家長陪同，並有同儕互動及被通報或自述涉及校園霸凌的經驗。",
+      "readScope": "摘要、Methods 的納入條件與帶領團隊，以及 Discussion 的同儕衝突、社交知識和研究限制。",
+      "sections": "摘要、Methods 的納入條件與帶領團隊，以及 Discussion 的同儕衝突、社交知識和研究限制。",
+      "reason": "小型候補對照試驗，參與者無智能障礙，結果多依孩子或家長回報。團體由受訓職能治療師與跨專業團隊帶領。研究結果限該方案和樣本。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "when-to-consider-child-psychotherapy"
+      ],
+      "permission": "以獨立文字概述已核對的研究事實，署名並附原文連結。未確認改作授權。"
     }
   ],
-  "lastResearchRound": "2026-12-03-screen-conflict-and-family-safety"
+  "lastResearchRound": "2026-12-03-social-psychotherapy-and-under-two"
 }
