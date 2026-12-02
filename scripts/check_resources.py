@@ -1,0 +1,389 @@
+"""Check public sources for changes that may warrant an update to Starharbor."""
+import argparse
+import hashlib
+import json
+import os
+import re
+import unicodedata
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
+from datetime import date, timedelta
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import parse_qsl, quote, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.request import Request, urlopen
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = "https://starharbor.fyi"
+OPENFUN = "https://elastic-govnews.api.openfun.dev/gov-news_announcements/_search"
+ASSESSMENT = "county-special-education-assessment"
+SUBSIDY = "early-intervention-subsidy"
+CARD = "county-disability-transit-cards"
+CST = "early-intervention-caregiver-skills-taiwan"
+TOPICS = {
+    ASSESSMENT: ("特教鑑定安置", ("鑑定安置", "鑑定與安置", "優先入園", "幼小轉銜", "暫緩入學", "入國小鑑定")),
+    SUBSIDY: ("早療補助", ("早療補助", "早期療育費", "療育交通費", "療育費用補助", "療育及交通費")),
+    CARD: ("愛心卡", ("愛心卡", "博愛卡", "愛心陪伴卡")),
+    CST: ("照顧者訓練", ("WHO CST", "照顧者技巧訓練", "照顧者技能訓練")),
+}
+DAILY_INDEXES = (
+    (ASSESSMENT, "基隆市特教資源中心", "https://kse.kl.edu.tw/447"),
+    (ASSESSMENT, "桃園市學前特教資源中心", "https://preschool.special.tyc.edu.tw/web.php?Fid=20147&html=article2"),
+    (ASSESSMENT, "宜蘭縣學前特教資源中心", "https://2blog.ilc.edu.tw/26151/"),
+    (ASSESSMENT, "苗栗縣特教資源中心", "https://spc.mlc.edu.tw/"),
+    (ASSESSMENT, "臺南市特教資源中心", "https://serc.tn.edu.tw/category/鑑定安置/各式鑑定相關資料/學前鑑定含優先入園/"),
+    (ASSESSMENT, "高雄市特殊教育資訊網", "https://set.spec.kh.edu.tw/modules/tadnews/index.php"),
+    (ASSESSMENT, "臺北市教育局", "https://www.doe.gov.taipei/News.aspx?n=D7A845296605A830&sms=69B4E6B26379EE4E"),
+    (ASSESSMENT, "新北市特教資訊網", "https://sec.ntpc.edu.tw/p/412-1004-947.php"),
+    (ASSESSMENT, "彰化縣特教資源中心", "https://rcse.chc.edu.tw/identification.php"),
+    (ASSESSMENT, "花蓮縣教育處", "https://news.hlc.edu.tw/modules/news/index.php?cate_id=10&page=department"),
+    (CST, "自閉症基金會課程一覽", "https://www.fact.org.tw/booking/index"),
+)
+MAX_BYTES = 16 * 1024 * 1024
+EXCLUDED_NOTICE = re.compile(r"資優|名[冊單]|榜單|錄取結果|研習|培訓|教師甄選|徵才")
+POLICY_TEXT = re.compile(r"資格|年齡|特殊教育|受理|截止|報名|招生|提報|送件|報到|鑑定|安置|幼兒園|"
+                         r"補助|療育|照顧者|申請|交通|點數|額度|搭乘|核銷|兌換|身心障礙|新臺幣|CST", re.I)
+NOISE = re.compile(r"瀏覽人次|瀏覽次數|點閱率|點閱數|點閱次數|到訪人數|今日訪客|累計訪客|跳到主要內容")
+POLICY_FACT = re.compile(
+    r"(?:\d{2,4}\s*年\s*\d{1,2}\s*月\s*\d{1,2}\s*日?|\d{2,4}[-/.]\d{1,2}[-/.]\d{1,2}"
+    r"|\d{2,4}\s*學年度|(?:新臺幣\s*)?\d[\d,]*(?:\.\d+)?\s*(?:元|點)|"
+    r"\d{1,2}\s*月\s*\d{1,2}\s*日|\d{1,2}\s*歲|開放報名|報名截止|額滿)"
+)
+DOCUMENT = re.compile(r"\.(?:pdf|docx?|od[st]|xlsx?|pptx?|zip)$|download\.ashx$|files\.php$", re.I)
+
+
+@dataclass(frozen=True)
+class Source:
+    article: str
+    name: str
+    url: str
+    daily: bool = False
+    index: bool = False
+
+    @property
+    def key(self):
+        return f"{self.article} {self.url}"
+
+
+def normalize(value):
+    return " ".join(unicodedata.normalize("NFKC", value).split())
+
+
+def digest(value):
+    return hashlib.sha256(value if isinstance(value, bytes) else value.encode()).hexdigest()
+
+
+def canonical_url(url):
+    parsed = urlsplit(url)
+    if (len(url) > 2048 or parsed.scheme not in {"http", "https"}
+            or not parsed.hostname or parsed.username or parsed.password):
+        return None
+    return urlunsplit((
+        parsed.scheme, parsed.netloc.lower(), parsed.path,
+        parsed.query, "",
+    ))
+
+
+def sources_from_catalog(catalog):
+    sources = {}
+    for article_id, name, url in DAILY_INDEXES:
+        url = quote(url, safe=":/?&=%")
+        source = Source(article_id, name, url, daily=True, index=True)
+        sources[source.key] = source
+    articles = {item["id"]: item for item in catalog["articles"]}
+    for article_id in (ASSESSMENT, SUBSIDY, CARD):
+        county_count = 0
+        for section in articles[article_id]["sections"]:
+            for paragraph in section.get("paragraphs", []):
+                if "county-entry" not in paragraph:
+                    continue
+                node = BeautifulSoup(paragraph, "html.parser")
+                county = node.select_one(".county-name")
+                if not county:
+                    raise ValueError(f"{article_id} 的縣市列缺少名稱")
+                county_count += 1
+                for anchor in node.select("a[href]"):
+                    url = canonical_url(anchor["href"])
+                    if url:
+                        source = Source(article_id, county.get_text(strip=True), url)
+                        sources.setdefault(source.key, source)
+        if county_count != 22:
+            raise ValueError(f"{article_id} 應有 22 筆縣市資料，實際 {county_count} 筆")
+    for source_id in articles[CST]["resource"]["officialSources"]:
+        url = canonical_url(catalog["sources"][source_id]["url"])
+        if not url:
+            raise ValueError(f"CST 來源網址無效：{source_id}")
+        source = Source(CST, "自閉症基金會", url, daily=True)
+        sources[source.key] = source
+    return list(sources.values())
+
+
+def read_response(request):
+    with urlopen(request, timeout=12) as response:
+        body = response.read(MAX_BYTES + 1)
+        if len(body) > MAX_BYTES:
+            raise ValueError("超過檔案大小上限")
+        return body, response.headers.get_content_type(), response.geturl()
+
+
+def select_html(body):
+    soup = BeautifulSoup(body, "html.parser")
+    for node in soup.select("script, style, template, noscript, iframe, nav, footer, "
+                            ".breadcrumb, .breadcrumbs, [hidden], [aria-hidden='true']"):
+        node.decompose()
+    title = normalize(soup.title.get_text()) if soup.title else ""
+    root = soup.select_one("#base-content, main, [role='main']") or soup.body or soup
+    return title, root
+
+
+def relevant_notice(article, title):
+    return not EXCLUDED_NOTICE.search(title) and any(
+        phrase.casefold() in title.casefold() for phrase in TOPICS[article][1]
+    )
+
+
+def index_entries(source, root, url):
+    entries = {}
+    for link in root.select("a[href]"):
+        title = normalize(link.get_text())
+        href = link["href"].strip()
+        if not 7 <= len(title) <= 180 or not href or href.startswith(("#", "javascript:")):
+            continue
+        if not relevant_notice(source.article, title):
+            continue
+        target = canonical_url(urljoin(url, href))
+        if target and source.article == CST:
+            parts = urlsplit(target)
+            if parts.hostname != "www.fact.org.tw" or parts.path != "/booking/content":
+                continue
+            target = parts._replace(query=urlencode([(k, v) for k, v in parse_qsl(parts.query) if k == "id"])).geturl()
+        if target and target != source.url:
+            entries[target] = title
+    return entries
+
+
+def inspect_page(source, body, media_type, url):
+    if not body:
+        raise ValueError("來源回應沒有內容")
+    if media_type not in {"text/html", "application/xhtml+xml"}:
+        if source.index:
+            raise ValueError("公告入口未回傳 HTML 清單")
+        if not (body.startswith((b"%PDF-", b"PK\x03\x04", b"\xd0\xcf\x11\xe0"))
+                or media_type.startswith("image/")):
+            raise ValueError(f"來源檔案格式無法確認（{media_type}）")
+        return {"hash": digest(body), "kind": "document"}
+    title, root = select_html(body)
+    text = normalize(root.get_text(" ", strip=True))
+    if len(text) < 25 or re.search(
+        r"^(?:just a moment|access denied|request rejected|attention required|找不到網頁|系統維護)", title, re.I,
+    ):
+        raise ValueError("來源回應是空白、錯誤或驗證頁")
+    if source.index:
+        hostname = urlsplit(url).hostname
+        links = [node for node in root.select("a[href]") if len(normalize(node.get_text())) >= 6]
+        if hostname != urlsplit(source.url).hostname or len(links) < 5:
+            raise ValueError("公告入口已轉址或回應缺少可辨識的清單")
+        return {"kind": "index", "entries": index_entries(source, root, url)}
+    for node in root.select("h1, h2, h3, h4, h5, h6, p, li, tr, br, div, section, dt, dd"):
+        node.append("\n")
+    lines = sorted({
+        line for part in root.get_text(" ").splitlines()
+        if (line := normalize(part)) and not NOISE.search(line)
+        and not EXCLUDED_NOTICE.search(line) and (POLICY_TEXT.search(line) or POLICY_FACT.search(line))
+        and len(line) <= 2000
+    })
+    if not lines:
+        raise ValueError("來源頁面未找到可辨識的申請、期限或額度資訊")
+    attachments = set()
+    for node in root.select("a[href]"):
+        target = canonical_url(urljoin(url, node["href"]))
+        if (target and DOCUMENT.search(urlsplit(target).path)
+                and not EXCLUDED_NOTICE.search(normalize(node.get_text()))):
+            attachments.add(target)
+    # Numbers are review hints, so the editor still compares them against the original page.
+    facts = sorted({normalize(match) for line in lines for match in POLICY_FACT.findall(line)})
+    return {
+        "kind": "page",
+        "hash": digest(json.dumps([title, lines, sorted(attachments)], ensure_ascii=False)),
+        "facts": facts[:80],
+        "attachments": sorted(attachments)[:40],
+    }
+
+
+def fetch(source):
+    request = Request(source.url, headers={"User-Agent": "Starharbor resource monitor (+https://starharbor.fyi)"})
+    try:
+        return inspect_page(source, *read_response(request)), None
+    except HTTPError as exc:
+        return None, f"HTTP {exc.code}"
+    except URLError as exc:
+        return None, str(exc.reason)[:120]
+    except (TimeoutError, OSError, ValueError) as exc:
+        return None, str(exc)[:120]
+
+
+def public_link(url):
+    return "<" + quote(url, safe=":/?&=%#@+,;-._~") + ">"
+
+
+def safe_title(title):
+    return re.sub(r"[@<>\[\]`!#*_|]", "", normalize(title))[:180]
+
+
+def change_for(source, old, new):
+    if old["kind"] == new["kind"] == "index":
+        changes = [
+            f"{'更新公告標題' if url in old['entries'] else '新出現在公告清單'}："
+            f"{safe_title(title)} {public_link(url)}"
+            for url, title in sorted(new["entries"].items())
+            if old["entries"].get(url) != title
+        ]
+        return changes
+    if old.get("hash") == new.get("hash") and old["kind"] == new["kind"]:
+        return []
+    if "document" in {old["kind"], new["kind"]}:
+        return ["來源檔案內容或格式變動，請核對原檔"]
+    lines = ["來源頁面內容有變動"]
+    before = sorted(set(old.get("facts", [])) - set(new.get("facts", [])))
+    after = sorted(set(new.get("facts", [])) - set(old.get("facts", [])))
+    if before or after:
+        lines.append(f"頁面摘出的日期／額度線索：原有 {'、'.join(before[:12]) or '—'} → 新見 {'、'.join(after[:12]) or '—'}")
+    if old.get("attachments") != new.get("attachments"):
+        lines.append("頁面的附件連結有變動")
+    return lines
+
+
+def openfun_records(token, today):
+    cutoff = (today - timedelta(days=45)).isoformat()
+    window = (today - timedelta(days=14)).isoformat()
+    result = {}
+    for article, (_, phrases) in TOPICS.items():
+        query = {
+            "size": 100,
+            "track_total_hits": True,
+            "_source": ["id", "title", "source_url", "published_time", "modified_time", "index_time"],
+            "sort": [{"index_time": "asc"}, {"id.keyword": "asc"}],
+            "query": {"bool": {
+                "must": [{"bool": {"should": [{"match_phrase": {"title": phrase}} for phrase in phrases],
+                                   "minimum_should_match": 1}}],
+                "filter": [
+                    {"bool": {"should": [{"range": {field: {"gte": window}}}
+                                         for field in ("index_time", "published_time", "modified_time")],
+                              "minimum_should_match": 1}},
+                    {"bool": {"should": [{"range": {field: {"gte": cutoff}}}
+                                         for field in ("published_time", "modified_time", "time")],
+                              "minimum_should_match": 1}},
+                ],
+            }},
+        }
+        for _ in range(20):
+            request = Request(OPENFUN, data=json.dumps(query).encode(),
+                              headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+            body, _, _ = read_response(request)
+            payload = json.loads(body)
+            if payload.get("timed_out") or payload.get("_shards", {}).get("failed"):
+                raise ValueError("歐噴回應只包含部分結果")
+            hits = payload["hits"]["hits"]
+            for hit in hits:
+                record = hit["_source"]
+                url = canonical_url(record.get("source_url") or "")
+                if (url and record.get("title") and record.get("id")
+                        and relevant_notice(article, normalize(record["title"]))):
+                    result[f"{article} {record['id']}"] = {
+                        "article": article, "url": url, "title": normalize(record["title"]),
+                        "revision": record.get("modified_time"), "seen_on": today.isoformat(),
+                    }
+            if len(hits) < query["size"]:
+                break
+            query["search_after"] = hits[-1]["sort"]
+        else:
+            raise ValueError("歐噴結果超過每主題 2,000 筆，未採用部分結果")
+    return result
+
+
+def section_for(source, lines):
+    label = TOPICS[source.article][0]
+    return [f"**{label} · {source.name}**", f"原始來源 {public_link(source.url)}",
+            f"星泊文章 {public_link(f'{BASE}/article/{source.article}/')}",
+            *(f"- {line}" for line in lines)]
+
+
+def scan(catalog, state, today):
+    monday = (today - timedelta(days=today.weekday())).isoformat()
+    previous = state.get("sources", {})
+    sources = sources_from_catalog(catalog)
+    selected = [source for source in sources
+                if source.daily or previous.get(source.key, {}).get("week") != monday]
+    updated = {source.key: previous[source.key] for source in sources if source.key in previous}
+    findings, failures = [], []
+    with ThreadPoolExecutor(max_workers=8) as workers:
+        for source, (snapshot, error) in zip(selected, workers.map(fetch, selected)):
+            prior = previous.get(source.key, {})
+            if error:
+                failures.append(f"{source.name}　{source.url}　{error}")
+                # Retry weekly checks on their regular cadence. Keep the last good snapshot.
+                count = prior.get("errors", 0) + int(prior.get("error_day") != today.isoformat())
+                updated[source.key] = {
+                    **prior, "week": monday, "errors": count, "error_day": today.isoformat(),
+                }
+                if count >= 2 and not prior.get("error_reported"):
+                    findings.append(section_for(source, ["連續兩次檢查無法讀取，請人工確認連結或來源狀態"]))
+                    updated[source.key]["error_reported"] = True
+                continue
+            if "snapshot" in prior:
+                old = prior["snapshot"]
+                lines = change_for(source, old, snapshot)
+                if lines:
+                    findings.append(section_for(source, lines))
+                if old["kind"] == snapshot["kind"] == "index":
+                    snapshot["entries"] = {**old["entries"], **snapshot["entries"]}
+            updated[source.key] = {"snapshot": snapshot, "week": monday}
+
+    next_state = {"version": 1, "sources": updated, "openfun": state.get("openfun")}
+    token = os.environ.get("OPENFUN_API_TOKEN")
+    status = "未設定，已檢查直接來源"
+    if token:
+        try:
+            records = openfun_records(token, today)
+        except (URLError, OSError, ValueError, KeyError, TypeError) as exc:
+            status = f"查詢失敗（{type(exc).__name__}），已保留上次歐噴檢查結果"
+        else:
+            past = state.get("openfun")
+            if past is not None:
+                for key, item in sorted(records.items()):
+                    old = past.get(key)
+                    if old and all(old.get(field) == item[field] for field in ("title", "url", "revision")):
+                        continue
+                    source = Source(item["article"], "歐噴公告索引", item["url"])
+                    kind = "公告索引資料有變動" if old else "新索引到的相關公告"
+                    findings.append(section_for(source, [f"{kind}：{safe_title(item['title'])}"]))
+                cutoff = (today - timedelta(days=60)).isoformat()
+                records = {**{key: item for key, item in past.items() if item["seen_on"] >= cutoff}, **records}
+            next_state["openfun"] = records
+            status = f"已檢查，保留 {len(records)} 筆近期待比對公告"
+    return next_state, {
+        "checked": len(selected), "success": len(selected) - len(failures),
+        "failed": failures, "openfun": status, "findings": findings,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--state", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--date", type=date.fromisoformat, required=True)
+    args = parser.parse_args()
+    state = json.loads(args.state.read_text()) if args.state.exists() else {"version": 1}
+    if state.get("version") != 1:
+        raise ValueError("無法讀取監測狀態的版本")
+    catalog = json.loads((ROOT / "catalog.json").read_text())
+    next_state, report = scan(catalog, state, args.date)
+    args.output.mkdir(parents=True, exist_ok=True)
+    (args.output / "state.json").write_text(json.dumps(next_state, ensure_ascii=False, sort_keys=True))
+    (args.output / "report.json").write_text(json.dumps(report, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

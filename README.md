@@ -95,3 +95,11 @@ python3 build-content.py --check
 ## 插畫
 
 [原型插畫](assets/together.webp)以內建 ImageGen 生成。生成提示為暖米色與墨綠的台灣兒童繪本剪紙／水粉風格，描繪一位家長陪孩子坐在居家地毯上看圖卡，孩子主動指向自己的選擇。插畫無文字與標誌，以橫幅裁切可保留親子互動。
+
+## 資源來源定期複查
+
+[資源監測工作流程](.github/workflows/resource-monitor.yml)每天臺灣時間約 07:23 啟動，可從 GitHub Actions 手動執行。每天檢查列入監測的特教公告入口及 WHO CST 主辦單位的課程頁。每週第一次執行時，再檢查特教鑑定、早療費用與交通補助、愛心卡三篇縣市表列出的來源。
+
+第一次取得來源時建立比較基準。後續發現公告新條目、頁面或文件內容變動，或來源連續兩次讀取失敗，會建立標有 `resource-update` 的 Issue，列出原文與對應的星泊文章。確認期限、額度或資格後，再從原文更新網站。每次成功與失敗的來源記在工作流程摘要，抓取失敗會保留上次可用的基準。`resource-monitor-state` 分支保存比較資料。
+
+可在 GitHub Actions 的 repository secrets 加入 `OPENFUN_API_TOKEN`，讓工作流程一併搜尋歐噴資料庫近期特教、早療補助、愛心卡與 CST 公告。未設定時依原始來源繼續監測。整個工作流程不需要 OpenAI API。

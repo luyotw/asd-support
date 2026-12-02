@@ -1,0 +1,96 @@
+"""Regression checks for change filtering and safe retries."""
+import json
+import os
+import unittest
+from datetime import date
+from unittest.mock import patch
+
+import check_resources as monitor
+import resource_monitor_github as github
+
+
+class ResourceMonitorTest(unittest.TestCase):
+    def test_relevant_policy_change_and_unrelated_news(self):
+        source = monitor.Source(monitor.CARD, "範例", "https://example.org/card")
+
+        def page(points, news):
+            html = (f"<title>愛心卡</title><main><p>設籍本縣的身心障礙者可申請愛心卡，每月補助 <b>{points}</b> 點。</p>"
+                    f"<p>{news}</p><footer>瀏覽人次 123</footer></main>")
+            return monitor.inspect_page(source, html.encode(), "text/html", source.url)
+
+        old = page(300, "開放全新藝文展覽")
+        self.assertEqual(monitor.change_for(source, old, page(300, "本週舉辦海邊音樂節")), [])
+        self.assertIn("300 點 → 新見 500 點", monitor.change_for(source, old, page(500, "新聞"))[1])
+
+    def test_index_ignores_rosters_and_keeps_known_entries_through_rotation(self):
+        source = monitor.Source(monitor.ASSESSMENT, "範例", "https://example.org/news", daily=True, index=True)
+        html = "<main>" + "".join(f'<a href="/{i}">網站導覽選單 {i}</a>' for i in range(5))
+        html += '<a href="/apply">特教鑑定安置實施計畫</a><a href="/list">特教鑑定安置名冊</a></main>'
+        first = monitor.inspect_page(source, html.encode(), "text/html", source.url)
+        self.assertEqual(first["entries"], {"https://example.org/apply": "特教鑑定安置實施計畫"})
+        with self.assertRaisesRegex(ValueError, "回應缺少"):
+            monitor.inspect_page(source, b"<main>Unexpected server response without the listings.</main>",
+                                 "text/html", source.url)
+
+        with self.assertRaisesRegex(ValueError, "未回傳 HTML"):
+            monitor.inspect_page(source, b"%PDF-1.5", "application/pdf", source.url)
+
+        next_index = {"kind": "index", "entries": {"https://example.org/apply2": "第二梯次鑑定安置計畫"}}
+        with (patch.object(monitor, "sources_from_catalog", return_value=[source]),
+              patch.object(monitor, "fetch", side_effect=[(first, None), (next_index, None), (first, None)]),
+              patch.dict(os.environ, {"OPENFUN_API_TOKEN": ""})):
+            state, initial = monitor.scan({}, {}, date(2026, 12, 1))
+            state, changed = monitor.scan({}, state, date(2026, 12, 2))
+            _, repeated = monitor.scan({}, state, date(2026, 12, 3))
+        self.assertEqual(initial["findings"], [])
+        self.assertEqual(len(changed["findings"]), 1)
+        self.assertEqual(repeated["findings"], [])
+
+    def test_weekly_failure_preserves_the_good_snapshot(self):
+        source = monitor.Source(monitor.SUBSIDY, "範例", "https://example.org/grant")
+        old = {"kind": "document", "hash": "original"}
+        with (patch.object(monitor, "sources_from_catalog", return_value=[source]),
+              patch.object(monitor, "fetch", side_effect=[(old, None), (None, "HTTP 503"),
+                           ({"kind": "document", "hash": "updated"}, None)]) as fetch,
+              patch.dict(os.environ, {"OPENFUN_API_TOKEN": ""})):
+            state, _ = monitor.scan({}, {}, date(2026, 11, 30))
+            state, daily = monitor.scan({}, state, date(2026, 12, 1))
+            state, outage = monitor.scan({}, state, date(2026, 12, 7))
+            self.assertEqual(state["sources"][source.key]["snapshot"], old)
+            _, resumed = monitor.scan({}, state, date(2026, 12, 14))
+        self.assertEqual(daily["checked"], 0)
+        self.assertEqual(outage["success"], 0)
+        self.assertEqual(fetch.call_count, 3)
+        self.assertEqual(len(resumed["findings"]), 1)
+
+    def test_issue_creation_can_resume_after_the_final_state_save_fails(self):
+        saved = {"version": 1, "sources": {}, "pending": {
+            "date": "2026-12-03", "run_url": "https://github.com/starharbor/example/actions/runs/1",
+            "findings": [["星泊文章及連結", "- 新增受理日期"]],
+        }}
+        posted = []
+        persisted = json.dumps(saved)
+
+        def api(path, payload=None, method=None, **_kwargs):
+            if "/labels?" in path:
+                return [[{"name": github.LABEL}]]
+            if "/issues?" in path:
+                return [posted]
+            if path.endswith("/issues"):
+                posted.append(payload)
+                return {"html_url": "https://github.com/starharbor/example/issues/1"}
+            if method == "PUT" and len(posted) == 1:
+                return {"content": {"sha": "final"}}
+            self.fail(f"Unexpected request: {path}")
+
+        with patch.object(github, "api", side_effect=api):
+            with patch.object(github, "save_state", side_effect=RuntimeError("state unavailable")):
+                with self.assertRaisesRegex(RuntimeError, "state unavailable"):
+                    github.deliver_pending("repos/starharbor/example", saved, "pending-sha")
+            self.assertEqual(github.deliver_pending("repos/starharbor/example", json.loads(persisted),
+                                                    "pending-sha"), "final")
+        self.assertEqual(len(posted), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

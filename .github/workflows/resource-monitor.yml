@@ -1,0 +1,45 @@
+name: Monitor Starharbor resource sources
+
+on:
+  schedule:
+    - cron: '23 23 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: starharbor-resource-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Prepare monitor
+        run: |
+          python -m pip install -r scripts/resource-monitor-requirements.txt
+          echo "MONITOR_DIR=$RUNNER_TEMP/starharbor-resource-monitor" >> "$GITHUB_ENV"
+          echo "MONITOR_DATE=$(TZ=Asia/Taipei date +%F)" >> "$GITHUB_ENV"
+      - name: Test change detection and issue recovery
+        run: python -B -m unittest discover -s scripts
+      - name: Load the last saved comparison baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/resource_monitor_github.py load "$MONITOR_DIR"
+      - name: Check resource sources
+        env:
+          OPENFUN_API_TOKEN: ${{ secrets.OPENFUN_API_TOKEN }}
+        run: python scripts/check_resources.py --date "$MONITOR_DATE" --state "$MONITOR_DIR/previous.json" --output "$MONITOR_DIR"
+      - name: Open review issues and save the baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/resource_monitor_github.py publish "$MONITOR_DIR"
