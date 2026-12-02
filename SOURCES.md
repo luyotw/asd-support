@@ -240,7 +240,7 @@ Rhythmic Relating原文屬Hypothesis and Theory類型；S30亦含研究整合與
 | early-intervention-aac | S58、S72、S76 | 諮詢用的多元溝通例子，保留小樣本限制。 補入S72的指定範圍。 本輪補入S76的臺灣內容。 |
 | early-intervention-preschool-support | S54、S55 | 明列 ASD 教育鑑定、二歲起學前特教及 IEP。 |
 | early-intervention-first-grade-transition | S59、S55 | 自閉症孩子升小一時的轉銜會議、需求交接、IEP 及原創家長筆記。 |
-| early-intervention-choose-services | S53、S174 | 依生活需求與團隊討論專業分工及轉介。臺大分工限院方示例。 |
+| early-intervention-choose-services | S53、S174 | 依生活需求討論語言、職能、物理治療及臨床心理的分工與轉介。臺大分工限院方示例。 |
 | early-intervention-review-progress | S57、S94、S175、S176 | 討論目標、不同生活情境的觀察，以及何時回看；案例僅呈現實務歷程。 |
 | early-intervention-plan-frequency | S57、S176–S178、S191 | 分開呈現跨方案統合結果及特定密集方案的觀察研究，保留家長排課實例。 |
 | early-intervention-individual-or-group | S72、S175、S179 | 用臺灣幼兒個案與 5–7 歲小型試驗說明形式及目標。 |
