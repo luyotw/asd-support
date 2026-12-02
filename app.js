@@ -11,6 +11,7 @@ const iconPaths = {
   folder: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>',
   bookmark: '<path d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16l-6-4-6 4z"/>',
   user: '<circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/>',
+  settings: '<path d="M9.7 3h4.6l.5 2.4 1.6.9 2.3-.8 2.3 4-1.8 1.6v1.8l1.8 1.6-2.3 4-2.3-.8-1.6.9-.5 2.4H9.7l-.5-2.4-1.6-.9-2.3.8-2.3-4 1.8-1.6v-1.8L3 9.5l2.3-4 2.3.8 1.6-.9Z"/><circle cx="12" cy="12" r="3"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
   up: '<path d="M12 20V5m-6 6 6-6 6 6"/>',
   back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
@@ -65,7 +66,7 @@ const guideTitle = "成長指南";
 const navItems = [
   ["home", "home", "首頁"], ["library", "book", guideTitle, "指南"],
   ["resources", "folder", "資源專區", "資源"], ["saved", "bookmark", "收藏"],
-  ["settings", "user", "我的設定", "設定"],
+  ["settings", "settings", "我的設定", "設定"],
 ];
 const categoryById = Object.fromEntries(categories.map(category => [category.id, category]));
 const resourceGroupById = Object.fromEntries(resourceGroups.map(group => [group.id, group]));
@@ -287,7 +288,6 @@ function shell(active, content) {
     <aside class="sidebar">
       ${brand()}
       <nav class="desktop-nav" aria-label="主要導覽">${navItems.map(item => navLink(item, active)).join("")}</nav>
-      <div class="side-note"><span class="side-icon">${icon("lock")}</span><div><strong>資料留在你的裝置</strong><a href="#settings">管理本機資料 ${icon("chevron")}</a></div></div>
     </aside>
     <div class="body">
       <header class="topbar">
@@ -310,7 +310,7 @@ function welcome() {
     <main id="main" tabindex="-1" class="welcome">
       <div class="welcome-copy">
         <p class="kicker"><span></span> 給自閉症（ASD）孩子的照顧者</p>
-        <h1>從今天的日常，<br>找到一點支持。</h1>
+        <h1>找到孩子現階段<br>用得上的資源</h1>
         <p class="intro">從出門準備、溝通到睡前，挑出你想先處理的生活情境，找到適合一起試試的小步驟。</p>
         <div class="welcome-actions">
           <button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>

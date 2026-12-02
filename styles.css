@@ -63,18 +63,12 @@ img { display: block; max-width: 100%; }
 .shell { --rail: 230px; min-height: 100svh; padding-left: var(--rail); }
 .sidebar { position: fixed; inset: 0 auto 0 0; background: var(--sidebar); width: var(--rail); padding: 29px 19px 24px; border-right: 1px solid var(--line); display: flex; flex-direction: column; }
 .sidebar .brand { margin: 0 8px; }
-.desktop-nav { display: grid; gap: 6px; margin-top: 53px; }
+.desktop-nav { display: flex; flex: 1; flex-direction: column; gap: 6px; margin-top: 53px; }
 .nav-link { display: flex; align-items: center; min-height: 48px; padding: 0 13px; gap: 12px; border-radius: 10px; color: var(--muted); font-size: .91rem; font-weight: 650; }
 .nav-link:hover { background: #e8ede2; color: var(--green); }
 .nav-link.active { background: var(--selected); color: #214b35; }
 .nav-link.active::after { content: ""; width: 5px; height: 5px; border-radius: 50%; background: #42684d; margin-left: auto; }
-.side-note { display: flex; align-items: center; gap: 10px; margin-top: auto; padding: 12px 10px 8px; background: #e8ebdf; border: 1px solid #dfe3d6; border-radius: 13px; }
-.side-icon { display: grid; place-items: center; width: 34px; height: 34px; background: #f8f8f0; border-radius: 9px; color: #406047; flex-shrink: 0; }
-.side-icon .icon { width: 17px; height: 17px; }
-.side-note strong { display: block; font-size: .75rem; }
-.side-note a { display: inline-flex; align-items: center; min-height: 32px; font-size: .72rem; color: var(--muted); }
-.side-note a:hover { text-decoration: underline; }
-.side-note a .icon { width: 12px; height: 12px; }
+.desktop-nav .nav-link[href="#settings"] { margin-top: auto; border: 1px solid var(--line); }
 .topbar { min-height: 70px; padding: 0 clamp(24px,5vw,74px); display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid var(--soft-line); background: #faf9f4; }
 .breadcrumb { font-size: .86rem; font-weight: 650; color: var(--muted); }
 .top-actions { display: flex; align-items: center; gap: 13px; }
