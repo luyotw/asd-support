@@ -4091,6 +4091,90 @@
       "currencyEvidence": "作者報告短期自責指標有組間差異、反芻未見明確差異。樣本小，未驗證長期效果或本篇居家練習；不引用原文有歧義的顯著性數字。",
       "sourceAudience": "伊朗德黑蘭 30 位自閉症學生的母親參與前後測，介入組接受團體 ACT，對照組未介入。",
       "reuseStatus": "attributed-summary"
+    },
+    "mohw-autistic-youth-violence-toward-parents": {
+      "name": "孩子對家長動粗時的安全與跨專業協助",
+      "originalTitle": "當孩子成為家庭暴力行為人 如何協助親子走過家庭風暴",
+      "authors": "衛生福利部保護服務司",
+      "publisher": "衛生福利部",
+      "version": "2025-07-28 更新",
+      "description": "臺灣衛福部保護服務司訪問三軍總醫院北投分院兒童心智科鄒輝穎醫師等專業人員，內容明列兒少對親屬施暴事件中的自閉症支持需求。",
+      "rights": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。",
+      "attribution": "衛生福利部保護服務司，《當孩子成為家庭暴力行為人 如何協助親子走過家庭風暴》。",
+      "url": "https://www.mohw.gov.tw/cp-7176-83195-1.html",
+      "auditId": "S209",
+      "scope": "asd",
+      "scopeEvidence": "臺灣衛福部保護服務司訪問三軍總醫院北投分院兒童心智科鄒輝穎醫師等專業人員，內容明列兒少對親屬施暴事件中的自閉症支持需求。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "限兒童心智科鄒輝穎醫師談有自閉症等身心需求兒少的家庭處境，以及衛福部談醫療與社政合作。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "提供臺灣家長跨專業求助的背景。整體通報統計涵蓋多種身心處境，無法據此推估自閉症孩子的暴力比例或判斷 3C 因果。",
+      "reuseStatus": "attributed-summary"
+    },
+    "raising-children-autistic-meltdown-safety": {
+      "name": "自閉症兒少情緒失控時如何確保安全",
+      "originalTitle": "Autistic meltdowns: why they happen & what to do",
+      "authors": "Raising Children Network",
+      "publisher": "Raising Children Network",
+      "version": "原文未標日期",
+      "description": "澳洲 Raising Children Network 面向自閉症兒童和青少年的照顧者撰寫的情緒失控衛教。",
+      "rights": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。",
+      "attribution": "Raising Children Network，《Autistic meltdowns: why they happen & what to do》。",
+      "url": "https://raisingchildren.net.au/autism/behaviour/common-concerns/meltdowns-autistic-children-teenagers",
+      "auditId": "S210",
+      "scope": "asd",
+      "scopeEvidence": "澳洲 Raising Children Network 面向自閉症兒童和青少年的照顧者撰寫的情緒失控衛教。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "限 What to do during a meltdown 與 Getting professional support。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "提供照顧者當下減少刺激及確認安全的做法。屬衛教，未評估收手機引發的攻擊或比較個別危機做法的效果。",
+      "reuseStatus": "attributed-summary"
+    },
+    "autism-speaks-family-crisis-plan": {
+      "name": "自閉症家庭如何與支援團隊擬定安全計畫",
+      "originalTitle": "Planning for a crisis",
+      "authors": "Autism Speaks",
+      "publisher": "Autism Speaks",
+      "version": "原文未標日期",
+      "description": "Autism Speaks 自閉症兒少行為支持工具包中的家庭危機規劃節選。",
+      "rights": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。",
+      "attribution": "Autism Speaks，《Planning for a crisis》。",
+      "url": "https://www.autismspeaks.org/tool-kit-excerpt/planning-crisis",
+      "auditId": "S211",
+      "scope": "asd",
+      "scopeEvidence": "Autism Speaks 自閉症兒少行為支持工具包中的家庭危機規劃節選。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "限 How to create a crisis plan、Know ways to calm an escalating situation 中由家庭與團隊共同規劃安全的建議。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "用於事前安全計畫與降溫原則。文章採臺灣求援管道，未採其他地區制度及限制性處置。",
+      "reuseStatus": "attributed-summary"
+    },
+    "aap-radesky-autism-media-timers": {
+      "name": "自閉症孩子使用 3C 時的視覺時間提示",
+      "originalTitle": "How should I handle my child’s media use if they have autism spectrum disorder?",
+      "authors": "Jenny Radesky, MD, FAAP",
+      "publisher": "HealthyChildren.org（美國兒科學會）",
+      "version": "2023-03-29 更新",
+      "description": "美國兒科學會的家長衛教，由發展行為兒科醫師 Jenny Radesky 撰寫，主題為自閉症孩子的數位媒體使用。",
+      "rights": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。",
+      "attribution": "Jenny Radesky, MD, FAAP，《How should I handle my child’s media use if they have autism spectrum disorder?》。",
+      "url": "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/How-should-I-handle-my-child%E2%80%99s-media-use-autism-spectrum-disorder.aspx",
+      "auditId": "S212",
+      "scope": "asd",
+      "scopeEvidence": "美國兒科學會的家長衛教，由發展行為兒科醫師 Jenny Radesky 撰寫，主題為自閉症孩子的數位媒體使用。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "限 More media use tips for parents of children with ASD 中的視覺計時與行程提示。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "提供可在平靜時安排的轉換輔助。來源未評估視覺計時能否處理已經動手的情況。",
+      "reuseStatus": "attributed-summary"
     }
   },
   "articles": [
@@ -10727,6 +10811,7 @@
       "category": "caregiver",
       "title": "照顧到快撐不住，今天可以先找誰",
       "ages": [
+        "未滿 2 歲",
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
@@ -10750,7 +10835,7 @@
       "sourceSection": "僅核KCL所收錄的作者完整摘要：研究目的、對照、樣本、主要結果及限制；不放行正文、治療課程、手冊或量表。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "目錄年齡按自閉症孩子的家庭階段標示。臺灣壓力研究以幼兒母親為樣本，家長求助方式可按家庭情況選用。",
+      "ageNote": "孩子任何成長階段的家長都可閱讀，包含剛開始擔心發展或正在等評估的家庭。文中臺灣壓力研究以幼兒母親為樣本。",
       "reviewChecked": "2026-12-03",
       "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
       "sections": [
@@ -10820,6 +10905,7 @@
       "category": "caregiver",
       "title": "想為自己找心理諮商，第一次可以怎麼開口",
       "ages": [
+        "未滿 2 歲",
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
@@ -10842,7 +10928,7 @@
       "sourceSection": "僅核KCL所收錄的作者完整摘要：研究目的、對照、樣本、主要結果及限制；不放行正文、治療課程、手冊或量表。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "2–17 歲是照顧者的閱讀分組，本文談的是家長本人的求助。成人諮商的受理條件由服務端確認。",
+      "ageNote": "適讀年齡依孩子的年齡標示，本文談的是家長本人的求助。從開始擔心孩子的發展起，家長就可以為自己找支持。",
       "reviewChecked": "2026-12-03",
       "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
       "sections": [
@@ -10906,6 +10992,7 @@
       "category": "caregiver",
       "title": "確診後一直怪自己，下一步可以先做什麼",
       "ages": [
+        "未滿 2 歲",
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
@@ -10940,7 +11027,7 @@
       "sourceSection": "第 3.4.3、3.4.4、3.4.6 和第 4.1 節的作者綜整，限不確定、內疚、自責及支持，排除引言及表格。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "2–17 歲是自閉症孩子家庭的閱讀分組。臺灣訪談主要為學齡自閉症孩子的母親。本文的關懷練習面向家長，適用情境依個人狀況調整。",
+      "ageNote": "適讀年齡從孩子出生起算。等待評估時，如果已因孩子的發展而自責，也可參考文中的家長練習。文中臺灣訪談主要為學齡自閉症孩子的母親。",
       "reviewChecked": "2026-12-03",
       "reviewScope": "日常段落聚焦確診後的自責與反覆回想，並呈現自我關懷的觀點與研究限制。文中的示例句與向專業求助的說法為編輯原創。",
       "sections": [
@@ -11124,7 +11211,7 @@
         "9–12 歲",
         "13–17 歲"
       ],
-      "summary": "孩子反覆因遊戲睡不夠、到校困難，或明知有後果仍很難停下時，可以先辨認受影響的生活，再帶著具體情況找專業評估。",
+      "summary": "一說要關遊戲或收手機，孩子就打人或讓家人怕受傷，先確保安全，再找人一起處理。若 3C 使用已反覆影響睡眠或到校，也可從生活變化判斷何時求助。",
       "related": "murray-autism-problematic-internet-gaming",
       "situations": [
         "routines",
@@ -11140,21 +11227,69 @@
         "遊戲成癮",
         "睡眠",
         "拒學",
-        "兒童心智科"
+        "兒童心智科",
+        "收手機",
+        "3C衝突",
+        "爆怒",
+        "打媽媽",
+        "動粗",
+        "攻擊行為"
       ],
       "sourceSection": "結果中的 Clinical Studies 與討論的研究限制，限自閉症樣本及生活功能的概念。",
       "status": "trial",
       "ageBasis": "editorial-context",
       "ageNote": "6–17 歲是家長和孩子一起回顧作息與求助的情境分組。原研究包含不同年齡、量表與用途；年齡標示不等於診斷條件。",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "reviewScope": "自閉症兒少的媒體使用、情緒失控時的安全與跨專業求助。臺灣衛福部資料只採兒童心智科醫師談及自閉症與家庭暴力求助的範圍。3C 情境、求助說法與收尾示例為編輯整理。",
       "sections": [
+        {
+          "heading": "一收手機就打人，先確保人安全",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>先停下收手機的動作。</strong> 孩子已揮手、追人或動手時，先拉開距離，暫停講道理、催促和搶手機。需要開口時，一個人用短句說「我先退開」。",
+              "<strong>讓自己和其他孩子離開衝突現場。</strong> 有安全路線就先移到安全處，請附近可信任的大人來協助。避免圍住孩子或試著壓制他。你和孩子的安全都重要。",
+              "<strong>有立即人身危險就打 110。</strong> 有人重傷或需要緊急救護時打 <a href=\"https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf#page=6\" target=\"_blank\" rel=\"noopener noreferrer\">119</a>。說清楚地址、誰可能受傷，並告知孩子是自閉症和他能理解的溝通方式。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "raising-children-autistic-meltdown-safety",
+              "section": "限 What to do during a meltdown 與 Getting professional support。",
+              "text": "澳洲 Raising Children Network 的自閉症兒少衛教，將安全放在情緒失控時的第一位，建議減少周圍的聲音與交談，留空間並避免碰觸孩子。"
+            }
+          ]
+        },
+        {
+          "heading": "已經動手過，可以直接找人一起處理",
+          "paragraphs": [
+            "被自己的孩子打到，會怕下一次再發生很正常。可以直接約原本追蹤的兒童心智科或兒童青少年精神科。想了解怎麼保護自己和其他家人、能找哪些在地社工資源，可以打 <a href=\"https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html\" target=\"_blank\" rel=\"noopener noreferrer\">113 保護專線</a> 諮詢。衛福部提供全天免費服務。"
+          ],
+          "list": {
+            "items": [
+              "<strong>掛號時就說有人被打。</strong> 例如「孩子是自閉症，昨天叫他關遊戲時他打我，上週也有一次。我怕下次有人受傷，想請你們和我們一起做安全計畫。」知道幾次就說幾次，手上沒有完整紀錄也可以先求助。",
+              "<strong>先說好下一次怎麼退開、找誰。</strong> 和醫療團隊或社工一起寫下開始升高的訊號、家人可以去哪裡、誰能來接手，以及什麼情況要立即求援。也可請醫療團隊一起看睡眠、情緒或活動轉換等困難。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "mohw-autistic-youth-violence-toward-parents",
+              "section": "限兒童心智科鄒輝穎醫師談有自閉症等身心需求兒少的家庭處境，以及衛福部談醫療與社政合作。",
+              "text": "衛福部資料中，兒童心智科鄒輝穎醫師談到，兒少對家人動粗的事件可能涉及自閉症等不同支持需求，家長也可能因壓力或怕被責怪而難以開口。衛福部呼籲及早連結醫療與社政協助。"
+            },
+            {
+              "id": "autism-speaks-family-crisis-plan",
+              "section": "限 How to create a crisis plan、Know ways to calm an escalating situation 中由家庭與團隊共同規劃安全的建議。",
+              "text": "Autism Speaks 的家庭危機規劃建議家長和支援團隊一起辨認行為升高的訊號，先寫好不同情況下誰負責、怎麼保護在場的人。"
+            }
+          ]
+        },
         {
           "heading": "看日常受影響的程度和頻率",
           "list": {
             "items": [
               "家長常說的「3C 成癮」可能指遊戲、短影片或其他上網活動。世界衛生組織 ICD-11 的<a href=\"https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder\" target=\"_blank\" rel=\"noopener noreferrer\">遊戲障礙</a>特指遊戲，評估時會看控制困難、遊戲優先於其他活動、出現後果仍持續，以及生活功能是否明顯受影響。",
-              "可以先分辨孩子是遇到一次難轉換，還是已連續因使用而睡不夠、起不來、錯過上學或很多原本會做的事。把使用情境和影響帶給專業人員，有助於確認什麼最需要處理。",
+              "可以先分辨孩子是遇到一次難轉換，還是已連續因使用而睡不夠、起不來、錯過上學或很多原本會做的事。把使用情境和影響帶給專業人員，有助於確認什麼最需要處理。 關螢幕時爆怒或動手，已經值得求助；是否有遊戲障礙，交由專業人員按整體情況評估。",
               "問問孩子是想接著跟朋友玩、放鬆，還是白天在學校很難熬。溝通、學習和求助功能可以保留，先處理造成困擾的休閒使用。"
             ]
           },
@@ -11175,12 +11310,12 @@
           ]
         },
         {
-          "heading": "先保住一個生活環節，再決定要不要就醫",
+          "heading": "安全穩定後，和孩子試一個收尾方式",
           "list": {
             "ordered": true,
             "items": [
               "<strong>只記會影響下一步的資訊。</strong> 例如兩三個晚上各記「在玩什麼、何時開始睡、隔天出門有什麼困難」。這能幫你分出要先談睡前時段、遊戲隊友約定，或是學校壓力。",
-              "<strong>在平靜時先改一件事。</strong> 例如先和孩子談把組隊時間提早，保住隔天要起床的時間。把他的困難一起寫進約定，之後回看睡眠或到校有沒有變化。",
+              "<strong>在平靜時先改一件事。</strong> 先約定一個孩子理解的結束點，例如這局結束或到存檔點，再一起排好接下來要做的事。孩子看得懂圖像倒數的話，可以搭配視覺計時器。曾因收手機受傷的家庭，可先和團隊討論怎麼安全地開始。",
               "<strong>生活反覆受影響時約專業評估。</strong> 可先找原來追蹤的兒童心智科、兒童青少年精神科，或有 ASD 與問題性網路使用經驗的心理師。可以說「孩子是自閉症，最近兩週因晚上玩遊戲多次起不來。我想一起評估睡眠、情緒和網路使用。」若受影響已很明顯，可直接預約。",
               "<strong>和專業人員約好怎麼分工。</strong> 例如由醫療團隊釐清睡眠和情緒，由家長和孩子選一項要調整的休閒使用，約定下次怎麼判斷有沒有好轉。也可詢問心理師，家長或老師能怎麼配合孩子的溝通和轉換需求。"
             ]
@@ -11192,10 +11327,18 @@
                 "muris-autism-digital-use-model"
               ]
             }
+          ],
+          "sourceNotes": [
+            {
+              "id": "aap-radesky-autism-media-timers",
+              "section": "限 More media use tips for parents of children with ASD 中的視覺計時與行程提示。",
+              "text": "美國兒科學會的家長衛教中，發展行為兒科醫師 Jenny Radesky 建議用看得到剩餘時間的提示，協助自閉症孩子理解 3C 使用何時結束。"
+            }
           ]
         }
       ],
       "relatedArticles": [
+        "understanding-unmet-needs",
         "prevent-problematic-screen-use",
         "when-to-consider-child-psychotherapy",
         "choose-autism-informed-psychologist",

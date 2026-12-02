@@ -4656,7 +4656,91 @@
         "caregiver-after-asd-diagnosis"
       ],
       "permission": "以原創文字獨立概述已核對的觀點或研究事實，署名並附原文連結。改作授權未確認。"
+    },
+    {
+      "id": "S209",
+      "title": "當孩子成為家庭暴力行為人 如何協助親子走過家庭風暴",
+      "url": "https://www.mohw.gov.tw/cp-7176-83195-1.html",
+      "authors": "衛生福利部保護服務司",
+      "date": "2025-07-28 更新",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-screen-conflict-and-family-safety",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣衛福部保護服務司訪問三軍總醫院北投分院兒童心智科鄒輝穎醫師等專業人員，內容明列兒少對親屬施暴事件中的自閉症支持需求。",
+      "readScope": "限兒童心智科鄒輝穎醫師談有自閉症等身心需求兒少的家庭處境，以及衛福部談醫療與社政合作。",
+      "sections": "限兒童心智科鄒輝穎醫師談有自閉症等身心需求兒少的家庭處境，以及衛福部談醫療與社政合作。",
+      "reason": "提供臺灣家長跨專業求助的背景。整體通報統計涵蓋多種身心處境，無法據此推估自閉症孩子的暴力比例或判斷 3C 因果。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。本篇未依改作授權使用。"
+    },
+    {
+      "id": "S210",
+      "title": "Autistic meltdowns: why they happen & what to do",
+      "url": "https://raisingchildren.net.au/autism/behaviour/common-concerns/meltdowns-autistic-children-teenagers",
+      "authors": "Raising Children Network",
+      "date": "原文未標日期",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-screen-conflict-and-family-safety",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "澳洲 Raising Children Network 面向自閉症兒童和青少年的照顧者撰寫的情緒失控衛教。",
+      "readScope": "限 What to do during a meltdown 與 Getting professional support。",
+      "sections": "限 What to do during a meltdown 與 Getting professional support。",
+      "reason": "提供照顧者當下減少刺激及確認安全的做法。屬衛教，未評估收手機引發的攻擊或比較個別危機做法的效果。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。本篇未依改作授權使用。"
+    },
+    {
+      "id": "S211",
+      "title": "Planning for a crisis",
+      "url": "https://www.autismspeaks.org/tool-kit-excerpt/planning-crisis",
+      "authors": "Autism Speaks",
+      "date": "原文未標日期",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-screen-conflict-and-family-safety",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "Autism Speaks 自閉症兒少行為支持工具包中的家庭危機規劃節選。",
+      "readScope": "限 How to create a crisis plan、Know ways to calm an escalating situation 中由家庭與團隊共同規劃安全的建議。",
+      "sections": "限 How to create a crisis plan、Know ways to calm an escalating situation 中由家庭與團隊共同規劃安全的建議。",
+      "reason": "用於事前安全計畫與降溫原則。文章採臺灣求援管道，未採其他地區制度及限制性處置。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。本篇未依改作授權使用。"
+    },
+    {
+      "id": "S212",
+      "title": "How should I handle my child’s media use if they have autism spectrum disorder?",
+      "url": "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/How-should-I-handle-my-child%E2%80%99s-media-use-autism-spectrum-disorder.aspx",
+      "authors": "Jenny Radesky, MD, FAAP",
+      "date": "2023-03-29 更新",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-screen-conflict-and-family-safety",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "美國兒科學會的家長衛教，由發展行為兒科醫師 Jenny Radesky 撰寫，主題為自閉症孩子的數位媒體使用。",
+      "readScope": "限 More media use tips for parents of children with ASD 中的視覺計時與行程提示。",
+      "sections": "限 More media use tips for parents of children with ASD 中的視覺計時與行程提示。",
+      "reason": "提供可在平靜時安排的轉換輔助。來源未評估視覺計時能否處理已經動手的情況。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "以原創文字獨立概述已核對的具體事實或建議，署名並附原文連結。本篇未依改作授權使用。"
     }
   ],
-  "lastResearchRound": "2026-12-03-post-diagnosis-self-blame"
+  "lastResearchRound": "2026-12-03-screen-conflict-and-family-safety"
 }
