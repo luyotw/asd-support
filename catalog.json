@@ -6425,13 +6425,13 @@
     {
       "id": "early-intervention-subsidy",
       "category": "caregiver",
-      "title": "有自閉症診斷，怎麼查早療費用與交通補助？",
+      "title": "全臺 22 縣市早療費用與交通補助一覽",
       "ages": [
         "未滿 2 歲",
         "2–5 歲"
       ],
       "time": 5,
-      "summary": "從孩子戶籍地的正式公告查起，確認手上的證明、療育單位、費用項目與送件期限。",
+      "summary": "孩子要開始早療，先查戶籍地。各縣市分列療育費、交通費、額度與送件方式，附政府公告和表件。",
       "related": "tainan-early-intervention-subsidy",
       "situations": [
         "local-support"
@@ -6444,42 +6444,42 @@
         "交通費",
         "交通補助",
         "戶籍地",
-        "自費療育"
+        "自費療育",
+        "各縣市",
+        "額度",
+        "送件期限",
+        "早療車資",
+        "早療交通",
+        "發展遲緩"
       ],
-      "sourceSection": "公告第五至八項，以及同頁「區公所常見退件原因問與答」第一節第 9 題及第三節第 1 題。",
+      "sourceSection": "臺南申辦公告與同頁退件問答的自閉症文件說明。各縣市補助項目、上限與時程的出處附於各列。",
       "status": "trial",
       "ageBasis": "editorial-context",
       "ageNote": "未滿 2 歲、2–5 歲為學前家庭適讀分組，實際補助的年齡條件請查各地方案。",
-      "reviewChecked": "2026-11-24",
-      "reviewScope": "臺南示例與自閉症專屬問答按核准範圍整理。其他縣市段落僅為查找方式及原創詢問示例。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "以自閉症學前兒童可適用的方案為範圍，核對各縣市的療育費、交通費、受理資訊及原始公告。部分金額與期限須依各地最新計畫再確認。",
       "sections": [
         {
-          "heading": "查孩子戶籍地的當期公告",
+          "heading": "先核對孩子的資格與期限",
           "paragraphs": [
-            "孩子已有自閉症診斷或聯評資料，你在安排學前早療，想知道哪些支出可以申請補助。 手上的自閉症診斷或聯評報告是和承辦討論的起點。各方案對發展遲緩證明、聯評報告或身心障礙證明的採認不同，先確認孩子適用哪一種資格。",
-            "用「縣市名＋早期療育費用補助」搜尋社會局處公告。先看適用年齡、戶籍、是否要完成通報，以及應該找區公所或其他受理窗口。若療育在外縣市，順便問那間院所是否符合規定。"
+            "各地補助對自閉症診斷證明、發展聯合評估報告和身心障礙證明的採認不同。報名療育前，拿手上的文件問孩子戶籍地承辦，確認是否需要先完成早療通報，以及打算去的療育單位和課程能否申請。",
+            "下列多為學前方案。暫緩入學或已入學且仍需療育的孩子，可先向承辦確認適用的年齡條件或學齡方案。若標明「合計上限」，交通費與療育費共用該筆額度。"
           ],
+          "list": {
+            "title": "送件前先留好這些資料",
+            "items": [
+              "孩子的資格證明及有效期限，另備戶籍資料、申請表與指定存摺資料。",
+              "療育費的收據和交通費的療育紀錄。先問院所能否開立地方要求的憑證並核章。",
+              "每次療育的月份、當期收件日，以及線上或紙本各自的送件方式。"
+            ]
+          },
           "taiwanEvidence": [
             {
               "text": "以臺南為例，公告列出可採認的文件，附件另有一題說明自閉症家庭以診斷證明書或聯評報告申請時如何查文件。已有身心障礙證明的家庭也可向窗口確認對應資格。",
               "sourceIds": [
                 "tainan-early-intervention-subsidy"
               ]
-            },
-            {
-              "text": "臺南公告只用來示範查找方式。實際請看孩子戶籍地當期公告，向承辦確認資格、補助項目、金額與期限。",
-              "sourceIds": [
-                "tainan-early-intervention-subsidy"
-              ]
             }
-          ]
-        },
-        {
-          "heading": "把手上的文件逐一報給承辦",
-          "paragraphs": [
-            "說出文件名稱、開立單位、日期及效期。可以問「我們有自閉症診斷和聯評報告，哪一份可以用？需要醫院另外開證明，或是已有的身心障礙證明就能送件嗎？」",
-            "例如，孩子在外縣市做語言治療。家長把院所全名、服務項目和報告日期告訴戶籍地承辦，先問院所是否在認可範圍，再問去哪裡送件。",
-            "如果窗口認為文件不齊，請對方說明缺的是哪項資格資料、去哪裡補，以及補件和原送件是否有不同期限。"
           ],
           "sourceNotes": [
             {
@@ -6490,10 +6490,50 @@
           ]
         },
         {
-          "heading": "分開核對要付的費用，再記下截止日",
+          "heading": "北部",
           "paragraphs": [
-            "問療育費和交通費各自的適用條件、健保與自費項目的差別，以及要留哪些收據和紀錄。確認期限從哪一天開始算、能否補件，再把承辦回覆和送件日期寫下來。",
-            "翻出現有的文件與收據，記下孩子的戶籍地、早療單位、每筆款項是療育費還是交通費，以及文件效期。"
+            "<span class=\"county-entry\"><strong class=\"county-name\">基隆市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的全額自費項目按收據申請；療育與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>符合規定的療育每次 200 元，同日同一處算一次。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向戶籍地區公所送件。通常按季，季後次月 10 日前；低收入戶也可按月送件。</span></span><span class=\"county-links\"><a href=\"https://www.klcg.gov.tw/tw/children/4302-311970.html\" target=\"_blank\" rel=\"noopener noreferrer\">基隆市補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺北市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的指定自費項目可依收據申請；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>符合規定的健保療育每次 250 元，同日同處算一次，須附治療紀錄。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向社會局申請，有線上入口。療育月份的次月起三個月內送件。</span></span><span class=\"county-links\"><a href=\"https://dosw.gov.taipei/cp.aspx?n=8F97E5D532EE9C35\" target=\"_blank\" rel=\"noopener noreferrer\">臺北市社會局申請說明</a> · <a href=\"https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL077603\" target=\"_blank\" rel=\"noopener noreferrer\">現行補助計畫</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新北市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>全額自費療育可按符合規定的實支申請；與交通合計每月上限 4,000 元（低收入戶及符合規定的安置兒童 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>健保療育每次 200 元，同日同處算一次。全額自費療育的交通與療育費擇一。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>雲端櫃台申辦，或送市府社會局兒童托育科。同月份各院所費用合併送一次，期限見公告對照表。</span></span><span class=\"county-links\"><a href=\"https://www.sw.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&amp;dataserno=490876a2ea5230f5ed8daaf4598cc80c&amp;id=af6b347895e3de2c\" target=\"_blank\" rel=\"noopener noreferrer\">新北市補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">桃園市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>六歲以下符合資格者，自費療育依實支，與交通合計每月上限 4,000 元（低收入戶 6,000 元）。七歲以上未滿十八歲另有資格和額度。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>健保療育每次 200 元。指定復健站或婦幼衛生所每次 100 元、每月上限 400 元。同日同一單位的兩項費用擇一。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>六歲以下由兒童發展通報轉介中心受理，也可線上申辦。每季次月 1–15 日送件。</span></span><span class=\"county-links\"><a href=\"https://dowcd.tycg.gov.tw/News_Content.aspx?n=16390&amp;s=1595024\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新竹市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>符合規定的自費療育憑收據；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，同一天跑不同院所也只算一天，紀錄須有治療師職名章。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>先申請資格審查，再按市府計畫期限領取補助。可線上送件，或找戶籍地分區早療社區資源服務中心。</span></span><span class=\"county-links\"><a href=\"https://dgservice.hccg.gov.tw/serviceNotice.do?id=1005&amp;rule=guest\" target=\"_blank\" rel=\"noopener noreferrer\">資格審查</a> · <a href=\"https://dg-srv.hccg.gov.tw/serviceNotice.do?id=1007&amp;rule=guest\" target=\"_blank\" rel=\"noopener noreferrer\">交通申辦</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新竹縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>單堂上限 1,000 元（設籍尖石、五峰 1,100 元）；療育與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每天 200 元，一天限一次。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>送縣通報轉介暨個案管理中心或線上申辦。每雙數月 25 日至下個月 8 日，不能跨年度補申請。</span></span><span class=\"county-links\"><a href=\"https://social.hsinchu.gov.tw/News_Content.aspx?n=203&amp;s=3726\" target=\"_blank\" rel=\"noopener noreferrer\">新竹縣補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">宜蘭縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格的非健保療育費與指定委辦課程自付額可申請。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>蘇澳鎮公所列縣內每月 1,000 元、縣外每月 2,000 元。送件前請按當期方案核對。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>先通報，可由通報轉介中心、個管中心或戶籍地／實際居住地公所社會課收件。每年 3、6、9、12 月 1–10 日收件，12 月費用併次年第一季。</span></span><span class=\"county-links\"><a href=\"https://sntroot.e-land.gov.tw/cp.aspx?n=10389&amp;s=1774\" target=\"_blank\" rel=\"noopener noreferrer\">縣府申請方式</a> · <a href=\"https://www.suao.gov.tw/News_Content.aspx?n=9172&amp;s=178157\" target=\"_blank\" rel=\"noopener noreferrer\">蘇澳鎮公所補助說明</a></span></span>"
+          ]
+        },
+        {
+          "heading": "中部",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">苗栗縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格自費療育按實支；社區據點或到宅療育每次上限 1,000 元，不能與同時段療育或交通重複請領。各項合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次最高 200 元，依實際次數及紀錄申請。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向苗栗縣兒童發展通報轉介中心申請。每兩個月請款一次，單數月 5 日截止，遇假日順延。</span></span><span class=\"county-links\"><a href=\"https://www.miaoli.gov.tw/social_affairs/News_Content.aspx?n=682&amp;s=975712\" target=\"_blank\" rel=\"noopener noreferrer\">苗栗縣補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺中市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的自費療育按實支，合資格到宅訓練每次上限 1,000 元；各項合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次最高 200 元，每月最多 12 次（低收入戶不限次數，仍有合計上限）。同日同處算一次。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向戶籍地區公所申請，依社會局按季公告送件，12 月費用看跨年規定。</span></span><span class=\"county-links\"><a href=\"https://www.society.taichung.gov.tw/461274/post\" target=\"_blank\" rel=\"noopener noreferrer\">臺中市補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">彰化縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>核實補助合資格療育與到宅費，縣府方案也列健保部分負擔。各項合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，每日一趟，須附核章紀錄。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>按季申請。10–11 月費用於 12 月 5 日前送件（遇假日順延），12 月併次年第一季。公告附表件及受理方式。</span></span><span class=\"county-links\"><a href=\"https://dearbaby.chcg.gov.tw/cp.aspx?n=9\" target=\"_blank\" rel=\"noopener noreferrer\">彰化縣補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">南投縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的自費療育按實支，與交通合計每月上限原則為 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次最高 200 元，一天只算一次。已用復康巴士或長照交通接送者不能再請領這項交通費。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>交縣早療通報轉介暨個案管理中心或線上申辦。每年 3、6、9、12 月 10 日截止，遇假日順延。</span></span><span class=\"county-links\"><a href=\"https://eservice.nantou.gov.tw/eservice/apply_mode_directions2?itemId=1210\" target=\"_blank\" rel=\"noopener noreferrer\">縣府網路申辦</a> · <a href=\"https://welfare.nantou.gov.tw/ViewService/FileDownload.ashx?id=72f4b8dd-eeaa-42fb-ac38-6269de55e65c&amp;name=14E9696C65214DAD8827F1F9E68B69F1&amp;module=File\" target=\"_blank\" rel=\"noopener noreferrer\">115 年 9 月起的補助計畫</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">雲林縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的合資格自費療育可申請；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，一天一趟。免費搭復康巴士或長照交通車，以及在家或幼兒園接受療育者，不能請領這項交通費。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>按季送件，期限為 4 月 5 日、7 月 5 日、10 月 5 日、次年 1 月 5 日（遇假日順延）。</span></span><span class=\"county-links\"><a href=\"https://social.yunlin.gov.tw/News_Content.aspx?n=5414&amp;s=454225\" target=\"_blank\" rel=\"noopener noreferrer\">雲林縣補助公告及表件</a></span></span>"
+          ]
+        },
+        {
+          "heading": "南部",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">嘉義市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的自費療育按實支；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>市內每次 100 元，市外每次 200 元，備妥交通補助核章紀錄。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>在完成療育後六個月內，送市兒童發展通報轉介暨個案管理中心。</span></span><span class=\"county-links\"><a href=\"https://social.chiayi.gov.tw/News_Content.aspx?n=401&amp;s=293362\" target=\"_blank\" rel=\"noopener noreferrer\">市府服務與表件</a> · <a href=\"https://department.cych.org.tw/news_detail.aspx?unitNo=Z4&amp;ID=1643\" target=\"_blank\" rel=\"noopener noreferrer\">受委託中心 115 年通知</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">嘉義縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>可申請符合規定的自費療育、到宅及到校療育；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>依戶籍地至院所的里程按次補助 100 元或 200 元。到宅、到校療育不能同時請領交通費。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向縣兒童發展通報轉介中心送件。按 115 年通知備妥診斷或聯評等證明、核章本及收據，並確認本期收件日期。</span></span><span class=\"county-links\"><a href=\"https://department.cych.org.tw/news_detail.aspx?unitNo=Z4&amp;ID=1644\" target=\"_blank\" rel=\"noopener noreferrer\">受委託中心 115 年通知</a> · <a href=\"https://department.cych.org.tw/item.aspx?unitNo=Z4&amp;cID=1113&amp;ID=1240\" target=\"_blank\" rel=\"noopener noreferrer\">補助申請表</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺南市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格療育按實支；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>一般交通每次 200 元，同日同院所或定點算一次。同月份的療育及交通須一起送。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>就診日起四個月內送戶籍地區公所。公告附自閉症診斷及聯評文件的問答。</span></span><span class=\"county-links\"><a href=\"https://sab.tainan.gov.tw/News_Content.aspx?n=21346&amp;s=4378108\" target=\"_blank\" rel=\"noopener noreferrer\">臺南市補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>依市府現行實施計畫，合格單位的全額自費療育按實支，與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，同日同處算一次。交通本身每月上限 1,000 元（低收入戶 2,000 元）。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>療育月份的次月起三個月內，向戶籍地區公所或指定早療中心、社區據點申請。</span></span><span class=\"county-links\"><a href=\"https://early.kcg.gov.tw/cp.aspx?n=A4F50630A71F32E8\" target=\"_blank\" rel=\"noopener noreferrer\">現行補助計畫、表件與申請</a> · <a href=\"https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/380/RelFile/72266/58746/6a48b977-bf6b-48c2-82b8-b3a0f30b4760.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">115 年 7 月申請注意事項</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>學齡前方案的療育與交通合計每月上限 4,000 元（低收入戶 6,000 元）。縣府另有 6–18 歲方案，資格不同。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>非低收入戶每次 200 元，低收入戶 300 元；每月最多五次，同日同單位只計一次。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>按季送戶籍地公所或線上申請。10–11 月療育於 12 月 1–10 日收件，12 月費用併次年第一期。</span></span><span class=\"county-links\"><a href=\"https://www.pthg.gov.tw/planjdp/cp.aspx?n=188084E98532E53D\" target=\"_blank\" rel=\"noopener noreferrer\">縣府計畫及表件</a> · <a href=\"https://newonestop.pthg.gov.tw/service/2658\" target=\"_blank\" rel=\"noopener noreferrer\">學齡前線上申辦</a></span></span>"
+          ]
+        },
+        {
+          "heading": "東部",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">花蓮縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可療育項目按自費實支；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>依居住地與院所的路線分類及次數核算。先查 115 年手冊的對照表，別用單一金額估算。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>各地有指定受理窗口。10 月至 12 月 14 日費用與 12 月 15–31 日費用分兩次送，查當年度收件表。</span></span><span class=\"county-links\"><a href=\"https://sa.hl.gov.tw/Detail_sp/d0564bb2d83141688962ae789a8a96da\" target=\"_blank\" rel=\"noopener noreferrer\">受理窗口和期限</a> · <a href=\"https://sa.hl.gov.tw/Upload/202601221134209439161.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">115 年補助手冊</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺東縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格的非健保或全額自費療育依單據核銷，每月最高 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>縣府作業要點列有交通紀錄卡，未列統一補助金額。請先問承辦孩子的就醫路線與方式是否適用。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向縣兒童發展通報轉介暨個管中心申請，以月份為單位，同一月份只申請一次。</span></span><span class=\"county-links\"><a href=\"https://ttbaby.taitung.gov.tw/articles/338/\" target=\"_blank\" rel=\"noopener noreferrer\">療育補助申請表</a> · <a href=\"https://taisoc.taitung.gov.tw/WebSite/Service/serviceDetail.aspx?menuid=lW%2bfKiAxClc%3d&amp;page=1&amp;id=qn0c8NC!0!fVY%3d\" target=\"_blank\" rel=\"noopener noreferrer\">社會處補助說明</a></span></span>"
+          ]
+        },
+        {
+          "heading": "離島",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">澎湖縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>自費療育按實支，每月上限 6,000 元（低收入戶及符合條件的安置兒少 8,000 元），依 2026 年 5 月修正計畫。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>赴臺評估，孩子與一名陪同者的來回交通全額補助，一年最多兩次。赴臺療育兩人每人每次最高 1,250 元，非低收入戶一年最多十次、低收入戶十二次。島內偏遠或離島到馬公另看路線規定。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>就診日起三個月內送縣府社會處指定窗口。申請赴臺或離島交通另備搭乘證明。</span></span><span class=\"county-links\"><a href=\"https://www.penghu.gov.tw/phchb/home.jsp?act=view&amp;dataserno=202605190001&amp;id=45\" target=\"_blank\" rel=\"noopener noreferrer\">澎湖縣補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">金門縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>指定自費療育單次上限 600 元；一般戶每月 4,000 元，低收入戶 5,000 元。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>交通每案每月上限 6,000 元。臺金機票孩子全額、一名陪同者半額，一般戶每年最多六次、低收入戶十次。長期在本島療育且未請領臺金機票者，陸地交通每次 200 元、每月最多十五次。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>在療育或申請事項結束後六個月內送縣府指定窗口，可郵寄。</span></span><span class=\"county-links\"><a href=\"https://law.kinmen.gov.tw/LawContent.aspx?id=GL000037\" target=\"_blank\" rel=\"noopener noreferrer\">金門縣補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">連江縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>符合規定的全額自費療育憑收據；按縣府現行計畫，與交通等費用合計每月上限 3,000 元（低收入戶 5,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>健保療育每次 200 元，同日同處只算一次。臺馬往返機票補助孩子全額、一名陪同者半額。離島當日無船返家可查住宿補助。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向戶籍地鄉公所申請，當季結束後次月月底前送件。</span></span><span class=\"county-links\"><a href=\"https://law.matsu.gov.tw/LawContent.aspx?id=GL000535\" target=\"_blank\" rel=\"noopener noreferrer\">連江縣補助公告及表件</a></span></span>"
           ]
         },
         {
@@ -6519,13 +6559,14 @@
           "early-intervention",
           "local-support"
         ],
-        "audience": "想查學前早療費用或交通補助的家庭",
+        "audience": "想替自閉症孩子申請學前早療費用或交通補助的家庭",
         "contact": "孩子戶籍地的社會局處或公告受理窗口",
         "officialSources": [
           "tainan-early-intervention-subsidy"
-        ]
+        ],
+        "countyJump": true
       },
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "early-intervention-try-at-home",
@@ -7055,7 +7096,133 @@
           "taiwan-disability-assessment"
         ]
       },
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-01",
+      "summaryLink": {
+        "articleId": "county-special-education-assessment",
+        "label": "查各縣市特教鑑定安置"
+      }
+    },
+    {
+      "id": "county-special-education-assessment",
+      "category": "caregiver",
+      "title": "全臺 22 縣市特教鑑定安置申請一覽",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "time": 8,
+      "summary": "自閉症孩子要入園、升小一、在原校申請鑑定或準備升學時，按縣市查窗口、公告及表件。",
+      "related": "taiwan-special-education-assessment",
+      "situations": [
+        "local-support",
+        "school"
+      ],
+      "keywords": [
+        "特教鑑定",
+        "鑑定安置",
+        "學前特教",
+        "優先入園",
+        "升小一",
+        "幼小轉銜",
+        "初次鑑定",
+        "重新鑑定",
+        "暫緩入學",
+        "適性安置",
+        "申請期程",
+        "自閉症"
+      ],
+      "sourceSection": "第 2、12、23–25 條，限教育環境中的自閉症鑑定、多元評量、教育需求與重新評估。地方公告與申請表件附於各縣市。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–17 歲涵蓋學前至高中階段；優先入園與各梯提報的出生日期、就讀及設籍條件依簡章。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "整理自閉症孩子適用的地方特教入口及可核對的日期。學期中鑑定、不同班型及升學管道依各縣市、各階段最新公告。",
+      "sections": [
+        {
+          "heading": "按孩子現在的階段找入口",
+          "paragraphs": [
+            "如果孩子在園校需要溝通、適應或學習支持，可以從特教鑑定安置問起。鑑定會了解孩子在教育情境中的需求，家長也可以提供孩子在哪些活動比較吃力、哪些協助有效。",
+            "國教署指出，學前鑑定可先提出申請，聯評報告與醫療證明並非必備。若錯過優先入園，入園後也可問學期中鑑定。 <a href=\"https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&amp;s=21F1E4CE923BF270\" target=\"_blank\" rel=\"noopener noreferrer\">國教署 116 學年度說明</a>",
+            "下表同時列出 115 學年度在校作業與近期公布的 116 學年度新生公告。116 學年度從 2027 年開始，部分申請在 2026 年底就受理。未列出日期的項目，請和園校或承辦確認當期收件。 <a href=\"https://www.ece.moe.edu.tw/ch/special_education/resources/sp_edu_advisory_tel/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">各縣市學前特教諮詢電話</a>"
+          ],
+          "list": {
+            "title": "四種常見的申請時點",
+            "items": [
+              "入園｜要申請優先入園，查學前簡章的年齡、戶籍、班型及送件方式。已在園的孩子可先請園方確認是否由園所提報。",
+              "小一｜已就讀幼兒園先問園方，未入園先問學區國小或縣市特教中心。想辦暫緩入學，也要對照當地另列的條件和表件。",
+              "在校｜需要第一次鑑定、特教資格即將到期，或教育需求有明顯改變，請園校查當期提報。可帶診斷或聯評資料、孩子在園校的表現和已試過的支持。",
+              "升學｜升國中或高中職前先和原校確認轉銜時程、下一階段的鑑定和安置方式。高中職適性輔導安置另查對應招生簡章。"
+            ]
+          }
+        },
+        {
+          "heading": "北部",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">基隆市</strong><span class=\"county-benefit\"><strong>入園</strong><span>看身心障礙特教資源中心的學前／新生公告，優先入園本期日期請向中心確認。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>到中心的「新生暨幼小轉銜鑑定安置資訊」找小一表件，先問幼兒園或學區國小。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>請就讀園校向中心確認初次、重新鑑定的提報梯次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校確認下一階段的鑑定、安置與轉銜期程。</span></span><span class=\"county-links\"><a href=\"https://kse.kl.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">身心障礙特教資源中心</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺北市</strong><span class=\"county-benefit\"><strong>入園</strong><span>學前入園簡章以教育局公布為準，本期請洽南區特教資源中心。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>116 學年度於 2026/11/30–12/11 上班日收件，通常到戶籍地學區國小報名。隨父母就讀者依簡章向父母任職學校報名。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>請就讀園校確認所屬特教資源中心及當期提報規定。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>由原校協助確認跨階段鑑定；不同教育階段的安置計畫分開公告。</span></span><span class=\"county-links\"><a href=\"https://www.doe.gov.taipei/News.aspx?n=D7A845296605A830&amp;sms=69B4E6B26379EE4E\" target=\"_blank\" rel=\"noopener noreferrer\">教育局身心障礙特教公告</a> · <a href=\"https://www.doe.gov.taipei/News_Content.aspx?n=D7A845296605A830&amp;s=B24A283601F18E52&amp;sms=69B4E6B26379EE4E\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一計畫</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新北市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園於 2026/12/1–12/15 線上報名。簡章、安置與報到同樣從幼兒教育資源網進入。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>116 學年度小一鑑定及暫緩入學於 2026/12/1–12/15 收件。備妥表件，向戶籍地學區國小輔導處或特教承辦送件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>在園幼兒先問園所學期中梯次，國中小學生請學校依特教資源中心公告提報初次或重新鑑定。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校查升國中或高中職的當年度安置與輔導計畫。</span></span><span class=\"county-links\"><a href=\"https://kidedu.ntpc.edu.tw/p/404-1000-14475.php\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園</a> · <a href=\"https://www.tcps.ntpc.edu.tw/p/406-1000-8703%2Cr55.php\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一計畫</a> · <a href=\"https://sec.ntpc.edu.tw/p/403-1004-43-1.php\" target=\"_blank\" rel=\"noopener noreferrer\">鑑定相關公告</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">桃園市</strong><span class=\"county-benefit\"><strong>入園</strong><span>115 學年度第二學期梯次，未入園且要申請公幼者於 2026/11/23–12/4 送件。到學前鑑定中心或智慧系統查表件與申請方式。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>國小鑑定計畫另列 116 學年度小一新生；已在園的家庭先問園方，未入園可問學區國小。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>先請園校確認分齡的鑑定中心與當期簡章，初次及重新鑑定依系統梯次提報。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校查智慧系統對應階段的安置計畫與表件。</span></span><span class=\"county-links\"><a href=\"https://preschool.special.tyc.edu.tw/web.php?Fid=20147&amp;form=&amp;html=action\" target=\"_blank\" rel=\"noopener noreferrer\">學前鑑定申請</a> · <a href=\"https://interspec.tyc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">特教智慧系統</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新竹市</strong><span class=\"county-benefit\"><strong>入園</strong><span>本期優先入公幼日期請查市兒童發展資源網或詢問市特教資源中心。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已公告 116 學年度國小新生計畫及申請表，並提供鑑定與暫緩入學說明。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>資源中心的「鑑定安置」欄有分梯作業與表件，請園校確認初次或重新鑑定。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>由原校確認升學階段的提報與服務是否須重新評估。</span></span><span class=\"county-links\"><a href=\"https://special.hc.edu.tw/Outer/Index\" target=\"_blank\" rel=\"noopener noreferrer\">市特教資源中心</a> · <a href=\"https://elem.nehs.hc.edu.tw/xoops2/modules/tadnews/index.php?nsn=2669\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一計畫</a> · <a href=\"https://special.hc.edu.tw/Outer/Arrange\" target=\"_blank\" rel=\"noopener noreferrer\">鑑定安置公告</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新竹縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度未入園幼生由家長於 2026/12/8–12/9 向特教資源中心送件；已入園幼生依園所與身分看簡章。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>未入幼兒園、將升小一的孩子，家長於 2026/12/8–12/9 送件；已在園者先請園方確認轉銜提報。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>縣特教資源中心公布各教育階段工作期程，請園校核對初次、重新鑑定梯次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>同一份期程可查不同階段的協調與提報項目，高中職另確認適用的招生管道。</span></span><span class=\"county-links\"><a href=\"https://ebdc.hcc.edu.tw/api/file/01a0cd7f-66ed-7c04-97cc-666873fa8a22/display#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">學前鑑定期程與表件</a> · <a href=\"https://serc.hcc.edu.tw/p/406-1145-554981%2Cr11.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">各教育階段工作期程</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">宜蘭縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園於 2027/1/11–1/22 上班日收件；2027/1/9 有家長說明會。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請幼兒園或學區國小查看年度計畫的入小一、暫緩入學與相關附件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>當年度跨階段計畫有鑑定安置時程與用表，請園校確認適合的提報類型。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校依同一年度工作計畫的轉銜及安置安排確認期程。</span></span><span class=\"county-links\"><a href=\"https://2blog.ilc.edu.tw/26151/2026/08/11/%E5%AE%A3%E5%B0%8E%E6%B5%B7%E5%A0%B1%E5%AE%9C%E8%98%AD%E7%B8%A3116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AD%B8%E5%89%8D%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92/\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園海報</a> · <a href=\"https://2blog.ilc.edu.tw/26151/2026/07/13/%E5%AE%9C%E8%98%AD%E7%B8%A3115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%90%84%E6%95%99%E8%82%B2%E9%9A%8E%E6%AE%B5%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%AD%B8%E7%94%9F%E5%8F%8A%E5%B9%BC%E5%85%92%E9%91%91/\" target=\"_blank\" rel=\"noopener noreferrer\">各教育階段工作計畫</a></span></span>"
+          ]
+        },
+        {
+          "heading": "中部",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">苗栗縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園於 2027/2/15–2/26 收件，親送或郵寄至福星國小內特教資源中心，時間及表件見簡章。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請幼兒園或學區國小向特教資源中心查幼小轉銜提報。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>在園與在校個案先請就讀園校向特教資源中心確認初次、重新鑑定用表。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校依縣中心公告確認國中、高中職階段的鑑定及轉銜。</span></span><span class=\"county-links\"><a href=\"https://spc.mlc.edu.tw/?p=13241\" target=\"_blank\" rel=\"noopener noreferrer\">優先入園公告</a> · <a href=\"https://spc.mlc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">特教資源中心</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺中市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度第一梯 2026/11/2–11/27 已截止；餘額梯 2026/11/28–2027/1/8，假日不受理。紙本交豐原國小內學前鑑定組。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請幼兒園或學區國小看特教資訊網的「學前入國小」計畫，與學前入園分開辦理。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>特教資訊網按學前、國教階段公告申請梯次，請園校協助提報初次或重新鑑定。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>在特教資訊網查國教階段鑑定、跨教育階段安置及高中職適性安置。</span></span><span class=\"county-links\"><a href=\"https://spec.tc.edu.tw/page/39728b24-5716-47cf-b3b6-c62bfa1c6b5a/unit-doc-content?id=1132\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度入園及表件</a> · <a href=\"https://spec.tc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">特教資訊網</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">彰化縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園於 2026/12/14–2027/1/8 收件，查學前頁的第四類及指定表件。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>學前鑑定頁把大班生新提報與優先入園分開，請園方確認大班轉小一梯次。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>學前與國教階段有各自的初次、重新鑑定時程，請園校從對應欄位提報。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國教與縣立高中鑑定頁可查各梯工作，請原校確認升學適用的計畫。</span></span><span class=\"county-links\"><a href=\"https://rcse.chc.edu.tw/identification.php\" target=\"_blank\" rel=\"noopener noreferrer\">學前鑑定與入園期程</a> · <a href=\"https://rcse.chc.edu.tw/identification.php?cat=2\" target=\"_blank\" rel=\"noopener noreferrer\">國教與縣立高中鑑定</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">南投縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>查看縣特教資源中心的學前計畫，本期優先入園期限請向中心確認。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請幼兒園或學區國小確認幼小轉銜的送件方式及所需文件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>已就讀者先向園校提需求，再依縣中心或教育處工作計畫確認初次及重新鑑定。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校向縣特教資源中心確認跨階段評估、安置及需求交接。</span></span><span class=\"county-links\"><a href=\"https://spec.ntct.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣特教資源中心</a> · <a href=\"https://www.ntct.edu.tw/p/404-1000-233.php\" target=\"_blank\" rel=\"noopener noreferrer\">縣府學輔特教科</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">雲林縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>請向教育處特教科查學前優先入園的本期提報與表件。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方或學區國小從縣特教網查學前入國小或暫緩入學的窗口。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>縣特教資源中心有學前與國中小鑑定安置業務，請園校查初次、重新鑑定梯次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校跟縣中心核對升學安置梯次與轉銜安排。</span></span><span class=\"county-links\"><a href=\"https://special-edu.ylc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">雲林縣特殊教育資訊網</a> · <a href=\"https://serc.ylc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣特教資源中心</a></span></span>"
+          ]
+        },
+        {
+          "heading": "南部",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">嘉義市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園 2026/11/23–11/27 的公告梯次已截止。原梯次可送市特教資源中心或希望就讀的公立、非營利幼兒園；後續收件請洽市中心。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>市早療諮詢服務網有幼小轉銜與暫緩入學資訊，先問園方或學區國小。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>請就讀園校與教育處特幼教育科核對初次、重新鑑定梯次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校向市特教資源中心查下一階段安置與轉銜。</span></span><span class=\"county-links\"><a href=\"https://eduweb.cy.edu.tw/module/news/index.php?home=paeskid&amp;news_list=62170&amp;sn=44037&amp;sn_ids=56985\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度入園公告</a> · <a href=\"https://early.chiayi.gov.tw/cp.aspx?n=6429\" target=\"_blank\" rel=\"noopener noreferrer\">市府幼小轉銜資訊</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">嘉義縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>從縣特教資訊網查最新入園計畫，收件日期請問學特科或中心。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>園方協助確認幼小轉銜類別與表件；無就讀園所可問學區國小或縣中心。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>縣特教資訊網有學前專用及其他階段表件，請園校確認初次、重新鑑定的當次公告。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校核對縣府各階段的鑑定、適性安置及轉銜規定。</span></span><span class=\"county-links\"><a href=\"https://spcedu.cyc.edu.tw/spcedu/pub/loc.php\" target=\"_blank\" rel=\"noopener noreferrer\">縣特教資訊網與表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺南市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度普通班優先入園首梯 2026/11/2–11/13 已截止；集中式特教班 2027/1/6–1/15。送件前核對班型與郵戳規定。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>區公所及市府年度計畫有幼大升小一鑑定安置與暫緩入學表件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>年度計畫依學前、國教及高中階段分列，請就讀園校查初次與重新鑑定梯次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校依市特教中心年度計畫查跨階段轉銜、安置及相關表件。</span></span><span class=\"county-links\"><a href=\"https://serc.tn.edu.tw/category/%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE/%E5%90%84%E5%BC%8F%E9%91%91%E5%AE%9A%E7%9B%B8%E9%97%9C%E8%B3%87%E6%96%99/%E5%AD%B8%E5%89%8D%E9%91%91%E5%AE%9A%E5%90%AB%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92/\" target=\"_blank\" rel=\"noopener noreferrer\">學前鑑定與入園計畫</a> · <a href=\"https://sigang.tainan.gov.tw/News_Content.aspx?n=28354&amp;s=8842401\" target=\"_blank\" rel=\"noopener noreferrer\">幼大升小一表件</a> · <a href=\"https://serc.tn.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">各階段鑑定公告</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-benefit\"><strong>入園</strong><span>市特教資源中心有 116 學年度家長說明會資料，報名日期請向學前鑑定承辦確認。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方或學區國小向身心障礙學生鑑定中心確認新生梯次。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>國教階段按當學年度工作計畫分次提報，初次或重新鑑定先找校方。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校查升國中安置與高中職適性安置公告，確認各自期程。</span></span><span class=\"county-links\"><a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=801\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度學前說明</a> · <a href=\"https://set.spec.kh.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">市特教資源中心</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>到縣特教資源中心「鑑定與安置」查學前表件，本期優先入園日期請向承辦確認。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方或學區國小查學前轉小一與暫緩入學的當期表件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>中心有 115 學年度鑑定安置說明與相關資料，請園校依當次公告辦初次或重新鑑定。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>從縣中心的鑑定安置公告查升學與轉銜資訊，先找原校窗口。</span></span><span class=\"county-links\"><a href=\"https://www.sped.ptc.edu.tw/web/board/item/305\" target=\"_blank\" rel=\"noopener noreferrer\">鑑定與安置表件</a> · <a href=\"https://www.sped.ptc.edu.tw/web/board/item/984\" target=\"_blank\" rel=\"noopener noreferrer\">鑑定安置公告</a></span></span>"
+          ]
+        },
+        {
+          "heading": "東部",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">花蓮縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度北區 2027/1/4–1/8 於宜昌國中收件；中區 2027/1/6 上午在萬榮國小，南區同日下午在玉里國中。各場時段見縣府公告。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方或學區國小查縣特教資源網的幼小轉銜與新生鑑定資訊。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>請園校依縣資源網當學期鑑定安置公告，確認新提報、重新鑑定或重新安置。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校確認不同階段的鑑定、安置和交接期限。</span></span><span class=\"county-links\"><a href=\"https://news.hlc.edu.tw/modules/news/index.php?cate_id=10&amp;id=132573&amp;page=department\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度分區收件公告</a> · <a href=\"https://srec.hlc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣特教資源網</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>查縣特教資源中心的學前鑑定安置，116 學年度日期請向中心確認。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方或學區國小依縣特教中心公告確認新生梯次和文件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>中心分教育階段提供鑑定安置資料，請就讀園校依當期計畫提報。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校向縣特教中心確認國中或高中職安置及轉銜。</span></span><span class=\"county-links\"><a href=\"https://serc.boe.ttct.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">鑑定安置與表件</a> · <a href=\"https://www.boe.ttct.edu.tw/home2/page0f.php\" target=\"_blank\" rel=\"noopener noreferrer\">特殊暨幼兒教育科</a></span></span>"
+          ]
+        },
+        {
+          "heading": "離島",
+          "paragraphs": [
+            "<span class=\"county-entry\"><strong class=\"county-name\">澎湖縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園公告梯次已於 2026/10/2 截止，後續可向縣特教資源中心詢問。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園所或學區國小跟縣中心確認入小一與暫緩入學的作業。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>縣中心「身心障礙類」公告鑑定安置資訊，在園或在校先請園校提報。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校按縣中心公告確認升學轉銜和安置。</span></span><span class=\"county-links\"><a href=\"https://scps.phc.edu.tw/p/406-1019-11007%2Cr84.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園公告</a> · <a href=\"https://sites.google.com/a/mail.phc.edu.tw/phsec/%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE/%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E9%A1%9E\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心身心障礙類鑑定</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">金門縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>請縣特教資源中心確認目前優先入園計畫、收件及是否由園所提報。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方或學區國小向縣特教資源中心查幼小轉銜期程與表件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>由就讀園校與縣中心確認初次、重新鑑定或重新安置時程。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>先找原校，由縣特教資源中心協助核對跨階段的安置與支持。</span></span><span class=\"county-links\"><a href=\"https://spe.km.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣特教資源中心</a> · <a href=\"https://law.kinmen.gov.tw/LawContent.aspx?id=GL000305\" target=\"_blank\" rel=\"noopener noreferrer\">資源中心設置要點</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">連江縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>縣教育處特教資源中心有學前鑑定計畫及表件，請確認本期收件。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方或學區國小向縣特教中心查入國小階段的計畫。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>初次或重新鑑定先請就讀園校參照縣中心所列年度計畫。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校向中心確認升學及轉銜相關表件與期程。</span></span><span class=\"county-links\"><a href=\"https://www.spec.matsu.edu.tw/plan.html\" target=\"_blank\" rel=\"noopener noreferrer\">縣特教計畫與表件</a> · <a href=\"https://www.matsu.edu.tw/Publish.aspx?cnid=110\" target=\"_blank\" rel=\"noopener noreferrer\">縣教育處特教資源中心</a></span></span>"
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "special-ed-or-disability-certificate"
+      ],
+      "resource": {
+        "group": "assessment",
+        "interests": [
+          "special-education",
+          "school",
+          "local-support"
+        ],
+        "audience": "想替自閉症孩子申請園校特教支持或辦理轉銜的家庭",
+        "contact": "就讀園校、學區國小或縣市特教資源中心",
+        "officialSources": [
+          "taiwan-special-education-assessment"
+        ],
+        "countyJump": true
+      },
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "grades-and-special-ed",

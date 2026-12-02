@@ -672,8 +672,8 @@ function resourceOverview(article) {
     <div><dt>官方資料</dt><dd class="official-links">${officialSources.map(id => `<a href="${sources[id].url}" target="_blank" rel="noopener noreferrer">${sources[id].name} ${icon("external")}</a>`).join("")}</dd></div>
     <div><dt>${article.updatedAt === checked ? "最後更新與查核日" : "最後查核日"}</dt><dd><time datetime="${checked}">${articleDate.format(new Date(checked))}</time></dd></div>
   </dl>
-  ${countyJump ? `<form class="county-picker" aria-label="依戶籍地查愛心卡">
-    <label for="county-select">跳到孩子的戶籍縣市</label>
+  ${countyJump ? `<form class="county-picker" aria-label="依縣市查詢">
+    <label for="county-select">跳到縣市</label>
     <div><select id="county-select" required><option value="">選擇縣市</option></select><button class="button secondary">前往</button></div>
   </form>` : ""}`;
 }
