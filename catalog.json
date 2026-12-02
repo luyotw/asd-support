@@ -44,11 +44,18 @@
       "description": "換班適應、和老師討論支持"
     },
     {
+      "id": "early-intervention",
+      "label": "早療與發展評估",
+      "icon": "check",
+      "color": "blue",
+      "description": "聯合評估、選療育、排課與追蹤進展"
+    },
+    {
       "id": "caregiver",
       "label": "照顧者支持",
       "icon": "hands",
       "color": "mint",
-      "description": "照顧分工、家長支持與早療對話"
+      "description": "照顧分工、家長支持與手足陪伴"
     }
   ],
   "situations": [
@@ -6612,7 +6619,7 @@
     },
     {
       "id": "early-intervention-first-steps",
-      "category": "caregiver",
+      "category": "early-intervention",
       "title": "懷疑孩子有自閉特質，早療第一步怎麼走？",
       "ages": [
         "未滿 2 歲",
@@ -6720,7 +6727,7 @@
     },
     {
       "id": "early-intervention-assessment-report",
-      "category": "caregiver",
+      "category": "early-intervention",
       "title": "拿到聯合評估報告，接下來要問什麼？",
       "ages": [
         "未滿 2 歲",
@@ -6869,7 +6876,8 @@
           "heading": "先核對孩子的資格與期限",
           "paragraphs": [
             "各地補助對自閉症診斷證明、發展聯合評估報告和身心障礙證明的採認不同。報名療育前，拿手上的文件問孩子戶籍地承辦，確認是否需要先完成早療通報，以及打算去的療育單位和課程能否申請。",
-            "下列多為學前方案。暫緩入學或已入學且仍需療育的孩子，可先向承辦確認適用的年齡條件或學齡方案。若標明「合計上限」，交通費與療育費共用該筆額度。"
+            "下列多為學前方案。暫緩入學或已入學且仍需療育的孩子，可先向承辦確認適用的年齡條件或學齡方案。若標明「合計上限」，交通費與療育費共用該筆額度。",
+            "查找澎湖縣早療補助計畫時，參考了歐噴資料庫的「全政府公告搜尋」。補助資格、額度及送件期限以各機關公告為準。想追蹤更多政府消息或找臺灣公開資料，可以<a href=\"https://gov-radar.data.openfun.app/\" target=\"_blank\" rel=\"noopener noreferrer\">搜尋政府公告</a>，也歡迎<a href=\"https://data.openfun.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">逛逛歐噴資料庫</a>。"
           ],
           "list": {
             "title": "送件前先留好這些資料",
@@ -6976,7 +6984,7 @@
     },
     {
       "id": "early-intervention-try-at-home",
-      "category": "communication",
+      "category": "early-intervention",
       "title": "治療師示範的做法，回家怎麼試？",
       "ages": [
         "2–5 歲"
@@ -7379,7 +7387,7 @@
     },
     {
       "id": "early-intervention-choose-services",
-      "category": "caregiver",
+      "category": "early-intervention",
       "title": "語言、職能、物理、心理，早療要從哪裡開始？",
       "ages": [
         "2–5 歲"
@@ -7467,7 +7475,7 @@
     },
     {
       "id": "early-intervention-review-progress",
-      "category": "caregiver",
+      "category": "early-intervention",
       "title": "做了一陣子早療，怎麼知道有沒有幫上忙？",
       "ages": [
         "2–5 歲"
@@ -7551,7 +7559,7 @@
     },
     {
       "id": "early-intervention-plan-frequency",
-      "category": "caregiver",
+      "category": "early-intervention",
       "title": "一週要排幾堂早療，怎麼和治療師決定？",
       "ages": [
         "2–5 歲"
@@ -7641,7 +7649,7 @@
     },
     {
       "id": "early-intervention-individual-or-group",
-      "category": "communication",
+      "category": "early-intervention",
       "title": "個別課和團體課，各自能幫孩子練什麼？",
       "ages": [
         "2–5 歲",
@@ -7893,7 +7901,7 @@
     },
     {
       "id": "early-intervention-skill-regression",
-      "category": "caregiver",
+      "category": "early-intervention",
       "title": "原本會說的詞或會用的手勢變少了，就診時怎麼說？",
       "ages": [
         "未滿 2 歲",
@@ -8265,7 +8273,8 @@
             "如果孩子在園校需要溝通、適應或學習支持，可以從特教鑑定安置問起。鑑定會了解孩子在教育情境中的需求，家長也可以提供孩子在哪些活動比較吃力、哪些協助有效。",
             "國教署指出，學前鑑定可先提出申請，聯評報告與醫療證明並非必備。若錯過優先入園，入園後也可問學期中鑑定。 <a href=\"https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&amp;s=21F1E4CE923BF270\" target=\"_blank\" rel=\"noopener noreferrer\">國教署 116 學年度說明</a>",
             "下表同時列出在校生的 115 學年度作業，以及 116 學年度新生公告。請留意「學校提報」是校方送件的期限，家長需先向園校拿表及確認校內收件日。官方只列暫定日期時，表內會標明。",
-            "若走國教署 116 學年度高中職適性輔導安置，原國中須在 2026/12/31 前確認通報網的身心障礙身分，於 2027/2/11–2/18 辦網路報名。請先問學校收家長表件的日期。直轄市自行辦理的方案以市府簡章為準。 <a href=\"https://adapt.set.edu.tw/index1-3.asp\" target=\"_blank\" rel=\"noopener noreferrer\">國教署 116 學年度重要日程表</a>"
+            "若走國教署 116 學年度高中職適性輔導安置，原國中須在 2026/12/31 前確認通報網的身心障礙身分，於 2027/2/11–2/18 辦網路報名。請先問學校收家長表件的日期。直轄市自行辦理的方案以市府簡章為準。 <a href=\"https://adapt.set.edu.tw/index1-3.asp\" target=\"_blank\" rel=\"noopener noreferrer\">國教署 116 學年度重要日程表</a>",
+            "查找臺北市小一特教鑑定公告時，參考了歐噴資料庫的「全政府公告搜尋」。申請日期及表件以各地發布機關公告為準。想追蹤更多政府消息或找臺灣公開資料，可以<a href=\"https://gov-radar.data.openfun.app/\" target=\"_blank\" rel=\"noopener noreferrer\">搜尋政府公告</a>，也歡迎<a href=\"https://data.openfun.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">逛逛歐噴資料庫</a>。"
           ],
           "list": {
             "title": "四種常見的申請時點",
