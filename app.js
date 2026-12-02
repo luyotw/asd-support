@@ -458,6 +458,9 @@ function articleCard(article, origin) {
 }
 
 function matchingTopic(article, profile) {
+  if (article.resource?.interests.includes("early-intervention") && profile.topics.includes("early-intervention")) {
+    return topicById["early-intervention"];
+  }
   const id = article.resource ? resourceTopic.id : article.category;
   return profile.topics.includes(id) ? topicById[id] : null;
 }
@@ -479,6 +482,8 @@ function recommendationOrder(profile) {
   const resources = shuffled(resourceArticles.filter(article =>
     !dismissed.includes(article.id) && (!profile.age || article.ages.includes(profile.age)) && matchingTopic(article, profile)
   ));
+  const resourcePriority = article => Number(matchingTopic(article, profile).id === "early-intervention");
+  resources.sort((left, right) => resourcePriority(right) - resourcePriority(left));
 
   // Lead with resources when they are the only selected topic.
   const wantsGuides = profile.topics.some(id => id !== resourceTopic.id);
