@@ -35,9 +35,11 @@ function icon(name, className = "") {
   return `<svg class="icon ${className}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[name]}</svg>`;
 }
 
-const app = document.querySelector("#app");
-const notice = document.querySelector("#notice");
-const resetDialog = document.querySelector("#reset-dialog");
+const app = globalThis.document?.querySelector("#app");
+const notice = globalThis.document?.querySelector("#notice");
+const resetDialog = globalThis.document?.querySelector("#reset-dialog");
+const siteBase = app ? new URL(document.body.dataset.root, location.href) : null;
+let sitePath = siteBase?.protocol === "file:" ? siteBase.href : siteBase?.pathname || "./";
 const key = "asd-guide-mockup-v1";
 const notesPrefix = `${key}-notes/`;
 const noteDate = new Intl.DateTimeFormat("zh-TW", { dateStyle: "medium", timeStyle: "short" });
@@ -82,20 +84,23 @@ const topicById = Object.fromEntries(topics.map(topic => [topic.id, topic]));
 const emptyProfile = () => ({ age: "", topics: [] });
 const emptyState = () => ({ version: storageVersion, profile: null, saved: [], dismissed: [] });
 
+let state = app ? loadState() : emptyState();
 let draft = emptyProfile();
 let libraryFilter = "all";
 let libraryQuery = "";
 let searchQuery = "";
+let renderedUrl;
 let recommendationRound = null;
 let noticeTimer;
 let storageAvailable = true;
-try {
-  localStorage.setItem(`${key}-test`, "true");
-  localStorage.removeItem(`${key}-test`);
-} catch {
-  storageAvailable = false;
+if (app) {
+  try {
+    localStorage.setItem(`${key}-test`, "true");
+    localStorage.removeItem(`${key}-test`);
+  } catch {
+    storageAvailable = false;
+  }
 }
-let state = loadState();
 
 function loadProfileTopics(profile, version) {
   if (Array.isArray(profile.topics)) {
@@ -118,10 +123,6 @@ function loadState() {
   try {
     const savedState = JSON.parse(localStorage.getItem(key));
     if (!savedState) return emptyState();
-    if (savedState.profile && Object.hasOwn(savedState.profile, "gender")) {
-      delete savedState.profile.gender;
-      saveState(savedState);
-    }
     const savedAge = savedState.profile?.age;
     const age = savedAge === "0–1 歲" ? underTwoAge : savedAge;
     return {
@@ -138,9 +139,9 @@ function loadState() {
   }
 }
 
-function saveState(value = state) {
+function saveState() {
   try {
-    localStorage.setItem(key, JSON.stringify(value));
+    localStorage.setItem(key, JSON.stringify(state));
   } catch {
     storageAvailable = false;
   }
@@ -268,36 +269,55 @@ function refreshNotes(articleId) {
   app.querySelector("#notes-title").focus({ preventScroll: true });
 }
 
-function route() {
-  const page = location.hash.slice(1);
-  if (page.startsWith("article/") && (Object.hasOwn(articleById, page.slice(8)) || Object.hasOwn(withdrawnById, page.slice(8)))) return page;
-  if (page.startsWith("resources/") && Object.hasOwn(resourceGroupById, page.slice(10))) return page;
-  if (["welcome", "home", "library", "resources", "search", "saved", "settings", "edit", "sources", "privacy", "setup/1", "setup/2", "setup/3"].includes(page)) return page;
-  return state.profile ? "home" : "welcome";
+function publicPath(page) {
+  if (page === "welcome") return "";
+  if (["library", "resources"].includes(page)) return `${page}/`;
+  if (page.startsWith("resources/") && Object.hasOwn(resourceGroupById, page.slice(10))) return `${page}/`;
+  if (page.startsWith("article/") && Object.hasOwn(articleById, page.slice(8))) return `${page}/`;
+  return null;
 }
 
-function go(page) {
-  const hash = `#${page}`;
-  if (location.hash === hash) {
-    render(true);
-  } else {
-    location.hash = hash;
-  }
+function pageHref(page) {
+  const path = siteBase?.protocol === "file:" || (app && page === "welcome") ? null : publicPath(page);
+  if (path !== null) return sitePath + path;
+  return sitePath + (siteBase?.protocol === "file:" ? "index.html" : "") + `#${page}`;
+}
+
+function pageFromUrl(url) {
+  if (url.origin !== siteBase.origin || !url.pathname.startsWith(siteBase.pathname)) return null;
+  const hash = url.hash.slice(1);
+  if (publicPath(hash) !== null || ["home", "search", "saved", "settings", "edit", "sources", "privacy", "setup/1", "setup/2", "setup/3"].includes(hash)) return hash;
+  if (hash.startsWith("article/") && Object.hasOwn(withdrawnById, hash.slice(8))) return hash;
+  const path = url.pathname.slice(siteBase.pathname.length).replace(/index\.html$/, "").replace(/\/$/, "");
+  if (path && publicPath(path) !== null) return path;
+  if (!path && !hash) return state.profile ? "home" : "welcome";
+  return null;
+}
+
+function route() {
+  return pageFromUrl(new URL(location.href)) || (state.profile ? "home" : "welcome");
+}
+
+function go(page, entry = null) {
+  const url = new URL(pageHref(page), location.href);
+  if (url.href === location.href) history.replaceState(entry, "", url);
+  else history.pushState(entry, "", url);
+  render(true);
 }
 
 function brand() {
-  return `<a class="brand" href="#welcome" aria-label="星泊歡迎頁">
+  return `<a class="brand" href="${pageHref("welcome")}" aria-label="星泊歡迎頁">
     <span class="brand-mark">${icon("brand")}</span>
     <span><strong>星泊</strong><small>${brandSubtitle}</small></span>
   </a>`;
 }
 
 function photo(className = "") {
-  return `<img class="${className}" src="assets/together.webp" alt="家長與孩子一起坐在地毯上看圖卡" width="960" height="640">`;
+  return `<img class="${className}" src="${sitePath}assets/together.webp" alt="家長與孩子一起坐在地毯上看圖卡" width="960" height="640">`;
 }
 
 function navLink([id, symbol, title, compactTitle = title], active, compact = false) {
-  return `<a class="nav-link ${id === active ? "active" : ""}" href="#${id}" aria-label="${title}" ${id === "library" ? 'data-action="open-library"' : ""} ${id === active ? 'aria-current="page"' : ""}>${icon(symbol)}<span>${compact ? compactTitle : title}</span></a>`;
+  return `<a class="nav-link ${id === active ? "active" : ""}" href="${pageHref(id)}" aria-label="${title}" ${id === "library" ? 'data-action="open-library"' : ""} ${id === active ? 'aria-current="page"' : ""}>${icon(symbol)}<span>${compact ? compactTitle : title}</span></a>`;
 }
 
 function shell(active, content) {
@@ -311,8 +331,8 @@ function shell(active, content) {
         <div class="mobile-brand">${brand()}</div>
         <span class="breadcrumb">${active === "search" ? "搜尋星泊" : active === "home" ? `我的${handbookTitle}` : navItems.find(item => item[0] === active)?.[2] || `我的${handbookTitle}`}</span>
         <div class="top-actions">
-          <a class="icon-button top-search" href="#search" aria-label="搜尋星泊" data-action="start-search">${icon("search")}</a>
-          <a class="avatar" href="#settings" aria-label="我的設定">${icon("user")}</a>
+          <a class="icon-button top-search" href="${pageHref("search")}" aria-label="搜尋星泊" data-action="start-search">${icon("search")}</a>
+          <a class="avatar" href="${pageHref("settings")}" aria-label="我的設定">${icon("user")}</a>
         </div>
       </header>
       <main id="main" tabindex="-1" class="container">${content}</main>
@@ -323,17 +343,17 @@ function shell(active, content) {
 
 function welcome() {
   return `<div class="onboarding">
-    <header class="onboarding-top">${brand()}<a class="button plain" href="#library" data-action="open-library">${guideTitle} ${icon("arrow")}</a></header>
+    <header class="onboarding-top">${brand()}<a class="button plain" href="${pageHref("library")}" data-action="open-library">${guideTitle} ${icon("arrow")}</a></header>
     <main id="main" tabindex="-1" class="welcome">
       <div class="welcome-copy">
         <p class="kicker"><span></span> 給自閉症（ASD）孩子的照顧者</p>
         <h1>每一個擔心，<br>都值得被好好接住。</h1>
         <p class="intro">從出門準備、溝通到睡前，挑出你想先處理的生活情境，找到適合一起試試的小步驟。</p>
         <div class="welcome-actions">
-          ${state.profile ? `<a class="button primary" href="#home">我的首頁 ${icon("arrow")}</a>` : `<button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>`}
-          <a class="button secondary" href="#resources">查資源</a>
+          ${!app ? `<a class="button primary" href="${pageHref("library")}">瀏覽${guideTitle} ${icon("arrow")}</a>` : state.profile ? `<a class="button primary" href="${pageHref("home")}">我的首頁 ${icon("arrow")}</a>` : `<button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>`}
+          <a class="button secondary" href="${pageHref("resources")}">查資源</a>
         </div>
-        <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "免登入，資料儲存在這個瀏覽器。" : "免登入，目前瀏覽器只會暫時保留資料。"} <a href="#privacy" data-origin="welcome">隱私權說明</a></span></p>
+        <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "免登入，資料儲存在這個瀏覽器。" : "免登入，目前瀏覽器只會暫時保留資料。"} <a href="${pageHref("privacy")}" data-origin="welcome">隱私權說明</a></span></p>
       </div>
       <div class="welcome-visual">${photo("welcome-photo")}</div>
     </main>
@@ -381,7 +401,7 @@ function onboarding(step) {
   ];
   const steps = ["孩子資料", "選擇主題", "確認設定"];
   return `<div class="onboarding">
-    <header class="onboarding-top">${brand()}<a class="button plain" href="#library" data-action="open-library">${guideTitle} ${icon("arrow")}</a></header>
+    <header class="onboarding-top">${brand()}<a class="button plain" href="${pageHref("library")}" data-action="open-library">${guideTitle} ${icon("arrow")}</a></header>
     <main id="main" tabindex="-1" class="setup">
       <ol class="progress" aria-label="設定進度">${steps.map((label, index) =>
         `<li ${step === index + 1 ? 'aria-current="step"' : ""} class="${step >= index + 1 ? "reached" : ""}"><span>${step > index + 1 ? icon("check") : index + 1}</span>${label}</li>`
@@ -391,11 +411,11 @@ function onboarding(step) {
         <p class="muted">${descriptions[step - 1]}</p>
         ${[basics, topicOptions, () => profileSummary(draft)][step - 1]()}
         <div class="setup-actions">
-          <a class="button secondary" href="${step > 1 ? `#setup/${step - 1}` : "#welcome"}">${icon("back")} 上一步</a>
-          ${step === 3 ? `<button class="button primary" data-action="finish">看看我的首頁 ${icon("arrow")}</button>` : `<a class="button primary" href="#setup/${step + 1}">下一步 ${icon("arrow")}</a>`}
+          <a class="button secondary" href="${pageHref(step > 1 ? `setup/${step - 1}` : "welcome")}">${icon("back")} 上一步</a>
+          ${step === 3 ? `<button class="button primary" data-action="finish">看看我的首頁 ${icon("arrow")}</button>` : `<a class="button primary" href="${pageHref(`setup/${step + 1}`)}">下一步 ${icon("arrow")}</a>`}
         </div>
       </section>
-      <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "偏好只儲存在這個瀏覽器。" : "目前瀏覽器無法儲存偏好，關閉頁面後會清空。"} <a href="#privacy" data-origin="setup/${step}">隱私權說明</a></span></p>
+      <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "偏好只儲存在這個瀏覽器。" : "目前瀏覽器無法儲存偏好，關閉頁面後會清空。"} <a href="${pageHref("privacy")}" data-origin="setup/${step}">隱私權說明</a></span></p>
     </main>
   </div>`;
 }
@@ -431,9 +451,9 @@ function articleCard(article, origin) {
   const section = article.resource ? "資源專區" : guideTitle;
   return `<article class="resource-card">
     ${origin.startsWith("resources") ? "" : `<div class="card-top">${categoryIcon(category)}<span>${origin === "search" ? `${section} · ` : ""}${category.label}</span>${origin === "saved" ? bookmarkButton(article) : ""}</div>`}
-    <h3><a href="#article/${article.id}" data-origin="${origin}">${article.title}</a></h3>
+    <h3><a href="${pageHref(`article/${article.id}`)}" data-origin="${origin}">${article.title}</a></h3>
     <p>${article.summary}</p>
-    <div class="card-meta"><div class="card-details">${articleAge(article)}${articleTags(article)}</div><a href="#article/${article.id}" data-origin="${origin}" aria-label="閱讀〈${article.title}〉">${icon("arrow")}</a></div>
+    <div class="card-meta"><div class="card-details">${articleAge(article)}${articleTags(article)}</div><a href="${pageHref(`article/${article.id}`)}" data-origin="${origin}" aria-label="閱讀〈${article.title}〉">${icon("arrow")}</a></div>
   </article>`;
 }
 
@@ -486,7 +506,7 @@ function recommendationCard(article, hasMore) {
       <h3 id="featured-article-title">${article.title}</h3>
       <p>${article.summary}</p>
       <div class="feature-actions">
-        <a class="button primary" href="#article/${article.id}" data-origin="home">${article.resource ? "查看資源" : "看看做法"} ${icon("arrow")}</a>
+        <a class="button primary" href="${pageHref(`article/${article.id}`)}" data-origin="home">${article.resource ? "查看資源" : "看看做法"} ${icon("arrow")}</a>
         ${hasMore ? '<button class="button secondary" data-action="next-recommendation" aria-describedby="featured-article-title">下一則</button>' : ""}
       </div>
     </div>
@@ -497,7 +517,7 @@ function recommendationCard(article, hasMore) {
 function home() {
   const profile = state.profile;
   if (!profile) return shell("home", `<div class="page-heading"><h1>我的首頁</h1><p>選幾個你想先了解的主題，首頁就會推薦相關文章。</p></div>
-    <div class="empty">${icon("leaf")}<h2>從你想了解的主題開始</h2><button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button><a class="button plain" href="#library">瀏覽${guideTitle}</a></div>`);
+    <div class="empty">${icon("leaf")}<h2>從你想了解的主題開始</h2><button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button><a class="button plain" href="${pageHref("library")}">瀏覽${guideTitle}</a></div>`);
 
   recommendationRound ??= { order: recommendationOrder(profile), index: 0 };
   const { order, index } = recommendationRound;
@@ -508,26 +528,26 @@ function home() {
     <div><p class="kicker">${icon("sun")} 我的${handbookTitle}</p>
       <h1>今天，從一件小事開始。</h1>
       <p>挑一個你和孩子常遇到的情境，找到可以一起試的做法。</p></div>
-    <a class="button secondary" href="#edit" data-action="edit">${icon("sliders")} 調整偏好</a>
+    <a class="button secondary" href="${pageHref("edit")}" data-action="edit">${icon("sliders")} 調整偏好</a>
   </section>
   <section class="feature-section" aria-labelledby="feature-title">
     <div class="section-heading">
       <h2 id="feature-title">為你推薦</h2>
       ${featured ? `<span>${recommendationReason(featured, profile)}</span>` : ""}
     </div>
-    ${featured ? recommendationCard(featured, order.length > 1) : `<div class="empty">${icon("book")}<p>目前沒有可推薦的文章。</p><a class="button primary" href="#library" data-action="open-library">瀏覽${guideTitle} ${icon("arrow")}</a></div>`}
+    ${featured ? recommendationCard(featured, order.length > 1) : `<div class="empty">${icon("book")}<p>目前沒有可推薦的文章。</p><a class="button primary" href="${pageHref("library")}" data-action="open-library">瀏覽${guideTitle} ${icon("arrow")}</a></div>`}
   </section>
   ${resources.length ? `<section class="more-section" aria-labelledby="related-resources-title">
-    <div class="section-heading"><h2 id="related-resources-title">相關資源</h2><a class="text-button" href="#resources">查看資源專區 ${icon("arrow")}</a></div>
+    <div class="section-heading"><h2 id="related-resources-title">相關資源</h2><a class="text-button" href="${pageHref("resources")}">查看資源專區 ${icon("arrow")}</a></div>
     <div class="card-grid resource-picks">${resources.map(article => articleCard(article, "home")).join("")}</div>
   </section>` : ""}
   ${more.length ? `<section class="more-section" aria-labelledby="more-title">
-    <div class="section-heading"><h2 id="more-title">也可以看看</h2><a class="text-button" href="#library" data-action="open-library">瀏覽${guideTitle} ${icon("arrow")}</a></div>
+    <div class="section-heading"><h2 id="more-title">也可以看看</h2><a class="text-button" href="${pageHref("library")}" data-action="open-library">瀏覽${guideTitle} ${icon("arrow")}</a></div>
     <div class="card-grid">${more.slice(0, 3).map(article => articleCard(article, "home")).join("")}</div>
   </section>` : ""}
   <section class="browse-section" aria-labelledby="browse-title">
     <div class="section-heading"><h2 id="browse-title">依分類找${guideTitle}</h2></div>
-    <div class="category-grid">${visibleCategories.map(category => `<a href="#library" data-category="${category.id}">${categoryIcon(category)}<span><strong>${category.label}</strong><small>${category.description}</small></span>${icon("chevron")}</a>`).join("")}</div>
+    <div class="category-grid">${visibleCategories.map(category => `<a href="${pageHref("library")}" data-category="${category.id}">${categoryIcon(category)}<span><strong>${category.label}</strong><small>${category.description}</small></span>${icon("chevron")}</a>`).join("")}</div>
   </section>`);
 }
 
@@ -537,12 +557,12 @@ function filterButton(id, label) {
 
 function library() {
   return shell("library", `<div class="page-heading"><h1>${guideTitle}</h1><p>依分類瀏覽，或搜尋你遇到的生活情境。</p></div>
-    <div class="filter-area">
+    ${app ? `<div class="filter-area">
       ${searchBox(`搜尋${guideTitle}`, "搜尋收玩具、聲音、親師溝通⋯⋯")}
       <div class="filter-chips" role="group" aria-label="依分類篩選">${filterButton("all", "全部指南")}${visibleCategories.map(category => filterButton(category.id, category.label)).join("")}</div>
     </div>
-    <p id="result-count" class="result-count" aria-live="polite"></p>
-    <div id="results"></div>`);
+    <p id="result-count" class="result-count" aria-live="polite"></p>` : ""}
+    <div id="results">${app ? "" : `<div class="card-grid">${guideArticles.map(article => articleCard(article, "library")).join("")}</div>`}</div>`);
 }
 
 function searchBox(label, hint) {
@@ -560,8 +580,8 @@ function resourcesPage(page) {
   const groups = activeGroup ? [resourceGroupById[activeGroup]] : resourceGroups;
   return shell("resources", `<div class="page-heading"><h1>資源專區</h1><p>查評估、申請、補助和辦理窗口。</p>
     <nav class="filter-chips" aria-label="資源分類">
-      <a class="filter-chip" href="#resources" ${activeGroup ? "" : 'aria-current="page"'}>全部資源</a>
-      ${resourceGroups.map(group => `<a class="filter-chip" href="#resources/${group.id}" ${group.id === activeGroup ? 'aria-current="page"' : ""}>${group.label}</a>`).join("")}
+      <a class="filter-chip" href="${pageHref("resources")}" ${activeGroup ? "" : 'aria-current="page"'}>全部資源</a>
+      ${resourceGroups.map(group => `<a class="filter-chip" href="${pageHref(`resources/${group.id}`)}" ${group.id === activeGroup ? 'aria-current="page"' : ""}>${group.label}</a>`).join("")}
     </nav>
   </div>
   ${groups.map(group => `<section class="resource-group" aria-labelledby="resource-group-${group.id}">
@@ -669,7 +689,7 @@ function resourceOverview(article) {
     <div><dt>官方資料</dt><dd class="official-links">${officialSources.map(id => `<a href="${sources[id].url}" target="_blank" rel="noopener noreferrer">${sources[id].name} ${icon("external")}</a>`).join("")}</dd></div>
     <div><dt>${article.updatedAt === checked ? "最後更新與查核日" : "最後查核日"}</dt><dd><time datetime="${checked}">${articleDate.format(new Date(checked))}</time></dd></div>
   </dl>
-  ${countyJump ? `<form class="county-picker" aria-label="依縣市查詢">
+  ${app && countyJump ? `<form class="county-picker" aria-label="依縣市查詢">
     <label for="county-select">跳到縣市</label>
     <div><select id="county-select" required><option value="">選擇縣市</option></select><button class="button secondary">前往</button></div>
   </form>` : ""}`;
@@ -693,18 +713,18 @@ function articlePage(article) {
     ...sourceNotes,
   ].sort((first, second) => Number(sources[second.id].taiwanSource) - Number(sources[first.id].taiwanSource));
   const relatedArticles = article.relatedArticles || [];
-  const origin = history.state?.articleOrigin || (article.resource ? "resources" : "library");
+  const origin = globalThis.history?.state?.articleOrigin || (article.resource ? "resources" : "library");
   const section = origin.split("/")[0];
   const originLabel = { home: "回首頁", library: `回${guideTitle}`, resources: "回資源專區", saved: "回收藏", search: "回搜尋" }[section];
   return shell(section, `<div class="article-page">
-    <a class="text-button back-link" href="#${origin}">${icon("back")} ${originLabel}</a>
+    <a class="text-button back-link" href="${pageHref(origin)}">${icon("back")} ${originLabel}</a>
     <header class="article-heading">
       <div class="feature-label"><span class="pill ${category.color}">${icon(category.icon)} ${category.label}</span>${articleAge(article)}${articleTags(article)}</div>
       <h1>${article.title}</h1>
       ${article.updatedAt && (!article.resource || article.updatedAt !== article.reviewChecked) ? `<p class="article-updated">最後更新日期 <time datetime="${article.updatedAt}">${articleDate.format(new Date(article.updatedAt))}</time></p>` : ""}
       <p>${article.summary}</p>
       ${article.resource ? resourceOverview(article) : ""}
-      ${article.summaryLink ? `<a class="button secondary article-summary-link" href="#article/${article.summaryLink.articleId}">${article.summaryLink.label}</a>` : ""}
+      ${article.summaryLink ? `<a class="button secondary article-summary-link" href="${pageHref(`article/${article.summaryLink.articleId}`)}">${article.summaryLink.label}</a>` : ""}
     </header>
     <details class="source-panel">
       <summary class="source-panel-toggle">
@@ -736,7 +756,7 @@ function articlePage(article) {
         const listTag = section.list?.ordered ? "ol" : "ul";
         return `<section class="article-part">
           <h2>${section.heading}</h2>
-          ${(section.paragraphs || []).map(paragraph => `<p>${paragraph}</p>`).join("")}
+          ${(section.paragraphs || []).map(paragraph => `<p>${paragraph.replace(/href="#(article\/[a-z0-9-]+)"/g, (_, page) => `href="${pageHref(page)}"`)}</p>`).join("")}
           ${section.list?.items?.length ? `<${listTag} class="article-list">
             ${section.list.items.map(item => `<li>${item}</li>`).join("")}
           </${listTag}>` : ""}
@@ -747,14 +767,14 @@ function articlePage(article) {
     </div>
     ${relatedArticles.length ? `<section class="article-section article-related" aria-labelledby="article-related-title">
       <h2 id="article-related-title">相關文章</h2>
-      <ul>${relatedArticles.map(id => `<li><a class="text-button" href="#article/${id}">${articleById[id].title} ${icon("arrow")}</a></li>`).join("")}</ul>
+      <ul>${relatedArticles.map(id => `<li><a class="text-button" href="${pageHref(`article/${id}`)}">${articleById[id].title} ${icon("arrow")}</a></li>`).join("")}</ul>
     </section>` : ""}
-    ${notesSection(article.id)}
+    ${app ? `${notesSection(article.id)}
     <footer class="article-actions">
       ${bookmarkButton(article, true)}
       <button class="button secondary" data-action="toggle-recommendation" data-article="${article.id}">${dismissed ? "恢復推薦" : "不再顯示於推薦"}</button>
     </footer>
-    ${backToTopButton}
+    ${backToTopButton}` : ""}
   </div>`);
 }
 
@@ -763,13 +783,13 @@ function savedPage() {
   const personalRecords = withdrawnArticles.filter(article => state.saved.includes(article.id) || readNotes(article.id).length);
   return shell("saved", `<div class="page-heading"><h1>我的收藏</h1><p>收藏的${guideTitle}和資源都在這裡。</p></div>
     ${items.length ? `<div class="card-grid">${items.map(article => articleCard(article, "saved")).join("")}</div>`
-    : `<div class="empty">${icon("bookmark")}<h2>目前沒有已收錄文章的收藏</h2><p>在文章裡點「收藏這篇」，就會出現在這裡。</p><a class="button primary" href="#library">去逛${guideTitle} ${icon("arrow")}</a></div>`}
-    ${personalRecords.length ? `<section class="article-section"><h2>已暫停收錄的個人紀錄</h2><p>原文內容已下架，你的收藏紀錄與筆記仍保留在這個瀏覽器。</p><ul>${personalRecords.map(article => `<li><a href="#article/${article.id}">${article.title} · 查看筆記</a></li>`).join("")}</ul></section>` : ""}`);
+    : `<div class="empty">${icon("bookmark")}<h2>目前沒有已收錄文章的收藏</h2><p>在文章裡點「收藏這篇」，就會出現在這裡。</p><a class="button primary" href="${pageHref("library")}">去逛${guideTitle} ${icon("arrow")}</a></div>`}
+    ${personalRecords.length ? `<section class="article-section"><h2>已暫停收錄的個人紀錄</h2><p>原文內容已下架，你的收藏紀錄與筆記仍保留在這個瀏覽器。</p><ul>${personalRecords.map(article => `<li><a href="${pageHref(`article/${article.id}`)}">${article.title} · 查看筆記</a></li>`).join("")}</ul></section>` : ""}`);
 }
 
 function withdrawnArticlePage(article) {
   return shell("saved", `<div class="article-page">
-    <a class="text-button back-link" href="#saved">${icon("back")} 回個人紀錄</a>
+    <a class="text-button back-link" href="${pageHref("saved")}">${icon("back")} 回個人紀錄</a>
     <header class="article-heading"><h1>${article.title}</h1><p>這篇內容已暫停收錄，因為目前缺少針對 ASD 的資料依據。你先前的筆記仍可在下方查看和編輯。</p></header>
     ${notesSection(article.id)}
     ${backToTopButton}
@@ -781,33 +801,33 @@ function settings() {
   return shell("settings", `<div class="page-heading"><h1>我的設定</h1><p>管理孩子的基本資料、主題偏好和本機資料。</p></div>
     <div class="settings-list">
       <section class="settings-card"><div class="section-heading"><h2>孩子資料與照顧偏好</h2>
-        ${profile ? '<a class="button secondary" href="#edit" data-action="edit">編輯偏好</a>' : '<button class="button primary" data-action="start">開始設定</button>'}</div>
+        ${profile ? `<a class="button secondary" href="${pageHref("edit")}" data-action="edit">編輯偏好</a>` : '<button class="button primary" data-action="start">開始設定</button>'}</div>
         ${profile ? profileSummary(profile) : '<p>完成簡單設定，首頁就會依你選的主題推薦內容。</p>'}</section>
       <section class="settings-card"><h2>${icon("lock")} 這個瀏覽器的資料</h2>
         <p>${storageAvailable ? "孩子資料、偏好、收藏和筆記儲存在這個瀏覽器。" : "這個瀏覽器目前無法儲存資料。"}</p>
         <div class="settings-actions">
           <button type="button" class="button secondary" data-action="export-notes">匯出筆記（.txt）</button>
           <button class="button secondary danger-text" data-action="ask-reset">清除本機資料</button>
-          <a class="button plain" href="#privacy">隱私權說明 ${icon("arrow")}</a>
+          <a class="button plain" href="${pageHref("privacy")}">隱私權說明 ${icon("arrow")}</a>
         </div></section>
       <section class="settings-card"><h2>${icon("book")} 關於手冊</h2>
         <p>星泊是給自閉症（ASD）孩子照顧者的${handbookTitle}互動原型。</p>
-        <a class="text-button" href="#sources">查看所有資料來源 ${icon("arrow")}</a></section>
+        <a class="text-button" href="${pageHref("sources")}">查看所有資料來源 ${icon("arrow")}</a></section>
     </div>`);
 }
 
 function edit() {
-  return shell("settings", `<div class="page-heading"><a class="text-button back-link" href="#settings">${icon("back")} 我的設定</a>
+  return shell("settings", `<div class="page-heading"><a class="text-button back-link" href="${pageHref("settings")}">${icon("back")} 我的設定</a>
     <h1>調整照顧偏好</h1><p>更新孩子的生活階段，或調整你想優先看的主題。</p></div>
     <div class="settings-list">
       <section class="settings-card"><h2>孩子基本資料</h2>${basics()}</section>
       <section class="settings-card"><h2>想優先看的主題</h2>${topicOptions()}</section>
-      <div class="setup-actions"><a href="#settings" class="button secondary">取消</a><button class="button primary" data-action="save-edit">儲存設定 ${icon("check")}</button></div>
+      <div class="setup-actions"><a href="${pageHref("settings")}" class="button secondary">取消</a><button class="button primary" data-action="save-edit">儲存設定 ${icon("check")}</button></div>
     </div>`);
 }
 
 function sourcesPage() {
-  return shell("settings", `<div class="page-heading"><a class="text-button back-link" href="#settings">${icon("back")} 回我的設定</a>
+  return shell("settings", `<div class="page-heading"><a class="text-button back-link" href="${pageHref("settings")}">${icon("back")} 回我的設定</a>
     <h1>資料來源</h1><p>查找原文、出處與使用條件。示範情境在文章內另行標示。</p></div>
     <div class="settings-list">${Object.values(sources).map(source => `<article class="settings-card">
       <h2>${source.name}</h2>
@@ -829,7 +849,7 @@ function privacyPage() {
   const backHref = fromSetup ? `#${origin}` : origin === "welcome" ? "#welcome" : "#settings";
   const backLabel = fromSetup ? "回到首次設定" : origin === "welcome" ? "回到歡迎頁" : "回到我的設定";
   return shell("settings", `<div class="article-page">
-    <a class="text-button back-link" href="${backHref}">${icon("back")} ${backLabel}</a>
+    <a class="text-button back-link" href="${backHref.startsWith("#") ? pageHref(backHref.slice(1)) : backHref}">${icon("back")} ${backLabel}</a>
     <header class="page-heading">
       <h1>隱私權說明</h1>
       <p>星泊免登入。你填的資料和筆記由這個瀏覽器保存，推薦和搜尋也在瀏覽器內完成。</p>
@@ -843,7 +863,7 @@ function privacyPage() {
       <section class="settings-card"><h2>怎麼修改或清除資料</h2>
         <p>到「我的設定」可修改偏好，文章內可編輯或刪除筆記。要一次清除孩子資料、偏好、收藏、不再推薦的文章和筆記，可在「我的設定」選「清除本機資料」，也可以從瀏覽器設定清除本站的資料。</p>
         <p>「匯出筆記」會在這個瀏覽器產生文字檔。下載的檔案由你自行保管與刪除。</p>
-        <a class="text-button" href="#settings">前往我的設定 ${icon("arrow")}</a>
+        <a class="text-button" href="${pageHref("settings")}">前往我的設定 ${icon("arrow")}</a>
       </section>
       <section class="settings-card"><h2>網站託管與外部連結</h2>
         <p>星泊使用 GitHub Pages 提供網頁。GitHub 會基於安全目的記錄並保存訪客的 IP 位址。點開文章的原文等外部連結後，瀏覽資訊由你造訪的網站依其隱私政策處理。</p>
@@ -859,9 +879,10 @@ function privacyPage() {
 
 function render(focus = false) {
   if (location.hash === "#demo") {
-    history.replaceState(null, "", state.profile ? "#home" : location.href.split("#")[0]);
+    history.replaceState(null, "", pageHref(state.profile ? "home" : "welcome"));
   }
 
+  renderedUrl = location.href;
   const page = route();
   if (page === "welcome") app.innerHTML = welcome();
   if (page.startsWith("setup/")) app.innerHTML = onboarding(Number(page.slice(-1)));
@@ -890,7 +911,11 @@ function render(focus = false) {
   }
   if (page === "sources") app.innerHTML = sourcesPage();
   const heading = app.querySelector("h1");
-  document.title = page !== "welcome" && heading ? `${heading.textContent} · 星泊` : `星泊 · ${brandSubtitle}`;
+  const metadata = publicMetadata(page);
+  const canonical = document.querySelector('link[rel="canonical"]');
+  canonical.href = document.body.dataset.publicUrl + (publicPath(page) || "");
+  document.title = metadata?.title || (heading ? `${heading.textContent} · 星泊` : `星泊 · ${brandSubtitle}`);
+  document.querySelector('meta[name="description"]').content = metadata?.description || publicMetadata("welcome").description;
   if (focus) {
     window.scrollTo(0, 0);
     app.querySelector("main").focus({ preventScroll: true });
@@ -898,24 +923,24 @@ function render(focus = false) {
   updateBackToTop();
 }
 
-document.addEventListener("change", event => {
+function handleChange(event) {
   const field = event.target;
   if (field.matches('[data-profile="age"]')) draft.age = field.value;
   if (field.matches("[data-topic]")) {
     draft.topics = [...app.querySelectorAll("[data-topic]:checked")].map(input => input.value);
   }
-});
+}
 
-document.addEventListener("input", event => {
+function handleInput(event) {
   const field = event.target;
   if (field.id === "note-text" && !field.value) clearNoteTemplate(field.form);
   if (field.id !== "search-box") return;
   if (route() === "search") searchQuery = field.value;
   else libraryQuery = field.value;
   refreshLibrary();
-});
+}
 
-document.addEventListener("submit", event => {
+function handleSubmit(event) {
   const form = event.target;
   if (form.matches(".county-picker")) {
     event.preventDefault();
@@ -949,9 +974,9 @@ document.addEventListener("submit", event => {
     refreshNotes(articleId);
     notify(editing ? "筆記已更新" : "已新增筆記");
   }
-});
+}
 
-document.addEventListener("click", event => {
+function handleClick(event) {
   const control = event.target.closest("a,button");
   if (!control) return;
 
@@ -960,19 +985,14 @@ document.addEventListener("click", event => {
     app.querySelector("main").focus();
     return;
   }
-  if (control.dataset.origin && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-    event.preventDefault();
-    const href = control.getAttribute("href");
-    const entry = href === "#privacy" ? { privacyOrigin: control.dataset.origin } : { articleOrigin: control.dataset.origin };
-    if (href === location.hash) history.replaceState(entry, "", href);
-    else history.pushState(entry, "", href);
-    render(true);
-    return;
-  }
+  const internalPage = control.matches("a[href]") && control.target !== "_blank" && !control.hasAttribute("download") &&
+    !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0
+    ? pageFromUrl(new URL(control.href)) : null;
+  if (control.matches("a") && !internalPage) return;
+
   if (control.dataset.category) {
     libraryFilter = control.dataset.category;
     libraryQuery = "";
-    if (route() === "library") refreshLibrary();
   }
   if (control.dataset.filter) {
     libraryFilter = control.dataset.filter;
@@ -1078,7 +1098,6 @@ document.addEventListener("click", event => {
     case "open-library":
       libraryQuery = "";
       libraryFilter = "all";
-      if (route() === "library") refreshLibrary();
       break;
     case "clear-search":
       if (route() === "search") searchQuery = "";
@@ -1088,14 +1107,6 @@ document.addEventListener("click", event => {
       }
       refreshLibrary();
       app.querySelector("#search-box").focus();
-      break;
-    case "start-search":
-      if (route() === "search") {
-        event.preventDefault();
-        app.querySelector("#search-box").focus();
-      } else {
-        window.addEventListener("hashchange", () => app.querySelector("#search-box")?.focus(), { once: true });
-      }
       break;
     case "export-notes":
       exportNotes();
@@ -1123,8 +1134,57 @@ document.addEventListener("click", event => {
       notify("已清除本機資料");
       break;
   }
-});
+  if (internalPage) {
+    event.preventDefault();
+    const origin = control.dataset.origin;
+    const entry = origin ? (internalPage === "privacy" ? { privacyOrigin: origin } : { articleOrigin: origin }) : null;
+    go(internalPage, entry);
+    if (control.dataset.action === "start-search") app.querySelector("#search-box")?.focus();
+  }
+}
 
-window.addEventListener("scroll", updateBackToTop, { passive: true });
-window.addEventListener("hashchange", () => render(true));
-render();
+function publicMetadata(page) {
+  const article = page.startsWith("article/") && articleById[page.slice(8)];
+  if (article) return { title: `${article.title} · 星泊`, description: article.summary, article };
+  if (page === "welcome") return {
+    title: `星泊 · ${brandSubtitle}`,
+    description: "星泊是給自閉症（ASD）孩子照顧者的家庭支持手冊。查找日常照顧、溝通與情緒支持指南，以及臺灣早療、特教鑑定和補助資源。",
+  };
+  if (page === "library") return {
+    title: "自閉症（ASD）成長指南 · 星泊",
+    description: "按主題瀏覽給自閉症（ASD）孩子家庭的成長指南，涵蓋日常作息、溝通、感官、情緒、身體界線及學校生活。",
+  };
+  if (page === "resources") return {
+    title: "臺灣自閉症（ASD）資源專區 · 星泊",
+    description: "查找臺灣的自閉症（ASD）家庭資源，包括早療與交通補助、特教鑑定安置、身心障礙證明、愛心卡和投保資訊。",
+  };
+  const group = page.startsWith("resources/") && resourceGroupById[page.slice(10)];
+  if (group) return {
+    title: `${group.label}｜臺灣自閉症（ASD）資源 · 星泊`,
+    description: `查找自閉症（ASD）家庭的${group.label}資訊，包括${resourceArticles.filter(article => article.resource.group === group.id).map(article => article.title.replace(/[？。]$/, "")).slice(0, 3).join("、")}。`,
+  };
+  return null;
+}
+
+function renderPublicPage(page, root) {
+  sitePath = root;
+  if (page === "welcome") return welcome();
+  if (page === "library") return library();
+  if (page.startsWith("resources")) return resourcesPage(page);
+  return articlePage(articleById[page.slice(8)]);
+}
+
+if (app) {
+  document.addEventListener("change", handleChange);
+  document.addEventListener("input", handleInput);
+  document.addEventListener("submit", handleSubmit);
+  document.addEventListener("click", handleClick);
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  // A history traversal may emit both events. Render the new URL just once.
+  const renderNavigation = () => {
+    if (renderedUrl !== location.href) render(true);
+  };
+  window.addEventListener("popstate", renderNavigation);
+  window.addEventListener("hashchange", renderNavigation);
+  render();
+}

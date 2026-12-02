@@ -74,12 +74,20 @@ ASD 適用性與使用方式分別查核。翻譯、重製或改寫原文依適�
 
 [共用內容 JSON](catalog.json) 是文章、目錄分類、情境與來源的資料檔。文章使用固定 ID，供網站、App 和收藏引用。含有 `resource` 欄位的文章顯示在資源專區，欄位指定分類、推薦需求、適用對象、窗口和官方連結。各篇內文依 `sections` 的順序呈現。每段含小標 `heading`，正文可用 `paragraphs` 或 `list.items`，也可並用。設定 `list.ordered` 為 `true` 會顯示編號。可用 `evidence` 和 `taiwanEvidence` 交代來源差異及限制，每個引用段落以 `text` 放文字、`sourceIds` 指向一筆或多筆原文。用 `sourceNotes` 刊載已核准的署名概述及原文連結。 用 `experiences` 加入逐則收合的家長經驗，每則記錄小標、預覽文字、經過與核准的來源。文章末尾用 `relatedArticles` 連到其他已發布文章。文章的資料來源將臺灣資料排在前面，預先顯示前兩筆，有第三筆以上時可展開查看。引用說明、署名與參考年齡的依據可另外展開。修改 JSON 後，在 `mockup` 目錄更新瀏覽器用的資料副本。
 
+使用 Python 3 與 Node.js 18 以上，在專案目錄執行。
+
 ```bash
 python3 build-content.py
 python3 build-content.py --check
 ```
 
-瀏覽器副本能讓本機 HTML 直接讀取資料。
+建置會更新 `guide.js`、首頁、成長指南、資源分類、文章頁、`robots.txt` 和 `sitemap.xml`。靜態 HTML 與瀏覽器使用同一份目錄和版型。新增或修改文章後，將產出的頁面與內容一併提交。
+
+## 搜尋引擎
+
+`CNAME` 提供正式網址。每篇公開文章用 `/article/<文章 ID>/`，目錄用 `/library/` 和 `/resources/`。公開頁面含專屬標題、摘要、標準網址與社群預覽資料。設定、收藏、筆記和已暫停收錄的文章不列入 sitemap。從舊的 `#article/…` 連結也能開啟同一篇文章。
+
+要驗證正式路徑及頁面 metadata，使用本機 HTTP 預覽。正式開放後，可在 Google Search Console 提交根目錄的 `sitemap.xml`。
 
 ## 插畫
 

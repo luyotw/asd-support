@@ -1,13 +1,14 @@
-"""Generate the local browser bundle from the shared content file."""
+"""Validate the catalog and generate the browser bundle and public pages."""
 
 from argparse import ArgumentParser
 from pathlib import Path
 import json
+import subprocess
 
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="verify the bundle matches catalog.json")
+    parser.add_argument("--check", action="store_true", help="verify that all generated files are current")
     args = parser.parse_args()
 
     folder = Path(__file__).resolve().parent
@@ -152,6 +153,11 @@ def main():
             parser.exit(1, "guide.js is outdated. Run python3 build-content.py.\n")
     else:
         path.write_text(content, encoding="utf-8")
+    subprocess.run(
+        ["node", "build-site.cjs", *(["--check"] if args.check else [])],
+        cwd=folder,
+        check=True,
+    )
 
 
 if __name__ == "__main__":
