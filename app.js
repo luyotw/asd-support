@@ -270,13 +270,12 @@ function route() {
   const page = location.hash.slice(1);
   if (page.startsWith("article/") && (Object.hasOwn(articleById, page.slice(8)) || Object.hasOwn(withdrawnById, page.slice(8)))) return page;
   if (page.startsWith("resources/") && Object.hasOwn(resourceGroupById, page.slice(10))) return page;
-  if (["library", "resources", "search", "saved", "settings", "edit", "sources", "privacy", "setup/1", "setup/2", "setup/3"].includes(page)) return page;
-  if (page === "home") return "home";
+  if (["welcome", "home", "library", "resources", "search", "saved", "settings", "edit", "sources", "privacy", "setup/1", "setup/2", "setup/3"].includes(page)) return page;
   return state.profile ? "home" : "welcome";
 }
 
 function go(page) {
-  const hash = page === "welcome" ? "" : `#${page}`;
+  const hash = `#${page}`;
   if (location.hash === hash) {
     render(true);
   } else {
@@ -285,7 +284,7 @@ function go(page) {
 }
 
 function brand() {
-  return `<a class="brand" href="${state.profile ? "#home" : "#"}" aria-label="星泊首頁">
+  return `<a class="brand" href="#welcome" aria-label="星泊歡迎頁">
     <span class="brand-mark">${icon("brand")}</span>
     <span><strong>星泊</strong><small>${brandSubtitle}</small></span>
   </a>`;
@@ -329,7 +328,7 @@ function welcome() {
         <h1>每一個擔心，<br>都值得被好好接住。</h1>
         <p class="intro">從出門準備、溝通到睡前，挑出你想先處理的生活情境，找到適合一起試試的小步驟。</p>
         <div class="welcome-actions">
-          <button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>
+          ${state.profile ? `<a class="button primary" href="#home">我的首頁 ${icon("arrow")}</a>` : `<button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>`}
           <a class="button secondary" href="#resources">查資源</a>
         </div>
         <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "免登入，資料儲存在這個瀏覽器。" : "免登入，目前瀏覽器只會暫時保留資料。"} <a href="#privacy" data-origin="welcome">隱私權說明</a></span></p>
@@ -395,7 +394,7 @@ function onboarding(step) {
         <p class="muted">${descriptions[step - 1]}</p>
         ${[basics, topicOptions, () => profileSummary(draft)][step - 1]()}
         <div class="setup-actions">
-          <a class="button secondary" href="${step > 1 ? `#setup/${step - 1}` : "#"}">${icon("back")} 上一步</a>
+          <a class="button secondary" href="${step > 1 ? `#setup/${step - 1}` : "#welcome"}">${icon("back")} 上一步</a>
           ${step === 3 ? `<button class="button primary" data-action="finish">看看我的首頁 ${icon("arrow")}</button>` : `<a class="button primary" href="#setup/${step + 1}">下一步 ${icon("arrow")}</a>`}
         </div>
       </section>
@@ -789,14 +788,17 @@ function settings() {
         ${profile ? profileSummary(profile) : '<p>完成簡單設定，首頁就會依你選的主題推薦內容。</p>'}</section>
       <section class="settings-card"><h2>${icon("lock")} 這個瀏覽器的資料</h2>
         <p>${storageAvailable ? "孩子資料、偏好、收藏和筆記儲存在這個瀏覽器。" : "這個瀏覽器目前無法儲存資料。"}</p>
-        <div class="settings-data-actions">
+        <div class="settings-actions">
           <button type="button" class="button secondary" data-action="export-notes">匯出筆記（.txt）</button>
           <button class="button secondary danger-text" data-action="ask-reset">清除本機資料</button>
           <a class="button plain" href="#privacy">隱私權說明 ${icon("arrow")}</a>
         </div></section>
       <section class="settings-card"><h2>${icon("book")} 關於手冊</h2>
         <p>星泊是給自閉症（ASD）孩子照顧者的${handbookTitle}互動原型。</p>
-        <a class="text-button" href="#sources">查看所有資料來源 ${icon("arrow")}</a></section>
+        <div class="settings-actions">
+          <a class="text-button" href="#welcome">查看歡迎頁 ${icon("arrow")}</a>
+          <a class="text-button" href="#sources">查看所有資料來源 ${icon("arrow")}</a>
+        </div></section>
     </div>`);
 }
 
@@ -830,8 +832,8 @@ function sourcesPage() {
 function privacyPage() {
   const origin = history.state?.privacyOrigin;
   const fromSetup = /^setup\/[123]$/.test(origin);
-  const backHref = fromSetup ? `#${origin}` : origin === "welcome" ? "#" : "#settings";
-  const backLabel = fromSetup ? "回到首次設定" : origin === "welcome" ? "回到開始畫面" : "回到我的設定";
+  const backHref = fromSetup ? `#${origin}` : origin === "welcome" ? "#welcome" : "#settings";
+  const backLabel = fromSetup ? "回到首次設定" : origin === "welcome" ? "回到歡迎頁" : "回到我的設定";
   return shell("settings", `<div class="article-page">
     <a class="text-button back-link" href="${backHref}">${icon("back")} ${backLabel}</a>
     <header class="page-heading">
