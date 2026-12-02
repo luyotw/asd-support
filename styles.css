@@ -267,7 +267,8 @@ a.filter-chip { display: inline-flex; align-items: center; }
 .onboarding { max-width: 1280px; padding: 0 clamp(19px,5.25vw,70px); margin: auto; }
 .onboarding-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; min-height: 83px; border-bottom: 1px solid var(--soft-line); }
 .welcome { display: grid; grid-template-columns: .93fr 1.07fr; align-items: center; gap: clamp(25px,5.7vw,81px); padding: clamp(35px,8vh,95px) 0 62px; }
-.welcome h1 { font-size: clamp(2.6rem,5.5vw,5.2rem); line-height: 1.13; letter-spacing: -.074em; margin: 17px 0; }
+.welcome-copy { container-type: inline-size; }
+.welcome h1 { font-size: clamp(2.6rem,5.5vw,5.2rem); font-size: min(clamp(2.6rem,5.5vw,5.2rem),11.4cqi); line-height: 1.13; letter-spacing: -.074em; margin: 17px 0; }
 .welcome .intro { max-width: 35ch; font-size: clamp(.98rem,1.5vw,1.135rem); line-height: 1.8; color: var(--muted); }
 .welcome-visual { position: relative; background: #e8e8d7; border-radius: 26px; overflow: hidden; }
 .welcome-photo { width: 100%; height: auto; aspect-ratio: 1.13; object-fit: cover; }
@@ -355,7 +356,7 @@ dialog p { margin: 8px 0 17px; color: var(--muted); }
   .category-grid a { gap: 6px; }
   .category-grid .category-icon { width: 33px; height: 33px; }
   .welcome { grid-template-columns: 1fr; padding: 26px 0 23px; gap: 22px; }
-  .welcome h1 { font-size: clamp(2.5rem,10vw,4rem); margin: 11px 0; }
+  .welcome h1 { margin: 11px 0; }
   .welcome-actions { margin: 16px 0 9px; }
   .welcome-photo { aspect-ratio: 1.65; }
   .setup { margin: 25px auto 40px; }

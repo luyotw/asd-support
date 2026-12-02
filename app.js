@@ -326,7 +326,7 @@ function welcome() {
     <main id="main" tabindex="-1" class="welcome">
       <div class="welcome-copy">
         <p class="kicker"><span></span> 給自閉症（ASD）孩子的照顧者</p>
-        <h1>找到孩子現階段<br>用得上的資源</h1>
+        <h1>每一個擔心，<br>都值得被好好接住。</h1>
         <p class="intro">從出門準備、溝通到睡前，挑出你想先處理的生活情境，找到適合一起試試的小步驟。</p>
         <div class="welcome-actions">
           <button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>
