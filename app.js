@@ -271,7 +271,7 @@ function refreshNotes(articleId) {
 
 function publicPath(page) {
   if (page === "welcome") return "";
-  if (["library", "resources"].includes(page)) return `${page}/`;
+  if (["about", "library", "resources"].includes(page)) return `${page}/`;
   if (page.startsWith("resources/") && Object.hasOwn(resourceGroupById, page.slice(10))) return `${page}/`;
   if (page.startsWith("article/") && Object.hasOwn(articleById, page.slice(8))) return `${page}/`;
   return null;
@@ -353,7 +353,7 @@ function welcome() {
           ${!app ? `<a class="button primary" href="${pageHref("library")}">瀏覽${guideTitle} ${icon("arrow")}</a>` : state.profile ? `<a class="button primary" href="${pageHref("home")}">我的首頁 ${icon("arrow")}</a>` : `<button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>`}
           <a class="button secondary" href="${pageHref("resources")}">查資源</a>
         </div>
-        <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "免登入，資料儲存在這個瀏覽器。" : "免登入，目前瀏覽器只會暫時保留資料。"} <a href="${pageHref("privacy")}" data-origin="welcome">隱私權說明</a></span></p>
+        <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "免登入，資料儲存在這個瀏覽器。" : "免登入，目前瀏覽器只會暫時保留資料。"} <a href="${pageHref("privacy")}" data-origin="welcome">隱私權說明</a> · <a href="${pageHref("about")}">關於星泊</a></span></p>
       </div>
       <div class="welcome-visual">${photo("welcome-photo")}</div>
     </main>
@@ -811,8 +811,10 @@ function settings() {
           <a class="button plain" href="${pageHref("privacy")}">隱私權說明 ${icon("arrow")}</a>
         </div></section>
       <section class="settings-card"><h2>${icon("book")} 關於手冊</h2>
-        <p>星泊是給自閉症（ASD）孩子照顧者的${handbookTitle}互動原型。</p>
-        <a class="text-button" href="${pageHref("sources")}">查看所有資料來源 ${icon("arrow")}</a></section>
+        <div class="settings-actions">
+          <a class="text-button" href="${pageHref("about")}">關於星泊 ${icon("arrow")}</a>
+          <a class="text-button" href="${pageHref("sources")}">查看所有資料來源 ${icon("arrow")}</a>
+        </div></section>
     </div>`);
 }
 
@@ -841,6 +843,28 @@ function sourcesPage() {
         ${source.licenseName === "CC BY 4.0" ? `<small class="source-license-url">${source.license}</small>` : source.license ? `<a class="text-button" href="${source.license}" target="_blank" rel="noopener noreferrer">${source.licenseName} ${icon("external")}</a>` : ""}
       </details>
     </article>`).join("")}</div>`);
+}
+
+function aboutPage() {
+  return shell("settings", `<div class="article-page">
+    <header class="article-heading">
+      <h1>關於星泊</h1>
+      <p>我是一位亞斯爸爸。我做了星泊，希望自閉症（ASD）孩子的家長，在孩子每個成長階段都能找到當下用得上的資訊與資源。</p>
+      <p>星泊免費開放閱讀，目前沒有營利計畫。</p>
+    </header>
+    <div class="settings-list">
+      <section class="settings-card">
+        <h2>資料來源與授權</h2>
+        <p>星泊整理公開資訊，標註出處與原文連結。引用或改寫時，會依各來源的授權條件處理，尊重原作者的著作權。</p>
+        <p>如果你發現本站可能侵犯著作權，請來信附上相關頁面網址與說明。我會在收到信後第一時間處理。</p>
+        <a class="text-button" href="${pageHref("sources")}">查看所有資料來源 ${icon("arrow")}</a>
+      </section>
+      <section class="settings-card">
+        <h2>聯絡我</h2>
+        <p><a href="mailto:luyotw@gmail.com">luyotw@gmail.com</a></p>
+      </section>
+    </div>
+  </div>`);
 }
 
 function privacyPage() {
@@ -903,6 +927,7 @@ function render(focus = false) {
     }
   }
   if (page === "saved") app.innerHTML = savedPage();
+  if (page === "about") app.innerHTML = aboutPage();
   if (page === "settings") app.innerHTML = settings();
   if (page === "privacy") app.innerHTML = privacyPage();
   if (page === "edit") {
@@ -1150,6 +1175,10 @@ function publicMetadata(page) {
     title: `星泊 · ${brandSubtitle}`,
     description: "星泊是給自閉症（ASD）孩子照顧者的家庭支持手冊。查找日常照顧、溝通與情緒支持指南，以及臺灣早療、特教鑑定和補助資源。",
   };
+  if (page === "about") return {
+    title: "關於星泊 · ASD 家庭支持手冊",
+    description: "了解星泊成立的初衷、公開資料的使用與著作權處理方式，以及如何聯絡本站。",
+  };
   if (page === "library") return {
     title: "自閉症（ASD）成長指南 · 星泊",
     description: "按主題瀏覽給自閉症（ASD）孩子家庭的成長指南，涵蓋日常作息、溝通、感官、情緒、身體界線及學校生活。",
@@ -1169,6 +1198,7 @@ function publicMetadata(page) {
 function renderPublicPage(page, root) {
   sitePath = root;
   if (page === "welcome") return welcome();
+  if (page === "about") return aboutPage();
   if (page === "library") return library();
   if (page.startsWith("resources")) return resourcesPage(page);
   return articlePage(articleById[page.slice(8)]);

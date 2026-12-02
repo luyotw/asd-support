@@ -16,7 +16,7 @@ const context = vm.createContext({});
 for (const file of ["guide.js", "app.js"]) vm.runInContext(read(file), context, { filename: file });
 const { publicPath, publicMetadata, renderPublicPage, pages } = vm.runInContext(`({
   publicPath, publicMetadata, renderPublicPage, pages: [
-    "welcome", "library", "resources", ...resourceGroups.map(group => "resources/" + group.id),
+    "welcome", "about", "library", "resources", ...resourceGroups.map(group => "resources/" + group.id),
     ...articles.map(article => "article/" + article.id),
   ],
 })`, context);
