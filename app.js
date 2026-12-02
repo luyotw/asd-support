@@ -795,10 +795,7 @@ function settings() {
         </div></section>
       <section class="settings-card"><h2>${icon("book")} 關於手冊</h2>
         <p>星泊是給自閉症（ASD）孩子照顧者的${handbookTitle}互動原型。</p>
-        <div class="settings-actions">
-          <a class="text-button" href="#welcome">查看歡迎頁 ${icon("arrow")}</a>
-          <a class="text-button" href="#sources">查看所有資料來源 ${icon("arrow")}</a>
-        </div></section>
+        <a class="text-button" href="#sources">查看所有資料來源 ${icon("arrow")}</a></section>
     </div>`);
 }
 
