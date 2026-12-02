@@ -849,7 +849,7 @@ function aboutPage() {
   return shell("settings", `<div class="article-page">
     <header class="article-heading">
       <h1>關於星泊</h1>
-      <p>我是一位亞斯爸爸。我做了星泊，希望自閉症（ASD）孩子的家長，在孩子每個成長階段都能找到當下用得上的資訊與資源。</p>
+      <p>我是一位亞斯兒的爸爸。我做了星泊，希望自閉症（ASD）孩子的家長，在孩子每個成長階段都能找到當下用得上的資訊與資源。</p>
       <p>星泊免費開放閱讀，目前沒有營利計畫。</p>
     </header>
     <div class="settings-list">
