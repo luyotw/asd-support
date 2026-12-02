@@ -58,7 +58,8 @@ const noteTemplates = {
 const noteTemplateDrafts = new WeakMap();
 const articleDate = new Intl.DateTimeFormat("zh-TW", { dateStyle: "long", timeZone: "UTC" });
 const storageVersion = 3;
-const ages = ["0–1 歲", "2–5 歲", "6–8 歲", "9–12 歲", "13–17 歲"];
+const underTwoAge = "未滿 2 歲";
+const ages = [underTwoAge, "2–5 歲", "6–8 歲", "9–12 歲", "13–17 歲"];
 const genders = ["女孩", "男孩", "其他"];
 const handbookTitle = "家庭支持手冊";
 const brandSubtitle = `ASD ${handbookTitle}`;
@@ -118,10 +119,12 @@ function loadState() {
   try {
     const savedState = JSON.parse(localStorage.getItem(key));
     if (!savedState) return emptyState();
+    const savedAge = savedState.profile?.age;
+    const age = savedAge === "0–1 歲" ? underTwoAge : savedAge;
     return {
       version: storageVersion,
       profile: savedState.profile ? {
-        age: ages.includes(savedState.profile.age) ? savedState.profile.age : "",
+        age: ages.includes(age) ? age : "",
         gender: genders.includes(savedState.profile.gender) ? savedState.profile.gender : "",
         topics: loadProfileTopics(savedState.profile, savedState.version),
       } : null,
@@ -416,7 +419,8 @@ function articleAge(article) {
   const bands = article.ages;
   const start = ages.indexOf(bands[0]);
   const contiguous = bands.length > 1 && bands.every((band, offset) => band === ages[start + offset]);
-  const range = contiguous ? `${bands[0].split("–")[0]}–${bands.at(-1).split("–")[1]}` : bands.join("、");
+  const firstAge = bands[0] === underTwoAge ? "0" : bands[0].split("–")[0];
+  const range = contiguous ? `${firstAge}–${bands.at(-1).split("–")[1]}` : bands.join("、");
   return `<span class="article-age">參考年齡 ${article.ageLabel || range}</span>`;
 }
 

@@ -6347,7 +6347,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "category": "caregiver",
       "title": "懷疑孩子有自閉特質，早療第一步怎麼走？",
       "ages": [
-        "0–1 歲",
+        "未滿 2 歲",
         "2–5 歲"
       ],
       "time": 4,
@@ -6454,7 +6454,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "category": "caregiver",
       "title": "拿到聯合評估報告，接下來要問什麼？",
       "ages": [
-        "0–1 歲",
+        "未滿 2 歲",
         "2–5 歲"
       ],
       "time": 4,
@@ -6563,7 +6563,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "category": "caregiver",
       "title": "有自閉症診斷，怎麼查早療費用與交通補助？",
       "ages": [
-        "0–1 歲",
+        "未滿 2 歲",
         "2–5 歲"
       ],
       "time": 5,
@@ -6585,7 +6585,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "sourceSection": "公告第五至八項，以及同頁「區公所常見退件原因問與答」第一節第 9 題及第三節第 1 題。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "0–1 歲、2–5 歲為學前家庭適讀分組，實際補助的年齡條件請查各地方案。",
+      "ageNote": "未滿 2 歲、2–5 歲為學前家庭適讀分組，實際補助的年齡條件請查各地方案。",
       "reviewChecked": "2026-11-24",
       "reviewScope": "臺南示例與自閉症專屬問答按核准範圍整理。其他縣市段落僅為查找方式及原創詢問示例。",
       "sections": [
@@ -7615,7 +7615,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "category": "caregiver",
       "title": "孩子還沒滿六歲，可以先評估身障證明嗎？",
       "ages": [
-        "0–1 歲",
+        "未滿 2 歲",
         "2–5 歲"
       ],
       "time": 5,
@@ -7723,7 +7723,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "category": "caregiver",
       "title": "自閉症孩子領了身障證明，可以用哪些福利？",
       "ages": [
-        "0–1 歲",
+        "未滿 2 歲",
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
@@ -7899,7 +7899,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "category": "caregiver",
       "title": "自閉症孩子的愛心卡有多少點？全臺 22 縣市額度",
       "ages": [
-        "0–1 歲",
+        "未滿 2 歲",
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
@@ -8164,7 +8164,7 @@ const { categories, resourceGroups, situations, sources, articles, withdrawnArti
       "category": "caregiver",
       "title": "擔心買不到保險，要因此放棄申請身障證明嗎？",
       "ages": [
-        "0–1 歲",
+        "未滿 2 歲",
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
