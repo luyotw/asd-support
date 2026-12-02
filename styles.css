@@ -285,11 +285,10 @@ a.filter-chip { display: inline-flex; align-items: center; }
 .progress li[aria-current] { background: var(--selected); border-color: #afc4ad; }
 .progress li > span { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: var(--surface); }
 .progress .icon { width: 14px; height: 14px; }
-.form-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin: 20px 0; }
+.form-fields { max-width: 380px; margin: 20px 0; }
 .form-fields label { display: grid; grid-template-columns: auto 1fr; align-items: center; justify-items: start; gap: 6px 9px; font-weight: 700; align-content: start; }
-.form-fields label > span, .form-fields small { color: var(--muted); font-weight: 500; font-size: .79rem; }
-.form-fields select, .form-fields small { grid-column: span 2; width: 100%; }
-.form-fields select { min-height: 47px; border: 1px solid #cbd3c7; border-radius: 9px; padding: 0 11px; background: var(--surface); font-size: 16px; }
+.form-fields label > span { color: var(--muted); font-weight: 500; font-size: .79rem; }
+.form-fields select { grid-column: span 2; width: 100%; min-height: 47px; border: 1px solid #cbd3c7; border-radius: 9px; padding: 0 11px; background: var(--surface); font-size: 16px; }
 .topic-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; padding: 0; margin: 20px 0; border: 0; min-width: 0; }
 .topic { position: relative; display: flex; align-items: center; gap: 9px; padding: 10px; min-height: 67px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
 .topic:hover { border-color: #9cb29b; }
@@ -350,7 +349,7 @@ dialog p { margin: 8px 0 17px; color: var(--muted); }
   .feature-scene .icon { width: 57px; height: 57px; }
   .more-section { margin-top: 18px; }
   .card-grid { grid-template-columns: 1fr; gap: 9px; }
-  .category-grid, .form-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .category-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .category-grid a { gap: 6px; }
   .category-grid .category-icon { width: 33px; height: 33px; }
   .welcome { grid-template-columns: 1fr; padding: 26px 0 23px; gap: 22px; }

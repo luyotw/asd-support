@@ -60,7 +60,6 @@ const articleDate = new Intl.DateTimeFormat("zh-TW", { dateStyle: "long", timeZo
 const storageVersion = 3;
 const underTwoAge = "未滿 2 歲";
 const ages = [underTwoAge, "2–5 歲", "6–8 歲", "9–12 歲", "13–17 歲"];
-const genders = ["女孩", "男孩", "其他"];
 const handbookTitle = "家庭支持手冊";
 const brandSubtitle = `ASD ${handbookTitle}`;
 const guideTitle = "成長指南";
@@ -80,10 +79,9 @@ const visibleCategories = categories.filter(category => guideArticles.some(artic
 const resourceTopic = { id: "resources", label: "資源與申請", icon: "folder", color: "blue" };
 const topics = [...visibleCategories, resourceTopic];
 const topicById = Object.fromEntries(topics.map(topic => [topic.id, topic]));
-const emptyProfile = () => ({ age: "", gender: "", topics: [] });
+const emptyProfile = () => ({ age: "", topics: [] });
 const emptyState = () => ({ version: storageVersion, profile: null, saved: [], dismissed: [] });
 
-let state = loadState();
 let draft = emptyProfile();
 let libraryFilter = "all";
 let libraryQuery = "";
@@ -97,6 +95,7 @@ try {
 } catch {
   storageAvailable = false;
 }
+let state = loadState();
 
 function loadProfileTopics(profile, version) {
   if (Array.isArray(profile.topics)) {
@@ -119,13 +118,16 @@ function loadState() {
   try {
     const savedState = JSON.parse(localStorage.getItem(key));
     if (!savedState) return emptyState();
+    if (savedState.profile && Object.hasOwn(savedState.profile, "gender")) {
+      delete savedState.profile.gender;
+      saveState(savedState);
+    }
     const savedAge = savedState.profile?.age;
     const age = savedAge === "0–1 歲" ? underTwoAge : savedAge;
     return {
       version: storageVersion,
       profile: savedState.profile ? {
         age: ages.includes(age) ? age : "",
-        gender: genders.includes(savedState.profile.gender) ? savedState.profile.gender : "",
         topics: loadProfileTopics(savedState.profile, savedState.version),
       } : null,
       saved: Array.isArray(savedState.saved) ? savedState.saved.filter(id => Object.hasOwn(articleById, id) || Object.hasOwn(withdrawnById, id)) : [],
@@ -136,9 +138,9 @@ function loadState() {
   }
 }
 
-function saveState() {
+function saveState(value = state) {
   try {
-    localStorage.setItem(key, JSON.stringify(state));
+    localStorage.setItem(key, JSON.stringify(value));
   } catch {
     storageAvailable = false;
   }
@@ -349,10 +351,6 @@ function basics() {
     <label>年齡區間 <span>選填</span>
       <select data-profile="age">${selectOptions(ages, draft.age)}</select>
     </label>
-    <label>性別 <span>選填</span>
-      <select data-profile="gender">${selectOptions(genders, draft.gender)}</select>
-      <small>性別與推薦排序無關。</small>
-    </label>
   </div>`;
 }
 
@@ -370,7 +368,6 @@ function topicOptions() {
 function profileSummary(profile) {
   return `<dl class="profile-summary">
     <div><dt>年齡區間</dt><dd>${profile.age || "暫不提供"}</dd></div>
-    <div><dt>性別</dt><dd>${profile.gender || "暫不提供"}</dd></div>
     <div><dt>想優先看的主題</dt><dd>${profile.topics.length ? profile.topics.map(id => topicById[id].label).join("、") : "先看入門主題"}</dd></div>
   </dl>`;
 }
@@ -378,7 +375,7 @@ function profileSummary(profile) {
 function onboarding(step) {
   const titles = ["先認識你照顧的孩子", "你想先了解哪些主題", "看看你的設定"];
   const descriptions = [
-    "年齡區間能幫你找到較接近孩子生活階段的主題。每個欄位都可以略過。",
+    "年齡區間能幫你找到較接近孩子生活階段的主題，也可以略過。",
     "可選多個主題，之後隨時可以調整。",
     "首頁會依你選的主題推薦內容。",
   ];
@@ -840,7 +837,7 @@ function privacyPage() {
     </header>
     <div class="settings-list">
       <section class="settings-card"><h2>這個瀏覽器會保存什麼</h2>
-        <p>孩子的年齡區間、性別和想了解的主題都可以略過。首頁依年齡區間和勾選的主題安排推薦，性別供你在設定中查看。收藏、不再推薦的文章，以及筆記內容和建立時間，也會留在這個瀏覽器。</p>
+        <p>孩子的年齡區間和想了解的主題都可以略過。首頁依年齡區間和勾選的主題安排推薦。收藏、不再推薦的文章，以及筆記內容和建立時間，也會留在這個瀏覽器。</p>
         <p>這些資料只留在本機，通常會保留到你刪除或瀏覽器清除為止。共用同一個瀏覽器設定檔的人可能看得到已存的資料。</p>
       </section>
       <section class="settings-card"><h2>怎麼修改或清除資料</h2>
@@ -903,7 +900,7 @@ function render(focus = false) {
 
 document.addEventListener("change", event => {
   const field = event.target;
-  if (field.matches("[data-profile]")) draft[field.dataset.profile] = field.value;
+  if (field.matches('[data-profile="age"]')) draft.age = field.value;
   if (field.matches("[data-topic]")) {
     draft.topics = [...app.querySelectorAll("[data-topic]:checked")].map(input => input.value);
   }
