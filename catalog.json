@@ -3934,6 +3934,72 @@
       "currencyEvidence": "家長滿意度是群體回報。兩組焦慮變化沒有顯示明確差異，不據此推薦固定時數或自行依教材治療。",
       "sourceAudience": "87 位 7–13 歲、有焦慮困擾的自閉症兒少及其家長。兩組都接受心理師指導的遠距 CBT，頻率不同。",
       "reuseStatus": "attributed-summary"
+    },
+    "hch-autism-understanding-and-support": {
+      "name": "鄭庭昀臨床心理師談理解與支持自閉症孩子",
+      "originalTitle": "認識自閉症：從理解開始，走向支持的旅程",
+      "authors": "鄭庭昀臨床心理師",
+      "publisher": "新竹臺大分院早期療育中心",
+      "version": "2025-08-08",
+      "description": "給自閉症孩子家庭的早期療育衛教，說明自閉症特質和發展歷程的個別差異。",
+      "rights": "以原創文字獨立概述已核對的觀點或經歷，署名並附原文連結。",
+      "attribution": "鄭庭昀臨床心理師，《認識自閉症：從理解開始，走向支持的旅程》（2025-08-08）。",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=1652&page_name=detail&pid=94",
+      "auditId": "S202",
+      "scope": "asd",
+      "scopeEvidence": "給自閉症孩子家庭的早期療育衛教，說明自閉症特質和發展歷程的個別差異。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "院方網頁正文，限自閉症與教養方式無因果關係及支持重點，排除附件。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "使用具署名的單一衛教觀點，未確認改作授權。",
+      "sourceAudience": "給自閉症孩子家庭的早期療育衛教，說明自閉症特質和發展歷程的個別差異。",
+      "reuseStatus": "attributed-summary"
+    },
+    "nas-family-emotional-support-after-autism-diagnosis": {
+      "name": "英國 National Autistic Society 給確診後家人的情緒支持",
+      "originalTitle": "Emotional support for family members after a diagnosis",
+      "authors": "National Autistic Society",
+      "publisher": "National Autistic Society",
+      "version": "頁面未標發布日",
+      "description": "自閉症確診後的家長及其他家人，內容以英國情境為主。",
+      "rights": "以原創文字獨立概述已核對的觀點或經歷，署名並附原文連結。",
+      "attribution": "National Autistic Society，《Emotional support for family members after a diagnosis》（頁面未標發布日）。",
+      "url": "https://www.autism.org.uk/advice-and-guidance/diagnosis/after-diagnosis/emotional-support-for-family-members-after-a-diagn",
+      "auditId": "S203",
+      "scope": "asd",
+      "scopeEvidence": "自閉症確診後的家長及其他家人，內容以英國情境為主。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "Family members’ reactions 與 Support for family members 的機構主文，限不同情緒及同儕支持。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "這是機構指引，部分觀察來自家長生活經驗。避開引用的第三方文字與英國地方服務；未確認改作授權。",
+      "sourceAudience": "自閉症確診後的家長及其他家人，內容以英國情境為主。",
+      "reuseStatus": "attributed-summary"
+    },
+    "right-plus-hsiao-chi-autism-caregiving": {
+      "name": "小琪談照顧自閉症孩子，也把自己的生活找回來",
+      "originalTitle": "小琪／告訴自己「沒關係」、照顧自己，和重度自閉兒一起跌撞也一起強壯",
+      "authors": "小琪口述，天使心家族基金會與 Right Plus 多多益善編整",
+      "publisher": "Right Plus 多多益善",
+      "version": "2024-07-11",
+      "description": "臺灣母親公開回顧照顧自閉症孩子至成年，及自己尋求家長支持的經歷。",
+      "rights": "以原創文字獨立概述已核對的觀點或經歷，署名並附原文連結。",
+      "attribution": "小琪口述，天使心家族基金會與 Right Plus 多多益善編整，《小琪／告訴自己「沒關係」、照顧自己，和重度自閉兒一起跌撞也一起強壯》（2024-07-11）。",
+      "url": "https://rightplus.org/2024/07/11/angel2407/",
+      "auditId": "S204",
+      "scope": "asd",
+      "scopeEvidence": "臺灣母親公開回顧照顧自閉症孩子至成年，及自己尋求家長支持的經歷。",
+      "scopeChecked": "2026-12-03",
+      "checked": "2026-12-03",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "限口述故事中接受陪伴、家長休息和重新保留興趣的經過。排除照片、原句、醫療照護及處置。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "回顧的是一個家庭的經過，並非所有家庭都有相同資源或改變。原站保留權利，未確認改作授權。",
+      "sourceAudience": "臺灣母親公開回顧照顧自閉症孩子至成年，及自己尋求家長支持的經歷。",
+      "reuseStatus": "attributed-summary"
     }
   },
   "articles": [
@@ -10747,14 +10813,14 @@
     {
       "id": "caregiver-after-asd-diagnosis",
       "category": "caregiver",
-      "title": "確診後一直怪自己，下一步可以先做什麼",
+      "title": "孩子確診自閉症後，可以慢慢來",
       "ages": [
         "2–5 歲",
         "6–8 歲",
         "9–12 歲",
         "13–17 歲"
       ],
-      "summary": "看完評估報告，可能一下子很想把所有事安排好，也可能腦中反覆想著自己哪裡做錯。先把情緒、待辦和需要幫忙的事分開。",
+      "summary": "拿到診斷後，心裡可能一下子有很多問題。孩子喜歡的事、讓他心安的習慣，以及你們熟悉的相處都還在。先從一件你們喜歡的日常開始，其他問題可以一個一個問。",
       "related": "reach-asd-summary",
       "situations": [
         "caregiver",
@@ -10768,33 +10834,61 @@
         "家長情緒",
         "心理支持",
         "親職壓力",
-        "心理建設"
+        "心理建設",
+        "接納孩子",
+        "孩子的長處",
+        "家庭調適",
+        "診斷後支持"
       ],
       "sourceSection": "僅核KCL所收錄的作者完整摘要：研究目的、對照、樣本、主要結果及限制；不放行正文、治療課程、手冊或量表。",
       "status": "trial",
       "ageBasis": "editorial-context",
-      "ageNote": "2–17 歲是確診後家庭的閱讀分組。英國團體試驗納入時孩子為 2–15 歲，臺灣壓力研究聚焦幼兒母親。",
+      "ageNote": "2–17 歲是確診後家庭的閱讀分組。臺灣診斷訪談的青少年在受訪時為 14–18 歲，英國家長支持試驗的孩子在納入時為 2–15 歲。日常示例可依孩子的年齡和表達方式調整。",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "依各來源已核對的範圍整理。問題、訊息和步驟為供家庭討論的原創例子。",
+      "reviewScope": "依來源說明自閉症家庭的確診後感受、青少年的自我理解與照顧者支持。文中生活小事和提問為原創示例。",
       "sections": [
         {
-          "heading": "報告帶來的心情，可以先有個地方放",
+          "heading": "報告之外，你熟悉的孩子還在",
+          "paragraphs": [
+            "如果你一下子很擔心，或終於鬆了一口氣，這些感受都可以先留在這裡。想再多一點時間消化，也沒關係。 陪孩子走到這次評估，已經是你替他找支持的一步。眼前一時沒有答案的事，可以等到下次和熟悉孩子的人再談。",
+            "回想一個你們最近相處得很舒服的時刻。也許是他把最喜歡的書拿到你身邊，也許是你唱到熟悉的一句，他笑著等你唱下去。這些細節都在告訴你，他喜歡什麼、怎麼和你分享，或在什麼時候覺得安心。帶著這些發現去聊評估結果，你也能讓老師或治療師更認識平常的他。"
+          ],
+          "sourceNotes": [
+            {
+              "id": "hch-autism-understanding-and-support",
+              "section": "院方網頁正文，自閉症的發展與理解支持。",
+              "text": "新竹臺大分院鄭庭昀臨床心理師說明，家長的教養方式不會造成自閉症。孩子的表現和需要各不相同，可以從理解他怎麼溝通和生活開始。"
+            }
+          ],
+          "taiwanEvidence": [
+            {
+              "text": "Liu 等訪談八位臺灣自閉症青少年。有些人用診斷理解過去的困難、少一些自責，也有人用它來說明自己在學校需要怎樣的協助。這是受訪青少年的經驗。",
+              "sourceIds": [
+                "liu-taiwan-youth-diagnosis"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "這幾天，可以從一件喜歡的事開始",
           "list": {
+            "ordered": true,
             "items": [
-              "得到診斷後，有人先感到踏實，有人一下子只想到未知的事，也有人兩種感受都有。可以給自己時間，把現在最需要知道的事留給專業人員一起確認。",
-              "冒出「是不是我太晚發現」時，先問自己這句話背後最擔心的是什麼。例如擔心孩子在學校沒有支持，就把它改成一個可以問的問題。"
+              "<strong>留一個和平常一樣的片刻。</strong> 今天可以讀他點的那本書、去看他喜歡的車，或坐在旁邊陪他摺紙。由孩子選要玩多久，或只要你陪在旁邊。這段時間可以單純拿來享受相處。",
+              "<strong>把一個發現帶去下次討論。</strong> 例如跟老師說「他在安靜的角落比較願意把東西拿給我看。午休後能留一個安靜的地方，讓他準備好再進教室嗎？」從已經對孩子有幫助的事出發，就有一個方向可以一起試。",
+              "<strong>替自己留一個能說話的人。</strong> 你可以傳訊息說「我今天還在消化，可以陪我聊十分鐘嗎？」也可以問孩子的醫療團隊有沒有家長支持，或找家長團體聽聽別人是怎麼走過來的。"
             ]
           },
           "sourceNotes": [
             {
-              "id": "hou-taiwan-autism-parenting-stress",
-              "section": "出版者公開摘要中的樣本與親職壓力、憂鬱症狀的組間比較。",
-              "text": "侯育銘等比較臺灣兩組幼兒的母親，發現自閉症幼兒組回報較多親職壓力與憂鬱症狀。研究測量的是當時的感受，無法判定每個家庭會有的反應。"
+              "id": "nas-family-emotional-support-after-autism-diagnosis",
+              "section": "確診後的家庭感受及情緒與同儕支持。",
+              "text": "英國 National Autistic Society 提到，有些家長在理解孩子的興趣、能力和需要，並找到同路人的過程中，對診斷的感受慢慢改變。每個家庭所需的時間和支持都可能不同。"
             }
           ],
           "evidence": [
             {
-              "text": "Leadbitter 等研究在孩子近期確診後提供照顧者心理支持。特定線上方案參與者的心理健康量表在一年後較佳，適用於該試驗情境。",
+              "text": "Leadbitter 等針對近期確診孩子的照顧者研究一項英國專業團體方案，參與組在一年後的心理健康量表表現較佳。這是特定方案的結果，也提供了照顧者能有自己支持空間的例子。",
               "sourceIds": [
                 "reach-asd-summary"
               ]
@@ -10802,24 +10896,32 @@
           ]
         },
         {
-          "heading": "把今天做得到的事寫成兩欄",
-          "list": {
-            "ordered": true,
-            "items": [
-              "<strong>一欄寫我現在很在意什麼。</strong> 例如「我怕孩子上學時遇到困難，我還不知道怎麼幫他。」",
-              "<strong>另一欄只寫一個下一步。</strong> 例如把評估報告放進袋子，下次問「他在吵的地方很難表達，需要老師怎麼協助？」其他未決的事留到下一次。",
-              "<strong>替自己的感受留一個出口。</strong> 可以找熟人聽你說一次，或是問孩子的醫療團隊有沒有家長支持服務。若心情反覆干擾作息，可以直接約自己的心理諮商。"
-            ]
-          }
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "right-plus-hsiao-chi-autism-caregiving",
+              "title": "重新留一點時間給自己，母子仍有喜歡的日常",
+              "preview": "小琪照顧自閉症兒子多年，後來在天使心家族的喘息活動遇到其他照顧者，也慢慢找回看書和聽音樂的時間。",
+              "text": "兒子成年後有了合適的日間照顧，小琪白天多了一點可以休息的時間。她仍會和兒子去搭公車或游泳，也按自己的體力留幾天休息。她回顧，兩個人有多一點空間，晚上仍會抱抱孩子，告訴他自己愛他。",
+              "section": "原文口述中重新安排休息、恢復興趣和延續相處的生活回顧。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
+        "choose-parent-support",
         "caregiver-start-counseling",
-        "caregiver-overwhelmed",
         "early-intervention-assessment-report",
-        "talk-about-autism"
+        "talk-about-autism",
+        "caregiver-overwhelmed"
       ],
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-03",
+      "additionalSources": [
+        {
+          "id": "liu-taiwan-youth-diagnosis",
+          "section": "Results 與 Discussion 中自我理解與學校求助的作者綜整。"
+        }
+      ]
     },
     {
       "id": "prevent-problematic-screen-use",

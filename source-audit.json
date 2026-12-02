@@ -1398,7 +1398,8 @@
       "topics": [
         "T16",
         "T33",
-        "T34"
+        "T34",
+        "T51"
       ],
       "readScope": "樣本、訪談方法、作者主題整理、討論與權利段。",
       "evidenceType": "小樣本質性訪談",
@@ -4303,8 +4304,7 @@
       "taiwanSource": true,
       "currency": "可用（限指定範圍）。",
       "articles": [
-        "caregiver-overwhelmed",
-        "caregiver-after-asd-diagnosis"
+        "caregiver-overwhelmed"
       ],
       "permission": "以獨立文字概述已核對的原文事實或觀點，並附原文連結。未確認改作授權。"
     },
@@ -4509,7 +4509,70 @@
         "when-to-consider-child-psychotherapy"
       ],
       "permission": "以獨立文字概述已核對的原文事實或經歷，並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S202",
+      "title": "認識自閉症：從理解開始，走向支持的旅程",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=1652&page_name=detail&pid=94",
+      "authors": "鄭庭昀臨床心理師",
+      "date": "2025-08-08",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-positive-post-diagnosis-support",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "給自閉症孩子家庭的早期療育衛教，說明自閉症特質和發展歷程的個別差異。",
+      "readScope": "院方網頁正文，限自閉症與教養方式無因果關係及支持重點，排除附件。",
+      "sections": "院方網頁正文，限自閉症與教養方式無因果關係及支持重點，排除附件。",
+      "reason": "使用具署名的單一衛教觀點，未確認改作授權。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "以原創文字獨立概述已核對的觀點或經歷，署名並附原文連結。"
+    },
+    {
+      "id": "S203",
+      "title": "Emotional support for family members after a diagnosis",
+      "url": "https://www.autism.org.uk/advice-and-guidance/diagnosis/after-diagnosis/emotional-support-for-family-members-after-a-diagn",
+      "authors": "National Autistic Society",
+      "date": "頁面未標發布日",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-positive-post-diagnosis-support",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "自閉症確診後的家長及其他家人，內容以英國情境為主。",
+      "readScope": "Family members’ reactions 與 Support for family members 的機構主文，限不同情緒及同儕支持。",
+      "sections": "Family members’ reactions 與 Support for family members 的機構主文，限不同情緒及同儕支持。",
+      "reason": "這是機構指引，部分觀察來自家長生活經驗。避開引用的第三方文字與英國地方服務；未確認改作授權。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "以原創文字獨立概述已核對的觀點或經歷，署名並附原文連結。"
+    },
+    {
+      "id": "S204",
+      "title": "小琪／告訴自己「沒關係」、照顧自己，和重度自閉兒一起跌撞也一起強壯",
+      "url": "https://rightplus.org/2024/07/11/angel2407/",
+      "authors": "小琪口述，天使心家族基金會與 Right Plus 多多益善編整",
+      "date": "2024-07-11",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-positive-post-diagnosis-support",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣母親公開回顧照顧自閉症孩子至成年，及自己尋求家長支持的經歷。",
+      "readScope": "限口述故事中接受陪伴、家長休息和重新保留興趣的經過。排除照片、原句、醫療照護及處置。",
+      "sections": "限口述故事中接受陪伴、家長休息和重新保留興趣的經過。排除照片、原句、醫療照護及處置。",
+      "reason": "回顧的是一個家庭的經過，並非所有家庭都有相同資源或改變。原站保留權利，未確認改作授權。",
+      "taiwanSource": true,
+      "currency": "可用（限指定範圍）。",
+      "articles": [
+        "caregiver-after-asd-diagnosis"
+      ],
+      "permission": "以原創文字獨立概述已核對的觀點或經歷，署名並附原文連結。"
     }
   ],
-  "lastResearchRound": "2026-12-03-caregiver-media-psychotherapy"
+  "lastResearchRound": "2026-12-03-positive-post-diagnosis-support"
 }
