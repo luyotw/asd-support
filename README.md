@@ -81,7 +81,9 @@ python3 build-content.py
 python3 build-content.py --check
 ```
 
-建置會更新 `guide.js`、首頁、成長指南、資源分類、文章頁、`robots.txt` 和 `sitemap.xml`。靜態 HTML 與瀏覽器使用同一份目錄和版型。新增或修改文章後，將產出的頁面與內容一併提交。
+建置會更新 `guide.js`、首頁、成長指南、資源分類、文章頁、`robots.txt` 和 `sitemap.xml`。靜態 HTML 與瀏覽器使用同一份目錄和版型。
+
+推送到 `main` 後，[GitHub Actions](.github/workflows/pages.yml) 會從來源檔重新建置並部署。新增或修改文章時提交 `catalog.json` 及相關來源資料即可，文章頁和 sitemap 由部署流程產生。上面的指令也可用於本機預覽。
 
 ## 搜尋引擎
 

@@ -1,0 +1,54 @@
+name: Deploy Starharbor to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: starharbor-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: Generate public files from the catalog
+        env:
+          SITE_DIR: ${{ runner.temp }}/starharbor-site
+        run: |
+          mkdir -p "$SITE_DIR"
+          cp CNAME app.js build-content.py build-site.cjs catalog.json source-audit.json styles.css "$SITE_DIR/"
+          cp -R assets "$SITE_DIR/"
+          cd "$SITE_DIR"
+          python3 build-content.py
+          python3 build-content.py --check
+          rm CNAME build-content.py build-site.cjs catalog.json source-audit.json
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/starharbor-site
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment
