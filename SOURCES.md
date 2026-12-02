@@ -1,6 +1,6 @@
 # 星泊｜來源盤點
 
-更新日期為 2026-12-03。現行 71 篇文章引用 174 筆經查核的 ASD 來源。各筆按適用授權或署名概述規則使用。
+更新日期為 2026-12-03。現行 72 篇文章引用 174 筆經查核的 ASD 來源。各筆按適用授權或署名概述規則使用。
 
 全部收集紀錄集中在[資料整理索引](RESEARCH-INDEX.md)；依需求配對來源、適齡與觀點差異見[題目整理與觀點對照](TOPIC-BRIEFS.md)。索引記錄每筆來源可使用的範圍，以及未通過查核的理由。
 
@@ -264,7 +264,8 @@ Rhythmic Relating原文屬Hypothesis and Theory類型；S30亦含研究整合與
 | caregiver-start-counseling | S47、S194、S200 | 分開詢問成人個別諮商與親職諮詢。臺灣訪談呈現求助條件，涵蓋不同管道。 |
 | caregiver-after-asd-diagnosis | S202–S208 | 診斷後的自責與反覆回想。臺灣家長經驗、Aspect 自我關懷、研究回顧及小型團體研究分別標示適用範圍。回應念頭的話為編輯示例。 |
 | prevent-problematic-screen-use | S171、S195、S197 | 分開溝通、學校與休閒用途，從一段要保留的作息開始。動機模型與家長回報不作預防療效證據。 |
-| respond-to-problematic-screen-use | S195–S197、S209–S212 | 先說明收手機時動粗的現場安全、臺灣求助和家庭安全計畫，再談生活影響和如何安排收尾。113、119 與 WHO 診斷名詞均附官方入口。 |
+| respond-to-problematic-screen-use | S195–S197、S212 | 觀察媒體使用對生活的影響、安排收尾與評估。遊戲障礙的名詞連至 WHO。 |
+| when-child-hits-family | S24、S209–S211 | 家中動手時的安全與臺灣求助管道，包括 110、113、119。S24 限事後理解需求。 |
 | when-to-consider-child-psychotherapy | S194、S198、S201 | 自閉症學齡兒少焦慮時的心理評估與治療。CBT 綜整限焦慮，短期結果依回報者有差異。 |
 | choose-autism-informed-psychologist | S194、S198、S199、S201 | 詢問 ASD 經驗、溝通調整、家長參與與具體目標。附衛福部醫事登記查詢。 |
 

@@ -6036,7 +6036,8 @@
         }
       ],
       "relatedArticles": [
-        "after-hard-moment"
+        "after-hard-moment",
+        "when-child-hits-family"
       ],
       "updatedAt": "2026-12-01",
       "additionalSources": [
@@ -11211,7 +11212,7 @@
         "9–12 歲",
         "13–17 歲"
       ],
-      "summary": "一說要關遊戲或收手機，孩子就打人或讓家人怕受傷，先確保安全，再找人一起處理。若 3C 使用已反覆影響睡眠或到校，也可從生活變化判斷何時求助。",
+      "summary": "遊戲、手機或影片已反覆影響睡眠、到校或原本的活動時，可以從實際發生的事判斷要先調整什麼、什麼時候找專業評估。",
       "related": "murray-autism-problematic-internet-gaming",
       "situations": [
         "routines",
@@ -11229,67 +11230,21 @@
         "拒學",
         "兒童心智科",
         "收手機",
-        "3C衝突",
-        "爆怒",
-        "打媽媽",
-        "動粗",
-        "攻擊行為"
+        "3C衝突"
       ],
       "sourceSection": "結果中的 Clinical Studies 與討論的研究限制，限自閉症樣本及生活功能的概念。",
       "status": "trial",
       "ageBasis": "editorial-context",
       "ageNote": "6–17 歲是家長和孩子一起回顧作息與求助的情境分組。原研究包含不同年齡、量表與用途；年齡標示不等於診斷條件。",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "自閉症兒少的媒體使用、情緒失控時的安全與跨專業求助。臺灣衛福部資料只採兒童心智科醫師談及自閉症與家庭暴力求助的範圍。3C 情境、求助說法與收尾示例為編輯整理。",
+      "reviewScope": "自閉症兒少的媒體使用、生活功能與活動轉換。問題、訊息和收尾示例為供家庭討論的原創例子。",
       "sections": [
-        {
-          "heading": "一收手機就打人，先確保人安全",
-          "list": {
-            "ordered": true,
-            "items": [
-              "<strong>先停下收手機的動作。</strong> 孩子已揮手、追人或動手時，先拉開距離，暫停講道理、催促和搶手機。需要開口時，一個人用短句說「我先退開」。",
-              "<strong>讓自己和其他孩子離開衝突現場。</strong> 有安全路線就先移到安全處，請附近可信任的大人來協助。避免圍住孩子或試著壓制他。你和孩子的安全都重要。",
-              "<strong>有立即人身危險就打 110。</strong> 有人重傷或需要緊急救護時打 <a href=\"https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf#page=6\" target=\"_blank\" rel=\"noopener noreferrer\">119</a>。說清楚地址、誰可能受傷，並告知孩子是自閉症和他能理解的溝通方式。"
-            ]
-          },
-          "sourceNotes": [
-            {
-              "id": "raising-children-autistic-meltdown-safety",
-              "section": "限 What to do during a meltdown 與 Getting professional support。",
-              "text": "澳洲 Raising Children Network 的自閉症兒少衛教，將安全放在情緒失控時的第一位，建議減少周圍的聲音與交談，留空間並避免碰觸孩子。"
-            }
-          ]
-        },
-        {
-          "heading": "已經動手過，可以直接找人一起處理",
-          "paragraphs": [
-            "被自己的孩子打到，會怕下一次再發生很正常。可以直接約原本追蹤的兒童心智科或兒童青少年精神科。想了解怎麼保護自己和其他家人、能找哪些在地社工資源，可以打 <a href=\"https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html\" target=\"_blank\" rel=\"noopener noreferrer\">113 保護專線</a> 諮詢。衛福部提供全天免費服務。"
-          ],
-          "list": {
-            "items": [
-              "<strong>掛號時就說有人被打。</strong> 例如「孩子是自閉症，昨天叫他關遊戲時他打我，上週也有一次。我怕下次有人受傷，想請你們和我們一起做安全計畫。」知道幾次就說幾次，手上沒有完整紀錄也可以先求助。",
-              "<strong>先說好下一次怎麼退開、找誰。</strong> 和醫療團隊或社工一起寫下開始升高的訊號、家人可以去哪裡、誰能來接手，以及什麼情況要立即求援。也可請醫療團隊一起看睡眠、情緒或活動轉換等困難。"
-            ]
-          },
-          "sourceNotes": [
-            {
-              "id": "mohw-autistic-youth-violence-toward-parents",
-              "section": "限兒童心智科鄒輝穎醫師談有自閉症等身心需求兒少的家庭處境，以及衛福部談醫療與社政合作。",
-              "text": "衛福部資料中，兒童心智科鄒輝穎醫師談到，兒少對家人動粗的事件可能涉及自閉症等不同支持需求，家長也可能因壓力或怕被責怪而難以開口。衛福部呼籲及早連結醫療與社政協助。"
-            },
-            {
-              "id": "autism-speaks-family-crisis-plan",
-              "section": "限 How to create a crisis plan、Know ways to calm an escalating situation 中由家庭與團隊共同規劃安全的建議。",
-              "text": "Autism Speaks 的家庭危機規劃建議家長和支援團隊一起辨認行為升高的訊號，先寫好不同情況下誰負責、怎麼保護在場的人。"
-            }
-          ]
-        },
         {
           "heading": "看日常受影響的程度和頻率",
           "list": {
             "items": [
               "家長常說的「3C 成癮」可能指遊戲、短影片或其他上網活動。世界衛生組織 ICD-11 的<a href=\"https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder\" target=\"_blank\" rel=\"noopener noreferrer\">遊戲障礙</a>特指遊戲，評估時會看控制困難、遊戲優先於其他活動、出現後果仍持續，以及生活功能是否明顯受影響。",
-              "可以先分辨孩子是遇到一次難轉換，還是已連續因使用而睡不夠、起不來、錯過上學或很多原本會做的事。把使用情境和影響帶給專業人員，有助於確認什麼最需要處理。 關螢幕時爆怒或動手，已經值得求助；是否有遊戲障礙，交由專業人員按整體情況評估。",
+              "可以先分辨孩子是偶爾很難停下來，還是已反覆睡不夠、起不來、錯過上學或原本會做的事。把使用情境和生活變化一起帶去討論，有助於確認下一步。",
               "問問孩子是想接著跟朋友玩、放鬆，還是白天在學校很難熬。溝通、學習和求助功能可以保留，先處理造成困擾的休閒使用。"
             ]
           },
@@ -11310,12 +11265,12 @@
           ]
         },
         {
-          "heading": "安全穩定後，和孩子試一個收尾方式",
+          "heading": "從一件事調整起，必要時找專業評估",
           "list": {
             "ordered": true,
             "items": [
               "<strong>只記會影響下一步的資訊。</strong> 例如兩三個晚上各記「在玩什麼、何時開始睡、隔天出門有什麼困難」。這能幫你分出要先談睡前時段、遊戲隊友約定，或是學校壓力。",
-              "<strong>在平靜時先改一件事。</strong> 先約定一個孩子理解的結束點，例如這局結束或到存檔點，再一起排好接下來要做的事。孩子看得懂圖像倒數的話，可以搭配視覺計時器。曾因收手機受傷的家庭，可先和團隊討論怎麼安全地開始。",
+              "<strong>在平靜時先改一件事。</strong> 先約定一個孩子理解的結束點，例如這局結束或到存檔點，再一起排好接下來要做的事。孩子看得懂圖像倒數的話，可以搭配視覺計時器。",
               "<strong>生活反覆受影響時約專業評估。</strong> 可先找原來追蹤的兒童心智科、兒童青少年精神科，或有 ASD 與問題性網路使用經驗的心理師。可以說「孩子是自閉症，最近兩週因晚上玩遊戲多次起不來。我想一起評估睡眠、情緒和網路使用。」若受影響已很明顯，可直接預約。",
               "<strong>和專業人員約好怎麼分工。</strong> 例如由醫療團隊釐清睡眠和情緒，由家長和孩子選一項要調整的休閒使用，約定下次怎麼判斷有沒有好轉。也可詢問心理師，家長或老師能怎麼配合孩子的溝通和轉換需求。"
             ]
@@ -11338,7 +11293,6 @@
         }
       ],
       "relatedArticles": [
-        "understanding-unmet-needs",
         "prevent-problematic-screen-use",
         "when-to-consider-child-psychotherapy",
         "choose-autism-informed-psychologist",
@@ -11350,7 +11304,108 @@
           "id": "muris-autism-digital-use-model",
           "section": "摘要、動機模型與家長調整的討論，排除圖表及轉引。"
         }
-      ]
+      ],
+      "summaryLink": {
+        "articleId": "when-child-hits-family",
+        "label": "孩子已經動手，先看安全做法"
+      }
+    },
+    {
+      "id": "when-child-hits-family",
+      "category": "feelings",
+      "title": "孩子動手打家人，怎麼保護自己和求助",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲",
+        "9–12 歲",
+        "13–17 歲"
+      ],
+      "summary": "自閉症孩子動手打人、追打或讓家人擔心受傷時，先拉開距離、找人幫忙。等大家安全後，可以請醫療或社工一起想下一次怎麼應對。",
+      "related": "aifs-needs",
+      "situations": [
+        "feelings",
+        "caregiver",
+        "communication"
+      ],
+      "keywords": [
+        "孩子打人",
+        "家人被打",
+        "打媽媽",
+        "打爸爸",
+        "動手",
+        "動粗",
+        "攻擊行為",
+        "爆怒",
+        "情緒失控",
+        "家庭安全",
+        "113保護專線",
+        "兒童心智科"
+      ],
+      "sourceSection": "Overview、需求辨識及 Nature of the evidence，限事後理解需要的背景。現場安全與家庭安全計畫另見對應的自閉症衛教。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–17 歲為學前至青少年孩子家長的閱讀分組。現場求助依受傷與安全情況判斷，後續支持依孩子的溝通和家庭需要調整。",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "現場安全與家庭安全計畫採自閉症兒少衛教，臺灣段落限衛福部專業說明及求助管道。AIFS 只用於事後理解需求，文中的求助說法為原創示例。",
+      "sections": [
+        {
+          "heading": "正在動手時，先讓大家到安全的地方",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>先停下正在拉扯的事。</strong> 孩子已揮手、追人或動手時，先拉開距離，暫停講道理、催促或要求他交出東西。可以只說一句「我先退開」。",
+              "<strong>護住自己和其他家人。</strong> 有安全路線就帶其他孩子離開衝突現場，請附近可信任的大人來協助。讓孩子有空間，避免圍住或自行壓制。",
+              "<strong>有立即人身危險就打 <a href=\"https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html\" target=\"_blank\" rel=\"noopener noreferrer\">110</a>。</strong> 有人重傷或需要緊急救護時打 <a href=\"https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf#page=6\" target=\"_blank\" rel=\"noopener noreferrer\">119</a>。說清楚地址、誰可能受傷，並告知孩子是自閉症和他能理解的溝通方式。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "raising-children-autistic-meltdown-safety",
+              "section": "限 What to do during a meltdown 與 Getting professional support。",
+              "text": "澳洲 Raising Children Network 的自閉症兒少衛教，將安全放在情緒失控時的第一位，建議減少周圍的聲音與交談，留空間並避免碰觸孩子。"
+            }
+          ]
+        },
+        {
+          "heading": "已經動手過，可以直接找人一起處理",
+          "paragraphs": [
+            "被自己的孩子打到，會怕下一次再發生很正常。可以直接約原本追蹤的兒童心智科或兒童青少年精神科。想了解怎麼保護自己和其他家人、能找哪些在地社工資源，可以打 <a href=\"https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html\" target=\"_blank\" rel=\"noopener noreferrer\">113 保護專線</a> 諮詢。衛福部提供全天免費服務。"
+          ],
+          "list": {
+            "items": [
+              "<strong>掛號時就說有人被打。</strong> 例如「孩子是自閉症，昨天請他停下正在做的事時他打我，上週也有一次。我怕下次有人受傷，想請你們和我們一起做安全計畫。」知道幾次就說幾次，手上沒有完整紀錄也可以先求助。",
+              "<strong>先說好下一次怎麼退開、找誰。</strong> 和醫療團隊或社工一起寫下開始升高的訊號、家人可以去哪裡、誰能來協助，以及什麼情況要立即求援。",
+              "<strong>等安全後，再一起了解發生了什麼。</strong> 收手機、要出門或活動臨時改變，都可以是回想事發經過的起點。和專業人員一起看當時是否有身體不適、壓力或溝通上的困難。孩子願意時，也可以用他習慣的方式聽他說。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "mohw-autistic-youth-violence-toward-parents",
+              "section": "限兒童心智科鄒輝穎醫師談有自閉症等身心需求兒少的家庭處境，以及衛福部談醫療與社政合作。",
+              "text": "衛福部資料中，兒童心智科鄒輝穎醫師談到，兒少對家人動粗的事件可能涉及自閉症等不同支持需求，家長也可能因壓力或怕被責怪而難以開口。衛福部呼籲及早連結醫療與社政協助。"
+            },
+            {
+              "id": "autism-speaks-family-crisis-plan",
+              "section": "限 How to create a crisis plan、Know ways to calm an escalating situation 中由家庭與團隊共同規劃安全的建議。",
+              "text": "Autism Speaks 的家庭危機規劃建議家長和支援團隊一起辨認行為升高的訊號，先寫好不同情況下誰負責、怎麼保護在場的人。"
+            }
+          ],
+          "evidence": [
+            {
+              "text": "澳洲家庭研究所（AIFS）建議在事後回看自閉症孩子當時的需要與生活情境。這份實務指南聚焦幼兒到青春期初期，可作為事後討論的背景。",
+              "sourceIds": [
+                "aifs-needs"
+              ]
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "understanding-unmet-needs",
+        "respond-to-problematic-screen-use",
+        "caregiver-overwhelmed"
+      ],
+      "updatedAt": "2026-12-03"
     },
     {
       "id": "when-to-consider-child-psychotherapy",
