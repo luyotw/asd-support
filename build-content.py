@@ -135,7 +135,11 @@ def main():
             if not interests or not set(interests) <= situation_ids:
                 parser.error(f"{article['id']} needs known resource interests.")
             official = resource.get("officialSources", [])
-            if not official or not set(official) <= cited:
+            audited_official_notes = {
+                source_id for source_id in article_note_sources
+                if approved[catalog["sources"][source_id]["auditId"]].get("officialResourceLink") is True
+            }
+            if not official or not set(official) <= cited | audited_official_notes:
                 parser.error(f"{article['id']} needs official links drawn from its cited sources.")
             if not all(resource.get(field) for field in ("audience", "contact")) or not article.get("reviewChecked"):
                 parser.error(f"{article['id']} needs a resource audience, contact and review date.")

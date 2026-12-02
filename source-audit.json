@@ -1223,7 +1223,11 @@
       ],
       "readScope": "限院方聯評簡介、依個別狀況安排跨專業評估、結果說明及後續轉介。本次使用的流程明列自閉症相關就診。",
       "evidenceType": "公立醫院服務說明",
-      "taiwanSource": true
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-choose-services",
+        "early-intervention-skill-regression"
+      ]
     },
     {
       "id": "S54",
@@ -1320,7 +1324,11 @@
       ],
       "readScope": "第 2.3 節的樣本、第 3.1 和 3.2 節的作者主題綜整及討論限制。排除訪談引文、圖表、量表、頻率與療程操作。",
       "evidenceType": "質性訪談",
-      "taiwanSource": false
+      "taiwanSource": false,
+      "articles": [
+        "early-intervention-review-progress",
+        "early-intervention-plan-frequency"
+      ]
     },
     {
       "id": "S58",
@@ -1686,7 +1694,10 @@
       ],
       "readScope": "Methods、Results 與 Discussion 限服務內容、評估、家長協作與研究限制，排除測驗、專有方案用語及操作。",
       "evidenceType": "專業人員問卷",
-      "taiwanSource": false
+      "taiwanSource": false,
+      "articles": [
+        "early-intervention-individual-or-group"
+      ]
     },
     {
       "id": "S73",
@@ -1910,7 +1921,10 @@
       "reason": "以 2024 年 Conrad 等的家長訪談與既有照顧研究交叉核對，採日常溝通與家庭分工兩項，保留衛教性質。頁內部分舊說法已過時，使用範圍限定到具體段落。",
       "readScope": "院方自有衛教文字，限「溝通能力」中用簡短語句配合當下衣食及遊戲動作的段落，以及「給媽媽的話」中照顧者分工的一句。排除診斷、病因、盛行率、訓練順序、治療效果及附列資料。",
       "evidenceType": "醫院自有衛教",
-      "taiwanSource": true
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-join-play"
+      ]
     },
     {
       "id": "S82",
@@ -2173,7 +2187,8 @@
       "articles": [
         "early-intervention-try-at-home",
         "needs",
-        "understanding-unmet-needs"
+        "understanding-unmet-needs",
+        "early-intervention-review-progress"
       ],
       "authors": "黃佳惠、徐敏、孔緹縈、林廷彥、莊博雅",
       "date": "第十九屆早療大會公開摘要",
@@ -2959,7 +2974,8 @@
         "special-ed-or-disability-certificate",
         "disability-assessment-under-six",
         "disability-certificate-available-services",
-        "early-intervention-assessment-report"
+        "early-intervention-assessment-report",
+        "early-intervention-choose-services"
       ],
       "taiwanSource": true
     },
@@ -3307,7 +3323,8 @@
       "currency": "個案經驗限當時情況，制度資訊以文章所列當期官方公告為準。",
       "articles": [
         "early-intervention-first-steps",
-        "early-intervention-assessment-report"
+        "early-intervention-assessment-report",
+        "early-intervention-skill-regression"
       ],
       "taiwanSource": true
     },
@@ -3875,7 +3892,394 @@
         "wandering-safety-plan"
       ],
       "permission": "星泊以自己的文字概述指定事實或經歷，並附上原文連結。"
+    },
+    {
+      "id": "S174",
+      "title": "療育服務",
+      "url": "https://www.ntuh.gov.tw/eic/Fpage.action?fid=1154&muid=1384",
+      "authors": "臺大醫院兒童發展評估及療育中心",
+      "date": "2026-11-24 頁面更新",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "同頁職能服務明列自閉症，並說明跨專業兒童療育服務。",
+      "readScope": "限院方分工與依評估安排療育的動線。",
+      "sections": "限院方分工與依評估安排療育的動線。",
+      "reason": "用作這家臺灣院所的實例；原站限制轉錄，僅署名概述與連結。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-choose-services",
+        "early-intervention-selective-eating"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S175",
+      "title": "從丹佛家長模式、個別至丹佛團體模式的早期介入：自閉症幼兒個案報告",
+      "url": "https://www.tacdei.org.tw/post?special_column_classify_sn=46&special_column_sn=1788",
+      "authors": "范盛棻",
+      "date": "第 22 屆研討會摘要",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "一位介入時 29 個月的自閉症幼兒及家長。",
+      "readScope": "限方法與討論中個別和團體目標如何銜接，以及原情境外的觀察。",
+      "sections": "限方法與討論中個別和團體目標如何銜接，以及原情境外的觀察。",
+      "reason": "用作形式與目標的個案，孩子同時接受多項療育，不能分辨各單項的成效。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-review-progress",
+        "early-intervention-individual-or-group"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S176",
+      "title": "National Guideline for supporting the learning, participation, and wellbeing of autistic children and their families in Australia",
+      "url": "https://www.autismcrc.com.au/best-practice/supporting-children/guideline/summaries",
+      "authors": "Autism CRC 指引發展團隊",
+      "date": "2023 年正式指引的現行公開摘要",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "澳洲指引，0–12 歲自閉症兒童及家庭。",
+      "readScope": "公開摘要第 2–5 節，限目標、選擇支持、安排負荷及跟進調整。",
+      "sections": "公開摘要第 2–5 節，限目標、選擇支持、安排負荷及跟進調整。",
+      "reason": "專業共識用作生活目標與複查背景，文中不移植澳洲服務制度。",
+      "taiwanSource": false,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-review-progress",
+        "early-intervention-plan-frequency"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S177",
+      "title": "Determining Associations Between Intervention Amount and Outcomes for Young Autistic Children: A Meta-Analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38913359/",
+      "authors": "Micheal Sandbank、James E. Pustejovsky、Kristen Bottema-Beutel、Nicolette Caldwell、Jacob I. Feldman、Shannon Crowley LaPoint、Tiffany Woynaroski",
+      "date": "2024-06-24 線上出版",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "144 項關於 8 歲以下自閉症族群早期非藥物介入的對照研究。",
+      "readScope": "作者摘要中樣本、三種時數指標、分析結果與解讀。",
+      "sections": "作者摘要中樣本、三種時數指標、分析結果與解讀。",
+      "reason": "跨研究統合未找到穩定正向關聯，不能用來決定個別孩子的課表或排除個別差異。",
+      "taiwanSource": false,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-plan-frequency"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S178",
+      "title": "〖早療迷思2-2〗3歲時不會說話3年後畢業做代表致詞　原來，家長才是最佳治療師",
+      "url": "https://www.taisounds.com/news/content/116/65305",
+      "authors": "洪敏隆",
+      "date": "2023-06-19 報導",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "報導中受訪的其中一位母親，孩子已確診自閉症。",
+      "readScope": "限該母親回顧在醫院和診所排課、進展感受，以及後來與專業團隊討論照顧做法。",
+      "sections": "限該母親回顧在醫院和診所排課、進展感受，以及後來與專業團隊討論照顧做法。",
+      "reason": "報導同時有其他家庭和療育觀點，僅概述可辨認的該名家長自述，省略家庭識別資料與成效推論。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-plan-frequency"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S179",
+      "title": "合併直接教導與遊戲情境練習之學齡前自閉症類群障礙症兒童社交能力團體介入：方案發展與適用性",
+      "url": "https://www.ot.org.tw/filedown.php?file=%E8%87%BA%E7%81%A3%E8%81%B7%E8%83%BD%E6%B2%BB%E7%99%82%E6%9C%9F%E5%88%8A-%E7%AC%AC41%E5%8D%B7%E7%AC%AC3%E6%9C%9F.pdf&site=dXBsb2FkLzIwMjQvMDEvMjAyNDAxMTEwOTA4NTQ5NDAucGRm#page=70",
+      "authors": "姜富美、游祝婷、劉志軒、陳官琳",
+      "date": "2023 年第 41 卷第 3 期",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "25 位完成研究的 5–7 歲自閉症兒童及家長。",
+      "readScope": "摘要與討論中的樣本、對照方式、目標結果及推論範圍。",
+      "sections": "摘要與討論中的樣本、對照方式、目標結果及推論範圍。",
+      "reason": "樣本小，且對照是同等時間不同目標的職能治療。不能推論哪種形式普遍較好。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-individual-or-group"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S180",
+      "title": "認識自閉症類群障礙症",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=1571&page_name=detail&pid=94",
+      "authors": "張庭瑜臨床心理師",
+      "date": "2024-10-09 發布",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "新竹臺大分院臨床心理師寫給自閉症孩子的家庭。",
+      "readScope": "限親子遊戲中觀察偏好、加入活動與一來一往的衛教觀點。",
+      "sections": "限親子遊戲中觀察偏好、加入活動與一來一往的衛教觀點。",
+      "reason": "僅概述一項遊戲原則。文章舉例由星泊獨立撰寫。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-join-play"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S181",
+      "title": "教導家長口語回應能力對泛自閉症兒童語言溝通之成效－個案報告",
+      "url": "https://www.tacdei.org.tw/post?special_column_classify_sn=41&special_column_sn=824",
+      "authors": "黃淑娟、賴宜良、鄭卜元",
+      "date": "第 15 屆研討會摘要",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "一名 3 歲 8 個月的自閉症幼兒及家長。",
+      "readScope": "限親子遊戲影像的觀察，含家長參與及孩子主動分享玩具。",
+      "sections": "限親子遊戲影像的觀察，含家長參與及孩子主動分享玩具。",
+      "reason": "單一個案，僅敘述觀察到的互動，排除逐字親子對話、療程參數與量表。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-join-play"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S182",
+      "title": "Feeding Management in Autistic Children During Early Childhood: A Scoping Review",
+      "url": "https://www.mdpi.com/2227-9067/12/12/1699",
+      "authors": "Noe Jorquera Tobar、Vannia Jara Mella、Daniela Wachholtz Martorell、Samanta Valdés-Thomas、Verónica Vidal Velasco、Evelyn Farías Vargas、Alejandra M. Wiedeman、Marcela Vizcarra Catalán",
+      "date": "2025-12-16 出版",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "19 項未滿 6 歲自閉症兒童進食介入研究。",
+      "readScope": "限前言中的食物選擇、感官與營養背景，以及方法、討論的適用範圍。",
+      "sections": "限前言中的食物選擇、感官與營養背景，以及方法、討論的適用範圍。",
+      "reason": "不同研究的目標與設計有差異。排除專有介入方法、圖表與效果排序。",
+      "taiwanSource": false,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-selective-eating"
+      ],
+      "permission": "依 CC BY 4.0 整理作者自有文字，保留署名並標示整理。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://www.mdpi.com/2227-9067/12/12/1699"
+    },
+    {
+      "id": "S183",
+      "title": "Identification, Evaluation, and Management of Children With Autism Spectrum Disorder",
+      "url": "https://depts.washington.edu/dbpeds/ID.Eval.Mgt.Children.ASD%28AAP.2020%29.pdf#page=28",
+      "authors": "Susan L. Hyman、Susan E. Levy、Scott M. Myers、AAP Council on Children with Disabilities、AAP Section on Developmental and Behavioral Pediatrics",
+      "date": "2020 年期刊版",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "美國兒科學會自閉症兒童臨床報告，限合併的進食問題。",
+      "readScope": "Feeding Disorders（PDF 第 28–29 頁），限拒食、身體不適、營養及進食技能的評估背景。",
+      "sections": "Feeding Disorders（PDF 第 28–29 頁），限拒食、身體不適、營養及進食技能的評估背景。",
+      "reason": "適合支持與專業人員討論的方向，排除自行飲食處方、治療程序與營養補充建議。",
+      "taiwanSource": false,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-selective-eating"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S184",
+      "title": "飛毛腿翔兒　繼續奔跑吧！",
+      "url": "https://www.mdnkids.com/specialeducation/pdf/2019%E5%B9%B4%E5%BA%A6%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E5%B0%88%E5%88%8A.pdf#page=85",
+      "authors": "廖美玲教師",
+      "date": "2019-10-04",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "教師敘述家訪，其中有一名自閉症幼兒的家長回報。",
+      "readScope": "限家訪段落中母親描述孩子平日反覆吃的食物。",
+      "sections": "限家訪段落中母親描述孩子平日反覆吃的食物。",
+      "reason": "用於說明需要把日常吃什麼說具體，排除文中教學手段、照片及身分資訊。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-selective-eating"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S185",
+      "title": "Autism spectrum disorder in under 19s: recognition, referral and diagnosis",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/Recommendations",
+      "authors": "National Institute for Health and Care Excellence",
+      "date": "CG128 現行建議",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "涉及自閉症疑慮且語言、社交或動作技能出現退步的兒童。",
+      "readScope": "1.4.2–1.4.3，限退步需要評估及不同年齡和技能類型的臨床辨識。",
+      "sections": "1.4.2–1.4.3，限退步需要評估及不同年齡和技能類型的臨床辨識。",
+      "reason": "參考評估必要性與分流，實際就醫使用臺灣院所途徑。",
+      "taiwanSource": false,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-skill-regression"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S186",
+      "title": "Promotion and implementation effectiveness of World Health Organization's Caregiver Skills Training program in Taiwan",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.904380/full",
+      "authors": "Guan-Jye Seng、Yen-Nan Chiu、Wen-Che Tsai、Hsiang-Yuan Lin、Su-Chen Li、Mei-Ni Hsiao、Tseng-Jung Liu、Heng-Man Chen、Andy Shih、Ya-Chih Chang、WHO CST Team、Wei-Tsuen Soong",
+      "date": "2022-08-31 出版",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "adapt",
+      "audience": "臺灣 91 個家庭的早期推廣資料，兒童多數已診斷 ASD，也納入其他發展障礙。",
+      "readScope": "摘要、方法及討論，限當年開課形式、受眾與推論限制。",
+      "sections": "摘要、方法及討論，限當年開課形式、受眾與推論限制。",
+      "reason": "早期推廣資料僅作課程背景，無對照組且有混合樣本；不拿研究算現行招生資格或單一家庭成效。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-caregiver-skills-taiwan"
+      ],
+      "permission": "依 CC BY 4.0 整理作者自有文字，保留署名並標示整理。",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.904380/full"
+    },
+    {
+      "id": "S187",
+      "title": "WHO CST Taiwan",
+      "url": "https://www.fact.org.tw/contents/text?id=54",
+      "authors": "中華民國自閉症基金會",
+      "date": "現行計畫入口",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "計畫由自閉症基金會與臺大醫院精神醫學部合作，包含臺灣自閉症幼兒家庭。",
+      "readScope": "限主辦合作、服務形式與基金會的課程公告入口。",
+      "sections": "限主辦合作、服務形式與基金會的課程公告入口。",
+      "reason": "主辦單位服務說明與聯絡入口，當期資格及名額依個別招生頁。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-caregiver-skills-taiwan"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "officialResourceLink": true
+    },
+    {
+      "id": "S188",
+      "title": "2026 WHO CST TAIWAN 照顧者團體課程",
+      "url": "https://www.fact.org.tw/booking/content?id=124",
+      "authors": "中華民國自閉症基金會、臺大醫院精神醫學部",
+      "date": "2026-09-24 更新的招生說明",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "2026 年公告明列 2–5 歲泛自閉症孩子的主要照顧者，也包含發展遲緩家庭。",
+      "readScope": "限年齡、參加方式、托育、費用與聯絡窗口的原始公告。",
+      "sections": "限年齡、參加方式、托育、費用與聯絡窗口的原始公告。",
+      "reason": "官方報名欄顯示已截止。保留作過往辦法範例，下一期須從主辦單位查詢。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-caregiver-skills-taiwan"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "officialResourceLink": true
+    },
+    {
+      "id": "S189",
+      "title": "加入星兒的世界－新竹臺大分院推動世界衛生組織「照顧者親職技巧訓練計畫」",
+      "url": "https://www.hch.gov.tw/?aid=503&iid=159&page_name=detail&pid=0",
+      "authors": "新竹臺大分院",
+      "date": "2022-10-11 院方報導",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "院方報導一名自閉症幼兒家庭參加 WHO CST。",
+      "readScope": "限母親參加訓練後得到其他家長與專業人員支持的經過。",
+      "sections": "限母親參加訓練後得到其他家長與專業人員支持的經過。",
+      "reason": "屬院方記錄的家庭經歷，省略姓名與療效推論；不使用當年招生資料。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-caregiver-skills-taiwan"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S190",
+      "title": "特殊教育學生及幼兒鑑定辦法說明手冊",
+      "url": "https://special.moe.gov.tw/api/file/download?filePath=c59116c8277d4f6881d518bcba144601.pdf#page=160",
+      "authors": "教育部委託、國立嘉義大學執行",
+      "date": "2025 年 7 月",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "自閉症鑑定說明中，發現階段的嬰幼兒及學齡前情境。",
+      "readScope": "印刷頁 154，限已出現的口語後來減少或消失的描述。",
+      "sections": "印刷頁 154，限已出現的口語後來減少或消失的描述。",
+      "reason": "僅支持觀察實例。篩檢工具、診斷條件、年齡預測及教育鑑定流程都不在本篇使用範圍。",
+      "taiwanSource": true,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-skill-regression"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
+    },
+    {
+      "id": "S191",
+      "title": "Treatment Intensity Predicts Target Mastery and Developmental Change in Early Intensive Behavioral Intervention",
+      "url": "https://link.springer.com/article/10.1007/s10803-026-07592-x",
+      "authors": "Svein Eikeseth、Eric V. Larsson、Anamaria Farcas、Børge Strømgren、Sigmund Eldevik",
+      "date": "2026-11-12 線上出版",
+      "checked": "2026-12-02",
+      "researchRound": "2026-12-02-eight-early-intervention-topics",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "39 名符合納入條件、接受同一類早期密集行為介入的自閉症兒童，追蹤 18 個月。",
+      "readScope": "摘要與方法中實際一對一時數、課程目標達成的關聯及研究限制。",
+      "sections": "摘要與方法中實際一對一時數、課程目標達成的關聯及研究限制。",
+      "reason": "時數未隨機分派，不能推論因果或換算成臺灣療育堂數。多數作者曾任或仍任該類介入督導。",
+      "taiwanSource": false,
+      "currency": "限指定範圍可用。",
+      "articles": [
+        "early-intervention-plan-frequency"
+      ],
+      "permission": "署名概述限已核對的觀點、事實或經歷，並附原文連結。"
     }
   ],
-  "lastResearchRound": "2026-12-02-six-guides"
+  "lastResearchRound": "2026-12-02-eight-early-intervention-topics"
 }

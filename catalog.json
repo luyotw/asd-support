@@ -3296,6 +3296,408 @@
       "currencyEvidence": "以原站指引作為查詢入口，各地年齡、資格及文件依地方承辦的最新公告。",
       "sourceAudience": "篇中有面向多種障礙的縣市查詢表，限可供自閉症家庭查到官方窗口的部分。",
       "reuseStatus": "attributed-summary"
+    },
+    "ntuh-early-intervention-services": {
+      "name": "臺大醫院兒童發展評估及療育中心的服務分工",
+      "originalTitle": "療育服務",
+      "authors": "臺大醫院兒童發展評估及療育中心",
+      "publisher": "臺大醫院",
+      "version": "2026-11-24 頁面更新",
+      "checked": "2026-12-02",
+      "description": "限院方分工與依評估安排療育的動線。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "臺大醫院兒童發展評估及療育中心，《療育服務》（2026-11-24 頁面更新）。",
+      "url": "https://www.ntuh.gov.tw/eic/Fpage.action?fid=1154&muid=1384",
+      "scope": "asd",
+      "scopeEvidence": "同頁職能服務明列自閉症，並說明跨專業兒童療育服務。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S174",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限院方分工與依評估安排療育的動線。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "用作這家臺灣院所的實例；原站限制轉錄，僅署名概述與連結。",
+      "sourceAudience": "同頁職能服務明列自閉症，並說明跨專業兒童療育服務。"
+    },
+    "fan-denver-early-intervention-case": {
+      "name": "自閉症幼兒從個別課到團體課的個案",
+      "originalTitle": "從丹佛家長模式、個別至丹佛團體模式的早期介入：自閉症幼兒個案報告",
+      "authors": "范盛棻",
+      "publisher": "臺灣兒童發展早期療育協會",
+      "version": "第 22 屆研討會摘要",
+      "checked": "2026-12-02",
+      "description": "限方法與討論中個別和團體目標如何銜接，以及原情境外的觀察。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "范盛棻，《從丹佛家長模式、個別至丹佛團體模式的早期介入：自閉症幼兒個案報告》（第 22 屆研討會摘要）。",
+      "url": "https://www.tacdei.org.tw/post?special_column_classify_sn=46&special_column_sn=1788",
+      "scope": "asd",
+      "scopeEvidence": "一位介入時 29 個月的自閉症幼兒及家長。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S175",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限方法與討論中個別和團體目標如何銜接，以及原情境外的觀察。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "用作形式與目標的個案，孩子同時接受多項療育，不能分辨各單項的成效。",
+      "sourceAudience": "一位介入時 29 個月的自閉症幼兒及家長。"
+    },
+    "autism-crc-support-planning": {
+      "name": "澳洲自閉症兒童支持指引摘要",
+      "originalTitle": "National Guideline for supporting the learning, participation, and wellbeing of autistic children and their families in Australia",
+      "authors": "Autism CRC 指引發展團隊",
+      "publisher": "Autism CRC",
+      "version": "2023 年正式指引的現行公開摘要",
+      "checked": "2026-12-02",
+      "description": "公開摘要第 2–5 節，限目標、選擇支持、安排負荷及跟進調整。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "Autism CRC 指引發展團隊，《National Guideline for supporting the learning, participation, and wellbeing of autistic children and their families in Australia》（2023 年正式指引的現行公開摘要）。",
+      "url": "https://www.autismcrc.com.au/best-practice/supporting-children/guideline/summaries",
+      "scope": "asd",
+      "scopeEvidence": "澳洲指引，0–12 歲自閉症兒童及家庭。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S176",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "公開摘要第 2–5 節，限目標、選擇支持、安排負荷及跟進調整。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "專業共識用作生活目標與複查背景，文中不移植澳洲服務制度。",
+      "sourceAudience": "澳洲指引，0–12 歲自閉症兒童及家庭。"
+    },
+    "sandbank-autism-intervention-amount": {
+      "name": "自閉症幼兒的療育時數與成效",
+      "originalTitle": "Determining Associations Between Intervention Amount and Outcomes for Young Autistic Children: A Meta-Analysis",
+      "authors": "Micheal Sandbank、James E. Pustejovsky、Kristen Bottema-Beutel、Nicolette Caldwell、Jacob I. Feldman、Shannon Crowley LaPoint、Tiffany Woynaroski",
+      "publisher": "JAMA Pediatrics",
+      "version": "2024-06-24 線上出版",
+      "checked": "2026-12-02",
+      "description": "作者摘要中樣本、三種時數指標、分析結果與解讀。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "Micheal Sandbank、James E. Pustejovsky、Kristen Bottema-Beutel、Nicolette Caldwell、Jacob I. Feldman、Shannon Crowley LaPoint、Tiffany Woynaroski，《Determining Associations Between Intervention Amount and Outcomes for Young Autistic Children: A Meta-Analysis》（2024-06-24 線上出版）。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38913359/",
+      "scope": "asd",
+      "scopeEvidence": "144 項關於 8 歲以下自閉症族群早期非藥物介入的對照研究。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S177",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "作者摘要中樣本、三種時數指標、分析結果與解讀。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "跨研究統合未找到穩定正向關聯，不能用來決定個別孩子的課表或排除個別差異。",
+      "sourceAudience": "144 項關於 8 歲以下自閉症族群早期非藥物介入的對照研究。"
+    },
+    "parent-taiwan-intensive-early-schedule": {
+      "name": "臺灣媽媽回顧孩子一週多天上早療的經驗",
+      "originalTitle": "〖早療迷思2-2〗3歲時不會說話3年後畢業做代表致詞　原來，家長才是最佳治療師",
+      "authors": "洪敏隆",
+      "publisher": "太報",
+      "version": "2023-06-19 報導",
+      "checked": "2026-12-02",
+      "description": "限該母親回顧在醫院和診所排課、進展感受，以及後來與專業團隊討論照顧做法。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "洪敏隆，《〖早療迷思2-2〗3歲時不會說話3年後畢業做代表致詞　原來，家長才是最佳治療師》（2023 年報導）。",
+      "url": "https://www.taisounds.com/news/content/116/65305",
+      "scope": "asd",
+      "scopeEvidence": "報導中受訪的其中一位母親，孩子已確診自閉症。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S178",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限該母親回顧在醫院和診所排課、進展感受，以及後來與專業團隊討論照顧做法。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "報導同時有其他家庭和療育觀點，僅概述可辨認的該名家長自述，省略家庭識別資料與成效推論。",
+      "sourceAudience": "報導中受訪的其中一位母親，孩子已確診自閉症。"
+    },
+    "taiwan-preschool-social-group-trial": {
+      "name": "臺灣自閉症兒童小團體遊戲研究",
+      "originalTitle": "合併直接教導與遊戲情境練習之學齡前自閉症類群障礙症兒童社交能力團體介入：方案發展與適用性",
+      "authors": "姜富美、游祝婷、劉志軒、陳官琳",
+      "publisher": "臺灣職能治療期刊",
+      "version": "2023 年第 41 卷第 3 期",
+      "checked": "2026-12-02",
+      "description": "摘要與討論中的樣本、對照方式、目標結果及推論範圍。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "姜富美、游祝婷、劉志軒、陳官琳，《合併直接教導與遊戲情境練習之學齡前自閉症類群障礙症兒童社交能力團體介入：方案發展與適用性》（2023 年第 41 卷第 3 期）。",
+      "url": "https://www.ot.org.tw/filedown.php?file=%E8%87%BA%E7%81%A3%E8%81%B7%E8%83%BD%E6%B2%BB%E7%99%82%E6%9C%9F%E5%88%8A-%E7%AC%AC41%E5%8D%B7%E7%AC%AC3%E6%9C%9F.pdf&site=dXBsb2FkLzIwMjQvMDEvMjAyNDAxMTEwOTA4NTQ5NDAucGRm#page=70",
+      "scope": "asd",
+      "scopeEvidence": "25 位完成研究的 5–7 歲自閉症兒童及家長。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S179",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "摘要與討論中的樣本、對照方式、目標結果及推論範圍。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "樣本小，且對照是同等時間不同目標的職能治療。不能推論哪種形式普遍較好。",
+      "sourceAudience": "25 位完成研究的 5–7 歲自閉症兒童及家長。"
+    },
+    "hch-autism-play-interaction": {
+      "name": "新竹臺大分院自閉症親子遊戲衛教",
+      "originalTitle": "認識自閉症類群障礙症",
+      "authors": "張庭瑜臨床心理師",
+      "publisher": "新竹臺大分院早期療育中心",
+      "version": "2024-10-09 發布",
+      "checked": "2026-12-02",
+      "description": "限親子遊戲中觀察偏好、加入活動與一來一往的衛教觀點。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "張庭瑜臨床心理師，《認識自閉症類群障礙症》（2024-10-09 發布）。",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=1571&page_name=detail&pid=94",
+      "scope": "asd",
+      "scopeEvidence": "新竹臺大分院臨床心理師寫給自閉症孩子的家庭。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S180",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限親子遊戲中觀察偏好、加入活動與一來一往的衛教觀點。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "僅概述一項遊戲原則。文章舉例由星泊獨立撰寫。",
+      "sourceAudience": "新竹臺大分院臨床心理師寫給自閉症孩子的家庭。"
+    },
+    "taiwan-parent-responsive-play-case": {
+      "name": "臺灣家長與孩子一起玩飛機的個案",
+      "originalTitle": "教導家長口語回應能力對泛自閉症兒童語言溝通之成效－個案報告",
+      "authors": "黃淑娟、賴宜良、鄭卜元",
+      "publisher": "臺灣兒童發展早期療育協會",
+      "version": "第 15 屆研討會摘要",
+      "checked": "2026-12-02",
+      "description": "限親子遊戲影像的觀察，含家長參與及孩子主動分享玩具。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "黃淑娟、賴宜良、鄭卜元，《教導家長口語回應能力對泛自閉症兒童語言溝通之成效－個案報告》（第 15 屆研討會摘要）。",
+      "url": "https://www.tacdei.org.tw/post?special_column_classify_sn=41&special_column_sn=824",
+      "scope": "asd",
+      "scopeEvidence": "一名 3 歲 8 個月的自閉症幼兒及家長。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S181",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限親子遊戲影像的觀察，含家長參與及孩子主動分享玩具。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "單一個案，僅敘述觀察到的互動，排除逐字親子對話、療程參數與量表。",
+      "sourceAudience": "一名 3 歲 8 個月的自閉症幼兒及家長。"
+    },
+    "jorquera-autistic-preschool-feeding": {
+      "name": "學前自閉症孩子的進食困難研究回顧",
+      "originalTitle": "Feeding Management in Autistic Children During Early Childhood: A Scoping Review",
+      "authors": "Noe Jorquera Tobar、Vannia Jara Mella、Daniela Wachholtz Martorell、Samanta Valdés-Thomas、Verónica Vidal Velasco、Evelyn Farías Vargas、Alejandra M. Wiedeman、Marcela Vizcarra Catalán",
+      "publisher": "Children",
+      "version": "2025-12-16 出版",
+      "checked": "2026-12-02",
+      "description": "限前言中的食物選擇、感官與營養背景，以及方法、討論的適用範圍。",
+      "rights": "依 CC BY 4.0 整理作者自有文字，保留署名並標示整理。",
+      "attribution": "Noe Jorquera Tobar、Vannia Jara Mella、Daniela Wachholtz Martorell、Samanta Valdés-Thomas、Verónica Vidal Velasco、Evelyn Farías Vargas、Alejandra M. Wiedeman、Marcela Vizcarra Catalán，《Feeding Management in Autistic Children During Early Childhood: A Scoping Review》（2025-12-16 出版）。星泊整理指定段落。",
+      "url": "https://www.mdpi.com/2227-9067/12/12/1699",
+      "scope": "asd",
+      "scopeEvidence": "19 項未滿 6 歲自閉症兒童進食介入研究。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S182",
+      "reuseStatus": "adaptation-permitted",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限前言中的食物選擇、感官與營養背景，以及方法、討論的適用範圍。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "不同研究的目標與設計有差異。排除專有介入方法、圖表與效果排序。",
+      "sourceAudience": "19 項未滿 6 歲自閉症兒童進食介入研究。",
+      "licenseName": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://www.mdpi.com/2227-9067/12/12/1699"
+    },
+    "aap-autism-feeding-section": {
+      "name": "美國兒科學會 ASD 臨床報告的進食段落",
+      "originalTitle": "Identification, Evaluation, and Management of Children With Autism Spectrum Disorder",
+      "authors": "Susan L. Hyman、Susan E. Levy、Scott M. Myers、AAP Council on Children with Disabilities、AAP Section on Developmental and Behavioral Pediatrics",
+      "publisher": "Pediatrics",
+      "version": "2020 年期刊版",
+      "checked": "2026-12-02",
+      "description": "Feeding Disorders（PDF 第 28–29 頁），限拒食、身體不適、營養及進食技能的評估背景。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "Susan L. Hyman、Susan E. Levy、Scott M. Myers、AAP Council on Children with Disabilities、AAP Section on Developmental and Behavioral Pediatrics，《Identification, Evaluation, and Management of Children With Autism Spectrum Disorder》（2020 年期刊版）。",
+      "url": "https://depts.washington.edu/dbpeds/ID.Eval.Mgt.Children.ASD%28AAP.2020%29.pdf#page=28",
+      "scope": "asd",
+      "scopeEvidence": "美國兒科學會自閉症兒童臨床報告，限合併的進食問題。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S183",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "Feeding Disorders（PDF 第 28–29 頁），限拒食、身體不適、營養及進食技能的評估背景。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "適合支持與專業人員討論的方向，排除自行飲食處方、治療程序與營養補充建議。",
+      "sourceAudience": "美國兒科學會自閉症兒童臨床報告，限合併的進食問題。"
+    },
+    "taiwan-parent-selective-meals-case": {
+      "name": "臺灣家訪中媽媽談孩子只接受少數食物",
+      "originalTitle": "飛毛腿翔兒　繼續奔跑吧！",
+      "authors": "廖美玲教師",
+      "publisher": "國語日報特殊教育專刊",
+      "version": "2019-10-04",
+      "checked": "2026-12-02",
+      "description": "限家訪段落中母親描述孩子平日反覆吃的食物。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "廖美玲教師，《飛毛腿翔兒　繼續奔跑吧！》（2019-10-04）。",
+      "url": "https://www.mdnkids.com/specialeducation/pdf/2019%E5%B9%B4%E5%BA%A6%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E5%B0%88%E5%88%8A.pdf#page=85",
+      "scope": "asd",
+      "scopeEvidence": "教師敘述家訪，其中有一名自閉症幼兒的家長回報。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S184",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限家訪段落中母親描述孩子平日反覆吃的食物。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "用於說明需要把日常吃什麼說具體，排除文中教學手段、照片及身分資訊。",
+      "sourceAudience": "教師敘述家訪，其中有一名自閉症幼兒的家長回報。"
+    },
+    "nice-autism-skill-regression": {
+      "name": "NICE 自閉症辨識、轉介與診斷指引",
+      "originalTitle": "Autism spectrum disorder in under 19s: recognition, referral and diagnosis",
+      "authors": "National Institute for Health and Care Excellence",
+      "publisher": "NICE",
+      "version": "CG128 現行建議",
+      "checked": "2026-12-02",
+      "description": "1.4.2–1.4.3，限退步需要評估及不同年齡和技能類型的臨床辨識。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "National Institute for Health and Care Excellence，《Autism spectrum disorder in under 19s: recognition, referral and diagnosis》（CG128 現行建議）。",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/Recommendations",
+      "scope": "asd",
+      "scopeEvidence": "涉及自閉症疑慮且語言、社交或動作技能出現退步的兒童。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S185",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "1.4.2–1.4.3，限退步需要評估及不同年齡和技能類型的臨床辨識。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "參考評估必要性與分流，實際就醫使用臺灣院所途徑。",
+      "sourceAudience": "涉及自閉症疑慮且語言、社交或動作技能出現退步的兒童。"
+    },
+    "seng-taiwan-autism-cst-study": {
+      "name": "臺灣 WHO CST 照顧者課程的推行研究",
+      "originalTitle": "Promotion and implementation effectiveness of World Health Organization's Caregiver Skills Training program in Taiwan",
+      "authors": "Guan-Jye Seng、Yen-Nan Chiu、Wen-Che Tsai、Hsiang-Yuan Lin、Su-Chen Li、Mei-Ni Hsiao、Tseng-Jung Liu、Heng-Man Chen、Andy Shih、Ya-Chih Chang、WHO CST Team、Wei-Tsuen Soong",
+      "publisher": "Frontiers in Psychiatry",
+      "version": "2022-08-31 出版",
+      "checked": "2026-12-02",
+      "description": "摘要、方法及討論，限當年開課形式、受眾與推論限制。",
+      "rights": "依 CC BY 4.0 整理作者自有文字，保留署名並標示整理。",
+      "attribution": "Guan-Jye Seng、Yen-Nan Chiu、Wen-Che Tsai、Hsiang-Yuan Lin、Su-Chen Li、Mei-Ni Hsiao、Tseng-Jung Liu、Heng-Man Chen、Andy Shih、Ya-Chih Chang、WHO CST Team、Wei-Tsuen Soong，《Promotion and implementation effectiveness of World Health Organization's Caregiver Skills Training program in Taiwan》（2022-08-31 出版）。星泊整理指定段落。",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.904380/full",
+      "scope": "asd",
+      "scopeEvidence": "臺灣 91 個家庭的早期推廣資料，兒童多數已診斷 ASD，也納入其他發展障礙。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S186",
+      "reuseStatus": "adaptation-permitted",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "摘要、方法及討論，限當年開課形式、受眾與推論限制。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "早期推廣資料僅作課程背景，無對照組且有混合樣本；不拿研究算現行招生資格或單一家庭成效。",
+      "sourceAudience": "臺灣 91 個家庭的早期推廣資料，兒童多數已診斷 ASD，也納入其他發展障礙。",
+      "licenseName": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "permissionEvidence": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.904380/full"
+    },
+    "fact-taiwan-cst-program": {
+      "name": "自閉症基金會 WHO CST 臺灣計畫",
+      "originalTitle": "WHO CST Taiwan",
+      "authors": "中華民國自閉症基金會",
+      "publisher": "中華民國自閉症基金會",
+      "version": "現行計畫入口",
+      "checked": "2026-12-02",
+      "description": "限主辦合作、服務形式與基金會的課程公告入口。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "中華民國自閉症基金會，《WHO CST Taiwan》（現行計畫入口）。",
+      "url": "https://www.fact.org.tw/contents/text?id=54",
+      "scope": "asd",
+      "scopeEvidence": "計畫由自閉症基金會與臺大醫院精神醫學部合作，包含臺灣自閉症幼兒家庭。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S187",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限主辦合作、服務形式與基金會的課程公告入口。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "主辦單位服務說明與聯絡入口，當期資格及名額依個別招生頁。",
+      "sourceAudience": "計畫由自閉症基金會與臺大醫院精神醫學部合作，包含臺灣自閉症幼兒家庭。"
+    },
+    "fact-taiwan-cst-2026-enrolment": {
+      "name": "2026 年 WHO CST 臺灣招生公告",
+      "originalTitle": "2026 WHO CST TAIWAN 照顧者團體課程",
+      "authors": "中華民國自閉症基金會、臺大醫院精神醫學部",
+      "publisher": "中華民國自閉症基金會",
+      "version": "2026-09-24 更新的招生說明",
+      "checked": "2026-12-02",
+      "description": "限年齡、參加方式、托育、費用與聯絡窗口的原始公告。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "中華民國自閉症基金會、臺大醫院精神醫學部，《2026 WHO CST TAIWAN 照顧者團體課程》（2026-09-24 更新的招生說明）。",
+      "url": "https://www.fact.org.tw/booking/content?id=124",
+      "scope": "asd",
+      "scopeEvidence": "2026 年公告明列 2–5 歲泛自閉症孩子的主要照顧者，也包含發展遲緩家庭。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S188",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限年齡、參加方式、托育、費用與聯絡窗口的原始公告。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "官方報名欄顯示已截止。保留作過往辦法範例，下一期須從主辦單位查詢。",
+      "sourceAudience": "2026 年公告明列 2–5 歲泛自閉症孩子的主要照顧者，也包含發展遲緩家庭。"
+    },
+    "hch-cst-parent-experience": {
+      "name": "新竹臺大分院報導一位照顧者參加 WHO CST 的經歷",
+      "originalTitle": "加入星兒的世界－新竹臺大分院推動世界衛生組織「照顧者親職技巧訓練計畫」",
+      "authors": "新竹臺大分院",
+      "publisher": "新竹臺大分院",
+      "version": "2022-10-11 院方報導",
+      "checked": "2026-12-02",
+      "description": "限母親參加訓練後得到其他家長與專業人員支持的經過。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "新竹臺大分院，《加入星兒的世界－新竹臺大分院推動世界衛生組織「照顧者親職技巧訓練計畫」》（2022 年院方報導）。",
+      "url": "https://www.hch.gov.tw/?aid=503&iid=159&page_name=detail&pid=0",
+      "scope": "asd",
+      "scopeEvidence": "院方報導一名自閉症幼兒家庭參加 WHO CST。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S189",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "限母親參加訓練後得到其他家長與專業人員支持的經過。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "屬院方記錄的家庭經歷，省略姓名與療效推論；不使用當年招生資料。",
+      "sourceAudience": "院方報導一名自閉症幼兒家庭參加 WHO CST。"
+    },
+    "moe-autism-early-communication-change": {
+      "name": "教育部特教鑑定手冊的自閉症早期溝通段落",
+      "originalTitle": "特殊教育學生及幼兒鑑定辦法說明手冊",
+      "authors": "教育部委託、國立嘉義大學執行",
+      "publisher": "教育部",
+      "version": "2025 年 7 月",
+      "checked": "2026-12-02",
+      "description": "印刷頁 154，限已出現的口語後來減少或消失的描述。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "教育部委託、國立嘉義大學執行，《特殊教育學生及幼兒鑑定辦法說明手冊》（2025 年 7 月）。",
+      "url": "https://special.moe.gov.tw/api/file/download?filePath=c59116c8277d4f6881d518bcba144601.pdf#page=160",
+      "scope": "asd",
+      "scopeEvidence": "自閉症鑑定說明中，發現階段的嬰幼兒及學齡前情境。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S190",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "印刷頁 154，限已出現的口語後來減少或消失的描述。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "僅支持觀察實例。篩檢工具、診斷條件、年齡預測及教育鑑定流程都不在本篇使用範圍。",
+      "sourceAudience": "自閉症鑑定說明中，發現階段的嬰幼兒及學齡前情境。"
+    },
+    "eikeseth-behavioral-intervention-intensity": {
+      "name": "密集行為介入的時數與課程目標追蹤",
+      "originalTitle": "Treatment Intensity Predicts Target Mastery and Developmental Change in Early Intensive Behavioral Intervention",
+      "authors": "Svein Eikeseth、Eric V. Larsson、Anamaria Farcas、Børge Strømgren、Sigmund Eldevik",
+      "publisher": "Journal of Autism and Developmental Disorders",
+      "version": "2026-11-12 線上出版",
+      "checked": "2026-12-02",
+      "description": "摘要與方法中實際一對一時數、課程目標達成的關聯及研究限制。",
+      "rights": "署名概述限已核對的觀點、事實或經歷，並附原文連結。",
+      "attribution": "Svein Eikeseth、Eric V. Larsson、Anamaria Farcas、Børge Strømgren、Sigmund Eldevik，《Treatment Intensity Predicts Target Mastery and Developmental Change in Early Intensive Behavioral Intervention》（2026-11-12 線上出版）。",
+      "url": "https://link.springer.com/article/10.1007/s10803-026-07592-x",
+      "scope": "asd",
+      "scopeEvidence": "39 名符合納入條件、接受同一類早期密集行為介入的自閉症兒童，追蹤 18 個月。",
+      "scopeChecked": "2026-12-02",
+      "auditId": "S191",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "摘要與方法中實際一對一時數、課程目標達成的關聯及研究限制。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "時數未隨機分派，不能推論因果或換算成臺灣療育堂數。多數作者曾任或仍任該類介入督導。",
+      "sourceAudience": "39 名符合納入條件、接受同一類早期密集行為介入的自閉症兒童，追蹤 18 個月。"
     }
   },
   "articles": [
@@ -3841,7 +4243,8 @@
         }
       ],
       "relatedArticles": [
-        "sensory-context-notes"
+        "sensory-context-notes",
+        "early-intervention-selective-eating"
       ],
       "updatedAt": "2026-12-01"
     },
@@ -5573,7 +5976,8 @@
         }
       ],
       "relatedArticles": [
-        "rest"
+        "rest",
+        "early-intervention-caregiver-skills-taiwan"
       ],
       "updatedAt": "2026-12-01"
     },
@@ -6309,7 +6713,8 @@
         }
       ],
       "relatedArticles": [
-        "early-intervention-assessment-report"
+        "early-intervention-assessment-report",
+        "early-intervention-skill-regression"
       ],
       "updatedAt": "2026-12-01"
     },
@@ -6418,7 +6823,8 @@
       ],
       "relatedArticles": [
         "early-intervention-try-at-home",
-        "early-intervention-subsidy"
+        "early-intervention-subsidy",
+        "early-intervention-choose-services"
       ],
       "updatedAt": "2026-12-01"
     },
@@ -6673,7 +7079,9 @@
         }
       ],
       "relatedArticles": [
-        "early-intervention-aac"
+        "early-intervention-aac",
+        "early-intervention-join-play",
+        "early-intervention-caregiver-skills-taiwan"
       ],
       "updatedAt": "2026-12-01"
     },
@@ -6968,6 +7376,709 @@
         "school-transition"
       ],
       "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "early-intervention-choose-services",
+      "category": "caregiver",
+      "title": "語言、職能、心理都能排，早療要從哪裡開始？",
+      "ages": [
+        "2–5 歲"
+      ],
+      "time": 4,
+      "summary": "先挑孩子眼前最需要支持的一件事，帶著具體情境和早療團隊談，確認誰可以協助、第一個目標怎麼訂。",
+      "related": "kaohsiung-asd-development-assessment",
+      "situations": [
+        "early-intervention",
+        "caregiver",
+        "communication"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "語言治療",
+        "職能治療",
+        "心理治療",
+        "第一堂課",
+        "選課",
+        "早療項目"
+      ],
+      "sourceSection": "高雄市立聯合醫院聯評流程中依個別需求安排評估、轉介與後續服務的部分。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–5 歲為本文所用的學前早療情境分組；服務條件依實際院所及方案。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "高雄市立聯合醫院聯評流程中依個別需求安排評估、轉介與後續服務的部分。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "從孩子在哪裡需要幫忙談起",
+          "list": {
+            "items": [
+              "同一件事可能牽涉幾種需求。孩子在洗手前常哭，可能是說不出「水太冷」，也可能是洗手間的聲音或換活動讓他很吃力。帶一個完整的經過，團隊比較容易看出該先了解哪一塊。",
+              "語言治療可討論理解、表達或輔助溝通。職能治療可討論感官環境及穿衣、用餐、遊戲等生活活動。臨床心理師可協助了解情緒、行為與親子互動。實際分工依孩子的需求和院所安排。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "ntuh-early-intervention-services",
+              "section": "院方療育服務與分工。",
+              "text": "臺大醫院兒童發展評估及療育中心會依評估結果安排服務。在該中心，語言治療也包括進食吞嚥的評估，臨床心理服務則包含家庭諮詢。"
+            }
+          ]
+        },
+        {
+          "heading": "第一次和療育團隊可以怎麼談",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>帶一個最近發生的例子。</strong> 描述孩子想做什麼、在哪裡卡住、你做了什麼，以及哪一點有幫助。有聯評報告可一併帶去。",
+              "<strong>問這個目標適合先找誰。</strong> 例如「他想拒絕時常把東西推掉。要先找誰看看他怎麼表達拒絕、我們又能怎麼理解？」",
+              "<strong>離開前確認怎麼接下一步。</strong> 若現階段只能先排一項，問清楚先處理的目標、其他項目候補時可以怎麼支持，以及何時和誰回看。已有不同治療師時，可以問誰適合協助整合目標。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-liu-early-support",
+              "title": "醫師幫家長找到家附近的療育窗口",
+              "preview": "一位臺灣媽媽回憶，第一次看診後，醫師協助安排聯評。",
+              "text": "她原先從交通方便的院所開始找。門診除了安排進一步評估，也介紹了離家較近的療育診所，讓家長知道接下來可以去哪裡問。",
+              "section": "父母首次看診後的聯評及療育轉介。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "early-intervention-assessment-report",
+        "early-intervention-review-progress",
+        "early-intervention-individual-or-group"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "early-intervention-review-progress",
+      "category": "caregiver",
+      "title": "做了一陣子早療，怎麼知道有沒有幫上忙？",
+      "ages": [
+        "2–5 歲"
+      ],
+      "time": 4,
+      "summary": "用同一件生活小事回看起點、療育課與日常的變化，和治療師討論接下來要維持、調整還是換個目標。",
+      "related": "conrad-pact-family-experience",
+      "situations": [
+        "early-intervention",
+        "caregiver",
+        "communication"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "早療進展",
+        "沒進步",
+        "成效",
+        "回診",
+        "療育目標"
+      ],
+      "sourceSection": "家長訪談中支持進入日常的條件，以及課程時間、個別化與研究限制。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–5 歲為本文所用的學前早療情境分組；服務條件依實際院所及方案。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "家長訪談中支持進入日常的條件，以及課程時間、個別化與研究限制。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "有沒有幫上忙，可以看哪些變化",
+          "list": {
+            "items": [
+              "先問目標能幫孩子做到什麼。以求助為例，可以看孩子遇到打不開的盒子時會不會把盒子遞給人、用手勢或說話，也可以看身邊的人能不能更快理解他。",
+              "把起點、課上和日常放在一起看。治療師示範後能求助、回家經過提醒才會用、在幼兒園還沒出現，分別能讓團隊知道下一步要調整哪裡。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "fan-denver-early-intervention-case",
+              "section": "個案中不同場域的溝通觀察。",
+              "text": "北醫附醫的范盛棻在一位自閉症幼兒的報告中，也觀察孩子在治療室外是否會主動與其他孩子互動。那是單一個案，適合參考它看了哪些情境。"
+            },
+            {
+              "id": "autism-crc-support-planning",
+              "section": "第 2、5 節的目標及回看進展。",
+              "text": "Autism CRC 的澳洲指引建議，在療育期間定期確認目標進展，並和孩子及家長一起調整支持。"
+            }
+          ]
+        },
+        {
+          "heading": "下次上課或回診，可以這樣談",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>請治療師一起把目標說具體。</strong> 可以問「我們現在在練的是自己開盒子、遇到困難能求助，還是大人能看懂他的求助？」",
+              "<strong>帶一兩個同類型的情境。</strong> 例如「在課上老師先伸手，他會把盒子給老師。在家目前還是把盒子推開。」補上當時大人做了什麼，方便討論提示、環境和做法。",
+              "<strong>當場約好下一步與回看時間。</strong> 例如下一段先讓家人都認得孩子的求助手勢，或請幼兒園提供一次觀察。如果孩子常想停或活動造成很大負擔，也一起說明。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "pclinic-autism-routine-case",
+              "title": "媽媽發現孩子已經會自己開水壺",
+              "preview": "一位媽媽和治療師一起選了日常生活裡的練習目標。",
+              "text": "屏東基督教醫院復健科記錄，媽媽回報孩子在家後來能自己打開水壺喝水，有時仍需要人提醒。這個生活變化讓團隊能一起看孩子會了什麼，以及哪些時候還需要協助。",
+              "section": "限母親回報喝水及提醒的部分。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "early-intervention-assessment-report",
+        "early-intervention-try-at-home",
+        "early-intervention-plan-frequency"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "early-intervention-plan-frequency",
+      "category": "caregiver",
+      "title": "一週要排幾堂早療，怎麼和治療師決定？",
+      "ages": [
+        "2–5 歲"
+      ],
+      "time": 4,
+      "summary": "用孩子的療育目標、上課反應，以及一家人能維持的安排，和治療師討論加課、減課或先試一段時間。",
+      "related": "conrad-pact-family-experience",
+      "situations": [
+        "early-intervention",
+        "caregiver"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "早療頻率",
+        "早療時數",
+        "課表",
+        "每週幾堂",
+        "加課",
+        "減課",
+        "密集早療"
+      ],
+      "sourceSection": "家長訪談綜整限對日常安排及投入時間的不同經驗。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–5 歲為本文所用的學前早療情境分組；服務條件依實際院所及方案。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "家長訪談綜整限對日常安排及投入時間的不同經驗。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "增加一堂課之前，先想清楚它要解決什麼",
+          "list": {
+            "items": [
+              "請治療師說明這一堂會補上什麼目標或機會。例如團體課會讓孩子和同伴一起玩，也要確認孩子進得了活動、遇到困難有誰協助。",
+              "一起看孩子上課前後的精神、情緒和恢復時間，也把接送、睡眠、在園生活和自由遊戲算進課表。這些資訊會影響這份安排能不能持續。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "sandbank-autism-intervention-amount",
+              "section": "2024 年統合分析的樣本、時數指標和結果。",
+              "text": "Sandbank 等分析 144 項研究，未發現介入時數與成效之間有穩定的正向關聯。這個結果不足以推算個別孩子需要幾堂，也無法回答同一個孩子換一種課表後會如何。"
+            },
+            {
+              "id": "eikeseth-behavioral-intervention-intensity",
+              "section": "特定密集行為介入研究的樣本、時數與限制。",
+              "text": "Eikeseth 等在 2026 年發表另一個結果。在 39 名接受特定早期密集行為介入的孩子中，實際一對一時數較多，和課程目標達成較快有關。研究沒有隨機分派時數，適用範圍是這個方案及其量測方式。"
+            },
+            {
+              "id": "autism-crc-support-planning",
+              "section": "第 4 節，支持的安排、分量與家庭負荷。",
+              "text": "Autism CRC 建議和家庭一起決定支持的分量，並協調服務，兼顧孩子與家庭的負荷。"
+            }
+          ]
+        },
+        {
+          "heading": "和治療師排出一份可以回看的課表",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>把現在的課和生活節奏列在一起。</strong> 包含交通、上課和大約何時有精神，挑出一兩個卡住的時段。也可以請幼兒園說說那幾天孩子的情況。",
+              "<strong>請治療師一起看各堂課的目標。</strong> 可以問「如果這段時間只能維持現在的堂數，哪個目標最急？兩堂課有沒有在做相近的事？」",
+              "<strong>約好重新討論的日期。</strong> 先說清楚想看到的生活變化。若回家經常累到吃不下、很難入睡，或孩子持續抗拒上課，可以提早讓治療師知道，一起找出原因和可調整的地方。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-intensive-early-schedule",
+              "title": "一週好幾天跑療育，媽媽重新想自己最需要什麼",
+              "preview": "一位母親受訪時回憶，孩子確診後，家裡一週好幾天往返醫院和診所。",
+              "text": "她表示，那段時間的進展和原本的期待有落差。後來到早療機構接觸日托與親職支持，她開始有機會和專業人員討論平常怎麼理解、回應孩子。這是該家庭當時調整安排的經過。",
+              "section": "太報訪談中該母親描述排課、期待與後來的改變。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "early-intervention-choose-services",
+        "early-intervention-review-progress",
+        "early-intervention-individual-or-group"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "early-intervention-individual-or-group",
+      "category": "communication",
+      "title": "個別課和團體課，各自能幫孩子練什麼？",
+      "ages": [
+        "2–5 歲",
+        "6–8 歲"
+      ],
+      "time": 4,
+      "summary": "先問孩子要在哪裡、和誰用得上正在練的能力，再看個別課、小團體或其他支持如何配合。",
+      "related": "binns-preschool-slp",
+      "situations": [
+        "early-intervention",
+        "communication",
+        "school"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "團體課",
+        "小團體",
+        "個別治療",
+        "同儕",
+        "社交團體",
+        "一對一"
+      ],
+      "sourceSection": "安大略省學前 ASD 語言治療服務調查，限個別、團體等服務形式的觀察背景。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–5 歲及 6–8 歲為可遇到此選擇的閱讀分組。臺灣幼兒個案開始時 29 個月，小團體研究收案 5–7 歲。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "安大略省學前 ASD 語言治療服務調查，限個別、團體等服務形式的觀察背景。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "先問要在什麼情境裡用到這個能力",
+          "list": {
+            "items": [
+              "個別課可以讓治療師仔細看孩子會用哪些方式求助，並依孩子的節奏調整提示。例如孩子在遊戲中可以怎麼表示「還要」或「先停一下」。",
+              "團體課多了同伴一起玩、互相回應或輪流的機會。能不能用上這些機會，也要看空間、團體人數、活動和大人給的協助。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "fan-denver-early-intervention-case",
+              "section": "個案的一對一目標及團體應用。",
+              "text": "范盛棻公開的臺灣案例，曾把孩子的部分個別溝通目標帶進團體，讓他在同伴也在場的情境試著使用。這是個案安排。"
+            },
+            {
+              "id": "taiwan-preschool-social-group-trial",
+              "section": "研究摘要中的 5–7 歲樣本、對照與目標結果。",
+              "text": "姜富美等人的小型研究中，5–7 歲自閉症孩子參加特定社交遊戲團體，在各自設定的互動目標上有進展。對照組上的是目標不同的職能治療，兩種課的用途仍須按孩子的需求判斷。"
+            }
+          ]
+        },
+        {
+          "heading": "問清楚課怎麼上，再約時間回看",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>先說想在哪裡用得上。</strong> 例如「他在家會把泡泡瓶遞給大人，但有別的孩子一起玩時，還不知道怎麼加入。」",
+              "<strong>問一堂課會怎麼支持孩子。</strong> 請治療師說明人數、活動和誰會協助。也可以問「孩子可以先觀察嗎？太吵或想休息時，可以怎麼表達和離開一下？」",
+              "<strong>用孩子的參與情況回看選擇。</strong> 和團隊約好觀察孩子是否願意參與、能不能找到一種自己舒服的互動方式。需要時再商量改活動、人數或上課形式。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "fan-denver-early-intervention-case",
+              "title": "家長和治療師把個別課的目標帶進團體",
+              "preview": "北醫附醫團隊以一位幼兒及其家長的歷程，說明個別和團體課可以如何銜接。",
+              "text": "家長先與治療師訂家庭目標，之後同一項目部分延伸到個別與團體。治療師也記下孩子在治療室外開始觀察和模仿其他孩子。這段經歷同時有多種療育參與。",
+              "section": "個案中家庭目標、個別與團體安排及治療室外的觀察。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "early-intervention-choose-services",
+        "early-intervention-join-play",
+        "early-intervention-review-progress"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "early-intervention-join-play",
+      "category": "communication",
+      "title": "孩子常自己玩，我可以怎麼加入？",
+      "ages": [
+        "2–5 歲"
+      ],
+      "time": 4,
+      "summary": "從孩子已經喜歡的玩法開始，看懂他願意一起玩或想自己玩的訊號，慢慢找出兩人都享受的互動方式。",
+      "related": "vghtpe-autism-home-routines",
+      "situations": [
+        "communication",
+        "early-intervention"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "一起玩",
+        "親子遊戲",
+        "自己玩",
+        "輪流",
+        "模仿遊戲",
+        "加入遊戲"
+      ],
+      "sourceSection": "臺北榮總自閉症衛教限「溝通能力」中把簡短語句放在孩子當下活動的範圍。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–5 歲為本文親子共玩的參考分組；也可依孩子喜歡的遊戲及表達方式調整。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "臺北榮總自閉症衛教限「溝通能力」中把簡短語句放在孩子當下活動的範圍。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "先看看孩子喜歡遊戲的哪一部分",
+          "list": {
+            "items": [
+              "孩子可能喜歡看球一路滾下去、重複聽積木落下的聲音，也可能在安靜玩耍時得到休息。有時孩子會想邀你一起，有時會想保留自己的空間。",
+              "願意互動可以有很多訊號，例如把玩具推近、聽到你的聲音後停一下再繼續，或在你停下時用手勢請你再來一次。可以把手勢、表情、聲音都當成回應。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "hch-autism-play-interaction",
+              "section": "衛教中遊戲互動與加入活動的段落。",
+              "text": "新竹臺大分院張庭瑜臨床心理師建議先觀察孩子喜歡怎麼玩，再以相近的動作試著加入。"
+            }
+          ]
+        },
+        {
+          "heading": "從靠近、等一下，到一起玩一回合",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>先用自己的玩具在旁邊玩。</strong> 孩子正在用紙筒滾球時，可以拿另一顆球在旁邊滾，留著孩子正在用的材料。",
+              "<strong>停一下，看孩子怎麼接。</strong> 他把球推向你，可以試著推回去。孩子抱走玩具、轉身或拉開距離時，可以退回旁邊，讓他照自己的方式玩。",
+              "<strong>等他有興趣，再加一點變化。</strong> 例如他先滾一顆，你再滾一顆。一次只試一個變化；他想回到原來的玩法，就讓遊戲回到熟悉的樣子。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "taiwan-parent-responsive-play-case",
+              "title": "孩子拿起玩具飛機，開始和媽媽分享",
+              "preview": "臺灣一篇個案報告記下，一位媽媽參加親子自由遊戲並接受專業回饋。",
+              "text": "研究團隊回看遊戲影像時，記錄到孩子後來會把玩具飛機展示給媽媽。這是一對親子的互動觀察。",
+              "section": "單一幼兒個案的親子遊戲影像，限與家長共玩及玩具展示。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "early-intervention-try-at-home",
+        "wait-for-answer",
+        "early-intervention-individual-or-group"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "early-intervention-selective-eating",
+      "category": "routines",
+      "title": "孩子只吃固定幾樣，早療可以幫忙評估什麼？",
+      "ages": [
+        "2–5 歲"
+      ],
+      "time": 4,
+      "summary": "孩子吃的東西越來越少、對某些口感明顯不舒服，或常在吃喝時咳嗽，可以帶日常例子和兒科或早療團隊討論。",
+      "related": "jorquera-autistic-preschool-feeding",
+      "situations": [
+        "meals",
+        "sensory",
+        "early-intervention"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "挑食",
+        "偏食",
+        "飲食侷限",
+        "食物選擇",
+        "進食評估",
+        "吞嚥",
+        "營養"
+      ],
+      "sourceSection": "學前自閉症進食範疇回顧，限食物選擇、感官、營養及研究範圍。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–5 歲為本文的學前用餐情境分組，主要研究回顧以未滿 6 歲自閉症兒童為對象。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "學前自閉症進食範疇回顧，限食物選擇、感官、營養及研究範圍。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "食物種類少，值得分開看三件事",
+          "list": {
+            "items": [
+              "<strong>孩子吃得下哪些食物。</strong> 留意能吃的種類、喜歡的質地和食物有變化時的反應。",
+              "<strong>進食時會不會不舒服或吃得費力。</strong> 反覆咳嗽、嗆到、老是把食物含在嘴裡，或常在吃完後明顯不適，都值得告訴醫師。",
+              "<strong>吃進去的量和生長情況。</strong> 食物種類繼續縮小、吃喝變少或擔心體重和生長時，可先聯絡兒科門診。吃喝時反覆嗆咳也可以提早詢問。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "ntuh-early-intervention-services",
+              "section": "語言治療的進食吞嚥評估服務。",
+              "text": "臺大醫院兒童發展評估及療育中心的語言治療包含兒童進食吞嚥評估。各院所的掛號或轉介方式可向院方確認。"
+            },
+            {
+              "id": "aap-autism-feeding-section",
+              "section": "ASD 報告中合併進食困難的評估。",
+              "text": "美國兒科學會 ASD 臨床報告提醒，食物拒絕有時也涉及身體不適。醫師可先了解孩子的疼痛、腸胃等情況，再按需要安排營養或進食技能評估。"
+            }
+          ]
+        },
+        {
+          "heading": "怎麼把一頓飯的情況帶去談",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>記下平常吃得下的食物和一個卡住的例子。</strong> 例如「同一種水果切薄片會吃，切成塊會含很久。近幾天喝水也常咳。」有兒童健康手冊或近期身高體重資料可帶上。",
+              "<strong>先和兒科或原療育團隊確認優先順序。</strong> 可問「先看看有沒有疼痛、便祕或吞嚥困難嗎？需要多找一位有兒童進食經驗的語言治療師、職能治療師或營養師嗎？」",
+              "<strong>問到下一步和可以觀察的情況。</strong> 確認由誰安排評估，以及回診前怎麼照顧孩子的安全和吃喝需求。平常可用他已能安全接受的食物和方式安排一餐。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "taiwan-parent-selective-meals-case",
+              "title": "媽媽在家訪時說出家裡幾乎天天吃的組合",
+              "preview": "一位臺灣教師去家訪時，從孩子自己拿飯吃這個情景問起。",
+              "text": "孩子的媽媽說，他常常只吃白飯搭配同一種配料，而且餓了就吃，時間不固定。這些日常細節讓教師知道要請家長多說哪些情境。",
+              "section": "家訪中媽媽回報飲食種類及用餐經過。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "table",
+        "describe-stomach-discomfort",
+        "early-intervention-choose-services"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "early-intervention-skill-regression",
+      "category": "caregiver",
+      "title": "原本會說的詞或會用的手勢變少了，就診時怎麼說？",
+      "ages": [
+        "未滿 2 歲",
+        "2–5 歲"
+      ],
+      "time": 4,
+      "summary": "原本常用的話、手勢或互動方式變少，先聯絡兒科或原評估團隊。帶一兩個前後例子，幫醫師了解技能從什麼時候開始改變。",
+      "related": "kaohsiung-asd-development-assessment",
+      "situations": [
+        "early-intervention",
+        "local-support",
+        "communication"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "語言退步",
+        "語言倒退",
+        "發展退步",
+        "技能退步",
+        "手勢變少",
+        "原本會說話",
+        "回診"
+      ],
+      "sourceSection": "高雄市立聯合醫院聯評流程限臺灣兒科及聯評窗口的查找背景。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "未滿 2 歲、2–5 歲是本文的學前閱讀分組。NICE 對未滿 3 歲與較大幼兒採不同的評估轉介路徑。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "高雄市立聯合醫院聯評流程限臺灣兒科及聯評窗口的查找背景。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "原本常做的事變少，值得告訴醫師",
+          "list": {
+            "items": [
+              "孩子原本每天會用幾個詞或手勢求助，近來在熟悉情境中也很少再用，這是值得描述的變化。也告訴醫師哪些地方仍會出現，讓團隊一起判斷是否有技能退步。",
+              "發現常用技能明顯減少，可以現在就聯絡兒科或原評估團隊。也請一起說明近期健康變化和原來的療育安排，讓醫師確認需要評估哪些原因。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "moe-autism-early-communication-change",
+              "section": "自閉症鑑定說明，發現階段的口語溝通段落。",
+              "text": "教育部委託編製的特教鑑定手冊記載，部分自閉症幼兒曾經會用口語，後來一度不再使用。家長可以把孩子原先已會、現在較少用的表達方式告訴醫師。"
+            },
+            {
+              "id": "nice-autism-skill-regression",
+              "section": "CG128 第 1.4.2–1.4.3 條的退步評估。",
+              "text": "英國 NICE 將三歲前的語言或社交能力退步列為需要自閉症團隊評估的狀況。對較大孩子的語言退步，以及任何年齡的動作退步，則建議優先讓兒科或兒童神經科評估。"
+            }
+          ]
+        },
+        {
+          "heading": "就診前準備一兩個前後例子",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>描述原本會的事和現在的變化。</strong> 例如「以前吃完每天會用手勢表示還要，三週前開始很少比了，現在會把碗推過來。」寫出約略時間就可以。",
+              "<strong>補上在哪些地方還看得到。</strong> 有托育或幼兒園就問照顧者他們看到什麼。已有的舊影片或日常紀錄可以帶上，手邊的例子就可以用來說明。",
+              "<strong>向醫師確認下個窗口與時間。</strong> 例如「這個改變需要先評估哪些原因？要做聽力檢查或轉其他科嗎？如果又少了其他技能，我應該聯絡誰？」若正在排聯評或療育，也可把變化告訴原窗口。"
+            ]
+          }
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "parent-taiwan-medical-evaluation",
+              "title": "媽媽把自己在家觀察到的狀況說給醫師聽",
+              "preview": "《溝通障礙教育》記錄一位臺灣家長帶孩子接受發展評估的經歷。",
+              "text": "媽媽回憶，醫師聽完她在生活中看到的情況，也問她最在意哪些地方。醫師說明自閉症診斷後，和她談了接下來可以安排的早療。她說這次談話讓她知道接下來可以做什麼。",
+              "section": "家長訪談中的診斷說明，限醫師聆聽母親觀察、說明自閉症診斷及後續早療。",
+              "page": 47
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "early-intervention-first-steps",
+        "early-intervention-assessment-report",
+        "early-intervention-aac"
+      ],
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "early-intervention-caregiver-skills-taiwan",
+      "category": "caregiver",
+      "title": "家長也能上早療課，認識臺灣 WHO CST 照顧者訓練",
+      "ages": [
+        "2–5 歲"
+      ],
+      "time": 4,
+      "summary": "認識臺大醫院和自閉症基金會合作的照顧者課程，查家長和孩子各需要參加什麼、如何找到下一期場次。",
+      "related": "seng-taiwan-autism-cst-study",
+      "situations": [
+        "early-intervention",
+        "local-support",
+        "caregiver"
+      ],
+      "keywords": [
+        "早療",
+        "早期療育",
+        "自閉症",
+        "WHO CST",
+        "CST Taiwan",
+        "家長課程",
+        "親職訓練",
+        "照顧者技巧訓練",
+        "家訪",
+        "報名"
+      ],
+      "sourceSection": "臺灣推廣研究限課程形式、受眾與研究限制，現行查詢及 2026 年報名條件另依主辦公告。",
+      "status": "trial",
+      "ageBasis": "editorial-context",
+      "ageNote": "2–5 歲依 2026 年臺灣公告的主要對象，實際年齡、文件與地點依新一期招生頁為準。",
+      "reviewChecked": "2026-12-02",
+      "reviewScope": "臺灣推廣研究限課程形式、受眾與研究限制，現行查詢及 2026 年報名條件另依主辦公告。 步驟與生活例子為編輯整理，供家庭與專業人員討論。",
+      "sections": [
+        {
+          "heading": "照顧者會在課程裡做什麼",
+          "list": {
+            "items": [
+              "課程讓照顧者帶著在家遇到的一件事和專業人員討論，例如孩子自己玩時，要怎麼看懂他想邀人加入或想安靜一下。",
+              "團體時段由家長參加，可以學習、討論並交換經驗。家庭訪視則有親子參與，讓帶課人員了解家中實際的互動情況，再和家長一起找合適的調整。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "fact-taiwan-cst-program",
+              "section": "臺灣計畫的主辦單位、服務方式及連結。",
+              "text": "中華民國自閉症基金會與臺大醫院精神醫學部合作推行 WHO CST 臺灣計畫。新一期可從基金會的課程公告或照培中心查詢。"
+            }
+          ],
+          "taiwanEvidence": [
+            {
+              "text": "Seng 等記錄臺灣早期推廣時有 91 組家庭參與，兒童大多有 ASD 診斷，也包括其他發展需求的孩子。這份研究沒有對照組，可用來了解課程如何推行。",
+              "sourceIds": [
+                "seng-taiwan-autism-cst-study"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "怎麼查資格、費用和下一期",
+          "list": {
+            "ordered": true,
+            "items": [
+              "<strong>從主辦單位查當期招生。</strong> 詢問附近是否有場次、家裡的主要照顧者能否參加，以及需要哪些評估或診斷文件。",
+              "<strong>先確認哪些時段需要親子一起出席。</strong> 若照顧者輪班或一個人帶孩子，先核對團體課有沒有托育、家庭訪視怎麼排、請假補課怎麼處理。",
+              "<strong>確認實際收費和報名狀態。</strong> 2026 年公告以未滿六歲的學前家庭為主，當期課程免費，在醫療院所上課可能需要門診費。該期報名已結束。"
+            ]
+          },
+          "sourceNotes": [
+            {
+              "id": "fact-taiwan-cst-2026-enrolment",
+              "section": "2026 年報名資格、時段、費用、托育及截止狀態。",
+              "text": "2026 年公告把 2–5 歲泛自閉症孩子的主要照顧者列入招募對象，包含 9 次團體課、3 次親子家訪及電話跟進。下一期規定以主辦公告為準。"
+            }
+          ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "hch-cst-parent-experience",
+              "title": "有了可以一起想做法的家長和專業人員",
+              "preview": "新竹臺大分院記錄，一位媽媽原先在陪孩子互動時常覺得挫折。",
+              "text": "參加照顧者訓練後，她有機會和帶課專業人員及其他家長一起討論、互相支持。院方報導記下她對這段支持的感受。",
+              "section": "院方報導中該名母親參加 CST 的經歷及感受。"
+            }
+          ]
+        }
+      ],
+      "relatedArticles": [
+        "early-intervention-join-play",
+        "early-intervention-try-at-home",
+        "choose-parent-support"
+      ],
+      "updatedAt": "2026-12-02",
+      "resource": {
+        "group": "assessment",
+        "interests": [
+          "early-intervention",
+          "local-support"
+        ],
+        "audience": "2–5 歲自閉症孩子的主要照顧者，個別場次依公告審核。",
+        "contact": "中華民國自閉症基金會 WHO CST 照培中心。聯絡方式與新場次請見主辦計畫頁。",
+        "officialSources": [
+          "fact-taiwan-cst-program",
+          "fact-taiwan-cst-2026-enrolment"
+        ]
+      }
     },
     {
       "id": "special-ed-or-disability-certificate",
