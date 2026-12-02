@@ -256,6 +256,7 @@ a.filter-chip { display: inline-flex; align-items: center; }
 .article-source { padding-top: 8px; }
 .article-source + .article-source { margin-top: 8px; border-top: 1px solid var(--line); }
 .settings-list { display: grid; gap: 14px; }
+.article-heading + .settings-list { margin-top: 14px; }
 .settings-card { padding: clamp(16px,3vw,28px); background: var(--surface); border: 1px solid var(--line); border-radius: 17px; }
 .settings-card p { margin: 7px 0 10px; color: var(--muted); }
 .settings-card h2 .icon { margin-right: 5px; }
