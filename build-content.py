@@ -161,9 +161,6 @@ def main():
     if any(label in tag_labels or not label.strip() or not distinct_labels(members)
            or not set(members) <= tag_labels for label, members in groups.items()):
         parser.error("Tag groups need unique labels and existing member tags.")
-    common = tag_settings["common"]
-    if not distinct_labels(common) or not set(common) <= tag_labels | set(groups):
-        parser.error("Common tags must identify distinct tags or tag groups.")
     if any(tag not in tag_labels or not distinct_labels(aliases)
            for tag, aliases in tag_settings["aliases"].items()):
         parser.error("Tag aliases must reference existing tags and have distinct nonempty values.")

@@ -80,10 +80,10 @@ const resourceArticles = articles.filter(article => article.resource);
 const visibleCategories = categories.filter(category => guideArticles.some(article => article.category === category.id));
 const browseTopicOrder = new Map([...visibleCategories, ...resourceGroups.map(group => ({ id: `resources/${group.id}` }))]
   .map(({ id }, index) => [id, index]));
-const browseTagSettings = typeof tagSettings === "undefined" ? { common: [], groups: {}, aliases: {} } : tagSettings;
-const tagLabels = [...new Set(articles.flatMap(article => article.tags || []))].sort((a, b) => a.localeCompare(b, "zh-Hant"));
-const tagNames = new Set([...tagLabels, ...Object.keys(browseTagSettings.groups)]);
-const therapyTags = ["語言治療", "職能治療", "物理治療", "心理治療"];
+const browseTagSettings = typeof tagSettings === "undefined" ? { groups: {}, aliases: {} } : tagSettings;
+const tagGroups = Object.keys(browseTagSettings.groups);
+const tagNames = new Set([...articles.flatMap(article => article.tags || []), ...tagGroups]);
+const compareTagLabels = new Intl.Collator("zh-Hant").compare;
 const browseScopes = {
   library: {
     title: guideTitle, all: "全部指南", items: guideArticles,
@@ -704,7 +704,7 @@ function browsePage(page) {
         <section class="filter-area" aria-labelledby="browse-tag-heading">
           <label class="search-box">${icon("search")}<span class="sr-only">搜尋文章或標籤</span><input type="search" id="search-box" placeholder="搜尋文章或標籤" autocomplete="off"></label>
           <h2 id="browse-tag-heading">標籤</h2>
-          <div class="filter-chips" id="browse-common-tags" role="group" aria-label="常用標籤"></div>
+          <div class="filter-chips" id="browse-top-tags" role="group" aria-label="篇數最多的標籤"></div>
           <details id="browse-more"><summary>更多標籤</summary><div class="filter-chips" id="browse-other-tags" role="group" aria-label="其他標籤"></div></details>
         </section>
         <section aria-labelledby="browse-result-title">
@@ -750,27 +750,24 @@ function matchesTag(article, tag) {
   return !tag || tagMembers(tag).some(member => article.tags?.includes(member));
 }
 
-function renderTagOptions(filters, candidates, items) {
+function renderTagOptions(filters, candidates) {
   const counts = new Map();
   for (const article of candidates) {
     for (const tag of article.tags || []) counts.set(tag, (counts.get(tag) || 0) + 1);
-    for (const group of Object.keys(browseTagSettings.groups)) {
+    for (const group of tagGroups) {
       if (matchesTag(article, group)) counts.set(group, (counts.get(group) || 0) + 1);
     }
   }
-  const chip = tag => `<button type="button" class="filter-chip tag-filter" data-browse-tag="${escapeMarkup(tag)}" aria-pressed="${filters.tag === tag}">${escapeMarkup(tag || "全部標籤")} <span class="facet-count">${tag ? counts.get(tag) || 0 : candidates.length}</span></button>`;
-  const term = normalizeSearch(filters.query);
-  const queryTags = term ? tagLabels.filter(tag => [tag, ...(browseTagSettings.aliases[tag] || [])]
-    .some(word => normalizeSearch(word) === term)) : [];
-  const showTherapies = filters.topic === "early-intervention" || ["早療", ...therapyTags].includes(filters.tag);
-  const pinned = new Set([...browseTagSettings.common, ...(showTherapies ? therapyTags : []), ...queryTags]
-    .filter(tag => items.some(article => matchesTag(article, tag))));
-  const other = tagLabels.filter(tag => !pinned.has(tag) && (tag === filters.tag || counts.has(tag)));
-  app.querySelector("#browse-common-tags").innerHTML = ["", ...pinned].map(chip).join("");
+  if (filters.tag && !counts.has(filters.tag)) counts.set(filters.tag, 0);
+  const ordered = [...counts].sort(([first, a], [second, b]) => b - a || compareTagLabels(first, second));
+  const chip = ([tag, count]) => `<button type="button" class="filter-chip tag-filter" data-browse-tag="${escapeMarkup(tag)}" aria-pressed="${filters.tag === tag}">${escapeMarkup(tag || "全部標籤")} <span class="facet-count">${count}</span></button>`;
+  const visible = ordered.slice(0, 6);
+  const other = ordered.slice(visible.length);
+  app.querySelector("#browse-top-tags").innerHTML = [["", candidates.length], ...visible].map(chip).join("");
   app.querySelector("#browse-other-tags").innerHTML = other.map(chip).join("");
   const details = app.querySelector("#browse-more");
   details.hidden = !other.length;
-  if (other.includes(filters.tag)) details.open = true;
+  if (!other.length) details.open = false;
 }
 
 function renderAppliedFilters(scope, filters) {
@@ -801,7 +798,7 @@ function refreshBrowse() {
   app.querySelector("#browse-topic-options").innerHTML = browseTopicOptions(scope, filters,
     queried.filter(article => matchesTag(article, filters.tag)));
   app.querySelector("#current-browse-topic").textContent = browseTopicLabel(filters.topic) || all;
-  renderTagOptions(filters, matchingTopic, items);
+  renderTagOptions(filters, matchingTopic);
   renderAppliedFilters(scope, filters);
   app.querySelector("#browse-result-title").textContent = filters.topic || filters.tag || terms.length ? "篩選結果" : all;
   app.querySelector("#result-count").textContent = `${matches.length} 篇文章`;
@@ -1275,7 +1272,10 @@ function handleClick(event) {
   if (control.hasAttribute("data-browse-tag")) {
     const current = browseStates[route().split("/")[0]].tag;
     const tag = control.dataset.browseTag === current ? "" : control.dataset.browseTag;
-    applyBrowseFilters({ tag }, { focus: `[data-browse-tag="${CSS.escape(tag)}"]` });
+    const more = control.closest("#browse-more");
+    if (more) more.open = false;
+    const focus = more && tag ? '[data-browse-remove="tag"]' : `[data-browse-tag="${CSS.escape(tag)}"]`;
+    applyBrowseFilters({ tag }, { focus, scroll: Boolean(more) });
     return;
   }
   if (control.dataset.browseRemove) {
