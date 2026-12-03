@@ -727,9 +727,8 @@ function browsePage(page) {
         <nav id="browse-topic-options" aria-label="依主題篩選"></nav>
       </details>
       <div class="browse-content">
-        <section class="filter-area" aria-labelledby="browse-tag-heading">
+        <section class="filter-area" aria-label="搜尋與標籤篩選">
           <label class="search-box">${icon("search")}<span class="sr-only">搜尋文章或標籤</span><input type="search" id="search-box" placeholder="搜尋文章或標籤" autocomplete="off"></label>
-          <h2 id="browse-tag-heading">標籤</h2>
           <div class="filter-chips" id="browse-top-tags" role="group" aria-label="篇數最多的標籤"></div>
           <details id="browse-more"><summary>更多標籤</summary><div class="filter-chips" id="browse-other-tags" role="group" aria-label="其他標籤"></div></details>
         </section>

@@ -159,7 +159,7 @@ img { display: block; max-width: 100%; }
 .facet-count { color: var(--muted); font-size: .78rem; font-variant-numeric: tabular-nums; }
 .filter-area { display: grid; gap: 8px; padding: 13px 15px; margin-bottom: 15px; }
 .browse-layout:is([data-browse-scope="library"], [data-browse-scope="resources"]) .filter-area { margin-bottom: 21px; }
-.filter-area h2, .browse-result-title h2 { font-size: 1.12rem; }
+.browse-result-title h2 { font-size: 1.12rem; }
 .filter-area summary { color: var(--muted); font-size: .88rem; }
 .browse-content .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .browse-content .search-box { max-width: none; min-height: 44px; }
