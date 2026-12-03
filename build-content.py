@@ -6,6 +6,12 @@ import json
 import subprocess
 
 
+def distinct_labels(values):
+    return (isinstance(values, list) and bool(values)
+            and all(isinstance(value, str) and value and value == value.strip() for value in values)
+            and len(set(values)) == len(values))
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="verify that all generated files are current")
@@ -66,7 +72,12 @@ def main():
     if len(resource_group_ids) != len(catalog["resourceGroups"]):
         parser.error("Resource groups need distinct IDs.")
     used_note_sources = set()
+    tag_labels = set()
     for article in catalog["articles"]:
+        tags = article.get("tags")
+        if not distinct_labels(tags):
+            parser.error(f"{article['id']} needs distinct nonempty article tags.")
+        tag_labels.update(tags)
         if not article.get("ages"):
             parser.error(f"{article['id']} must have at least one age group in catalog.json.")
         if not article.get("ageBasis") or not article.get("ageNote"):
@@ -145,10 +156,21 @@ def main():
                 parser.error(f"{article['id']} needs a resource audience, contact and review date.")
     if note_sources != used_note_sources:
         parser.error("Published overview sources need a note in at least one article.")
+    tag_settings = catalog["tagSettings"]
+    groups = tag_settings["groups"]
+    if any(label in tag_labels or not label.strip() or not distinct_labels(members)
+           or not set(members) <= tag_labels for label, members in groups.items()):
+        parser.error("Tag groups need unique labels and existing member tags.")
+    common = tag_settings["common"]
+    if not distinct_labels(common) or not set(common) <= tag_labels | set(groups):
+        parser.error("Common tags must identify distinct tags or tag groups.")
+    if any(tag not in tag_labels or not distinct_labels(aliases)
+           for tag, aliases in tag_settings["aliases"].items()):
+        parser.error("Tag aliases must reference existing tags and have distinct nonempty values.")
     path = folder / "guide.js"
     content = (
         "// Generated from catalog.json by build-content.py.\n"
-        "const { categories, resourceGroups, situations, sources, articles, withdrawnArticles } = "
+        "const { categories, resourceGroups, situations, sources, articles, withdrawnArticles, tagSettings } = "
         + json.dumps(catalog, ensure_ascii=False, indent=2)
         + ";\n"
     )

@@ -78,7 +78,25 @@ const withdrawnById = Object.fromEntries(withdrawnArticles.map(article => [artic
 const guideArticles = articles.filter(article => !article.resource);
 const resourceArticles = articles.filter(article => article.resource);
 const visibleCategories = categories.filter(category => guideArticles.some(article => article.category === category.id));
-const guideTopicOrder = new Map(visibleCategories.map((category, index) => [category.id, index]));
+const browseTopicOrder = new Map([...visibleCategories, ...resourceGroups.map(group => ({ id: `resources/${group.id}` }))]
+  .map(({ id }, index) => [id, index]));
+const browseTagSettings = typeof tagSettings === "undefined" ? { common: [], groups: {}, aliases: {} } : tagSettings;
+const tagLabels = [...new Set(articles.flatMap(article => article.tags || []))].sort((a, b) => a.localeCompare(b, "zh-Hant"));
+const tagNames = new Set([...tagLabels, ...Object.keys(browseTagSettings.groups)]);
+const therapyTags = ["語言治療", "職能治療", "物理治療", "心理治療"];
+const browseScopes = {
+  library: {
+    title: guideTitle, all: "全部指南", items: guideArticles,
+    intro: "從生活情境找指南，也可以依主題和標籤一起篩選。",
+  },
+  resources: { title: "資源專區", all: "全部資源", items: resourceArticles, intro: "查評估、申請、補助和辦理窗口。" },
+  search: { title: "全站搜尋", all: "全部文章", items: articles, intro: `一起搜尋${guideTitle}與資源專區。` },
+};
+const browsePageSize = 6;
+const searchIndex = new Map();
+const compactBrowse = globalThis.matchMedia?.("(max-width: 880px)");
+const newBrowseState = (sort = "topic") => ({ topic: "", tag: "", query: "", sort, page: 1 });
+const browseStates = Object.fromEntries(Object.keys(browseScopes).map(scope => [scope, newBrowseState()]));
 const resourceTopic = { id: "resources", label: "資源與申請", icon: "folder", color: "blue" };
 const topics = [...visibleCategories, resourceTopic];
 const topicById = Object.fromEntries(topics.map(topic => [topic.id, topic]));
@@ -87,10 +105,6 @@ const emptyState = () => ({ version: storageVersion, profile: null, saved: [], d
 
 let state = app ? loadState() : emptyState();
 let draft = emptyProfile();
-let libraryFilter = "all";
-let libraryQuery = "";
-let librarySort = "topic";
-let searchQuery = "";
 let renderedUrl;
 let recommendationRound = null;
 let noticeTimer;
@@ -285,9 +299,22 @@ function pageHref(page) {
   return sitePath + (siteBase?.protocol === "file:" ? "index.html" : "") + `#${page}`;
 }
 
+function browseHref(page, { topic = "", tag = "" } = {}) {
+  const params = new URLSearchParams();
+  if (topic && !page.startsWith("resources")) params.set("topic", topic);
+  if (tag) params.set("tag", tag);
+  const query = params.toString();
+  return pageHref(page) + (query ? `?${query}` : "");
+}
+
+function browseParams(url) {
+  const hashQuery = url.hash.indexOf("?");
+  return hashQuery === -1 ? url.searchParams : new URLSearchParams(url.hash.slice(hashQuery + 1));
+}
+
 function pageFromUrl(url) {
   if (url.origin !== siteBase.origin || !url.pathname.startsWith(siteBase.pathname)) return null;
-  const hash = url.hash.slice(1);
+  const hash = url.hash.slice(1).split("?", 1)[0];
   if (publicPath(hash) !== null || ["home", "search", "saved", "settings", "edit", "sources", "privacy", "setup/1", "setup/2", "setup/3"].includes(hash)) return hash;
   if (hash.startsWith("article/") && Object.hasOwn(withdrawnById, hash.slice(8))) return hash;
   const path = url.pathname.slice(siteBase.pathname.length).replace(/index\.html$/, "").replace(/\/$/, "");
@@ -300,8 +327,8 @@ function route() {
   return pageFromUrl(new URL(location.href)) || (state.profile ? "home" : "welcome");
 }
 
-function go(page, entry = null) {
-  const url = new URL(pageHref(page), location.href);
+function go(page, entry = null, href = pageHref(page)) {
+  const url = new URL(href, location.href);
   if (url.href === location.href) history.replaceState(entry, "", url);
   else history.pushState(entry, "", url);
   render(true);
@@ -319,7 +346,7 @@ function photo(className = "") {
 }
 
 function navLink([id, symbol, title, compactTitle = title], active, compact = false) {
-  return `<a class="nav-link ${id === active ? "active" : ""}" href="${pageHref(id)}" aria-label="${title}" ${id === "library" ? 'data-action="open-library"' : ""} ${id === active ? 'aria-current="page"' : ""}>${icon(symbol)}<span>${compact ? compactTitle : title}</span></a>`;
+  return `<a class="nav-link ${id === active ? "active" : ""}" href="${pageHref(id)}" aria-label="${title}" ${Object.hasOwn(browseScopes, id) ? "data-browse-reset" : ""} ${id === active ? 'aria-current="page"' : ""}>${icon(symbol)}<span>${compact ? compactTitle : title}</span></a>`;
 }
 
 function shell(active, content) {
@@ -331,9 +358,9 @@ function shell(active, content) {
     <div class="body">
       <header class="topbar">
         <div class="mobile-brand">${brand()}</div>
-        <span class="breadcrumb">${active === "search" ? "搜尋星泊" : active === "home" ? `我的${handbookTitle}` : navItems.find(item => item[0] === active)?.[2] || `我的${handbookTitle}`}</span>
+        <span class="breadcrumb">${active === "search" ? browseScopes.search.title : active === "home" ? `我的${handbookTitle}` : navItems.find(item => item[0] === active)?.[2] || `我的${handbookTitle}`}</span>
         <div class="top-actions">
-          <a class="icon-button top-search" href="${pageHref("search")}" aria-label="搜尋星泊" data-action="start-search">${icon("search")}</a>
+          <a class="text-button top-search" href="${pageHref("search")}" data-action="start-search" data-browse-reset>${icon("search")} 全站搜尋</a>
           <a class="avatar" href="${pageHref("settings")}" aria-label="我的設定">${icon("user")}</a>
         </div>
       </header>
@@ -457,13 +484,50 @@ function articleTags(article) {
   return `<span class="article-tags" role="group" aria-label="文章標籤">${tags.map(label => `<span class="article-tag">${label}</span>`).join("")}</span>`;
 }
 
-function articleCard(article, origin) {
-  const category = article.resource ? resourceGroupById[article.resource.group] : categoryById[article.category];
+function escapeMarkup(value) {
+  return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+}
+
+function articleTopic(article) {
+  return article.resource ? resourceGroupById[article.resource.group] : categoryById[article.category];
+}
+
+function articleTopicId(article) {
+  return article.resource ? `resources/${article.resource.group}` : article.category;
+}
+
+function articleTopicHref(article) {
+  return article.resource ? pageHref(articleTopicId(article)) : browseHref("library", { topic: article.category });
+}
+
+function tagMembers(tag) {
+  return Object.hasOwn(browseTagSettings.groups, tag) ? browseTagSettings.groups[tag] : [tag];
+}
+
+function tagLinks(labels, name = "文章標籤") {
+  return `<div class="article-tags" role="group" aria-label="${name}">${labels.map(label =>
+    `<a class="article-topic-tag" href="${browseHref("search", { tag: label })}" data-browse-reset>${escapeMarkup(label)}</a>`
+  ).join("")}</div>`;
+}
+
+function cardTags(article, selectedTag) {
+  if (!article.tags?.length) return "";
+  const promoted = tagMembers(selectedTag).filter(tag => article.tags.includes(tag));
+  const tags = [...new Set([...promoted, ...article.tags])];
+  const rest = tags.slice(3);
+  return `<div class="card-tags">${tagLinks(tags.slice(0, 3))}
+    ${rest.length ? `<details><summary>另外 ${rest.length} 個標籤</summary>${tagLinks(rest, "其餘文章標籤")}</details>` : ""}
+  </div>`;
+}
+
+function articleCard(article, origin, selectedTag = "") {
+  const category = articleTopic(article);
   const section = article.resource ? "資源專區" : guideTitle;
   return `<article class="resource-card">
-    ${origin.startsWith("resources") ? "" : `<div class="card-top">${categoryIcon(category)}<span>${origin === "search" ? `${section} · ` : ""}${category.label}</span>${origin === "saved" ? bookmarkButton(article) : ""}</div>`}
+    <div class="card-top">${categoryIcon(category)}<a href="${articleTopicHref(article)}" data-browse-reset>${origin === "search" ? `${section} · ` : ""}${category.label}</a>${origin === "saved" ? bookmarkButton(article) : ""}</div>
     <h3><a href="${pageHref(`article/${article.id}`)}" data-origin="${origin}">${article.title}</a></h3>
     <p>${article.summary}</p>
+    ${cardTags(article, selectedTag)}
     <div class="card-meta"><div class="card-details">${articleAge(article)}${articleTags(article)}</div><a href="${pageHref(`article/${article.id}`)}" data-origin="${origin}" aria-label="閱讀〈${article.title}〉">${icon("arrow")}</a></div>
   </article>`;
 }
@@ -562,76 +626,109 @@ function home() {
     <div class="card-grid">${more.slice(0, 3).map(article => articleCard(article, "home")).join("")}</div>
   </section>` : ""}
   <section class="browse-section" aria-labelledby="browse-title">
-    <div class="section-heading"><h2 id="browse-title">依分類找${guideTitle}</h2></div>
-    <div class="category-grid">${visibleCategories.map(category => `<a href="${pageHref("library")}" data-category="${category.id}">${categoryIcon(category)}<span><strong>${category.label}</strong><small>${category.description}</small></span>${icon("chevron")}</a>`).join("")}</div>
+    <div class="section-heading"><h2 id="browse-title">依主題找${guideTitle}</h2></div>
+    <div class="category-grid">${visibleCategories.map(category => `<a href="${browseHref("library", { topic: category.id })}" data-browse-reset>${categoryIcon(category)}<span><strong>${category.label}</strong><small>${category.description}</small></span>${icon("chevron")}</a>`).join("")}</div>
   </section>`);
-}
-
-function filterButton(id, label) {
-  return `<button class="filter-chip" data-filter="${id}" aria-pressed="${libraryFilter === id}">${label}</button>`;
 }
 
 function minimumGuideAge(article) {
   return Math.min(...article.ages.map(age => age === underTwoAge ? 0 : Number.parseInt(age, 10)).filter(Number.isFinite));
 }
 
-function sortGuideArticles(items, sort = "topic") {
-  const sortKey = sort === "age" ? minimumGuideAge : article => guideTopicOrder.get(article.category);
+function sortBrowseArticles(items, sort = "topic") {
+  const sortKey = sort === "age" ? minimumGuideAge : article => browseTopicOrder.get(articleTopicId(article));
   return [...items].sort((first, second) => sortKey(first) - sortKey(second));
 }
 
-function library() {
-  return shell("library", `<div class="page-heading"><h1>${guideTitle}</h1><p>依分類瀏覽，或搜尋你遇到的生活情境。</p></div>
-    ${app ? `<div class="filter-area">
-      ${searchBox(`搜尋${guideTitle}`, "搜尋收玩具、聲音、親師溝通⋯⋯")}
-      <div class="filter-chips" role="group" aria-label="依分類篩選">${filterButton("all", "全部指南")}${visibleCategories.map(category => filterButton(category.id, category.label)).join("")}</div>
-    </div>
-    <div class="library-results-heading">
-      <p id="result-count" class="result-count" aria-live="polite"></p>
-      <label class="library-sort">排序
-        <select id="library-sort">
-          <option value="topic" ${librarySort === "topic" ? "selected" : ""}>按主題</option>
-          <option value="age" ${librarySort === "age" ? "selected" : ""}>按適用年齡</option>
-        </select>
-      </label>
-    </div>` : ""}
-    <div id="results">${app ? "" : `<div class="card-grid">${sortGuideArticles(guideArticles).map(article => articleCard(article, "library")).join("")}</div>`}</div>`);
+function browseTopicLabel(id) {
+  return id.startsWith("resources/") ? resourceGroupById[id.slice(10)]?.label : categoryById[id]?.label;
 }
 
-function searchBox(label, hint) {
-  return `<label class="search-box">${icon("search")}<span class="sr-only">${label}</span><input type="search" id="search-box" placeholder="${hint}" autocomplete="off"></label>`;
+function readBrowseUrl(page) {
+  const scope = page.split("/")[0];
+  const filters = browseStates[scope];
+  const params = browseParams(new URL(location.href));
+  const requested = params.get("topic") || "";
+  const validTopic = browseTopicOrder.has(requested) && (scope === "search" || !requested.startsWith("resources/"));
+  const topic = scope === "resources" ? (page === scope ? "" : page) : validTopic ? requested : "";
+  const tag = tagNames.has(params.get("tag")) ? params.get("tag") : "";
+  if (filters.topic !== topic || filters.tag !== tag) Object.assign(filters, { topic, tag, page: 1 });
 }
 
-function searchPage() {
-  return shell("search", `<div class="page-heading"><h1>搜尋星泊</h1><p>一起搜尋${guideTitle}和資源專區。</p></div>
-    <div class="filter-area">${searchBox("搜尋星泊", "搜尋收玩具、早療補助、愛心卡⋯⋯")}</div>
-    <p id="result-count" class="result-count" aria-live="polite"></p><div id="results"></div>`);
+function browseTopicOptions(scope, filters, matching) {
+  const option = (id, label) => {
+    const current = id === filters.topic;
+    const count = matching.filter(article => !id || articleTopicId(article) === id).length;
+    const content = `<span>${label}</span><span class="facet-count">${count}</span>`;
+    if (scope === "resources") {
+      return `<a class="topic-option" href="${browseHref(id || scope, filters)}" ${current ? 'aria-current="page"' : ""}>${content}</a>`;
+    }
+    return `<button type="button" class="topic-option" data-browse-topic="${id}" aria-pressed="${current}">${content}</button>`;
+  };
+  const guide = () => visibleCategories.map(({ id, label }) => option(id, label)).join("");
+  const resources = () => resourceGroups.map(({ id, label }) => option(`resources/${id}`, label)).join("");
+  return option("", browseScopes[scope].all) + (
+    scope === "search" ? `<p class="facet-area">${guideTitle}</p>${guide()}<p class="facet-area">資源專區</p>${resources()}`
+      : scope === "library" ? guide() : resources()
+  );
 }
 
-function resourcesPage(page) {
-  const activeGroup = page === "resources" ? "" : page.slice(10);
-  const groups = activeGroup ? [resourceGroupById[activeGroup]] : resourceGroups;
-  return shell("resources", `<div class="page-heading"><h1>資源專區</h1><p>查評估、申請、補助和辦理窗口。</p>
-    <nav class="filter-chips" aria-label="資源分類">
-      <a class="filter-chip" href="${pageHref("resources")}" ${activeGroup ? "" : 'aria-current="page"'}>全部資源</a>
-      ${resourceGroups.map(group => `<a class="filter-chip" href="${pageHref(`resources/${group.id}`)}" ${group.id === activeGroup ? 'aria-current="page"' : ""}>${group.label}</a>`).join("")}
-    </nav>
-  </div>
-  ${groups.map(group => `<section class="resource-group" aria-labelledby="resource-group-${group.id}">
-    <div class="section-heading"><h2 id="resource-group-${group.id}">${group.label}</h2></div>
-    <div class="card-grid">${resourceArticles.filter(article => article.resource.group === group.id).map(article => articleCard(article, page)).join("")}</div>
-  </section>`).join("")}`);
+function browsePage(page) {
+  const scope = page.split("/")[0];
+  const { all, title, intro } = browseScopes[scope];
+  const filters = browseStates[scope];
+  const heading = `<div class="page-heading browse-hero"><div><h1>${title}</h1><p>${intro}</p></div>${photo("browse-photo")}</div>`;
+  if (!app) {
+    if (scope === "resources") {
+      const active = page === scope ? "" : page.slice(10);
+      const links = [{ id: "", label: all }, ...resourceGroups].map(({ id, label }) => {
+        const destination = id ? `resources/${id}` : scope;
+        return `<a class="filter-chip" href="${pageHref(destination)}" ${id === active ? 'aria-current="page"' : ""}>${label}</a>`;
+      }).join("");
+      const groups = active ? [resourceGroupById[active]] : resourceGroups;
+      return shell(scope, `${heading}<nav class="filter-chips static-topics" aria-label="資源主題">${links}</nav>
+        ${groups.map(group => `<section class="resource-group" aria-labelledby="resource-group-${group.id}">
+          <div class="section-heading"><h2 id="resource-group-${group.id}">${group.label}</h2></div>
+          <div class="card-grid">${resourceArticles.filter(article => article.resource.group === group.id).map(article => articleCard(article, page)).join("")}</div>
+        </section>`).join("")}`);
+    }
+    return shell(scope, `${heading}<div class="card-grid">${sortBrowseArticles(guideArticles).map(article => articleCard(article, page)).join("")}</div>`);
+  }
+  return shell(scope, `${heading}
+    <div class="browse-layout">
+      <details class="browse-topics" ${compactBrowse.matches ? "" : "open"}>
+        <summary><strong>主題</strong><span class="current-browse-topic" id="current-browse-topic"></span></summary>
+        <nav id="browse-topic-options" aria-label="依主題篩選"></nav>
+      </details>
+      <div class="browse-content">
+        <section class="filter-area" aria-labelledby="browse-tag-heading">
+          <label class="search-box">${icon("search")}<span class="sr-only">搜尋文章或標籤</span><input type="search" id="search-box" placeholder="搜尋文章或標籤" autocomplete="off"></label>
+          <h2 id="browse-tag-heading">標籤</h2>
+          <div class="filter-chips" id="browse-common-tags" role="group" aria-label="常用標籤"></div>
+          <details id="browse-more"><summary>更多標籤</summary><div class="filter-chips" id="browse-other-tags" role="group" aria-label="其他標籤"></div></details>
+        </section>
+        <section aria-labelledby="browse-result-title">
+          <div class="library-results-heading">
+            <div class="browse-result-title"><h2 id="browse-result-title"></h2><p id="result-count" class="result-count" aria-live="polite"></p></div>
+            <label class="library-sort">排序
+              <select id="library-sort">
+                <option value="topic">按主題</option>
+                <option value="age" ${filters.sort === "age" ? "selected" : ""}>按適用年齡</option>
+              </select>
+            </label>
+          </div>
+          <div class="browse-applied" id="browse-applied" hidden></div>
+          <nav class="browse-pages" id="browse-pages" aria-label="文章分頁" hidden></nav>
+          <div id="results"></div>
+        </section>
+      </div>
+    </div>`);
 }
 
-function refreshLibrary() {
-  const search = document.querySelector("#search-box");
-  const global = route() === "search";
-  const query = global ? searchQuery : libraryQuery;
-  const normalize = value => value.toLowerCase().replaceAll("台", "臺");
-  const terms = normalize(query).trim().split(/\s+/).filter(Boolean);
-  const matches = (global ? articles : guideArticles).filter(article => {
-    const category = article.resource ? resourceGroupById[article.resource.group] : categoryById[article.category];
-    const tags = article.situations.map(id => situationById[id]);
+const normalizeSearch = value => value.normalize("NFKC").toLowerCase().replaceAll("台", "臺").trim();
+
+function articleSearchText(article) {
+  if (!searchIndex.has(article.id)) {
     const articleText = article.sections.flatMap(section => [
       section.heading, ...(section.paragraphs || []), ...(section.list?.items || []),
       ...(section.taiwanEvidence || []).map(paragraph => paragraph.text),
@@ -639,24 +736,86 @@ function refreshLibrary() {
       ...(section.sourceNotes || []).map(note => `${sources[note.id].authors || sources[note.id].publisher} ${note.text}`),
       ...(section.experiences || []).map(({ title, preview, text }) => `${title} ${preview} ${text}`),
     ]);
-    const content = normalize([article.title, article.summary, category.label, article.resource?.audience, article.resource?.contact,
-      ...(article.keywords || []), ...(article.genderTags || []), ...tags.flatMap(tag => [tag.label, tag.prompt]),
-      ...articleText].join(" ").replace(/<[^>]*>/g, " "));
-    const matchesFilter = global || libraryFilter === "all" || libraryFilter === article.category;
-    return matchesFilter && terms.every(term => {
-      if (term === "男" || term === "女") return article.genderTags?.includes(term);
-      return content.includes(term);
-    });
-  });
-  document.querySelector("#result-count").textContent = `共 ${matches.length} ${global ? "筆結果" : "篇指南"}`;
-  for (const chip of document.querySelectorAll("[data-filter]")) {
-    chip.setAttribute("aria-pressed", chip.dataset.filter === libraryFilter);
+    const tags = article.tags || [];
+    const content = [article.title, article.summary, articleTopic(article).label, article.resource?.audience, article.resource?.contact,
+      ...(article.keywords || []), ...(article.genderTags || []),
+      ...tags, ...tags.flatMap(tag => browseTagSettings.aliases[tag] || []),
+      ...article.situations.flatMap(id => [situationById[id].label, situationById[id].prompt]), ...articleText];
+    searchIndex.set(article.id, normalizeSearch(content.join(" ").replace(/<[^>]*>/g, " ")));
   }
-  const ordered = global ? matches : sortGuideArticles(matches, librarySort);
-  document.querySelector("#results").innerHTML = ordered.length
-    ? `<div class="card-grid">${ordered.map(article => articleCard(article, global ? "search" : "library")).join("")}</div>`
-    : `<div class="empty">${icon("search")}<h2>目前找不到符合的結果</h2><p>試試其他關鍵字。</p><button class="button secondary" data-action="clear-search">${global ? "清除搜尋" : "清除篩選"}</button></div>`;
-  if (search.value !== query) search.value = query;
+  return searchIndex.get(article.id);
+}
+
+function matchesTag(article, tag) {
+  return !tag || tagMembers(tag).some(member => article.tags?.includes(member));
+}
+
+function renderTagOptions(filters, candidates, items) {
+  const counts = new Map();
+  for (const article of candidates) {
+    for (const tag of article.tags || []) counts.set(tag, (counts.get(tag) || 0) + 1);
+    for (const group of Object.keys(browseTagSettings.groups)) {
+      if (matchesTag(article, group)) counts.set(group, (counts.get(group) || 0) + 1);
+    }
+  }
+  const chip = tag => `<button type="button" class="filter-chip tag-filter" data-browse-tag="${escapeMarkup(tag)}" aria-pressed="${filters.tag === tag}">${escapeMarkup(tag || "全部標籤")} <span class="facet-count">${tag ? counts.get(tag) || 0 : candidates.length}</span></button>`;
+  const term = normalizeSearch(filters.query);
+  const queryTags = term ? tagLabels.filter(tag => [tag, ...(browseTagSettings.aliases[tag] || [])]
+    .some(word => normalizeSearch(word) === term)) : [];
+  const showTherapies = filters.topic === "early-intervention" || ["早療", ...therapyTags].includes(filters.tag);
+  const pinned = new Set([...browseTagSettings.common, ...(showTherapies ? therapyTags : []), ...queryTags]
+    .filter(tag => items.some(article => matchesTag(article, tag))));
+  const other = tagLabels.filter(tag => !pinned.has(tag) && (tag === filters.tag || counts.has(tag)));
+  app.querySelector("#browse-common-tags").innerHTML = ["", ...pinned].map(chip).join("");
+  app.querySelector("#browse-other-tags").innerHTML = other.map(chip).join("");
+  const details = app.querySelector("#browse-more");
+  details.hidden = !other.length;
+  if (other.includes(filters.tag)) details.open = true;
+}
+
+function renderAppliedFilters(scope, filters) {
+  const token = (id, label) => `<button type="button" class="applied-token" data-browse-remove="${id}" aria-label="移除${escapeMarkup(label)}">${escapeMarkup(label)} <span aria-hidden="true">×</span></button>`;
+  const parts = [];
+  if (filters.topic) parts.push(token("topic", `主題 · ${browseTopicLabel(filters.topic)}`));
+  if (filters.tag) parts.push(token("tag", `標籤 · ${filters.tag}`));
+  if (filters.query.trim()) parts.push(token("query", `搜尋 · ${filters.query.trim()}`));
+  const applied = app.querySelector("#browse-applied");
+  applied.hidden = !parts.length;
+  applied.innerHTML = parts.join("") +
+    (parts.length > 1 ? '<button class="text-button" data-action="clear-browse">清除篩選</button>' : "") +
+    (scope !== "search" && filters.tag ? `<a class="text-button browse-all-search" href="${browseHref("search", { tag: filters.tag })}" data-browse-reset>全站搜尋「${escapeMarkup(filters.tag)}」</a>` : "");
+}
+
+function refreshBrowse() {
+  const page = route();
+  const scope = page.split("/")[0];
+  const { all, items } = browseScopes[scope];
+  const filters = browseStates[scope];
+  const terms = normalizeSearch(filters.query).split(/\s+/).filter(Boolean);
+  const queried = items.filter(article => terms.every(term => term === "男" || term === "女"
+    ? article.genderTags?.includes(term) : articleSearchText(article).includes(term)));
+  const matchingTopic = queried.filter(article => !filters.topic || articleTopicId(article) === filters.topic);
+  const matches = sortBrowseArticles(matchingTopic.filter(article => matchesTag(article, filters.tag)), filters.sort);
+  const pages = Math.max(1, Math.ceil(matches.length / browsePageSize));
+  filters.page = Math.min(filters.page, pages);
+  app.querySelector("#browse-topic-options").innerHTML = browseTopicOptions(scope, filters,
+    queried.filter(article => matchesTag(article, filters.tag)));
+  app.querySelector("#current-browse-topic").textContent = browseTopicLabel(filters.topic) || all;
+  renderTagOptions(filters, matchingTopic, items);
+  renderAppliedFilters(scope, filters);
+  app.querySelector("#browse-result-title").textContent = filters.topic || filters.tag || terms.length ? "篩選結果" : all;
+  app.querySelector("#result-count").textContent = `${matches.length} 篇文章`;
+  const results = matches.slice((filters.page - 1) * browsePageSize, filters.page * browsePageSize);
+  app.querySelector("#results").innerHTML = results.length
+    ? `<div class="card-grid">${results.map(article => articleCard(article, page, filters.tag)).join("")}</div>`
+    : `<div class="empty">${icon("search")}<h3>目前找不到符合的文章</h3><button class="button secondary" data-action="clear-browse">清除篩選</button></div>`;
+  const pager = app.querySelector("#browse-pages");
+  pager.hidden = pages === 1;
+  pager.innerHTML = pages > 1 ? `<button class="button secondary" data-browse-page="${filters.page - 1}" ${filters.page === 1 ? "disabled" : ""}>上一頁</button>
+    <span aria-live="polite">第 ${filters.page}／${pages} 頁</span>
+    <button class="button secondary" data-browse-page="${filters.page + 1}" ${filters.page === pages ? "disabled" : ""}>下一頁</button>` : "";
+  const search = app.querySelector("#search-box");
+  if (search.value !== filters.query) search.value = filters.query;
 }
 
 function articleSourceLinks(references) {
@@ -757,7 +916,7 @@ async function copyCountyLink(entry) {
 }
 
 function articlePage(article) {
-  const category = article.resource ? resourceGroupById[article.resource.group] : categoryById[article.category];
+  const category = articleTopic(article);
   const dismissed = state.dismissed.includes(article.id);
   const sourceNotes = article.sections.flatMap(section => section.sourceNotes || []);
   const listedNoteSources = new Set(sourceNotes.map(({ id }) => id));
@@ -776,12 +935,14 @@ function articlePage(article) {
   const relatedArticles = article.relatedArticles || [];
   const origin = globalThis.history?.state?.articleOrigin || (article.resource ? "resources" : "library");
   const section = origin.split("/")[0];
-  const originLabel = { home: "回首頁", library: `回${guideTitle}`, resources: "回資源專區", saved: "回收藏", search: "回搜尋" }[section];
+  const originLabel = { home: "回首頁", library: `回${guideTitle}`, resources: "回資源專區", saved: "回收藏", search: "回全站搜尋" }[section];
+  const originHref = Object.hasOwn(browseStates, section) ? browseHref(origin, browseStates[section]) : pageHref(origin);
   return shell(section, `<div class="article-page">
-    <a class="text-button back-link" href="${pageHref(origin)}">${icon("back")} ${originLabel}</a>
+    <a class="text-button back-link" href="${escapeMarkup(originHref)}">${icon("back")} ${originLabel}</a>
     <header class="article-heading">
-      <div class="feature-label"><span class="pill ${category.color}">${icon(category.icon)} ${category.label}</span>${articleAge(article)}${articleTags(article)}</div>
+      <div class="feature-label"><a class="pill topic-link ${category.color}" href="${articleTopicHref(article)}" data-browse-reset>${icon(category.icon)} ${category.label}</a>${articleAge(article)}${articleTags(article)}</div>
       <h1>${article.title}</h1>
+      ${article.tags?.length ? `<div class="reader-tags"><p>文章標籤 · ${article.tags.length} 個</p>${tagLinks(article.tags)}</div>` : ""}
       ${article.updatedAt && (!article.resource || article.updatedAt !== article.reviewChecked) ? `<p class="article-updated">最後更新日期 <time datetime="${article.updatedAt}">${articleDate.format(new Date(article.updatedAt))}</time></p>` : ""}
       <p>${article.summary}</p>
       ${article.resource ? resourceOverview(article) : ""}
@@ -973,10 +1134,10 @@ function render(focus = false) {
   if (page === "welcome") app.innerHTML = welcome();
   if (page.startsWith("setup/")) app.innerHTML = onboarding(Number(page.slice(-1)));
   if (page === "home") app.innerHTML = home();
-  if (page === "resources" || page.startsWith("resources/")) app.innerHTML = resourcesPage(page);
-  if (page === "library" || page === "search") {
-    app.innerHTML = page === "library" ? library() : searchPage();
-    refreshLibrary();
+  if (Object.hasOwn(browseScopes, page.split("/")[0])) {
+    readBrowseUrl(page);
+    app.innerHTML = browsePage(page);
+    refreshBrowse();
   }
   if (page.startsWith("article/")) {
     const id = page.slice(8);
@@ -1019,8 +1180,7 @@ function render(focus = false) {
 function handleChange(event) {
   const field = event.target;
   if (field.id === "library-sort") {
-    librarySort = field.value;
-    refreshLibrary();
+    applyBrowseFilters({ sort: field.value });
     return;
   }
   if (field.matches('[data-profile="age"]')) draft.age = field.value;
@@ -1033,9 +1193,26 @@ function handleInput(event) {
   const field = event.target;
   if (field.id === "note-text" && !field.value) clearNoteTemplate(field.form);
   if (field.id !== "search-box") return;
-  if (route() === "search") searchQuery = field.value;
-  else libraryQuery = field.value;
-  refreshLibrary();
+  applyBrowseFilters({ query: field.value });
+}
+
+function applyBrowseFilters(changes, { focus = "", scroll = false } = {}) {
+  const page = route();
+  const scope = page.split("/")[0];
+  const filters = browseStates[scope];
+  Object.assign(filters, { page: 1, ...changes });
+  const destination = scope === "resources" ? filters.topic || scope : page;
+  const href = browseHref(destination, filters);
+  if (destination !== page) go(destination, null, href);
+  else {
+    const url = new URL(href, location.href);
+    if (url.href !== location.href) {
+      history.replaceState(history.state, "", url);
+      renderedUrl = location.href;
+    }
+    refreshBrowse();
+  }
+  if (focus) app.querySelector(focus)?.focus({ preventScroll: !scroll });
 }
 
 function handleSubmit(event) {
@@ -1089,13 +1266,27 @@ function handleClick(event) {
     ? pageFromUrl(new URL(control.href)) : null;
   if (control.matches("a") && !internalPage) return;
 
-  if (control.dataset.category) {
-    libraryFilter = control.dataset.category;
-    libraryQuery = "";
+  if (control.hasAttribute("data-browse-topic")) {
+    const topic = control.dataset.browseTopic;
+    if (compactBrowse.matches) app.querySelector(".browse-topics").open = false;
+    applyBrowseFilters({ topic }, { focus: compactBrowse.matches ? ".browse-topics summary" : `[data-browse-topic="${CSS.escape(topic)}"]` });
+    return;
   }
-  if (control.dataset.filter) {
-    libraryFilter = control.dataset.filter;
-    refreshLibrary();
+  if (control.hasAttribute("data-browse-tag")) {
+    const current = browseStates[route().split("/")[0]].tag;
+    const tag = control.dataset.browseTag === current ? "" : control.dataset.browseTag;
+    applyBrowseFilters({ tag }, { focus: `[data-browse-tag="${CSS.escape(tag)}"]` });
+    return;
+  }
+  if (control.dataset.browseRemove) {
+    const key = control.dataset.browseRemove;
+    const focus = { topic: ".browse-topics summary", tag: '[data-browse-tag=""]', query: "#search-box" };
+    applyBrowseFilters({ [key]: "" }, { focus: focus[key] });
+    return;
+  }
+  if (control.dataset.browsePage) {
+    applyBrowseFilters({ page: Number(control.dataset.browsePage) }, { focus: "#results h3 a", scroll: true });
+    return;
   }
 
   const article = articleById[control.dataset.save];
@@ -1198,17 +1389,10 @@ function handleClick(event) {
       if (control.dataset.action === "save-edit") notify("偏好已更新");
       break;
     case "open-library":
-      libraryQuery = "";
-      libraryFilter = "all";
+      browseStates.library = newBrowseState(browseStates.library.sort);
       break;
-    case "clear-search":
-      if (route() === "search") searchQuery = "";
-      else {
-        libraryQuery = "";
-        libraryFilter = "all";
-      }
-      refreshLibrary();
-      app.querySelector("#search-box").focus();
+    case "clear-browse":
+      applyBrowseFilters({ topic: "", tag: "", query: "" }, { focus: "#search-box" });
       break;
     case "export-notes":
       exportNotes();
@@ -1228,10 +1412,7 @@ function handleClick(event) {
       state = emptyState();
       recommendationRound = null;
       draft = emptyProfile();
-      libraryFilter = "all";
-      libraryQuery = "";
-      librarySort = "topic";
-      searchQuery = "";
+      for (const scope of Object.keys(browseStates)) browseStates[scope] = newBrowseState();
       resetDialog.close();
       go("welcome");
       notify("已清除本機資料");
@@ -1239,9 +1420,13 @@ function handleClick(event) {
   }
   if (internalPage) {
     event.preventDefault();
+    const scope = internalPage.split("/")[0];
+    if (control.hasAttribute("data-browse-reset") && Object.hasOwn(browseStates, scope)) {
+      browseStates[scope] = newBrowseState(browseStates[scope].sort);
+    }
     const origin = control.dataset.origin;
     const entry = origin ? (internalPage === "privacy" ? { privacyOrigin: origin } : { articleOrigin: origin }) : null;
-    go(internalPage, entry);
+    go(internalPage, entry, control.href);
     if (control.dataset.action === "start-search") app.querySelector("#search-box")?.focus();
   }
 }
@@ -1277,8 +1462,7 @@ function renderPublicPage(page, root) {
   sitePath = root;
   if (page === "welcome") return welcome();
   if (page === "about") return aboutPage();
-  if (page === "library") return library();
-  if (page.startsWith("resources")) return resourcesPage(page);
+  if (page === "library" || page.startsWith("resources")) return browsePage(page);
   return articlePage(articleById[page.slice(8)]);
 }
 
@@ -1287,6 +1471,10 @@ if (app) {
   document.addEventListener("input", handleInput);
   document.addEventListener("submit", handleSubmit);
   document.addEventListener("click", handleClick);
+  compactBrowse.addEventListener("change", () => {
+    const topics = app.querySelector(".browse-topics");
+    if (topics) topics.open = !compactBrowse.matches;
+  });
   window.addEventListener("scroll", updateBackToTop, { passive: true });
   // A history traversal may emit both events. Render the new URL just once.
   const renderNavigation = () => {

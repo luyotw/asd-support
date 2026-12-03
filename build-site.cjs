@@ -12,7 +12,7 @@ const assets = Object.fromEntries(["styles.css", "guide.js", "app.js"].map(file 
   const revision = createHash("sha256").update(read(file)).digest("hex").slice(0, 8);
   return [file, `${file}?v=${revision}`];
 }));
-const context = vm.createContext({});
+const context = vm.createContext({ URLSearchParams });
 for (const file of ["guide.js", "app.js"]) vm.runInContext(read(file), context, { filename: file });
 const { publicPath, publicMetadata, renderPublicPage, pages } = vm.runInContext(`({
   publicPath, publicMetadata, renderPublicPage, pages: [
