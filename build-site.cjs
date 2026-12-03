@@ -8,7 +8,12 @@ const folder = __dirname;
 const check = process.argv.includes("--check");
 const read = file => fs.readFileSync(path.join(folder, file), "utf8");
 const siteUrl = `https://${read("CNAME").trim()}/`;
-const assets = Object.fromEntries(["styles.css", "guide.js", "app.js"].map(file => {
+const measurementId = process.env.GA_MEASUREMENT_ID?.trim();
+if (measurementId && !/^G-[A-Z0-9]+$/.test(measurementId)) {
+  throw new Error("GA_MEASUREMENT_ID must be a GA4 web measurement ID.");
+}
+const browserFiles = ["styles.css", "guide.js", "app.js", ...(measurementId ? ["assets/analytics.js"] : [])];
+const assets = Object.fromEntries(browserFiles.map(file => {
   const revision = createHash("sha256").update(read(file)).digest("hex").slice(0, 8);
   return [file, `${file}?v=${revision}`];
 }));
@@ -75,7 +80,8 @@ ${marker}
   <meta property="og:image:alt" content="家長陪孩子一起看圖卡">
   <meta name="twitter:card" content="summary_large_image">${structuredData}
   <link rel="stylesheet" href="${root + assets["styles.css"]}">
-  <script src="${root + assets["guide.js"]}" defer></script>
+  <script src="${root + assets["guide.js"]}" defer></script>${measurementId ? `
+  <script src="${root + assets["assets/analytics.js"]}" data-measurement-id="${measurementId}" defer></script>` : ""}
   <script src="${root + assets["app.js"]}" defer></script>
 </head>
 <body data-root="${root}" data-public-url="${escape(siteUrl)}">

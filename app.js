@@ -1096,7 +1096,7 @@ function privacyPage() {
     <header class="page-heading">
       <h1>隱私權說明</h1>
       <p>星泊免登入。你填的資料和筆記由這個瀏覽器保存，推薦和搜尋也在瀏覽器內完成。</p>
-      <p class="article-updated">最後更新日期 <time datetime="2026-11-26">2026 年 11 月 26 日</time></p>
+      <p class="article-updated">最後更新日期 <time datetime="2026-12-03">2026 年 12 月 3 日</time></p>
     </header>
     <div class="settings-list">
       <section class="settings-card"><h2>這個瀏覽器會保存什麼</h2>
@@ -1111,6 +1111,16 @@ function privacyPage() {
       <section class="settings-card"><h2>網站託管與外部連結</h2>
         <p>星泊使用 GitHub Pages 提供網頁。GitHub 會基於安全目的記錄並保存訪客的 IP 位址。點開文章的原文等外部連結後，瀏覽資訊由你造訪的網站依其隱私政策處理。</p>
         <a class="text-button" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">GitHub Pages 資料蒐集說明 ${icon("external")}</a>
+      </section>
+      <section class="settings-card" id="analytics-setting" hidden>
+        <h2>網站流量統計</h2>
+        <p>在你允許時，星泊會使用 Google Analytics 和分析 Cookie 統計訪客、頁面類型與流量來源。文章只以「文章」類別計算，送出的網址會移除查詢參數。搜尋詞、孩子資料、照顧偏好、收藏和筆記都留在這個瀏覽器。</p>
+        <p>你可以隨時關閉統計。關閉後會停止後續統計，並清除本站的 Google Analytics Cookie。</p>
+        <div class="settings-actions">
+          <button class="button secondary" type="button" data-analytics-choice="granted">允許統計</button>
+          <span data-analytics-status role="status"></span>
+          <a class="text-button" href="https://policies.google.com/technologies/partner-sites?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 如何使用網站資料 ${icon("external")}</a>
+        </div>
       </section>
       <section class="settings-card"><h2>有疑問時</h2>
         <p>歡迎回報網站的隱私或使用問題。GitHub 專案的回報內容會公開，請勿貼上孩子的資料或筆記。</p>
@@ -1166,6 +1176,8 @@ function render(focus = false) {
   canonical.href = document.body.dataset.publicUrl + (publicPath(page) || "");
   document.title = metadata?.title || (heading ? `${heading.textContent} · 星泊` : `星泊 · ${brandSubtitle}`);
   document.querySelector('meta[name="description"]').content = metadata?.description || publicMetadata("welcome").description;
+  const analyticsPage = page.startsWith("article/") && !Object.hasOwn(articleById, page.slice(8)) ? "withdrawn" : page;
+  globalThis.starharborAnalytics?.render(analyticsPage);
   if (countyTarget) jumpToCounty(countyTarget);
   else if (focus) {
     window.scrollTo(0, 0);

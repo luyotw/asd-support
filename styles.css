@@ -387,6 +387,21 @@ dialog p { margin: 8px 0 17px; color: var(--muted); }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; }
 .notice { position: fixed; z-index: 10; left: 50%; bottom: 20px; transform: translate(-50%, 7px); opacity: 0; pointer-events: none; color: #fff; background: var(--green); background: color-mix(in srgb, var(--green) 92%, transparent); box-shadow: 0 6px 18px #1e33252a; border-radius: 10px; padding: 10px 15px; transition: opacity .14s, transform .14s; }
 .notice.is-visible { opacity: 1; transform: translate(-50%, 0); }
+.analytics-notice {
+  position: fixed;
+  z-index: 11;
+  right: 18px;
+  bottom: 18px;
+  width: min(410px, calc(100% - 36px));
+  padding: 15px 17px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 6px 24px #1e33252a;
+}
+.analytics-notice p + p { margin-top: 4px; color: var(--muted); }
+.analytics-notice a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.analytics-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 
 @media (max-width: 1120px) {
   .shell { --rail: 202px; }
@@ -416,6 +431,7 @@ dialog p { margin: 8px 0 17px; color: var(--muted); }
   .back-to-top { bottom: calc(75px + env(safe-area-inset-bottom)); }
   .home-heading { margin-bottom: 22px; }
   .notice { bottom: calc(76px + env(safe-area-inset-bottom)); }
+  .analytics-notice { bottom: calc(76px + env(safe-area-inset-bottom)); }
   .onboarding-top { min-height: 66px; }
 }
 @media (max-width: 590px) {
