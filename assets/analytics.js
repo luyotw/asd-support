@@ -1,5 +1,6 @@
 (() => {
-  const id = document.currentScript.dataset.measurementId;
+  const loader = document.currentScript;
+  const id = loader.dataset.measurementId;
   const site = new URL(document.body.dataset.publicUrl);
   if (location.origin !== site.origin) return;
 
@@ -59,6 +60,7 @@
     window.gtag = function() { window.dataLayer.push(arguments); };
     window.gtag("consent", "default", consent);
     window.gtag("consent", "update", { analytics_storage: "granted" });
+    window.gtag("set", { ...context, send_page_view: false });
     window.gtag("js", new Date());
     window.gtag("config", id, {
       ...context,
@@ -69,7 +71,11 @@
     const script = document.createElement("script");
     script.async = true;
     script.referrerPolicy = "no-referrer";
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+    const url = new URL("https://www.googletagmanager.com/gtag/js");
+    url.searchParams.set("id", id);
+    const revision = new URL(loader.src).searchParams.get("v");
+    if (revision) url.searchParams.set("v", revision);
+    script.src = url.href;
     document.head.append(script);
     tagLoaded = true;
   }

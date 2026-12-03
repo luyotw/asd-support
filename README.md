@@ -88,7 +88,7 @@ python3 build-content.py --check
 
 推送到 `main` 後，[GitHub Actions](.github/workflows/pages.yml) 會從來源檔重新建置並部署。新增或修改文章時提交 `catalog.json` 及相關來源資料即可，文章頁和 sitemap 由部署流程產生。上面的指令也可用於本機預覽。
 
-正式站的 GA4 由 GitHub Actions 變數 `GA_MEASUREMENT_ID` 啟用。訪客允許後，網站只送出頁面類型和來源網域等流量資訊，文章以同一頁面類型計算。到「隱私權說明」可關閉統計。GA4 網站串流的增強型評估維持關閉，頁面瀏覽由網站手動送出。
+正式站的 GA4 由 GitHub Actions 變數 `GA_MEASUREMENT_ID` 啟用。訪客允許後，網站只送出頁面類型和來源網域等流量資訊，文章以同一頁面類型計算。到「隱私權說明」可關閉統計。GA4 網站串流的增強型評估、Google Tag 的自動事件偵測與使用者資料收集維持關閉。Google Analytics 初始化標籤也設為 `send_page_view=false`，頁面瀏覽由網站手動送出。
 
 ## 搜尋引擎
 
