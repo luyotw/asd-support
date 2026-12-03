@@ -39,6 +39,8 @@ const app = globalThis.document?.querySelector("#app");
 const notice = globalThis.document?.querySelector("#notice");
 const resetDialog = globalThis.document?.querySelector("#reset-dialog");
 const siteBase = app ? new URL(document.body.dataset.root, location.href) : null;
+const onPublicSite = app && location.origin === new URL(document.body.dataset.publicUrl).origin;
+const analyticsToken = onPublicSite ? document.body.dataset.analyticsToken : null;
 let sitePath = siteBase?.protocol === "file:" ? siteBase.href : siteBase?.pathname || "./";
 const key = "asd-guide-mockup-v1";
 const notesPrefix = `${key}-notes/`;
@@ -106,6 +108,8 @@ const emptyState = () => ({ version: storageVersion, profile: null, saved: [], d
 let state = app ? loadState() : emptyState();
 let draft = emptyProfile();
 let renderedUrl;
+let lastCountedPath;
+let analyticsFrame;
 let recommendationRound = null;
 let noticeTimer;
 let storageAvailable = true;
@@ -291,6 +295,26 @@ function publicPath(page) {
   if (page.startsWith("resources/") && Object.hasOwn(resourceGroupById, page.slice(10))) return `${page}/`;
   if (page.startsWith("article/") && Object.hasOwn(articleById, page.slice(8))) return `${page}/`;
   return null;
+}
+
+function countPublicPage(page) {
+  if (!analyticsToken) return;
+  const path = publicPath(page === "home" ? "welcome" : page);
+  if (path === lastCountedPath) return;
+  lastCountedPath = path;
+  if (path === null) return;
+  const url = new URL("assets/analytics-view.html", siteBase);
+  url.searchParams.set("v", document.body.dataset.analyticsRevision);
+  url.searchParams.set("path", siteBase.pathname + path);
+  url.searchParams.set("token", analyticsToken);
+  const frame = document.createElement("iframe");
+  frame.hidden = true;
+  frame.title = "頁面計數";
+  frame.referrerPolicy = "no-referrer";
+  frame.src = url.href;
+  if (analyticsFrame) analyticsFrame.replaceWith(frame);
+  else document.body.append(frame);
+  analyticsFrame = frame;
 }
 
 function pageHref(page) {
@@ -1112,16 +1136,11 @@ function privacyPage() {
         <p>星泊使用 GitHub Pages 提供網頁。GitHub 會基於安全目的記錄並保存訪客的 IP 位址。點開文章的原文等外部連結後，瀏覽資訊由你造訪的網站依其隱私政策處理。</p>
         <a class="text-button" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">GitHub Pages 資料蒐集說明 ${icon("external")}</a>
       </section>
-      <section class="settings-card" id="analytics-setting" hidden>
+      ${analyticsToken ? `<section class="settings-card">
         <h2>網站流量統計</h2>
-        <p>在你允許時，星泊會使用 Google Analytics 和分析 Cookie 統計訪客、頁面類型與流量來源。文章只以「文章」類別計算，送出的網址會移除查詢參數。搜尋詞、孩子資料、照顧偏好、收藏和筆記都留在這個瀏覽器。</p>
-        <p>你可以隨時關閉統計。關閉後會停止後續統計，並清除本站的 Google Analytics Cookie。</p>
-        <div class="settings-actions">
-          <button class="button secondary" type="button" data-analytics-choice="granted">允許統計</button>
-          <span data-analytics-status role="status"></span>
-          <a class="text-button" href="https://policies.google.com/technologies/partner-sites?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 如何使用網站資料 ${icon("external")}</a>
-        </div>
-      </section>
+        <p>星泊使用 Cloudflare Web Analytics 統計公開頁面的瀏覽次數。統計不使用 Cookie，也不建立個人閱讀歷程。送出的頁面網址只有公開路徑，搜尋詞、篩選條件、孩子資料和筆記都留在瀏覽器。</p>
+        <a class="text-button" href="https://developers.cloudflare.com/web-analytics/about/" target="_blank" rel="noopener noreferrer">Cloudflare Web Analytics 資料說明 ${icon("external")}</a>
+      </section>` : ""}
       <section class="settings-card"><h2>有疑問時</h2>
         <p>歡迎回報網站的隱私或使用問題。GitHub 專案的回報內容會公開，請勿貼上孩子的資料或筆記。</p>
         <a class="text-button" href="https://github.com/luyotw/asd-support/issues" target="_blank" rel="noopener noreferrer">星泊的問題回報區 ${icon("external")}</a>
@@ -1176,8 +1195,7 @@ function render(focus = false) {
   canonical.href = document.body.dataset.publicUrl + (publicPath(page) || "");
   document.title = metadata?.title || (heading ? `${heading.textContent} · 星泊` : `星泊 · ${brandSubtitle}`);
   document.querySelector('meta[name="description"]').content = metadata?.description || publicMetadata("welcome").description;
-  const analyticsPage = page.startsWith("article/") && !Object.hasOwn(articleById, page.slice(8)) ? "withdrawn" : page;
-  globalThis.starharborAnalytics?.render(analyticsPage);
+  countPublicPage(page);
   if (countyTarget) jumpToCounty(countyTarget);
   else if (focus) {
     window.scrollTo(0, 0);
@@ -1479,6 +1497,12 @@ function renderPublicPage(page, root) {
 }
 
 if (app) {
+  if (onPublicSite && document.cookie.includes("_ga")) {
+    for (const name of ["_ga", "_ga_JEXBEYT11D"]) {
+      document.cookie = `${name}=; Max-Age=0; Path=/; Secure`;
+      document.cookie = `${name}=; Max-Age=0; Path=/; Domain=${location.hostname}; Secure`;
+    }
+  }
   document.addEventListener("change", handleChange);
   document.addEventListener("input", handleInput);
   document.addEventListener("submit", handleSubmit);

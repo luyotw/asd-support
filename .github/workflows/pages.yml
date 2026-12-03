@@ -28,7 +28,7 @@ jobs:
       - name: Generate public files from the catalog
         env:
           SITE_DIR: ${{ runner.temp }}/starharbor-site
-          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
+          CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
         run: |
           mkdir -p "$SITE_DIR"
           cp CNAME app.js build-content.py build-site.cjs catalog.json source-audit.json styles.css "$SITE_DIR/"

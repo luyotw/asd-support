@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com">
+<title>星泊頁面計數</title>
+<script>
+  const params = new URLSearchParams(location.search);
+  const path = params.get("path");
+  const token = params.get("token");
+  if (window.self !== window.top && token && /^[a-f0-9]{32}$/i.test(token) &&
+      path && /^(?:\/|\/(?:about|library|resources(?:\/[a-z0-9-]+)?|article\/[a-z0-9-]+)\/)$/.test(path)) {
+    // Give the beacon only the public page path in this frame.
+    history.replaceState(null, "", path);
+    const beacon = document.createElement("script");
+    beacon.type = "module";
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.dataset.cfBeacon = JSON.stringify({ token, spa: false });
+    document.head.append(beacon);
+  }
+</script>
+</html>
