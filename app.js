@@ -344,6 +344,14 @@ function shell(active, content) {
 }
 
 function welcome() {
+  const recommendation = state.profile
+    ? `<a class="welcome-recommendation" href="${pageHref("home")}"><strong>看我的推薦</strong> ${icon("arrow")}</a>`
+    : `<button type="button" class="welcome-recommendation" data-action="start">
+        <span><strong>幫我找適合的內容</strong>
+          <span class="welcome-recommendation-description">選填年齡和主題，看看推薦的指南與資源。</span>
+        </span>
+        ${icon("arrow")}
+      </button>`;
   return `<div class="onboarding">
     <header class="onboarding-top">${brand()}</header>
     <main id="main" tabindex="-1" class="welcome">
@@ -354,8 +362,8 @@ function welcome() {
         <div class="welcome-actions">
           <a class="button primary" href="${pageHref("library")}" data-action="open-library">找指南 ${icon("arrow")}</a>
           <a class="button secondary" href="${pageHref("resources")}">查資源</a>
-          ${app ? state.profile ? `<a class="button plain" href="${pageHref("home")}">我的推薦</a>` : `<button type="button" class="button plain" data-action="start">設定推薦</button>` : ""}
         </div>
+        ${app ? recommendation : ""}
         <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "免登入，資料儲存在這個瀏覽器。" : "免登入，目前瀏覽器只會暫時保留資料。"} <a href="${pageHref("privacy")}" data-origin="welcome">隱私權說明</a> · <a href="${pageHref("about")}">關於星泊</a></span></p>
       </div>
       <div class="welcome-visual">${photo("welcome-photo")}</div>
