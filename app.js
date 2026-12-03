@@ -94,6 +94,7 @@ const browseScopes = {
   resources: { title: "資源專區", all: "全部資源", items: resourceArticles, intro: "查評估、申請、補助和辦理窗口。" },
   search: { title: "全站搜尋", all: "全部文章", items: articles, intro: `一起搜尋${guideTitle}與資源專區。` },
 };
+const siteTagCounts = countBrowseTags(browseScopes.search.items);
 const browsePageSize = 6;
 const searchIndex = new Map();
 const compactBrowse = globalThis.matchMedia?.("(max-width: 880px)");
@@ -528,10 +529,11 @@ function tagMembers(tag) {
   return Object.hasOwn(browseTagSettings.groups, tag) ? browseTagSettings.groups[tag] : [tag];
 }
 
-function tagLinks(labels, name = "文章標籤") {
-  return `<div class="article-tags" role="group" aria-label="${name}">${labels.map(label =>
-    `<a class="article-topic-tag" href="${browseHref("search", { tag: label })}" data-browse-reset>${escapeMarkup(label)}</a>`
-  ).join("")}</div>`;
+function tagLinks(labels, name = "文章標籤", counts) {
+  return `<div class="article-tags" role="group" aria-label="${name}">${labels.map(label => {
+    const count = counts?.get(label);
+    return `<a class="article-topic-tag" href="${browseHref("search", { tag: label })}" data-browse-reset>${escapeMarkup(label)}${count === undefined ? "" : ` <span class="facet-count">${count}<span class="sr-only"> 篇文章</span></span>`}</a>`;
+  }).join("")}</div>`;
 }
 
 function cardTags(article, selectedTag) {
@@ -774,14 +776,19 @@ function matchesTag(article, tag) {
   return !tag || tagMembers(tag).some(member => article.tags?.includes(member));
 }
 
-function renderTagOptions(filters, candidates) {
+function countBrowseTags(articles) {
   const counts = new Map();
-  for (const article of candidates) {
+  for (const article of articles) {
     for (const tag of article.tags || []) counts.set(tag, (counts.get(tag) || 0) + 1);
     for (const group of tagGroups) {
       if (matchesTag(article, group)) counts.set(group, (counts.get(group) || 0) + 1);
     }
   }
+  return counts;
+}
+
+function renderTagOptions(filters, candidates) {
+  const counts = countBrowseTags(candidates);
   if (filters.tag && !counts.has(filters.tag)) counts.set(filters.tag, 0);
   const ordered = [...counts].sort(([first, a], [second, b]) => b - a || compareTagLabels(first, second));
   const chip = ([tag, count]) => `<button type="button" class="filter-chip tag-filter" data-browse-tag="${escapeMarkup(tag)}" aria-pressed="${filters.tag === tag}">${escapeMarkup(tag || "全部標籤")} <span class="facet-count">${count}</span></button>`;
@@ -936,6 +943,26 @@ async function copyCountyLink(entry) {
   }
 }
 
+function readerTags(article) {
+  const tags = article.tags || [];
+  const total = tags.length + (article.genderTags?.length || 0);
+  if (!total) return "";
+  const visible = tags.slice(0, 5);
+  const other = tags.slice(visible.length);
+  return `<section class="article-section reader-tags" aria-labelledby="article-tags-title">
+    <h2 id="article-tags-title">文章標籤 <span>· ${total} 個</span></h2>
+    <div class="article-tags">${visible.length ? tagLinks(visible, "主題標籤", siteTagCounts) : ""}${articleTags(article)}</div>
+    ${other.length ? `<details class="reader-tag-more">
+      <summary class="text-button reader-tag-toggle">
+        <span class="reader-tag-expand">另外 ${other.length} 個標籤</span>
+        <span class="reader-tag-collapse">收合標籤</span>
+        ${icon("chevron")}
+      </summary>
+      ${tagLinks(other, "其餘文章標籤", siteTagCounts)}
+    </details>` : ""}
+  </section>`;
+}
+
 function articlePage(article) {
   const category = articleTopic(article);
   const dismissed = state.dismissed.includes(article.id);
@@ -954,8 +981,6 @@ function articlePage(article) {
     ...sourceNotes,
   ].sort((first, second) => Number(sources[second.id].taiwanSource) - Number(sources[first.id].taiwanSource));
   const relatedArticles = article.relatedArticles || [];
-  const topicTags = article.tags || [];
-  const tagCount = topicTags.length + (article.genderTags?.length || 0);
   const origin = globalThis.history?.state?.articleOrigin || (article.resource ? "resources" : "library");
   const section = origin.split("/")[0];
   const originLabel = { home: "回首頁", library: `回${guideTitle}`, resources: "回資源專區", saved: "回收藏", search: "回全站搜尋" }[section];
@@ -1009,10 +1034,7 @@ function articlePage(article) {
         </section>`;
       }).join("")}
     </div>
-    ${tagCount ? `<section class="article-section reader-tags" aria-labelledby="article-tags-title">
-      <h2 id="article-tags-title">文章標籤 <span>· ${tagCount} 個</span></h2>
-      <div class="article-tags">${topicTags.length ? tagLinks(topicTags, "主題標籤") : ""}${articleTags(article)}</div>
-    </section>` : ""}
+    ${readerTags(article)}
     ${relatedArticles.length ? `<section class="article-section article-related" aria-labelledby="article-related-title">
       <h2 id="article-related-title">相關文章</h2>
       <ul>${relatedArticles.map(id => `<li><a class="text-button" href="${pageHref(`article/${id}`)}">${articleById[id].title} ${icon("arrow")}</a></li>`).join("")}</ul>

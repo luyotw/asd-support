@@ -278,6 +278,11 @@ summary { cursor: pointer; }
 .county-links { display: block; margin-top: .35em; padding-inline-start: 4.18em; font-size: .85em; }
 .reader-tags, .article-related { padding-inline: 3px; }
 .reader-tags h2 span { color: var(--muted); font-size: .86rem; font-weight: 650; }
+.reader-tag-toggle { font-size: .86rem; list-style: none; }
+.reader-tag-toggle::-webkit-details-marker { display: none; }
+.reader-tag-toggle .icon { width: 15px; height: 15px; transform: rotate(90deg); }
+.reader-tag-more[open] .reader-tag-toggle .icon { transform: rotate(-90deg); }
+.reader-tag-more:not([open]) .reader-tag-collapse, .reader-tag-more[open] .reader-tag-expand { display: none; }
 .article-related ul { margin: 0; padding: 0; list-style: none; }
 .article-related li + li { border-top: 1px solid var(--line); }
 .article-related .text-button { text-align: left; justify-content: flex-start; }
