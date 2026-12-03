@@ -505,7 +505,7 @@ function articleAge(article) {
 function articleTags(article) {
   const tags = article.genderTags || [];
   if (!tags.length) return "";
-  return `<span class="article-tags" role="group" aria-label="文章標籤">${tags.map(label => `<span class="article-tag">${label}</span>`).join("")}</span>`;
+  return `<span class="article-tags" role="group" aria-label="性別標籤">${tags.map(label => `<span class="article-tag">${label}</span>`).join("")}</span>`;
 }
 
 function escapeMarkup(value) {
@@ -954,6 +954,8 @@ function articlePage(article) {
     ...sourceNotes,
   ].sort((first, second) => Number(sources[second.id].taiwanSource) - Number(sources[first.id].taiwanSource));
   const relatedArticles = article.relatedArticles || [];
+  const topicTags = article.tags || [];
+  const tagCount = topicTags.length + (article.genderTags?.length || 0);
   const origin = globalThis.history?.state?.articleOrigin || (article.resource ? "resources" : "library");
   const section = origin.split("/")[0];
   const originLabel = { home: "回首頁", library: `回${guideTitle}`, resources: "回資源專區", saved: "回收藏", search: "回全站搜尋" }[section];
@@ -961,9 +963,8 @@ function articlePage(article) {
   return shell(section, `<div class="article-page">
     <a class="text-button back-link" href="${escapeMarkup(originHref)}">${icon("back")} ${originLabel}</a>
     <header class="article-heading">
-      <div class="feature-label"><a class="pill topic-link ${category.color}" href="${articleTopicHref(article)}" data-browse-reset>${icon(category.icon)} ${category.label}</a>${articleAge(article)}${articleTags(article)}</div>
+      <div class="feature-label"><a class="pill topic-link ${category.color}" href="${articleTopicHref(article)}" data-browse-reset>${icon(category.icon)} ${category.label}</a>${articleAge(article)}</div>
       <h1>${article.title}</h1>
-      ${article.tags?.length ? `<div class="reader-tags"><p>文章標籤 · ${article.tags.length} 個</p>${tagLinks(article.tags)}</div>` : ""}
       ${article.updatedAt && (!article.resource || article.updatedAt !== article.reviewChecked) ? `<p class="article-updated">最後更新日期 <time datetime="${article.updatedAt}">${articleDate.format(new Date(article.updatedAt))}</time></p>` : ""}
       <p>${article.summary}</p>
       ${article.resource ? resourceOverview(article) : ""}
@@ -1008,6 +1009,10 @@ function articlePage(article) {
         </section>`;
       }).join("")}
     </div>
+    ${tagCount ? `<section class="article-section reader-tags" aria-labelledby="article-tags-title">
+      <h2 id="article-tags-title">文章標籤 <span>· ${tagCount} 個</span></h2>
+      <div class="article-tags">${topicTags.length ? tagLinks(topicTags, "主題標籤") : ""}${articleTags(article)}</div>
+    </section>` : ""}
     ${relatedArticles.length ? `<section class="article-section article-related" aria-labelledby="article-related-title">
       <h2 id="article-related-title">相關文章</h2>
       <ul>${relatedArticles.map(id => `<li><a class="text-button" href="${pageHref(`article/${id}`)}">${articleById[id].title} ${icon("arrow")}</a></li>`).join("")}</ul>
