@@ -345,15 +345,16 @@ function shell(active, content) {
 
 function welcome() {
   return `<div class="onboarding">
-    <header class="onboarding-top">${brand()}<a class="button plain" href="${pageHref("library")}" data-action="open-library">${guideTitle} ${icon("arrow")}</a></header>
+    <header class="onboarding-top">${brand()}</header>
     <main id="main" tabindex="-1" class="welcome">
       <div class="welcome-copy">
         <p class="kicker"><span></span> 給自閉症（ASD）孩子的照顧者</p>
         <h1>每一個擔心，<br>都值得被好好接住。</h1>
-        <p class="intro">從出門準備、溝通到睡前，挑出你想先處理的生活情境，找到適合一起試試的小步驟。</p>
+        <p class="intro">查找自閉症孩子的日常照顧指南，以及臺灣的早療、特教與補助資源。</p>
         <div class="welcome-actions">
-          ${!app ? `<a class="button primary" href="${pageHref("library")}">瀏覽${guideTitle} ${icon("arrow")}</a>` : state.profile ? `<a class="button primary" href="${pageHref("home")}">我的首頁 ${icon("arrow")}</a>` : `<button class="button primary" data-action="start">開始設定 ${icon("arrow")}</button>`}
+          <a class="button primary" href="${pageHref("library")}" data-action="open-library">找指南 ${icon("arrow")}</a>
           <a class="button secondary" href="${pageHref("resources")}">查資源</a>
+          ${app ? state.profile ? `<a class="button plain" href="${pageHref("home")}">我的推薦</a>` : `<button type="button" class="button plain" data-action="start">設定推薦</button>` : ""}
         </div>
         <p class="privacy-line">${icon("lock")} <span>${storageAvailable ? "免登入，資料儲存在這個瀏覽器。" : "免登入，目前瀏覽器只會暫時保留資料。"} <a href="${pageHref("privacy")}" data-origin="welcome">隱私權說明</a> · <a href="${pageHref("about")}">關於星泊</a></span></p>
       </div>
@@ -720,6 +721,33 @@ function resourceOverview(article) {
   </form>` : ""}`;
 }
 
+function articleParagraph(paragraph) {
+  const withArticleLinks = paragraph.replace(/href="#(article\/[a-z0-9-]+)"/g, (_, page) => `href="${pageHref(page)}"`);
+  const countyHeading = /<span class="county-entry">(<strong class="county-name">([\p{Script=Han}]+)<\/strong>(?:<span class="county-budget">[^<]*<\/span>)?)/u;
+  return withArticleLinks.replace(countyHeading, (_, heading, name) => {
+    const copyButton = app ? `<button type="button" class="text-button county-copy" data-action="copy-county-link" aria-label="複製${name}的連結">複製連結</button>` : "";
+    return `<span class="county-entry" id="county-${name}"><span class="county-heading"><span>${heading}</span>${copyButton}</span>`;
+  });
+}
+
+function jumpToCounty(entry) {
+  const name = entry.querySelector(".county-name");
+  name.tabIndex = -1;
+  name.focus({ preventScroll: true });
+  entry.scrollIntoView({ block: "start" });
+}
+
+async function copyCountyLink(entry) {
+  const url = new URL(publicPath(route()), document.body.dataset.publicUrl);
+  url.hash = entry.id;
+  try {
+    await navigator.clipboard.writeText(url.href);
+    notify("已複製縣市連結");
+  } catch {
+    window.prompt("請複製這個縣市連結", url.href);
+  }
+}
+
 function articlePage(article) {
   const category = article.resource ? resourceGroupById[article.resource.group] : categoryById[article.category];
   const dismissed = state.dismissed.includes(article.id);
@@ -781,7 +809,7 @@ function articlePage(article) {
         const listTag = section.list?.ordered ? "ol" : "ul";
         return `<section class="article-part">
           <h2>${section.heading}</h2>
-          ${(section.paragraphs || []).map(paragraph => `<p>${paragraph.replace(/href="#(article\/[a-z0-9-]+)"/g, (_, page) => `href="${pageHref(page)}"`)}</p>`).join("")}
+          ${(section.paragraphs || []).map(paragraph => `<p>${articleParagraph(paragraph)}</p>`).join("")}
           ${section.list?.items?.length ? `<${listTag} class="article-list">
             ${section.list.items.map(item => `<li>${item}</li>`).join("")}
           </${listTag}>` : ""}
@@ -933,6 +961,7 @@ function render(focus = false) {
 
   renderedUrl = location.href;
   const page = route();
+  let countyTarget;
   if (page === "welcome") app.innerHTML = welcome();
   if (page.startsWith("setup/")) app.innerHTML = onboarding(Number(page.slice(-1)));
   if (page === "home") app.innerHTML = home();
@@ -946,9 +975,14 @@ function render(focus = false) {
     app.innerHTML = articleById[id] ? articlePage(articleById[id]) : withdrawnArticlePage(withdrawnById[id]);
     const selector = app.querySelector("#county-select");
     if (selector) {
-      for (const name of app.querySelectorAll(".county-name")) {
-        selector.add(new Option(name.textContent.trim(), name.textContent.trim()));
+      const requestedCounty = siteBase.protocol === "file:" && new URL(location.href).searchParams.get("county");
+      for (const entry of app.querySelectorAll(".county-entry[id]")) {
+        selector.add(new Option(entry.querySelector(".county-name").textContent.trim(), entry.id));
+        if (location.hash === `#${encodeURIComponent(entry.id)}` || requestedCounty === entry.id) {
+          countyTarget = entry;
+        }
       }
+      if (countyTarget) selector.value = countyTarget.id;
     }
   }
   if (page === "saved") app.innerHTML = savedPage();
@@ -966,7 +1000,8 @@ function render(focus = false) {
   canonical.href = document.body.dataset.publicUrl + (publicPath(page) || "");
   document.title = metadata?.title || (heading ? `${heading.textContent} · 星泊` : `星泊 · ${brandSubtitle}`);
   document.querySelector('meta[name="description"]').content = metadata?.description || publicMetadata("welcome").description;
-  if (focus) {
+  if (countyTarget) jumpToCounty(countyTarget);
+  else if (focus) {
     window.scrollTo(0, 0);
     app.querySelector("main").focus({ preventScroll: true });
   }
@@ -999,13 +1034,14 @@ function handleSubmit(event) {
   const form = event.target;
   if (form.matches(".county-picker")) {
     event.preventDefault();
-    const selection = form.querySelector("select").value;
-    const name = [...app.querySelectorAll(".county-name")].find(element => element.textContent.trim() === selection);
-    if (name) {
-      name.tabIndex = -1;
-      name.focus({ preventScroll: true });
-      name.closest(".county-entry").scrollIntoView({ block: "start" });
-    }
+    const entry = document.getElementById(form.querySelector("select").value);
+    if (!entry) return;
+    const url = new URL(pageHref(route()), location.href);
+    if (siteBase.protocol === "file:") url.searchParams.set("county", entry.id);
+    else url.hash = entry.id;
+    if (url.href !== location.href) history.pushState(history.state, "", url);
+    renderedUrl = location.href;
+    jumpToCounty(entry);
     return;
   }
   if (!form.matches(".note-form")) return;
@@ -1074,6 +1110,9 @@ function handleClick(event) {
   }
 
   switch (control.dataset.action) {
+    case "copy-county-link":
+      copyCountyLink(control.closest(".county-entry"));
+      break;
     case "apply-note-template":
       applyNoteTemplate(control);
       break;

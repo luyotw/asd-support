@@ -225,8 +225,10 @@ a.filter-chip { display: inline-flex; align-items: center; }
 .experience-detail a .icon { width: 16px; height: 16px; }
 .county-entry { display: block; }
 .article-part p + p .county-entry { padding-top: 12px; border-top: 1px solid var(--soft-line); }
+.county-heading { display: flex; align-items: center; justify-content: space-between; gap: .75em; }
 .county-name { color: var(--ink); font-size: 1.03rem; }
 .county-budget { display: inline-block; margin-inline-start: .6em; color: var(--muted); font-size: .88rem; }
+.county-copy { flex: none; padding-inline: 5px; font-size: .85em; }
 .county-benefit { display: grid; grid-template-columns: 3.1em minmax(0, 1fr); gap: .45em; margin-top: .3em; }
 .county-benefit > strong { color: var(--green); }
 .county-links { display: block; margin-top: .35em; padding-inline-start: 4.18em; font-size: .85em; }
