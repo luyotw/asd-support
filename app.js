@@ -763,7 +763,9 @@ function articleSearchText(article) {
       ...(section.experiences || []).map(({ title, preview, text }) => `${title} ${preview} ${text}`),
     ]);
     const tags = article.tags || [];
-    const content = [article.title, article.summary, articleTopic(article).label, article.resource?.audience, article.resource?.contact,
+    const introduction = article.introduction?.paragraphs.map(({ text }) => text) || [];
+    const content = [article.title, article.summary, article.introduction?.heading, ...introduction,
+      articleTopic(article).label, article.resource?.audience, article.resource?.contact,
       ...(article.keywords || []), ...(article.genderTags || []),
       ...tags, ...tags.flatMap(tag => browseTagSettings.aliases[tag] || []),
       ...article.situations.flatMap(id => [situationById[id].label, situationById[id].prompt]), ...articleText];
@@ -865,6 +867,14 @@ function inlineSourceLinks(sourceIds, page) {
     return `<a class="article-evidence-source" href="${href}" target="_blank" rel="noopener noreferrer">${label} ${icon("external")}</a>`;
   }).join(" · ");
   return multiple ? `查看原文 ${links}` : links;
+}
+
+function articleIntroduction(introduction) {
+  if (!introduction) return "";
+  return `<section class="article-part article-introduction" aria-labelledby="article-introduction-title">
+    <h2 id="article-introduction-title">${escapeMarkup(introduction.heading)}</h2>
+    ${introduction.paragraphs.map(({ text, sourceIds }) => `<p>${escapeMarkup(text)} <span class="article-introduction-sources">${inlineSourceLinks(sourceIds)}</span></p>`).join("")}
+  </section>`;
 }
 
 function articleEvidence(section) {
@@ -979,7 +989,16 @@ function articlePage(article) {
     { id: article.related, section: article.sourceSection },
     ...(article.additionalSources || []),
     ...sourceNotes,
-  ].sort((first, second) => Number(sources[second.id].taiwanSource) - Number(sources[first.id].taiwanSource));
+  ];
+  const listedSources = new Set(references.map(({ id }) => id));
+  for (const { sourceIds } of article.introduction?.paragraphs || []) {
+    for (const id of sourceIds) {
+      if (listedSources.has(id)) continue;
+      references.push({ id, section: sources[id].reviewScope });
+      listedSources.add(id);
+    }
+  }
+  references.sort((first, second) => Number(sources[second.id].taiwanSource) - Number(sources[first.id].taiwanSource));
   const relatedArticles = article.relatedArticles || [];
   const origin = globalThis.history?.state?.articleOrigin || (article.resource ? "resources" : "library");
   const section = origin.split("/")[0];
@@ -995,6 +1014,7 @@ function articlePage(article) {
       ${article.resource ? resourceOverview(article) : ""}
       ${article.summaryLink ? `<a class="button secondary article-summary-link" href="${pageHref(`article/${article.summaryLink.articleId}`)}">${article.summaryLink.label}</a>` : ""}
     </header>
+    ${articleIntroduction(article.introduction)}
     <details class="source-panel">
       <summary class="source-panel-toggle">
         <span>${article.status === "demo" ? "延伸閱讀" : "資料來源"}</span>

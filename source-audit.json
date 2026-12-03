@@ -4763,7 +4763,49 @@
         "when-to-consider-child-psychotherapy"
       ],
       "permission": "以獨立文字概述已核對的研究事實，署名並附原文連結。未確認改作授權。"
+    },
+    {
+      "id": "S214",
+      "title": "Real-world executive functioning for autistic children in school and home settings",
+      "url": "https://journals.sagepub.com/doi/10.1177/13623613211041189",
+      "authors": "Jessica E. Tschida、Benjamin E. Yerys",
+      "date": "2022",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-guide-introductions",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "337 名兒少，其中 241 名自閉症兒少及 96 名典型發展兒少。",
+      "readScope": "摘要的分組與評量結果。限家長、校方對日常執行功能的評量及其中的切換面向。",
+      "sections": "摘要的分組與評量結果。限家長、校方對日常執行功能的評量及其中的切換面向。",
+      "reason": "量表呈現群體差異和在家與在校的觀察。同齡孩子之間仍有個別差異，研究未評估居家視覺提示的效果。",
+      "taiwanSource": false,
+      "currency": "可用（限已核對的研究結果）。",
+      "articles": [
+        "next"
+      ],
+      "permission": "以獨立文字概述研究事實，署名並附原文連結。"
+    },
+    {
+      "id": "S215",
+      "title": "A Closer Examination of the Visual Schedule Component of Interventions to Improve Transitions",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/bin.70028",
+      "authors": "Tanya N. Mouzakes、Rachel H. Thompson",
+      "date": "2025",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-guide-introductions",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "報告自閉症者的視覺時程與活動轉換結果的研究。",
+      "readScope": "摘要中視覺時程通常與其他做法同時使用、少數研究拆開檢驗不同做法的結果。",
+      "sections": "摘要中視覺時程通常與其他做法同時使用、少數研究拆開檢驗不同做法的結果。",
+      "reason": "現有研究難以區分視覺提示本身對轉換的作用，適合用來界定居家建議可援引的範圍。",
+      "taiwanSource": false,
+      "currency": "可用（限已核對的研究結果）。",
+      "articles": [
+        "next"
+      ],
+      "permission": "以獨立文字概述研究事實，署名並附原文連結。"
     }
   ],
-  "lastResearchRound": "2026-12-03-social-psychotherapy-and-under-two"
+  "lastResearchRound": "2026-12-03-guide-introductions"
 }

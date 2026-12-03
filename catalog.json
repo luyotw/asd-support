@@ -4196,6 +4196,50 @@
       "currencyStatus": "usable",
       "currencyEvidence": "小型候補對照試驗，參與者無智能障礙，結果多依孩子或家長回報。團體由受訓職能治療師與跨專業團隊帶領。研究結果限該方案和樣本。",
       "reuseStatus": "attributed-summary"
+    },
+    "tschida-yerys-autistic-shifting": {
+      "name": "自閉症孩子在家與學校的活動切換研究",
+      "originalTitle": "Real-world executive functioning for autistic children in school and home settings",
+      "authors": "Jessica E. Tschida、Benjamin E. Yerys",
+      "publisher": "Autism",
+      "version": "2022",
+      "checked": "2026-12-03",
+      "description": "337 名兒少，其中 241 名自閉症兒少及 96 名典型發展兒少。",
+      "rights": "星泊以獨立文字概述研究事實，署名並附原文連結。",
+      "attribution": "Jessica E. Tschida、Benjamin E. Yerys，《Real-world executive functioning for autistic children in school and home settings》（Autism，2022）。",
+      "url": "https://journals.sagepub.com/doi/10.1177/13623613211041189",
+      "scope": "asd",
+      "scopeEvidence": "337 名兒少，其中 241 名自閉症兒少及 96 名典型發展兒少。",
+      "scopeChecked": "2026-12-03",
+      "auditId": "S214",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "摘要的分組與評量結果。限家長、校方對日常執行功能的評量及其中的切換面向。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "量表呈現群體差異和在家與在校的觀察。同齡孩子之間仍有個別差異，研究未評估居家視覺提示的效果。",
+      "sourceAudience": "337 名兒少，其中 241 名自閉症兒少及 96 名典型發展兒少。"
+    },
+    "mouzakes-thompson-visual-schedules": {
+      "name": "活動轉換與視覺提示的研究回顧",
+      "originalTitle": "A Closer Examination of the Visual Schedule Component of Interventions to Improve Transitions",
+      "authors": "Tanya N. Mouzakes、Rachel H. Thompson",
+      "publisher": "Behavioral Interventions",
+      "version": "2025",
+      "checked": "2026-12-03",
+      "description": "報告自閉症者的視覺時程與活動轉換結果的研究。",
+      "rights": "星泊以獨立文字概述研究事實，署名並附原文連結。",
+      "attribution": "Tanya N. Mouzakes、Rachel H. Thompson，《A Closer Examination of the Visual Schedule Component of Interventions to Improve Transitions》（Behavioral Interventions，2025）。",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/bin.70028",
+      "scope": "asd",
+      "scopeEvidence": "報告自閉症者的視覺時程與活動轉換結果的研究。",
+      "scopeChecked": "2026-12-03",
+      "auditId": "S215",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "摘要中視覺時程通常與其他做法同時使用、少數研究拆開檢驗不同做法的結果。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "現有研究難以區分視覺提示本身對轉換的作用，適合用來界定居家建議可援引的範圍。",
+      "sourceAudience": "報告自閉症者的視覺時程與活動轉換結果的研究。"
     }
   },
   "articles": [
@@ -4208,6 +4252,25 @@
       ],
       "time": 4,
       "summary": "從收玩具到準備吃飯，用孩子看得懂的方式，把「現在」和「接下來」並排放著。",
+      "introduction": {
+        "heading": "為什麼換活動有時會卡住？",
+        "paragraphs": [
+          {
+            "text": "從玩積木換到吃飯，孩子得停下手上的事，把注意力轉到下一件事。研究比較了自閉症（ASD）孩子和同齡的非自閉症孩子，發現在家裡和學校，自閉症孩子平均更容易在這種切換上遇到困難。你說「要吃飯了」，孩子可能還在想「我可以把這一塊放完嗎？」「蓋到一半的積木可以留到飯後嗎？」知道手上的事怎麼收尾，也是為下一步做準備的一部分。",
+            "sourceIds": [
+              "tschida-yerys-autistic-shifting",
+              "parent-goodwin-uncertainty"
+            ]
+          },
+          {
+            "text": "這篇用的是視覺支持的原則。把「現在在做什麼」和「接下來要做什麼」用孩子看得懂的實物、照片或文字擺出來，讓孩子需要時可以自己回頭確認。活動轉換的研究裡，圖卡常和其他支持一起使用。試的時候，可以先看孩子有沒有看懂下一步、還想確認什麼。像是孩子在意積木能不能留著，就先一起約好作品放哪裡、飯後能不能接著玩。",
+            "sourceIds": [
+              "pp-visual",
+              "mouzakes-thompson-visual-schedules"
+            ]
+          }
+        ]
+      },
       "related": "pp-visual",
       "situations": [
         "transitions",
@@ -4292,7 +4355,7 @@
           "section": "第四節第 2、3 項，限分解活動與文字或圖片提示。"
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "活動轉換",
         "視覺提示",
@@ -4316,6 +4379,25 @@
       ],
       "time": 4,
       "summary": "從孩子熟悉的手勢、聲音或圖片開始，確認你有沒有聽懂孩子的意思。",
+      "introduction": {
+        "heading": "孩子在開口之前，可能已經在說了",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子用的口語比同齡孩子少，會拉你的手、把杯子遞過來，或用固定的聲音讓你注意。光看這些動作，有時很難知道孩子想要你幫忙倒水、移開杯子，還是表示喝夠了。先看他在哪一刻做出這個動作，會多一條理解的線索。",
+            "sourceIds": [
+              "liao-taiwan-caregiver-coaching",
+              "diyi-autism-express-needs"
+            ]
+          },
+          {
+            "text": "這篇採用多元溝通的做法。先回應孩子已經會用的訊號，再示範一種他做得到、家人也看得懂的表達方式。臺灣有小型家長研究使用手勢或溝通輔具示範。家裡可以從孩子最需要說的一句開始，一起確認這個方法在餐桌上好不好用。",
+            "sourceIds": [
+              "liao-taiwan-caregiver-coaching",
+              "diyi-autism-express-needs"
+            ]
+          }
+        ]
+      },
       "related": "pp-visual",
       "situations": [
         "communication"
@@ -4399,7 +4481,7 @@
           "section": "方法章的樣本與溝通媒介，以及討論的研究限制。"
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "表達需要",
         "溝通方式",
@@ -4429,6 +4511,25 @@
       ],
       "time": 4,
       "summary": "先辨認讓孩子不舒服的聲音，再一起找一個可以休息的地方。",
+      "introduction": {
+        "heading": "同一個地方，每個人聽到的負擔可能不同",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子對特定聲音特別敏感。大人聽到一間普通的餐廳，孩子可能特別在意椅腳刮地或隔壁桌突然大笑。自閉症學童在訪談裡常提到校園噪音。孩子摀耳或想出去時，可以先弄清楚是哪一種聲音讓他吃力。",
+            "sourceIds": [
+              "vghtpe-autism-visual-support",
+              "mullally-child-school-experience"
+            ]
+          },
+          {
+            "text": "感官支持會從環境下手。先和孩子辨認最難受的聲音，再改一個條件，例如換座位或留一處能休息的地方。可以看孩子是否願意多待一會兒、能不能回到他想做的事，再和他確認這個調整合不合適。",
+            "sourceIds": [
+              "rr-sensory",
+              "mullally-child-school-experience"
+            ]
+          }
+        ]
+      },
       "related": "rr-sensory",
       "situations": [
         "sensory"
@@ -4517,7 +4618,7 @@
       "relatedArticles": [
         "sensory-context-notes"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "聲音",
         "感官敏感",
@@ -4544,6 +4645,25 @@
       ],
       "time": 4,
       "summary": "從陪伴和觀察開始，想想孩子想要的是安靜、空間，還是有人在旁邊。",
+      "introduction": {
+        "heading": "孩子很難受時，先讓當下變得容易一點",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在聲音、人群或接連出現的要求下，很難同時說清楚發生什麼事。自閉症孩子在校園訪談裡提過，安靜的位置和理解自己的大人會影響他們能不能安心。家長可以先留意孩子這一刻比較能接受安靜、有人陪，還是多一點空間。",
+            "sourceIds": [
+              "pp-workbook",
+              "mullally-child-school-experience"
+            ]
+          },
+          {
+            "text": "這篇採用先減少負擔、再恢復互動的做法。語言治療師連儀建議，在孩子還很難接收資訊時，先減少干擾。等孩子比較能回應，再用一句話確認他需要什麼。有時先安靜地陪著，就能讓孩子有時間表達。",
+            "sourceIds": [
+              "lian-autistic-social-communication",
+              "pp-workbook"
+            ]
+          }
+        ]
+      },
       "related": "pp-workbook",
       "situations": [
         "feelings",
@@ -4614,7 +4734,7 @@
       "relatedArticles": [
         "early-pressure"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "情緒陪伴",
         "暫停休息",
@@ -4638,6 +4758,25 @@
       ],
       "time": 4,
       "summary": "從孩子熟悉的步驟挑幾件事，一起把睡前安排畫下來。",
+      "introduction": {
+        "heading": "把睡前要做的事排成看得懂的順序",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子做得到刷牙、換睡衣和上床，只是在接連收到幾個口頭提醒時，需要再確認現在輪到哪一步。熟悉的睡前時段每天都會遇到，正好可以從三件已經會做的事開始，看看哪個提示最容易跟上。",
+            "sourceIds": [
+              "pp-visual",
+              "vghtpe-autism-visual-support"
+            ]
+          },
+          {
+            "text": "臺北榮總護理部建議把日常活動拆開，用孩子理解的圖片或文字提示。這篇把同一個原則用在睡前，讓孩子能自己回頭看順序，也保留一件他能決定的事，例如今晚聽哪個故事。先觀察流程是否比較清楚，睡著的時間可以另外記。",
+            "sourceIds": [
+              "vghtpe-autism-visual-support",
+              "nas-sleep-action-bedtime"
+            ]
+          }
+        ]
+      },
       "related": "pp-visual",
       "situations": [
         "routines"
@@ -4715,7 +4854,7 @@
           "section": "第四節第 2、3 項，限一般日常活動拆步驟與視覺提示。"
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "睡前準備",
         "視覺提示",
@@ -4742,6 +4881,25 @@
       ],
       "time": 4,
       "summary": "觀察位置、餐具與周遭聲音，找出孩子在餐桌上感到自在的條件。",
+      "introduction": {
+        "heading": "孩子在意的，可能是餐桌上的條件",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子吃飯時，對碗匙碰撞的聲音、座位旁的人走動，或餐具碰到嘴巴的感覺特別在意。臺灣一個自閉症幼兒家庭的用餐研究，是從孩子平常吃晚餐的場景觀察。這提醒家長可以先看一頓熟悉的飯，弄清楚孩子在哪個時刻開始不自在。",
+            "sourceIds": [
+              "rr-sensory",
+              "chu-taiwan-autism-mealtime"
+            ]
+          },
+          {
+            "text": "這篇用感官環境調整的原則。一次改一件孩子在意的事，例如座位或餐具，然後看他能不能比較自在地坐著、用餐或表示想休息。把當時的條件和孩子的回應一起記下來，下次比較容易知道什麼值得保留。",
+            "sourceIds": [
+              "rr-sensory",
+              "chu-taiwan-autism-mealtime"
+            ]
+          }
+        ]
+      },
       "related": "rr-sensory",
       "situations": [
         "meals",
@@ -4813,7 +4971,7 @@
         "sensory-context-notes",
         "early-intervention-selective-eating"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "用餐",
         "感官敏感",
@@ -4841,6 +4999,25 @@
       ],
       "time": 5,
       "summary": "用一個具體情境和孩子喜歡的支持方式，開啟與老師的對話。",
+      "introduction": {
+        "heading": "家裡和學校可能各看見一天的一部分",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在教室可以跟上課程，到了午餐、分組或吵雜的下課時間才比較吃力。也有孩子只在家提起不舒服。臺灣的國小調查顯示，家長和老師對部分學校支持的看法會有落差。拿同一幕來談，雙方比較容易對上時間和情境。",
+            "sourceIds": [
+              "mullally-child-school-experience",
+              "central-taiwan-autistic-school-support"
+            ]
+          },
+          {
+            "text": "這篇採用親師共同規劃的做法。把孩子自己說過的感受、老師看到的狀況，以及已經有幫助的做法放在一起，再約一件能試的小調整。有個別化教育計畫時，也可以把這些例子帶進會議，讓孩子的經驗進到討論裡。",
+            "sourceIds": [
+              "pp-planning",
+              "taiwan-special-education-act"
+            ]
+          }
+        ]
+      },
       "related": "pp-planning",
       "situations": [
         "school",
@@ -4923,7 +5100,7 @@
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "親師溝通",
         "在校支持",
@@ -4956,6 +5133,25 @@
       "related": "pp-transitions",
       "sourceSection": "第 2 頁。參考與孩子討論、準備視覺提示，以及依有用的做法調整規劃。",
       "summary": "把原來的安排和新的安排說具體，和孩子一起決定需要怎麼準備。",
+      "introduction": {
+        "heading": "行程變了，孩子得重新想像接下來",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會靠熟悉的路線、聲音和順序做準備。原本要去公園，臨時改成室內遊戲場，孩子可能同時要想路怎麼走、裡面吵不吵、還能不能做原先期待的事。學前研究也發現，部分孩子的感官反應和面對不確定時的焦慮有關。",
+            "sourceIds": [
+              "pp-transitions",
+              "maclennan-preschool-sensory-anxiety"
+            ]
+          },
+          {
+            "text": "這篇採用事前預告和讓安排可以回頭確認的原則。把哪一段改了、哪些安排照舊說清楚，再問孩子最想先知道哪件事。提示可以隨實際安排更新。孩子如果擔心新地方太吵，也可以一起想好到時去哪裡休息。",
+            "sourceIds": [
+              "pp-transitions",
+              "cych-autism-parent-group"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5032,7 +5228,7 @@
         "next",
         "wandering-safety-plan"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "行程變動",
         "活動轉換",
@@ -5070,6 +5266,25 @@
       "related": "rr",
       "sourceSection": "正文談到使用清楚簡單的語句，給對方回應的時間。生活例子由星泊撰寫。",
       "summary": "一次問一件事，停一下，讓孩子有空間用自己熟悉的方式回答。",
+      "introduction": {
+        "heading": "問完之後，孩子還在準備回答",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子聽到問題之後，需要一點時間把注意力轉過來、弄懂你在問什麼，再用自己熟悉的方式回應。你問「要看哪一本？」時，孩子可能正在看書封、準備指給你看。大人很快補第二個問題，就容易錯過這個回答。",
+            "sourceIds": [
+              "rr",
+              "lian-autistic-social-communication"
+            ]
+          },
+          {
+            "text": "這篇依循配合孩子溝通節奏的原則。一次問一件事，停一會兒，留意他可能用視線、手勢、動作或口語回應。確認自己有沒有理解，再決定要不要重說或換種問法，孩子就有機會把自己的選擇表達出來。",
+            "sourceIds": [
+              "rr",
+              "lian-autistic-social-communication"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5126,7 +5341,7 @@
       "relatedArticles": [
         "needs"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "溝通方式",
         "表達需要",
@@ -5156,6 +5371,25 @@
       "related": "rr-sensory",
       "sourceSection": "第3節及表3（期刊第8頁）的個別感官環境文字。原文是專業治療情境；此處僅作環境理解，生活例子為星泊原創，不代表療效已驗證。",
       "summary": "留意直射、眩光或閃動，一次試一個孩子願意的調整。",
+      "introduction": {
+        "heading": "光線不舒服，可能只發生在某個位置",
+        "paragraphs": [
+          {
+            "text": "同一間教室，有些自閉症孩子會對窗邊直射、桌面反光或某盞燈比較敏感。孩子一直避開一個座位，可能是在找舒服一點的位置。自閉症學童曾描述光線和環境噪音一起出現時的負擔，家長可先和孩子確認他最想改的是哪一個條件。",
+            "sourceIds": [
+              "vghtpe-autism-visual-support",
+              "mullally-child-school-experience"
+            ]
+          },
+          {
+            "text": "這篇採用個別的感官環境調整。讓孩子比較兩個位置，或試一次遮光、轉方向，再觀察他是否比較能看書、做事或留在原處。由孩子指出什麼情況舒服，比只按亮度選位置更貼近他的需要。",
+            "sourceIds": [
+              "rr-sensory",
+              "lian-autistic-social-communication"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5231,7 +5465,7 @@
       "relatedArticles": [
         "sensory-context-notes"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "燈光",
         "感官敏感",
@@ -5263,6 +5497,25 @@
       "related": "pp-visual",
       "sourceSection": "第 1–2 頁的圖像提示、實物與文字選擇。早上出門例子由星泊撰寫。",
       "summary": "從每天最常停下來的一步開始，讓孩子找得到要用的東西和下一步。",
+      "introduction": {
+        "heading": "出門前有好幾步，先找每天停下來的地方",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會自己穿鞋，也知道要去上學，但早上要從吃完早餐想到找襪子、帶水壺、走到門口時，可能需要一個清楚的起點。每天停在同一步，是觀察哪段流程需要提示的好機會。",
+            "sourceIds": [
+              "taipei-autism-classroom-handbook",
+              "vghtpe-autism-visual-support"
+            ]
+          },
+          {
+            "text": "臺北榮總護理部建議把日常活動拆成短步驟，再用孩子能理解的形式提示。這篇先挑卡住的一步，例如把襪子放在鞋旁，讓要用的東西就出現在要用的地方。等孩子找得到、做得到，再看還有哪一步需要幫忙。",
+            "sourceIds": [
+              "vghtpe-autism-visual-support",
+              "pp-visual"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5333,7 +5586,7 @@
           "section": "第四節第 2、3 項，限日常活動拆步驟與文字或圖片提示。"
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "出門準備",
         "視覺提示",
@@ -5363,6 +5616,25 @@
       "related": "pp-visual",
       "sourceSection": "第 1–2 頁，依孩子的理解和使用方式選提示。休息情境由星泊撰寫。",
       "summary": "一起約定一種能表達休息或拒絕的方法，並練習大人怎麼接住。",
+      "introduction": {
+        "heading": "想休息時，需要一個當下用得出來的說法",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子平常會說話，到了太吵、太累或很難專心的時刻，可能比較容易用動作或卡片表達。孩子離開桌邊，也許是在試著讓活動停一下。家長可以在平靜時和孩子一起找出一種在忙亂中也拿得到、做得出來的訊號。",
+            "sourceIds": [
+              "pp-visual",
+              "wwc-autism-break-card-case"
+            ]
+          },
+          {
+            "text": "這篇把休息訊號當成溝通。美國教育部整理的學校個案裡，一位口語有限的自閉症青少年用卡片向老師表示想休息。家裡可以用孩子熟悉的手勢、紙條或一句短話，並先約好大人收到訊號會怎麼回應。",
+            "sourceIds": [
+              "wwc-autism-break-card-case",
+              "pp-visual"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5426,7 +5698,7 @@
       "relatedArticles": [
         "pause"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "表達需要",
         "暫停休息",
@@ -5462,6 +5734,25 @@
       "related": "rr-sensory",
       "sourceSection": "第3節及表3（期刊第8頁）的個別感官環境文字。原文是專業治療情境；此處僅作環境理解，生活例子為星泊原創，不代表療效已驗證。",
       "summary": "從孩子指出的不舒服處開始，比較衣領、縫線、材質或鬆緊。",
+      "introduction": {
+        "heading": "一件衣服難穿，可能只是某個地方刺",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會很在意衣領、標籤或襪子的接縫。大人摸起來只是稍微粗一點，孩子穿在身上時，那個地方可能一路磨著皮膚。臺灣學童研究發現感官表現和日常參與有關，挑衣服時可以從孩子指出的部位開始了解。",
+            "sourceIds": [
+              "wuang-taiwan-school-sensory",
+              "ibalance-autistic-everyday-participation"
+            ]
+          },
+          {
+            "text": "感官調整可以先改一個條件。和孩子比較同樣大小但領口不同的兩件衣服，或先把刺到他的標籤處理掉，再問他穿著活動是否自在。這樣也能留下下次挑衣服時用得上的資訊。",
+            "sourceIds": [
+              "rr-sensory",
+              "ibalance-autistic-everyday-participation"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5539,7 +5830,7 @@
           "section": "結果與討論，限學齡感官差異及日常活動參與的關聯。"
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "感官敏感",
         "衣物觸感",
@@ -5573,6 +5864,25 @@
       "related": "pp-workbook",
       "sourceSection": "第 48、122、124 頁，參考陪伴、辨認感受和調整環境的文字。",
       "summary": "把注意到的變化、當時環境和孩子想要的支持放在一起看。",
+      "introduction": {
+        "heading": "有些孩子在很吃力以前，變化很小",
+        "paragraphs": [
+          {
+            "text": "有的自閉症孩子會一直確認同一件事，有的會變得安靜，也有人在學校撐了一天，回家才想獨處。孩子的訊號會隨人和環境改變。拿他平時的樣子當作對照，才能看出哪些變化常在他需要幫忙時出現。",
+            "sourceIds": [
+              "nas-managing-autistic-overload",
+              "mullally-child-school-experience"
+            ]
+          },
+          {
+            "text": "這篇把訊號放回當時的情境來看。把先發生的事、孩子的變化、孩子後來說需要什麼放在一起。等他可以談時，再用這個線索決定下次先提供安靜的位置、短暫停一下，或其他他願意接受的支持。",
+            "sourceIds": [
+              "pp-workbook",
+              "taipei-autism-classroom-handbook"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5643,7 +5953,7 @@
         "pause",
         "choose-autism-informed-psychologist"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "壓力訊號",
         "情緒陪伴",
@@ -5676,6 +5986,25 @@
       "related": "pp-workbook",
       "sourceSection": "第 122、124 頁，參考環境調整與依孩子、情境變動調整陪伴方式。",
       "summary": "等孩子願意再談，只問一個問題，和孩子一起決定下一次可以改哪裡。",
+      "introduction": {
+        "heading": "可以回顧的時機，要看孩子準備好了沒有",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子離開吵雜或緊張的情境後，還需要一段時間安定下來。剛回到安靜處就問「剛剛怎麼了？」可能要孩子一邊照顧自己的感受，一邊回想很多細節。臺北市的自閉症教學手冊有等學生情緒穩定後再回顧的案例。",
+            "sourceIds": [
+              "pp-workbook",
+              "taipei-autism-classroom-handbook"
+            ]
+          },
+          {
+            "text": "這篇採用先恢復、再一起整理的做法。等孩子願意，用一個他能回應的問題開始，例如「下次想在哪裡休息？」也可以讓他指圖、寫下來，或把對話留到另一個時間。回顧的結果可以是一件下次做得到的小調整。",
+            "sourceIds": [
+              "pp-workbook",
+              "taipei-autism-classroom-handbook"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5739,7 +6068,7 @@
       "relatedArticles": [
         "understanding-unmet-needs"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "情緒陪伴",
         "溝通方式",
@@ -5766,6 +6095,25 @@
       "related": "pp-transitions",
       "sourceSection": "第 2 頁，參考與孩子討論有用的做法、熟悉新地方及確認可求助的人。",
       "summary": "把新地點、流程和求助對象做成孩子可回頭看的資料。",
+      "introduction": {
+        "heading": "換教室時，孩子需要的是第一天用得上的資訊",
+        "paragraphs": [
+          {
+            "text": "對有些自閉症孩子來說，熟悉的大人、位置和順序，都是在學校安心行動的線索。換老師或換教室時，這些線索可能一起改變。孩子最想知道的有時很具體，例如下課能去哪裡、到了門口誰會在。",
+            "sourceIds": [
+              "pp-transitions",
+              "mullally-child-school-experience"
+            ]
+          },
+          {
+            "text": "這篇從轉換前讓新情境變得具體的原則出發。臺灣曾有家庭在升小一前陪孩子認識校園。可以依孩子最擔心的一件事，先走一次路、看照片，或寫下可以找誰，讓他到了現場還能拿出來確認。",
+            "sourceIds": [
+              "pp-transitions",
+              "cg-taiwan-autism-school-transition-case"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5841,7 +6189,7 @@
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "換老師",
         "入學轉銜",
@@ -5878,6 +6226,25 @@
       "related": "pp-planning",
       "sourceSection": "參考工具的觀察、對孩子的影響與可以測試的調整三欄。",
       "summary": "用一個情境、一個可行調整和一次回顧，讓家校知道怎麼合作。",
+      "introduction": {
+        "heading": "要知道調整有沒有幫忙，先說清楚孩子在哪裡吃力",
+        "paragraphs": [
+          {
+            "text": "自閉症孩子在不同活動的支持需要可能差很多。有的孩子上課能作答，到了分組時還需要人幫忙找到加入的方法。也有孩子會在意同學怎麼看他收到的協助。把這些細節說出來，老師才能和孩子一起挑出用得上的調整。",
+            "sourceIds": [
+              "ophir-school-disclosure",
+              "central-taiwan-autistic-school-support"
+            ]
+          },
+          {
+            "text": "這篇用共同規劃與回看支持的原則。先約定一個活動、一個做法和一個檢視時間，也問孩子願不願意用。回看時一起確認他能不能多參與一點、感覺是否比較自在，就有依據決定要保留或再改哪裡。",
+            "sourceIds": [
+              "pp-planning",
+              "taiwan-special-education-act"
+            ]
+          }
+        ]
+      },
       "ageBasis": "editorial-context",
       "ageNote": "年齡依本指南的生活情境整理；原始資料沒有訂定數字適齡，請一併看孩子的理解方式與支持需要。",
       "reviewChecked": "2026-11-26",
@@ -5953,7 +6320,7 @@
       "relatedArticles": [
         "school-day"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "親師溝通",
         "在校支持",
@@ -5983,6 +6350,26 @@
       ],
       "time": 5,
       "summary": "從孩子喜歡的活動和互動方式出發，也把線上聊天、一起玩和想獨處的時刻放進討論。",
+      "introduction": {
+        "heading": "舒服的友誼可以有不同的樣子",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子喜歡並排做一件共同有興趣的事，有些比較習慣用文字聊，也有人在熱鬧一段時間後想自己休息。交友研究裡，自閉症孩子會談到共同興趣與一起玩的經驗。臺灣青少年的研究也發現，孤單感和友誼品質有關。",
+            "sourceIds": [
+              "pp-friendships",
+              "fox-primary-friendships",
+              "chang-taiwan-autistic-friendship"
+            ]
+          },
+          {
+            "text": "這篇從孩子怎麼看待一段關係開始。可以問他跟誰相處自在、想一起做什麼、想休息時對方會怎麼回應。這些問題能幫你聽見孩子想要怎樣的陪伴，再和他一起找適合的相處方式。",
+            "sourceIds": [
+              "pp-friendships",
+              "chang-taiwan-autistic-friendship"
+            ]
+          }
+        ]
+      },
       "related": "pp-friendships",
       "situations": [
         "communication"
@@ -6076,7 +6463,7 @@
         "body-boundaries",
         "game-chat"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "交朋友",
         "同儕互動",
@@ -6106,6 +6493,25 @@
       ],
       "time": 5,
       "summary": "把「孩子不喜歡這裡」拆成看得到的情境、孩子的表達，以及試過什麼調整，方便下次回看。",
+      "introduction": {
+        "heading": "只記下「不喜歡」，下次很難知道可以改哪裡",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在有聲音、燈光或人群的地方比較吃力，現場同時有好幾種刺激時，也不一定能立刻說出哪一個最難受。同一個孩子在不同時段的反應也可能不同。記下當時發生了什麼，能替他日後說明感受多留一點線索。",
+            "sourceIds": [
+              "mullally-child-school-experience",
+              "wuang-taiwan-school-sensory"
+            ]
+          },
+          {
+            "text": "Positive Partnerships 的感官記錄工具把觀察和可能的調整分開。這篇把同一原則用在日常筆記，分別留下現場條件、孩子怎麼說或怎麼做、試過什麼。下次就能和孩子一起確認，哪個改變讓他比較能參與。",
+            "sourceIds": [
+              "pp-sensory-tool",
+              "wuang-taiwan-school-sensory"
+            ]
+          }
+        ]
+      },
       "related": "pp-sensory-tool",
       "situations": [
         "sensory",
@@ -6198,7 +6604,7 @@
         "sound",
         "prepare-dental-visit"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "感官敏感",
         "觀察紀錄",
@@ -6230,6 +6636,25 @@
       ],
       "time": 5,
       "summary": "等大家都安全後，從事發經過和孩子的表達找線索，和孩子、老師或專業人員討論需要什麼支持。",
+      "introduction": {
+        "heading": "安全之後，回看孩子當時遇到什麼",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在感官不適、被打斷或很難表達拒絕的時候，家人可能先看到推東西、丟東西，過一會兒才知道那一刻有什麼困難。同樣的動作可以出現在不同情境。等大家安全後，把當時發生的事放回去看，才找得到可能需要的支持。",
+            "sourceIds": [
+              "aifs-needs",
+              "taiwan-nhrc-behavior-support"
+            ]
+          },
+          {
+            "text": "這篇用情境來理解行為。先把前後看得到的事記下來，再聽孩子怎麼說，和老師或專業人員核對可能的原因。家長可以從一個能確認的線索開始，例如活動開始前孩子有沒有方式表示想停一下。",
+            "sourceIds": [
+              "aifs-needs",
+              "femh-autism-behavior-context"
+            ]
+          }
+        ]
+      },
       "related": "aifs-needs",
       "situations": [
         "feelings",
@@ -6311,7 +6736,7 @@
         "after-hard-moment",
         "when-child-hits-family"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "additionalSources": [
         {
           "id": "taiwan-nhrc-behavior-support",
@@ -6350,6 +6775,25 @@
       ],
       "time": 5,
       "summary": "認識一份ASD閱讀理解資料的研究限制，再帶著孩子實際卡住的段落，和老師討論下一步。",
+      "introduction": {
+        "heading": "讀出字音和讀懂意思，要分開看",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子認得不少字，也能把句子念完，但在把前後句子接起來、說出人物為什麼這樣做時會需要提示。臺灣一項學前研究發現，識字與句子理解可以呈現不同的表現。孩子到了學齡，也值得直接看他讀哪一段、理解到哪裡。",
+            "sourceIds": [
+              "lin-taiwan-autistic-early-reading",
+              "qld-reading"
+            ]
+          },
+          {
+            "text": "這篇用實際閱讀例子和老師確認支持需要。帶一小段孩子念得出來的文字，記下他能說明的部分和需要提示的地方，再請老師一起看。研究整理提供的是提問方向，孩子的閱讀表現仍要回到他當下讀的材料和回應。",
+            "sourceIds": [
+              "qld-reading",
+              "lin-taiwan-autistic-early-reading"
+            ]
+          }
+        ]
+      },
       "related": "qld-reading",
       "situations": [
         "school",
@@ -6416,7 +6860,7 @@
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "閱讀理解",
         "親師溝通",
@@ -6434,6 +6878,25 @@
       ],
       "time": 5,
       "summary": "從孩子已經想了解的生活經驗開口，約好哪些問題可以再談，以及哪些資訊要和別人分享。",
+      "introduction": {
+        "heading": "讓孩子從自己的經驗聽懂診斷",
+        "paragraphs": [
+          {
+            "text": "孩子可能早就注意到自己和同學有不同的感覺或需要，例如下課想找安靜的地方、喜歡先知道今天的安排。臺灣自閉症青少年在訪談中，有人用診斷理解這些經驗，也有人很在意誰會知道。這場對話可以從孩子正在想的一件事開始。",
+            "sourceIds": [
+              "liu-taiwan-youth-diagnosis",
+              "vanaken-diagnosis"
+            ]
+          },
+          {
+            "text": "這篇採用依孩子理解和問題分次說明的原則。先用孩子認得的生活例子談一點，讓他有機會問、停一下，或選擇下次再談。關於要把哪些資訊告訴誰，也可以和他一起決定。",
+            "sourceIds": [
+              "nas-autistic-disclosure-note",
+              "liu-taiwan-youth-diagnosis"
+            ]
+          }
+        ]
+      },
       "related": "vanaken-diagnosis",
       "situations": [
         "communication",
@@ -6535,7 +6998,7 @@
         "caregiver-after-asd-diagnosis",
         "sharing-autism-information-at-school"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "自閉症診斷",
         "隱私",
@@ -6559,6 +7022,25 @@
       ],
       "time": 5,
       "summary": "把「能不能幫我一下」換成一件親友接得住、孩子也安心的工作。",
+      "introduction": {
+        "heading": "親友要接手，也需要知道孩子怎麼被支持",
+        "paragraphs": [
+          {
+            "text": "一些自閉症孩子在換照顧者時，仍然需要熟悉的作息或溝通方式。親友若只知道要陪一個下午，可能還不知道孩子怎麼表示想休息，或接送時哪裡最容易卡住。臺灣家長訪談記錄了向他人求援的經驗，這些照顧細節可以先講清楚。",
+            "sourceIds": [
+              "li-family",
+              "chin-taiwan-autism-parent-coping"
+            ]
+          },
+          {
+            "text": "這篇從協調作息與分工開始。把協助縮成親友接得住的一件事，例如固定一天陪孩子等校車，再交代一兩個當下用得到的訊息。回頭看看孩子適不適應、親友能不能維持，就能慢慢把這段協助安排穩定。",
+            "sourceIds": [
+              "vghtpe-autism-home-routines",
+              "li-family"
+            ]
+          }
+        ]
+      },
       "related": "li-family",
       "situations": [
         "caregiver"
@@ -6651,7 +7133,7 @@
         "listen-to-siblings",
         "caregiver-start-counseling"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "照顧分工",
         "家長支持",
@@ -6675,6 +7157,26 @@
       ],
       "time": 5,
       "summary": "先想清楚自己需要被聽見、交換經驗，還是需要專業協助，再問團體怎麼運作。",
+      "introduction": {
+        "heading": "孩子到了不同階段，家長想找的支持也會變",
+        "paragraphs": [
+          {
+            "text": "自閉症孩子的溝通、感官和生活支持各不相同。剛確診的家庭可能急著弄懂早療，到了升學前，家長可能更想聽有相近經驗的人怎麼和學校合作。有家長在研究訪談裡提到，希望能找到處在相似階段的家庭交換經驗。",
+            "sourceIds": [
+              "gao-peer-support",
+              "mukherjee-autistic-teen-family-support"
+            ]
+          },
+          {
+            "text": "這篇先分清楚你此刻想得到的是同儕經驗、有人陪著談，還是專業帶領，再比對團體怎麼運作。家長支持的研究有同儕交流，也有專為照顧者設計的專業方案。聯絡前先問帶領方式、參加對象和討論時間，比較容易找到符合眼前需要的場次。",
+            "sourceIds": [
+              "gao-peer-support",
+              "reach-asd-summary",
+              "cych-autism-parent-group"
+            ]
+          }
+        ]
+      },
       "related": "gao-peer-support",
       "situations": [
         "caregiver",
@@ -6778,7 +7280,7 @@
         "early-intervention-caregiver-skills-taiwan",
         "caregiver-after-asd-diagnosis"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "家長支持團體",
         "家長支持",
@@ -6804,6 +7306,25 @@
       ],
       "time": 5,
       "summary": "用一兩次具體情境說清楚孩子卡在哪裡，帶著問題和兒科或熟悉孩子的專業人員討論。",
+      "introduction": {
+        "heading": "如廁卡住，可以先找出孩子在哪裡做得到",
+        "paragraphs": [
+          {
+            "text": "如廁包含察覺身體訊號、走進廁所、坐下和整理衣物。有些自閉症孩子只在熟悉的地方或有尿布時比較能排泄。也有孩子在流程的某一步需要協助。把做得到的情況一起說出來，會讓兒科或治療團隊更容易理解差異。",
+            "sourceIds": [
+              "ibalance-autistic-everyday-participation",
+              "clarke-daily-living"
+            ]
+          },
+          {
+            "text": "這篇採用把生活活動拆成可觀察步驟的做法。帶一兩次家裡真的發生的例子，把當時的身體表達、環境和卡住的那一步講清楚，和專業人員一起判斷下一個要了解的問題。現有遠距如廁研究包含初步方案，個別做法仍要依孩子的情況選。",
+            "sourceIds": [
+              "clarke-daily-living",
+              "little-telehealth-toileting"
+            ]
+          }
+        ]
+      },
       "related": "clarke-daily-living",
       "situations": [
         "sensory",
@@ -6887,7 +7408,7 @@
         "sensory-context-notes",
         "describe-stomach-discomfort"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "如廁",
         "就醫準備",
@@ -6917,6 +7438,26 @@
       ],
       "time": 5,
       "summary": "用孩子聽得懂的詞談正在發生的身體變化，事先約好可以在哪裡、向誰開口。",
+      "introduction": {
+        "heading": "身體會變，隱私也需要說得具體",
+        "paragraphs": [
+          {
+            "text": "自閉症孩子也會經歷青春期的身體變化。有些孩子理解字面意思比較容易，聽到「那個地方」或「別讓人看到」時，可能還想知道指的是哪個部位、出了什麼狀況可以跟誰說。這些事可以在孩子有疑問前，從他已經注意到的變化慢慢談。",
+            "sourceIds": [
+              "esa-puberty",
+              "moe-autism-sex-education"
+            ]
+          },
+          {
+            "text": "自閉症性教育教材以清楚的身體詞彙和生活情境談隱私。家裡可以從孩子聽得懂的一個詞開始，一起約好私密問題在哪裡談、需要協助時可以找哪位大人，並留時間讓孩子確認他自己的理解。",
+            "sourceIds": [
+              "esa-puberty",
+              "dewinter-autistic-sexuality-education",
+              "moe-autism-sex-education"
+            ]
+          }
+        ]
+      },
       "related": "esa-puberty",
       "situations": [
         "communication"
@@ -6999,7 +7540,7 @@
       "relatedArticles": [
         "body-boundaries"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "青春期",
         "隱私",
@@ -7021,6 +7562,25 @@
       ],
       "time": 5,
       "summary": "陪孩子認識月經用品、找出感覺能接受的選項，並約好在學校需要幫忙時怎麼說。",
+      "introduction": {
+        "heading": "初經之前，孩子可能想先知道當天會發生什麼",
+        "paragraphs": [
+          {
+            "text": "經期的感覺和準備方式因人而異。有些自閉症孩子特別在意衛生棉的觸感、血漬的樣子，或在學校要去哪裡更換。研究整理裡，自閉症當事人常重視事前知道會發生什麼、遇到時可以怎麼做。",
+            "sourceIds": [
+              "ellis-periods",
+              "skommer-periods"
+            ]
+          },
+          {
+            "text": "這篇依循性教育教材先認識用品、再放回生活情境的做法。可以在初經前讓孩子看看或摸摸願意試的用品，一起挑放置位置，練習在學校向可信任的大人開口。孩子在意的觸感和問題，可以用來決定先準備哪一步。",
+            "sourceIds": [
+              "esa-puberty",
+              "moe-autism-sex-education"
+            ]
+          }
+        ]
+      },
       "related": "esa-puberty",
       "situations": [
         "sensory",
@@ -7117,7 +7677,7 @@
       "relatedArticles": [
         "body-boundaries"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "初經",
         "求助",
@@ -7141,6 +7701,25 @@
       ],
       "time": 5,
       "summary": "用日常打招呼的情境練習先問、能拒絕、也能改變主意。",
+      "introduction": {
+        "heading": "把同意說清楚，孩子才知道自己可以選",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子習慣依明確的規則做事。大人若只說「要有禮貌」，孩子可能還不知道親戚張開手想抱他時，可以先等一下、說不要，或換成揮手。用熟悉的打招呼情境，能把彼此的選擇說得具體。",
+            "sourceIds": [
+              "esa-puberty",
+              "moe-autism-sex-education"
+            ]
+          },
+          {
+            "text": "這篇依性教育教材的身體自主與雙方同意原則練習。想牽手或擁抱的人先開口，等對方答應。任何一方改變心意都可以停。家長在家裡先示範聽到拒絕時怎麼回應，讓孩子知道這個說法真的會被尊重。",
+            "sourceIds": [
+              "moe-autism-sex-education",
+              "dewinter-autistic-sexuality-education"
+            ]
+          }
+        ]
+      },
       "related": "esa-puberty",
       "situations": [
         "communication",
@@ -7223,7 +7802,7 @@
       "relatedArticles": [
         "boys-puberty-privacy"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "身體界線",
         "表達需要",
@@ -7245,6 +7824,26 @@
       ],
       "time": 5,
       "summary": "一起選一個看得懂的結束點，說清楚停下來後會去哪裡、下次何時能繼續。",
+      "introduction": {
+        "heading": "螢幕活動的結尾，孩子可能看不出來",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子很專注在遊戲或影片裡，也較需要從一件事轉到下一件事的準備。你看到時間到了，孩子看到的可能是還沒存檔的一局，或馬上會自動播放的下一集。先弄清楚孩子現在做到哪裡，才容易找到他辨認得出的結束點。",
+            "sourceIds": [
+              "ebrahim-screen",
+              "pp-transitions",
+              "pbs-autistic-media-transitions"
+            ]
+          },
+          {
+            "text": "這篇用事前預告和清楚收尾的原則。跟孩子約好一個看得到的終點，再交代停下來後會做什麼、下次何時能繼續。若孩子對倒數反而更不安，可以試試一集結束或一局完成，觀察哪種提示比較好理解。",
+            "sourceIds": [
+              "pp-transitions",
+              "pbs-autistic-media-transitions"
+            ]
+          }
+        ]
+      },
       "related": "ebrahim-screen",
       "situations": [
         "transitions"
@@ -7356,7 +7955,7 @@
         "respond-to-problematic-screen-use",
         "plan-change"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "3C",
         "活動轉換",
@@ -7384,6 +7983,25 @@
       ],
       "time": 5,
       "summary": "把孩子、家庭和老師看到的情境帶到同一場對話，確認哪裡需要支持。",
+      "introduction": {
+        "heading": "不想上學，有時是某一段校園生活太吃力",
+        "paragraphs": [
+          {
+            "text": "自閉症學生的訪談提到，吵雜、擁擠、同儕互動或求助不順，都可能和上學的困難一起出現。有些孩子回家才說出在學校的感受，家長也可能先看到出門變慢或睡不好。知道哪個時段最難，比只知道孩子今天沒到校更能開始討論。",
+            "sourceIds": [
+              "gray-attendance",
+              "mullally-child-school-experience"
+            ]
+          },
+          {
+            "text": "這篇用孩子的感受、家裡的觀察和學校看到的情況互相對照。把一天的課表攤開，先找出一個最吃力的地方或活動，再和老師約一件可試的支持。這樣回看上學情況時，也能看出孩子在哪一段開始比較能參與。",
+            "sourceIds": [
+              "nordin-attendance",
+              "nas-attendance-parent-observation"
+            ]
+          }
+        ]
+      },
       "related": "nordin-attendance",
       "situations": [
         "school",
@@ -7490,7 +8108,7 @@
         "school-adjustment",
         "school-bullying-support"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "上學困難",
         "親師溝通",
@@ -7516,6 +8134,25 @@
       ],
       "time": 4,
       "summary": "分清發展篩檢、聯合評估、自閉症診斷和資源轉介，先找到可以一起釐清疑問的窗口。",
+      "introduction": {
+        "heading": "看見發展差異，先把生活裡的例子說清楚",
+        "paragraphs": [
+          {
+            "text": "有些孩子很會記路線或認圖，同時在指給大人看有趣的事、回應別人或加入遊戲時需要更多支持。家長最早看到的常是一兩個重複出現的生活片段。臺灣訪談裡，有家長在求診前也很難解讀孩子的反應，可以把這些不確定的地方帶去問。",
+            "sourceIds": [
+              "chao-taiwan-autism-diagnosis-parents",
+              "kaohsiung-asd-development-assessment"
+            ]
+          },
+          {
+            "text": "這篇以聯合評估的流程和家長在評估時的資訊需求為依據。先帶孩子平常怎麼玩、怎麼求助的例子，請醫師幫忙釐清目前要做發展篩檢、安排進一步評估，還是接上可用的服務。把下一個窗口問清楚，就知道眼前先走哪一步。",
+            "sourceIds": [
+              "kaohsiung-asd-development-assessment",
+              "oneill-asd-assessment-experiences"
+            ]
+          }
+        ]
+      },
       "related": "kaohsiung-asd-development-assessment",
       "situations": [
         "local-support",
@@ -7612,7 +8249,7 @@
         "early-intervention-assessment-report",
         "early-intervention-skill-regression"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "早療",
         "發展篩檢",
@@ -7635,6 +8272,25 @@
       ],
       "time": 4,
       "summary": "把聯評報告帶回結果說明門診，和團隊對照家裡的真實情境，確認一個先做的目標和下一個聯絡窗口。",
+      "introduction": {
+        "heading": "報告上的結果，要怎麼放回孩子的生活？",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子熟悉圖卡時很會作答，到了吃飯或遊戲時，仍可能需要大人幫忙表達或加入。聯評報告把不同專業看到的表現放在一起。帶家裡的例子回去問，能請團隊說明這些結果和孩子每天做的事有什麼關係。",
+            "sourceIds": [
+              "cg-autism-assessment-children",
+              "kaohsiung-asd-development-assessment"
+            ]
+          },
+          {
+            "text": "這篇依聯評的結果說明流程，以及研究中家長想理解結果、知道下一步的需求來安排問題。先請團隊對照一個家中情境，把評估發現轉成一件值得先做的事，再確認由誰協助、什麼時候回看。",
+            "sourceIds": [
+              "kaohsiung-asd-development-assessment",
+              "oneill-asd-assessment-experiences"
+            ]
+          }
+        ]
+      },
       "related": "kaohsiung-asd-development-assessment",
       "situations": [
         "local-support",
@@ -7733,7 +8389,7 @@
         "early-intervention-subsidy",
         "early-intervention-choose-services"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "聯合評估報告",
         "聯合評估",
@@ -7925,6 +8581,25 @@
       ],
       "time": 4,
       "summary": "選一段孩子喜歡、家裡排得進去的活動，跟治療師確認最值得試的一步和下次要回報的觀察。",
+      "introduction": {
+        "heading": "孩子在治療室會做，回家還要找何時用得上",
+        "paragraphs": [
+          {
+            "text": "治療師在旁邊示範時，孩子知道照哪個提示做。回家後，玩具、一起玩的人和提醒的時機都變了，有些自閉症孩子需要在熟悉活動中重新找到使用的機會。家長也需要一個能放進日常的做法。",
+            "sourceIds": [
+              "conrad-pact-family-experience",
+              "vghtpe-autism-home-routines"
+            ]
+          },
+          {
+            "text": "這篇用日常作息裡練習和照顧者回饋的原則。和治療師挑孩子原本就會玩的活動，先留一小段能和他來回互動的時間。家長可以把孩子怎麼回應、哪天沒辦法試帶回去，讓團隊一起調整做法。",
+            "sourceIds": [
+              "vghtpe-autism-home-routines",
+              "pclinic-autism-routine-case"
+            ]
+          }
+        ]
+      },
       "related": "conrad-pact-family-experience",
       "situations": [
         "communication"
@@ -8025,7 +8700,7 @@
         "early-intervention-join-play",
         "early-intervention-caregiver-skills-taiwan"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "早療",
         "居家練習",
@@ -8048,6 +8723,24 @@
       ],
       "time": 5,
       "summary": "帶著孩子已經在用的聲音、動作或圖片，討論怎麼讓求助、拒絕和分享更容易被理解。",
+      "introduction": {
+        "heading": "少用口語的孩子，也可能用好幾種方式溝通",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子用拉手、指物、聲音或拿東西給大人來表達。學前小型研究觀察到，孩子和照顧者會依情境使用不同方式。看懂孩子現在怎麼表示「不要」或「幫我」，能讓治療師從他已經用得上的方法開始。",
+            "sourceIds": [
+              "gevarter-preschool-multimodal-communication"
+            ]
+          },
+          {
+            "text": "這篇用的是輔助與替代溝通（AAC）的個別化原則。先問孩子在哪一個活動最需要讓人懂，再和治療師試手勢、圖片或裝置。家裡和幼兒園如果遇到不同困難，也可以把兩邊的例子放在一起，討論工具怎麼配合。",
+            "sourceIds": [
+              "binns-preschool-slp",
+              "tungs-family-aac-case"
+            ]
+          }
+        ]
+      },
       "related": "gevarter-preschool-multimodal-communication",
       "situations": [
         "communication",
@@ -8142,7 +8835,7 @@
         "needs",
         "disability-certificate-available-services"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "語言治療",
         "輔助溝通（AAC）",
@@ -8172,6 +8865,25 @@
       ],
       "time": 5,
       "summary": "在入園前或入園後找到學前特教窗口，把孩子的溝通方式、環境需求和早療經驗帶進教育評估。",
+      "introduction": {
+        "heading": "進了幼兒園，孩子要在一群人裡用上已經會的能力",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在家或一對一時會用手勢求助，到了大家同時說話的教室，可能需要圖卡放在看得到的地方，或先知道可以找哪位老師。在園評估要看孩子怎麼參與團體生活，早療和家裡的觀察能讓老師更快了解他。",
+            "sourceIds": [
+              "taiwan-special-education-assessment",
+              "taipei-early-childhood-transition-contact"
+            ]
+          },
+          {
+            "text": "這篇依臺灣學前特教的多元評量與教育需求評估原則。可以把孩子在哪些情境做得到、哪些安排已經有用，交給園所或在地窗口。家長再確認誰會接手觀察和討論支持，讓現有做法有機會在入園後繼續使用。",
+            "sourceIds": [
+              "taiwan-special-education-assessment",
+              "taiwan-special-education-act"
+            ]
+          }
+        ]
+      },
       "related": "taiwan-special-education-assessment",
       "situations": [
         "school",
@@ -8254,7 +8966,7 @@
       "relatedArticles": [
         "early-intervention-first-grade-transition"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "早療",
         "學前特教",
@@ -8282,6 +8994,25 @@
       ],
       "time": 5,
       "summary": "整理一頁孩子常用的溝通方式、容易吃力的情境和已經有效的支持，帶去談轉銜及入學後的分工。",
+      "introduction": {
+        "heading": "換到小學，熟悉的支持也需要有人接手",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在幼兒園已經能用固定方式求助或跟上作息。升小一後，座位、鐘聲、老師和休息的位置都變了，新老師也還沒見過孩子怎麼跟人表達。交接時帶一個孩子已經用得上的做法，比從頭重新摸索容易。",
+            "sourceIds": [
+              "cg-taiwan-autism-school-transition-case",
+              "taiwan-special-education-school-transition"
+            ]
+          },
+          {
+            "text": "臺灣的轉銜輔導規定提供召開會議、交接資料和入學後安排支持的流程。這篇把可以帶去會議的資料整理成一頁，從孩子的表達方式、容易吃力的時刻和有效的支持開始，再確認到新學校後由誰跟進。",
+            "sourceIds": [
+              "taiwan-special-education-school-transition",
+              "taiwan-special-education-act"
+            ]
+          }
+        ]
+      },
       "related": "taiwan-special-education-school-transition",
       "situations": [
         "school",
@@ -8364,7 +9095,7 @@
       "relatedArticles": [
         "school-transition"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "入小一",
         "早療",
@@ -8394,6 +9125,25 @@
       ],
       "time": 4,
       "summary": "先挑孩子眼前最需要支持的一件事，帶著具體情境和早療團隊談，確認誰可以協助、第一個目標怎麼訂。",
+      "introduction": {
+        "heading": "先弄清楚孩子在哪一件事需要誰幫忙",
+        "paragraphs": [
+          {
+            "text": "即使同樣是自閉症，孩子眼前遇到的困難也可能不同。孩子在餐桌前離開，有時是咀嚼吞嚥吃力，有時是坐姿、環境或表達拒絕需要支持。先說清楚事情發生在哪一步，有助團隊判斷要一起了解哪種能力。",
+            "sourceIds": [
+              "kaohsiung-asd-development-assessment",
+              "ntuh-early-intervention-services"
+            ]
+          },
+          {
+            "text": "這篇依聯合評估與兒童療育中心的分工，用生活目標來找專業。帶一個孩子想做、常卡住的情境，請團隊說明先由誰評估、會看什麼，再約一個家長和團隊都能觀察的起點。",
+            "sourceIds": [
+              "kaohsiung-asd-development-assessment",
+              "ntuh-early-intervention-services"
+            ]
+          }
+        ]
+      },
       "related": "kaohsiung-asd-development-assessment",
       "situations": [
         "early-intervention",
@@ -8471,7 +9221,7 @@
         "early-intervention-review-progress",
         "early-intervention-individual-or-group"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "語言治療",
         "職能治療",
@@ -8525,6 +9275,25 @@
       ],
       "time": 4,
       "summary": "用同一件生活小事回看起點、療育課與日常的變化，和治療師討論接下來要維持、調整還是換個目標。",
+      "introduction": {
+        "heading": "課上會做了，生活中用得上嗎？",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會在熟悉的治療師和提示下做出一個動作，換到家裡或和同學玩時，還要找到自己什麼時候能用。臺灣有一份早療個案報告也觀察治療室外的同伴互動。回看進展時，可以把兩邊的情境分開記。",
+            "sourceIds": [
+              "fan-denver-early-intervention-case",
+              "conrad-pact-family-experience"
+            ]
+          },
+          {
+            "text": "澳洲自閉症支持指引建議定期和孩子及家庭確認目標進展。這篇選同一件日常小事做對照，看看孩子是否比以前更容易開始、表達或參與，也記下當時有什麼幫忙。再用這些觀察和治療師決定要延續、調整或換個目標。",
+            "sourceIds": [
+              "autism-crc-support-planning",
+              "fan-denver-early-intervention-case"
+            ]
+          }
+        ]
+      },
       "related": "conrad-pact-family-experience",
       "situations": [
         "early-intervention",
@@ -8598,7 +9367,7 @@
         "early-intervention-try-at-home",
         "early-intervention-plan-frequency"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "早療",
         "療育目標",
@@ -8620,6 +9389,25 @@
       ],
       "time": 4,
       "summary": "用孩子的療育目標、上課反應，以及一家人能維持的安排，和治療師討論加課、減課或先試一段時間。",
+      "introduction": {
+        "heading": "一週課表怎麼排，要連孩子和家庭的生活一起看",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在一堂課裡能投入，排到接連幾次外出或放學後時，體力和能參與的時間可能不一樣。療育時數和成效的關係也會因研究而異。一份大型研究整合後，兩者的關聯並不一致，另有特定方案觀察到時數和課內目標進展有關。",
+            "sourceIds": [
+              "sandbank-autism-intervention-amount",
+              "eikeseth-behavioral-intervention-intensity"
+            ]
+          },
+          {
+            "text": "澳洲自閉症兒童支持指引建議與家庭共同決定支持的分量。這篇從一個目標、孩子上完課的反應和家裡可維持的時間開始談，先約一個安排和回看的時間，好判斷哪種節奏適合眼前的需要。",
+            "sourceIds": [
+              "autism-crc-support-planning",
+              "conrad-pact-family-experience"
+            ]
+          }
+        ]
+      },
       "related": "conrad-pact-family-experience",
       "situations": [
         "early-intervention",
@@ -8699,7 +9487,7 @@
         "early-intervention-review-progress",
         "early-intervention-individual-or-group"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "早療",
         "療育選擇",
@@ -8724,6 +9512,25 @@
       ],
       "time": 4,
       "summary": "先問孩子要在哪裡、和誰用得上正在練的能力，再看個別課、小團體或其他支持如何配合。",
+      "introduction": {
+        "heading": "要選哪種課，先想這項能力要跟誰一起用",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子跟熟悉的大人一對一時，已經能輪流或開口求助。和幾個孩子一起玩時，輪到誰、別人怎麼回應，都會讓同一件事變得不一樣。臺灣的早療案例曾把個別課的溝通目標帶到有同伴的情境練習。",
+            "sourceIds": [
+              "fan-denver-early-intervention-case",
+              "binns-preschool-slp"
+            ]
+          },
+          {
+            "text": "這篇從目標與情境配對來看課型。先和團隊確認孩子目前需要熟悉什麼、希望在哪裡用到，再問個別課、小團體或其他安排各會提供哪些支持。小型團體研究呈現特定方案的結果，選課時可對照的是孩子自己的目標。",
+            "sourceIds": [
+              "taiwan-preschool-social-group-trial",
+              "binns-preschool-slp"
+            ]
+          }
+        ]
+      },
       "related": "binns-preschool-slp",
       "situations": [
         "early-intervention",
@@ -8798,7 +9605,7 @@
         "early-intervention-join-play",
         "early-intervention-review-progress"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "個別課",
         "團體課",
@@ -8828,6 +9635,25 @@
       ],
       "time": 4,
       "summary": "從孩子已經喜歡的玩法開始，看懂他願意一起玩或想自己玩的訊號，慢慢找出兩人都享受的互動方式。",
+      "introduction": {
+        "heading": "加入孩子的遊戲，可以先從他喜歡的玩法開始",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子喜歡重複一段動作，例如把車在同一條路上來回推。成人一上來就改規則或換玩具，孩子可能還在享受原本那段遊戲。從他在做什麼、何時看過來或把玩具推向你開始，比較容易看出他何時想一起玩。",
+            "sourceIds": [
+              "hch-autism-play-interaction",
+              "vghtpe-autism-home-routines"
+            ]
+          },
+          {
+            "text": "新竹臺大分院的衛教建議先觀察，再用相近的動作試著加入。這篇跟著孩子的興趣做一小步，停下來看他想繼續、想換玩法，還是想保留自己的空間。兩個人都能享受的時刻，就可以慢慢多留一點。",
+            "sourceIds": [
+              "hch-autism-play-interaction",
+              "vghtpe-autism-home-routines"
+            ]
+          }
+        ]
+      },
       "related": "vghtpe-autism-home-routines",
       "situations": [
         "communication",
@@ -8896,7 +9722,7 @@
         "wait-for-answer",
         "early-intervention-individual-or-group"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "自己玩",
         "早療",
@@ -8921,6 +9747,25 @@
       ],
       "time": 4,
       "summary": "孩子吃的東西越來越少、對某些口感明顯不舒服，或常在吃喝時咳嗽，可以帶日常例子和兒科或早療團隊討論。",
+      "introduction": {
+        "heading": "吃得少或總挑同幾樣，可以先找是在哪裡吃力",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子對食物的味道、形狀、口感或溫度特別在意。進食困難有時也跟咀嚼、吞嚥或身體不舒服有關。孩子避開一樣食物時，可以先觀察發生在看見、入口或吞下去的哪一刻，讓醫療人員多一段線索。",
+            "sourceIds": [
+              "jorquera-autistic-preschool-feeding",
+              "aap-autism-feeding-section"
+            ]
+          },
+          {
+            "text": "這篇採用兒科臨床報告從身體狀況及進食能力分開了解的原則。若食物種類持續減少，或常在吃喝時咳嗽，可以帶著具體例子請兒科或早療團隊評估，了解接下來需要看的是營養、腸胃、咀嚼還是吞嚥。",
+            "sourceIds": [
+              "aap-autism-feeding-section",
+              "ntuh-early-intervention-services"
+            ]
+          }
+        ]
+      },
       "related": "jorquera-autistic-preschool-feeding",
       "situations": [
         "meals",
@@ -8997,7 +9842,7 @@
         "describe-stomach-discomfort",
         "early-intervention-choose-services"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "早療",
         "用餐",
@@ -9030,6 +9875,25 @@
       ],
       "time": 4,
       "summary": "原本常用的話、手勢或互動方式變少，先聯絡兒科或原評估團隊。帶一兩個前後例子，幫醫師了解技能從什麼時候開始改變。",
+      "introduction": {
+        "heading": "就診時，時間和前後變化都很重要",
+        "paragraphs": [
+          {
+            "text": "有些自閉症幼兒原本會用詞語、手勢或某種互動方式，後來出現明顯減少。家長可能最先注意到孩子最近少說了某個原本天天會用的詞。把以前在什麼情況用、從什麼時候起變少說清楚，能讓醫師了解這次變化。",
+            "sourceIds": [
+              "moe-autism-early-communication-change",
+              "nice-autism-skill-regression"
+            ]
+          },
+          {
+            "text": "兒童自閉症辨識與轉介指引把已習得的語言、社交或動作能力明顯退步列為需要評估的情況。先聯絡兒科或原評估團隊，從手邊找一兩件能比較的例子就好。就診時再和醫師一起釐清有哪些能力改變、接下來如何評估。",
+            "sourceIds": [
+              "nice-autism-skill-regression",
+              "kaohsiung-asd-development-assessment"
+            ]
+          }
+        ]
+      },
       "related": "kaohsiung-asd-development-assessment",
       "situations": [
         "early-intervention",
@@ -9106,7 +9970,7 @@
         "early-intervention-assessment-report",
         "early-intervention-aac"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "手勢",
         "早療",
@@ -9552,6 +10416,25 @@
       ],
       "time": 5,
       "summary": "把老師看到的課業表現和孩子經歷的負荷一起帶進討論，確認目前做法能不能支持孩子參與。",
+      "introduction": {
+        "heading": "成績看得見，參與一整天的負擔也要看見",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會讀書、考試也能拿到好成績，一天最吃力的時刻可能在分組、下課不知找誰，或環境突然換了。自閉症學生的校園自述有這些感受，教育評估也會另外了解生活適應和社會互動。",
+            "sourceIds": [
+              "mullally-child-school-experience",
+              "moe-autism-educational-assessment-manual"
+            ]
+          },
+          {
+            "text": "這篇依臺灣特教鑑定的多元評量原則。把課業、同儕互動、孩子自己的感受和已試過的支持一起帶去談，才能釐清目前最需要解決的情境，以及鑑定可以多回答哪些問題。",
+            "sourceIds": [
+              "taiwan-special-education-assessment",
+              "moe-autism-educational-assessment-manual"
+            ]
+          }
+        ]
+      },
       "related": "taiwan-special-education-assessment",
       "situations": [
         "school",
@@ -9646,7 +10529,7 @@
       "relatedArticles": [
         "before-school-assessment-consent"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "特教鑑定",
         "在校支持",
@@ -9672,6 +10555,26 @@
       ],
       "time": 5,
       "summary": "可以。從孩子平常在哪裡上課、什麼時間接受支持、誰負責跟進，了解安置方案會怎麼影響一天的生活。",
+      "introduction": {
+        "heading": "選班型時，可以從孩子的一天問起",
+        "paragraphs": [
+          {
+            "text": "有的自閉症孩子在普通班上課學得順，到了分組、午休或換教室需要不同的協助。有的孩子也會在意支持出現在哪裡、同學怎麼看。先想孩子在哪個情境需要誰幫忙，比較容易理解不同安置對他的日常有什麼影響。",
+            "sourceIds": [
+              "ophir-school-disclosure",
+              "taiwan-special-education-act"
+            ]
+          },
+          {
+            "text": "這篇依臺灣特教法規中班型、普通班支持與個別化教育計畫的安排。和學校確認孩子平常在哪裡上課、哪一段需要支持、由誰提供，再把孩子和家長的想法帶進討論。",
+            "sourceIds": [
+              "taiwan-special-education-act",
+              "taiwan-special-education-class-types",
+              "moe-mainstream-class-team"
+            ]
+          }
+        ]
+      },
       "related": "taiwan-special-education-act",
       "situations": [
         "school"
@@ -9770,7 +10673,7 @@
       "relatedArticles": [
         "school-adjustment"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "特教鑑定",
         "普通班",
@@ -9799,6 +10702,25 @@
       ],
       "time": 5,
       "summary": "先請老師說明具體觀察、現在可試的支持，以及鑑定能多回答哪些問題，再和孩子一起整理意見。",
+      "introduction": {
+        "heading": "收到鑑定建議，可以先問是哪個情境讓老師擔心",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在家裡和學校用的溝通方式不同，也可能只在較吵或步驟較多的活動裡需要支持。收到老師建議時，家長可以先聽一個最近發生的例子，再問孩子自己當時遇到什麼。",
+            "sourceIds": [
+              "mullally-child-school-experience",
+              "moe-autism-educational-assessment-manual"
+            ]
+          },
+          {
+            "text": "臺灣《特殊教育法》規範鑑定的同意程序與徵詢學生意見。這篇先把學校已觀察到的需要、眼前能試的支持，以及鑑定希望回答的問題放到同一場對話，讓家長和孩子有資訊可以一起想。",
+            "sourceIds": [
+              "taiwan-special-education-act",
+              "moe-autism-educational-assessment-manual"
+            ]
+          }
+        ]
+      },
       "related": "taiwan-special-education-act",
       "situations": [
         "school",
@@ -9884,7 +10806,7 @@
       "relatedArticles": [
         "special-ed-mainstream-class"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "特教鑑定",
         "親師溝通",
@@ -10865,6 +11787,25 @@
       ],
       "time": 5,
       "summary": "可以同時在意孩子能得到的支持和隱私。先問資料的用途、交給誰，以及孩子怎麼參與。",
+      "introduction": {
+        "heading": "想取得支持，也可以問清楚資料會怎麼用",
+        "paragraphs": [
+          {
+            "text": "臺灣自閉症青少年的訪談中，有人因理解診斷而比較知道怎麼求助，也有人在意別人知道後會怎麼對待自己。家長想辦身障證明或討論特教鑑定時，可以把孩子需要的支持和他對隱私的顧慮一併帶進對話。",
+            "sourceIds": [
+              "liu-taiwan-youth-diagnosis",
+              "ophir-school-disclosure"
+            ]
+          },
+          {
+            "text": "這篇依學生參與與個別化支持的原則，先問每份資料用來做什麼、由誰看、會帶來什麼安排。孩子如果擔心同學知道，也可以在說明前和他談哪些資訊願意分享，哪些想先留給負責協助的人。",
+            "sourceIds": [
+              "taiwan-special-education-act",
+              "ophir-school-disclosure"
+            ]
+          }
+        ]
+      },
       "related": "taiwan-special-education-act",
       "situations": [
         "school",
@@ -10974,7 +11915,7 @@
       "relatedArticles": [
         "sharing-autism-information-at-school"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "被貼標籤",
         "身障證明",
@@ -11003,6 +11944,25 @@
       ],
       "time": 5,
       "summary": "從眼前需要調整的情境開始。和孩子一起決定對老師、同儕分別要分享哪些資訊。",
+      "introduction": {
+        "heading": "老師需要知道的，可以從孩子想得到的幫忙說起",
+        "paragraphs": [
+          {
+            "text": "有些自閉症學生覺得，讓老師知道自己的需要後，可能比較容易得到理解。有些學生擔心同儕反應，也會依對象決定說多少。當孩子想要在下課有個能安靜休息的地方，可以先和他談哪位老師需要知道這件事。",
+            "sourceIds": [
+              "liu-taiwan-youth-diagnosis",
+              "ophir-school-disclosure"
+            ]
+          },
+          {
+            "text": "這篇採用按對象和目的討論分享的做法。把眼前要調整的情境說清楚，讓孩子參與選擇要告訴誰、使用什麼說法，以及要不要由家長陪著說。不同對象可以有不同的分享範圍。",
+            "sourceIds": [
+              "nas-autistic-disclosure-note",
+              "taiwan-special-education-act"
+            ]
+          }
+        ]
+      },
       "related": "ophir-school-disclosure",
       "situations": [
         "school",
@@ -11101,7 +12061,7 @@
       "relatedArticles": [
         "disability-certificate-and-school-label"
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-03",
       "tags": [
         "親師溝通",
         "隱私",
@@ -11123,6 +12083,24 @@
         "9–12 歲"
       ],
       "summary": "先找出孩子最難受的一步，掛號時交代孩子怎麼表達不舒服，再一起約好可以暫停的方式。",
+      "introduction": {
+        "heading": "孩子怕看牙，先找出診間哪一步最不好受",
+        "paragraphs": [
+          {
+            "text": "對有些自閉症孩子來說，診間的強光、器械聲、躺椅往後倒和嘴巴被碰到，可能在很短的時間裡一起出現。臺大醫院的牙科衛教建議在看診前了解孩子的溝通方式。家長掛號時可以先講他最難忍受的那一步。",
+            "sourceIds": [
+              "ntuh-autistic-dental-preparation"
+            ]
+          },
+          {
+            "text": "這篇從減少感官負擔、分段預告和讓孩子能表達暫停來準備。有一項自閉症兒童的洗牙研究發現，調整感官環境後，部分壓力指標較低。看診前先和診所確認實際做得到的安排，再選孩子用得出的暫停訊號。",
+            "sourceIds": [
+              "stein-duker-autistic-dental-visit",
+              "ntuh-autistic-dental-preparation"
+            ]
+          }
+        ]
+      },
       "related": "stein-duker-autistic-dental-visit",
       "situations": [
         "sensory",
@@ -11202,7 +12180,7 @@
         "sensory-context-notes",
         "ask-for-break"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "看牙",
         "就醫準備",
@@ -11231,6 +12209,24 @@
         "13–17 歲"
       ],
       "summary": "先約好容易走散時由誰陪，並準備能讓旁人聯絡家長的資訊。找不到孩子時立即請警方協助。",
+      "introduction": {
+        "heading": "孩子突然離開時，每位照顧者都要知道怎麼做",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會朝很想去的地方走，也可能突然離開太吵或太擁擠的環境。走散時，有的孩子很難回答陌生人的問題，或說出怎麼聯絡家人。家人先知道哪些場景容易發生，就能提早分配誰陪同。",
+            "sourceIds": [
+              "cdc-autistic-wandering"
+            ]
+          },
+          {
+            "text": "這篇依走失預防與應變指引安排。先把常見的地點、當下誰負責陪同和怎麼聯絡家人說清楚，再讓一起照顧孩子的人都知道。找不到孩子時，依臺灣警政署的程序立即報案。",
+            "sourceIds": [
+              "cdc-autistic-wandering",
+              "taiwan-police-missing-person"
+            ]
+          }
+        ]
+      },
       "related": "cdc-autistic-wandering",
       "situations": [
         "changes",
@@ -11332,7 +12328,7 @@
         "plan-change",
         "ask-for-break"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "外出安全",
         "走失預防",
@@ -11352,6 +12348,25 @@
         "13–17 歲"
       ],
       "summary": "先聽孩子能說出來的片段，再請學校確認安全安排，以及疑似霸凌接下來怎麼處理。",
+      "introduction": {
+        "heading": "孩子說得零碎，仍可以先確認學校怎麼保護他",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子在分組、下課或網路對話裡，可能需要幫忙理清同學做了什麼，也可能過幾天才說出讓他難受的片段。臺灣國一資料顯示，有同儕協助與較少被排斥有關。跟孩子談時，可以先讓他說眼前最想被幫忙的一件事。",
+            "sourceIds": [
+              "lu-taiwan-seventh-grade-peer-support",
+              "mullally-child-school-experience"
+            ]
+          },
+          {
+            "text": "這篇依臺灣校園霸凌處理規範，把孩子的安全與求助方式先排進討論。記下已知的時間、地點和原話，請學校說明接下來的窗口，也確認在釐清期間，孩子能找誰以及如何減少他再遇到同樣的情況。",
+            "sourceIds": [
+              "taiwan-school-bullying-rules",
+              "lu-taiwan-seventh-grade-peer-support"
+            ]
+          }
+        ]
+      },
       "related": "lu-taiwan-seventh-grade-peer-support",
       "situations": [
         "school",
@@ -11435,7 +12450,7 @@
         "school-adjustment",
         "sharing-autism-information-at-school"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "校園霸凌",
         "同儕互動",
@@ -11457,6 +12472,25 @@
         "13–17 歲"
       ],
       "summary": "留一段只跟這個孩子說話的時間，聽他怎麼看家裡的安排，也讓他能說哪些忙願意幫、哪些想交回給大人。",
+      "introduction": {
+        "heading": "家裡怎麼分工，手足也有自己的感受",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子需要更多陪同、較固定的安排，或在家裡留一個能休息的地方。手足可能看見大人怎麼分配時間，也有自己的想法。臺英家庭研究發現，手足與家長對適應情況的描述有時不同，家裡值得留一段時間聽手足自己說。",
+            "sourceIds": [
+              "tsai-taiwan-uk-sibling-adjustment",
+              "tsai-taiwan-uk-sibling-interviews"
+            ]
+          },
+          {
+            "text": "這篇把手足本人的說法放進家庭討論。先問他看見什麼、希望大人知道哪一件事，再和他把願意做的幫忙和想交回給大人的責任說清楚。有些問題也可以在只跟他相處的時候慢慢聊。",
+            "sourceIds": [
+              "tsai-taiwan-uk-sibling-adjustment",
+              "tsai-taiwan-uk-sibling-interviews"
+            ]
+          }
+        ]
+      },
       "related": "tsai-taiwan-uk-sibling-adjustment",
       "situations": [
         "caregiver",
@@ -11536,7 +12570,7 @@
         "rest",
         "choose-parent-support"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "手足",
         "照顧分工",
@@ -11558,6 +12592,25 @@
         "9–12 歲"
       ],
       "summary": "以肚子不舒服為例，記下和孩子平常不同的變化，連同孩子自己的表達帶去給兒科看。",
+      "introduction": {
+        "heading": "肚子不舒服時，孩子可能先用動作告訴你",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會用手壓肚子、改變吃飯方式或在夜裡睡不安穩，比較難指出痛在哪裡。美國兒科學會的臨床報告提醒，腸胃不適有時會先從行為或作息的變化看出來。家長可以把和平常不一樣的地方帶去就醫。",
+            "sourceIds": [
+              "aap-autism-gastrointestinal-section",
+              "femh-autism-behavior-context"
+            ]
+          },
+          {
+            "text": "這篇依臨床報告和追蹤研究，把孩子的表達與當時的變化放在同一份紀錄裡。可以記下何時開始、和用餐或排便的時間有什麼關係，以及孩子如何表示，再讓醫師一起了解原因。",
+            "sourceIds": [
+              "aap-autism-gastrointestinal-section",
+              "restrepo-autism-gut-followup"
+            ]
+          }
+        ]
+      },
       "related": "restrepo-autism-gut-followup",
       "situations": [
         "communication",
@@ -11644,7 +12697,7 @@
         "needs",
         "understanding-unmet-needs"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "就醫準備",
         "表達需要",
@@ -11667,6 +12720,25 @@
         "13–17 歲"
       ],
       "summary": "先聊孩子和誰一起玩，再約好遇到陌生邀請、索取個資或讓人不舒服的互動時，可以怎麼先停下、找誰幫忙。",
+      "introduction": {
+        "heading": "遊戲裡認識的人，可能也是孩子很在意的朋友",
+        "paragraphs": [
+          {
+            "text": "有些自閉症青少年會在共同遊戲中交朋友，也有人遇過不舒服的接觸或被騷擾。青少年和照顧者的研究回報同時看見了連結與擔心。先問孩子跟誰一起玩、什麼互動讓他自在，才有機會把求助的話談進去。",
+            "sourceIds": [
+              "autistic-adolescent-online-gaming-survey",
+              "autistic-teen-internet-threats"
+            ]
+          },
+          {
+            "text": "這篇用孩子真的可能遇到的情境，預先練習怎麼停下來和找幫手。像是有人要求 個人資料或把聊天移到別處，可以先約好孩子怎麼拒絕、怎麼退出，以及願意讓哪位大人知道。",
+            "sourceIds": [
+              "autistic-teen-internet-threats",
+              "autistic-adolescent-online-gaming-survey"
+            ]
+          }
+        ]
+      },
       "related": "autistic-teen-internet-threats",
       "situations": [
         "communication",
@@ -11746,7 +12818,7 @@
         "body-boundaries",
         "screen-stop"
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "tags": [
         "線上遊戲",
         "遊戲",
@@ -11776,6 +12848,24 @@
         "13–17 歲"
       ],
       "summary": "如果今天只能做一件事，先請一個人接手一小段照顧，或陪你打一通電話。這篇整理不同困難可以找的第一個窗口。",
+      "introduction": {
+        "heading": "照顧的壓力，也需要有人接住",
+        "paragraphs": [
+          {
+            "text": "自閉症孩子有時需要家長反覆協調就醫、學校支持和日常作息。這些事情若集中在同一個人身上，原本能休息的時間也會變少。臺灣研究裡，有照顧自閉症幼兒的母親回報較高親職壓力。家長的感受是值得一起了解的需要。",
+            "sourceIds": [
+              "hou-taiwan-autism-parenting-stress"
+            ]
+          },
+          {
+            "text": "照顧者支持研究會把家長的心理健康當成需要照顧的目標。這篇從把眼前的負擔說具體開始，讓你可以先請一個人接手一段時間，或陪你聯絡一個合適的窗口。一次處理一件，可以讓第一步在今天做得到。",
+            "sourceIds": [
+              "reach-asd-summary",
+              "kaohsiung-starfamily-autism-caregiver-support"
+            ]
+          }
+        ]
+      },
       "related": "reach-asd-summary",
       "situations": [
         "caregiver",
@@ -11892,6 +12982,24 @@
         "13–17 歲"
       ],
       "summary": "孩子的療育已排得很滿，你也可以約一個時段只談自己。從預約時怎麼說、第一次談什麼，到怎麼判斷這位心理師是否適合你。",
+      "introduction": {
+        "heading": "家長也可以有一段時間，只談自己的困難",
+        "paragraphs": [
+          {
+            "text": "陪自閉症孩子跑評估、找療育或與學校聯繫，家長可能長時間都在回答孩子需要什麼。到了自己睡不好、心裡一直掛念一件事時，談自己的感受也可以是這次求助的目的。照顧者研究已把家長自身的心理健康列為主要關注。",
+            "sourceIds": [
+              "reach-asd-summary"
+            ]
+          },
+          {
+            "text": "這篇從把服務對象和想談的困難說清楚開始。預約時可以講一兩個你想先處理的情況，例如晚上常醒來、很難讓自己放鬆，再問哪個服務適合以你為主談。臺大醫院的兒童心理服務也列有家長諮商與親職支持，窗口可以協助釐清適合的安排。",
+            "sourceIds": [
+              "ntuh-autism-clinical-psychology",
+              "reach-asd-summary"
+            ]
+          }
+        ]
+      },
       "related": "reach-asd-summary",
       "situations": [
         "caregiver",
@@ -11994,6 +13102,26 @@
         "13–17 歲"
       ],
       "summary": "就算知道自閉症和教養無關，你可能還是一直想「如果我早一點發現就好了」。可以先分開當時知道的事、現在才明白的事，以及今天能做的一件事。",
+      "introduction": {
+        "heading": "回想確診前，可以把當時的處境也算進去",
+        "paragraphs": [
+          {
+            "text": "自閉症是神經發展差異，有些孩子的需要直到進幼兒園、開始團體生活才明顯。確診後回頭看，線索常比當時容易懂。臺灣家長和其他地區家長的研究，都記錄了有人在這個階段感到內疚或背負責怪。",
+            "sourceIds": [
+              "hch-autism-understanding-and-support",
+              "hsu-taiwan-autism-mothers-blame",
+              "naicker-autism-diagnosis-parental-guilt-review"
+            ]
+          },
+          {
+            "text": "這篇採用對自己多一點體諒的原則。把當時知道的事、現在才理解的事和下一個做得到的行動分開想。可以試著用你會對另一個家長說的話回應自己，再挑一件今天能問、能做或能請別人一起做的事。",
+            "sourceIds": [
+              "aspect-autistic-child-parent-self-compassion",
+              "nas-family-emotional-support-after-autism-diagnosis"
+            ]
+          }
+        ]
+      },
       "related": "naicker-autism-diagnosis-parental-guilt-review",
       "situations": [
         "caregiver",
@@ -12129,6 +13257,24 @@
         "13–17 歲"
       ],
       "summary": "先分清楚裝置在幫孩子做什麼，再一起保住睡眠、吃飯和上學的時段。這篇用一個簡單的家中約定，說明如何降低 3C 使用失控的風險。",
+      "introduction": {
+        "heading": "先理解螢幕在孩子的一天裡有什麼用途",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子會用螢幕和同好聊天、從吵雜的日常休息，或花時間在自己喜歡的主題上。這些用途不同，孩子想保留的部分也不同。談家裡的使用約定時，從孩子最在意的用途開始，比較容易找到全家都能遵守的安排。",
+            "sourceIds": [
+              "muris-autism-digital-use-model"
+            ]
+          },
+          {
+            "text": "這篇依數位使用的功能來討論。先分清楚孩子在做什麼、哪些日常時間要留出來，再和孩子約好一個清楚的開頭和結尾。臺灣研究也把上網、手機和遊戲分開看，家裡可以依真正遇到困難的那一項來調整。",
+            "sourceIds": [
+              "muris-autism-digital-use-model",
+              "liu-taiwan-autism-digital-use-poster"
+            ]
+          }
+        ]
+      },
       "related": "muris-autism-digital-use-model",
       "situations": [
         "routines",
@@ -12242,6 +13388,25 @@
         "13–17 歲"
       ],
       "summary": "遊戲、手機或影片已反覆影響睡眠、到校或原本的活動時，可以從實際發生的事判斷要先調整什麼、什麼時候找專業評估。",
+      "introduction": {
+        "heading": "判斷 3C 困難，要看生活裡反覆發生了什麼",
+        "paragraphs": [
+          {
+            "text": "有些研究發現，自閉症兒少比較常回報難以控制遊戲時間等困擾。各研究看的年齡、活動與量表不同。對個別孩子來說，眼前比較能確認的是螢幕使用和哪些困難一起出現，例如睡眠一再被打斷，或原本喜歡的活動常常去不了。",
+            "sourceIds": [
+              "murray-autism-problematic-internet-gaming",
+              "liu-taiwan-autism-digital-use-poster"
+            ]
+          },
+          {
+            "text": "這篇從使用用途與日常影響兩邊一起看。把孩子用它做什麼、遇到哪一段困難、已經試過的調整記下來，再決定先做哪個小改動。若影響持續，可以把這些例子帶給專業人員一起評估。",
+            "sourceIds": [
+              "muris-autism-digital-use-model",
+              "murray-autism-problematic-internet-gaming"
+            ]
+          }
+        ]
+      },
       "related": "murray-autism-problematic-internet-gaming",
       "situations": [
         "routines",
@@ -12368,6 +13533,25 @@
         "13–17 歲"
       ],
       "summary": "孩子動手讓人可能受傷時，先讓大家安全。若是未滿 2 歲的孩子反覆揮手、抓人或咬人，也能從當時發生的事判斷要問兒科或原本的早療團隊什麼。",
+      "introduction": {
+        "heading": "先保護在場的人，等安全了再找原因",
+        "paragraphs": [
+          {
+            "text": "孩子動手可能出現在很累、感官負擔太大或難以說出需要的時候。有些自閉症孩子在壓力很高時，當下能接收的訊息很少。家人如果已經可能被打傷，眼前要先確保所有人有空間離開危險的位置。",
+            "sourceIds": [
+              "raising-children-autistic-meltdown-safety",
+              "aifs-needs"
+            ]
+          },
+          {
+            "text": "這篇依安全優先、事後再理解情境的原則。平時可以先和家人、醫療或社政支持人員談好怎麼分工。事件過後，再用實際例子說明當時的環境、孩子怎麼表達和誰可能受傷，讓團隊能一起規劃後續協助。",
+            "sourceIds": [
+              "mohw-autistic-youth-violence-toward-parents",
+              "autism-speaks-family-crisis-plan"
+            ]
+          }
+        ]
+      },
       "related": "aifs-needs",
       "situations": [
         "feelings",
@@ -12514,6 +13698,26 @@
         "13–17 歲"
       ],
       "summary": "心理治療可以陪自閉症孩子練習人際互動，也可以處理影響生活的焦慮。先從孩子想參與、卻卡住的一個情境，和心理師談目標與方法。",
+      "introduction": {
+        "heading": "先分清楚孩子想多參與什麼、哪件事讓他焦慮",
+        "paragraphs": [
+          {
+            "text": "自閉症孩子有不同的溝通與感官需求。兩個孩子都沒加入同學遊戲，有的可能想了解怎麼開口，有的很擔心被拒絕，有的只是想找安靜的位置。談心理治療之前，可以先聽孩子怎麼形容這一幕、他想改變什麼。",
+            "sourceIds": [
+              "ntuh-autism-clinical-psychology",
+              "cg-autism-assessment-children"
+            ]
+          },
+          {
+            "text": "這篇依心理服務針對不同目標安排方法的原則。研究整合發現，認知行為治療對部分自閉症兒少的短期焦慮有幫助。人際團體則可以討論孩子想練習的互動目標、願不願意參加，以及課外哪些支持也值得一起調整。",
+            "sourceIds": [
+              "sharma-autistic-youth-anxiety-cbt",
+              "ntuh-autism-clinical-psychology",
+              "hsiao-taiwan-autism-adolescent-peers"
+            ]
+          }
+        ]
+      },
       "related": "sharma-autistic-youth-anxiety-cbt",
       "situations": [
         "feelings",
@@ -12660,6 +13864,25 @@
         "13–17 歲"
       ],
       "summary": "從孩子想改善的人際互動、焦慮或日常困難出發。預約時問心理師怎麼安排個別或團體、孩子能怎麼參與，以及進展會怎麼回看。",
+      "introduction": {
+        "heading": "合適的方式，要讓孩子能理解也能回應",
+        "paragraphs": [
+          {
+            "text": "有些自閉症孩子比較能用圖或文字整理感受，有些需要在對話中短暫休息，或希望家長先陪著說明。這些差異會影響孩子在心理治療裡能不能理解正在做什麼，也會影響他有沒有機會說自己在意的事。",
+            "sourceIds": [
+              "who-mhgap-autistic-children-anxiety",
+              "ntuh-autism-clinical-psychology"
+            ]
+          },
+          {
+            "text": "WHO 指引提到可以按需要調整視覺資訊、休息和家長參與。這篇把這些原則變成預約時能問的問題，確認心理師如何了解孩子的溝通方式、怎麼和他談目標，以及後續如何一起回看孩子的感受和日常變化。",
+            "sourceIds": [
+              "who-mhgap-autistic-children-anxiety",
+              "sharma-autistic-youth-anxiety-cbt"
+            ]
+          }
+        ]
+      },
       "related": "sharma-autistic-youth-anxiety-cbt",
       "situations": [
         "feelings",

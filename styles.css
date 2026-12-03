@@ -244,6 +244,8 @@ summary { cursor: pointer; }
 .notes-empty { margin-top: 12px; }
 .article-body { padding-inline: 3px; }
 .article-part { padding: 20px 0; border-bottom: 1px solid var(--line); }
+.article-introduction { padding-inline: 3px; }
+.article-introduction-sources { display: block; margin-top: 4px; color: var(--muted); font-size: .82rem; }
 .article-part h2 { font-size: 1.2rem; margin-bottom: 6px; }
 .article-part p + p { margin-top: 9px; }
 .article-list { margin: 8px 0 0; padding-inline-start: 1.5em; }

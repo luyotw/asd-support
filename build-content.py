@@ -91,6 +91,22 @@ def main():
             for section in article["sections"]
         ):
             parser.error(f"{article['id']} needs headed, nonempty article sections.")
+        introduction = article.get("introduction")
+        if introduction is not None:
+            if (not isinstance(introduction, dict)
+                    or not isinstance(introduction.get("heading"), str)
+                    or not introduction["heading"].strip()
+                    or not isinstance(introduction.get("paragraphs"), list)
+                    or not introduction["paragraphs"]):
+                parser.error(f"{article['id']} needs a headed introduction with at least one paragraph.")
+            for paragraph in introduction["paragraphs"]:
+                if (not isinstance(paragraph, dict)
+                        or not isinstance(paragraph.get("text"), str)
+                        or not paragraph["text"].strip()
+                        or not distinct_labels(paragraph.get("sourceIds"))
+                        or not set(paragraph["sourceIds"]) <= catalog["sources"].keys()):
+                    parser.error(f"{article['id']} needs text and distinct audited sources for each introduction paragraph.")
+                used_note_sources.update(note_sources.intersection(paragraph["sourceIds"]))
         related = article.get("relatedArticles", [])
         summary_link = article.get("summaryLink")
         if summary_link:
