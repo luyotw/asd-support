@@ -1014,7 +1014,6 @@ function articlePage(article) {
       ${article.resource ? resourceOverview(article) : ""}
       ${article.summaryLink ? `<a class="button secondary article-summary-link" href="${pageHref(`article/${article.summaryLink.articleId}`)}">${article.summaryLink.label}</a>` : ""}
     </header>
-    ${articleIntroduction(article.introduction)}
     <details class="source-panel">
       <summary class="source-panel-toggle">
         <span>${article.status === "demo" ? "延伸閱讀" : "資料來源"}</span>
@@ -1040,6 +1039,7 @@ function articlePage(article) {
         </details>
       </div>
     </details>
+    ${articleIntroduction(article.introduction)}
     <div class="article-body">
       ${article.sections.map(section => {
         const listTag = section.list?.ordered ? "ol" : "ul";
