@@ -4805,7 +4805,28 @@
         "next"
       ],
       "permission": "以獨立文字概述研究事實，署名並附原文連結。"
+    },
+    {
+      "id": "S216",
+      "title": "Why are Autistic Children Selective with Food?",
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0022/143941/paed_asd.pdf",
+      "authors": "Queensland Health 的 Nutrition Education Materials Online（NEMO）營養團隊",
+      "date": "2025 年 3 月",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-selective-eating-at-home",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "有食物選擇困難的自閉症孩子及其照顧者。",
+      "readScope": "全文。使用第 2–3、5 頁，涵蓋熟悉食物、用餐環境與順序、分盤及孩子自主接觸新食物。",
+      "sections": "第 2–3、5 頁的 Senses、Stress-free Mealtimes、Build Positive Mealtime Routines、Deconstructing Family Meals 與 Responsive Feeding Practices。",
+      "reason": "營養專業團隊的共識衛教，限日常用餐的環境與食物接觸建議。進食吞嚥與營養疑慮依個別評估。",
+      "taiwanSource": false,
+      "currency": "可用（限指定範圍）。原文列 2027 年 3 月複查。",
+      "articles": [
+        "early-intervention-selective-eating"
+      ],
+      "permission": "以獨立文字概述已查核的實務建議，署名並附原文連結。"
     }
   ],
-  "lastResearchRound": "2026-12-03-guide-introductions"
+  "lastResearchRound": "2026-12-03-selective-eating-at-home"
 }
