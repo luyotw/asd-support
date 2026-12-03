@@ -245,7 +245,7 @@ Rhythmic Relating原文屬Hypothesis and Theory類型；S30亦含研究整合與
 | early-intervention-plan-frequency | S57、S176–S178、S191 | 分開呈現跨方案統合結果及特定密集方案的觀察研究，保留家長排課實例。 |
 | early-intervention-individual-or-group | S72、S175、S179 | 用臺灣幼兒個案與 5–7 歲小型試驗說明形式及目標。 |
 | early-intervention-join-play | S81、S180、S181 | 觀察孩子的遊戲與加入意願，提供原創例子及一則家長參與的公開案例。 |
-| early-intervention-selective-eating | S174、S182–S184 | 分開整理食物選擇、進食技能及營養需評估的情況。 |
+| early-intervention-selective-eating | S174、S182–S184 | 先從一般兒科討論營養、生長和進食問題，再視需要轉介。進食吞嚥療育以臺大兒童醫院為例。 |
 | early-intervention-skill-regression | S53、S185、S190 | 準備已會技能變少的觀察，並連到臺灣聯評及英國臨床分流的原始資料。 |
 | early-intervention-caregiver-skills-taiwan | S186–S189 | 整理臺灣 WHO CST 主辦計畫、當期資格及親子參加方式。2026 年場次已截止。 |
 | special-ed-or-disability-certificate | S54、S61、S62 | 各地受理時程及應備文件看當期公告。教育支持、身障資格和醫療診斷各有判定程序。 |
