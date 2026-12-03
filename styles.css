@@ -182,12 +182,12 @@ summary { cursor: pointer; }
 .library-results-heading .result-count { margin-bottom: 0; }
 .library-sort { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; color: var(--muted); font-size: .86rem; }
 .library-sort select { min-height: 44px; padding: 0 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font-size: 16px; }
-.browse-applied:not([hidden]), .browse-pages:not([hidden]) { display: flex; align-items: center; gap: 7px; margin-bottom: 10px; }
-.browse-applied { flex-wrap: wrap; }
+.browse-applied:not([hidden]), .browse-pages:not([hidden]) { display: flex; align-items: center; gap: 7px; }
+.browse-applied { flex-wrap: wrap; margin-bottom: 10px; }
 .browse-applied .text-button, .browse-pages { font-size: .86rem; }
 .browse-all-search { margin-left: auto; }
-.browse-pages { justify-content: flex-end; }
-.browse-pages .button { padding: 0 9px; min-height: 35px; }
+.browse-pages { justify-content: flex-end; margin-top: 12px; }
+.browse-pages .button { padding: 0 9px; }
 .browse-pages .button:disabled { opacity: .55; cursor: default; }
 .empty { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 40px 18px; text-align: center; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); }
 .empty > .icon { width: 34px; height: 34px; color: #56775d; margin-bottom: 4px; }

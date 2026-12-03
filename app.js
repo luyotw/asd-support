@@ -95,7 +95,7 @@ const browseScopes = {
   search: { title: "全站搜尋", all: "全部文章", items: articles, intro: `一起搜尋${guideTitle}與資源專區。` },
 };
 const siteTagCounts = countBrowseTags(browseScopes.search.items);
-const browsePageSize = 6;
+const browsePageSize = 10;
 const searchIndex = new Map();
 const compactBrowse = globalThis.matchMedia?.("(max-width: 880px)");
 const newBrowseState = (sort = "topic") => ({ topic: "", tag: "", query: "", sort, page: 1 });
@@ -744,8 +744,8 @@ function browsePage(page) {
             </label>
           </div>
           <div class="browse-applied" id="browse-applied" hidden></div>
-          <nav class="browse-pages" id="browse-pages" aria-label="文章分頁" hidden></nav>
           <div id="results"></div>
+          <nav class="browse-pages" id="browse-pages" aria-label="文章分頁" hidden></nav>
         </section>
       </div>
     </div>`);
