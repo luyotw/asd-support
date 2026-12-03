@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -4888,6 +4888,85 @@
         "comfortable-friendships"
       ],
       "permission": "以獨立文字概述公開家庭經歷，省略孩子姓名，署名並附原文連結。"
+    },
+    {
+      "id": "resource-assessment-new-taipei-11601",
+      "title": "新北市 116 年 01 梯次身心障礙學生鑑定安置工作時程及注意事項",
+      "url": "https://sec.ntpc.edu.tw/p/405-1004-13960%2Cc947.php",
+      "authors": "新北市政府教育局、新北市特殊教育資訊網",
+      "date": "2026-12-03 勘誤",
+      "audience": "新北市 11601 梯次學前入小一及高級中等以下各階段相關案件。",
+      "readScope": "官方勘誤公告及勘誤版 PDF 第 1–2、6、8、10、12 頁。",
+      "reason": "確認國教派案期間、學前入小一一般案書面審議及申復時間、學校寄發在家教育案資料，以及重鑑研判不符身分時採書審的送件方式。",
+      "checked": "2026-12-04",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-taoyuan-115-2",
+      "title": "桃園市特殊教育智慧系統｜115-2 優先入園鑑定安置",
+      "url": "https://interspec.tyc.edu.tw/",
+      "authors": "桃園市政府、桃園市身心障礙學生鑑定中心",
+      "date": "2026-11-06 未入園表件公告",
+      "audience": "未入園幼兒申請桃園市 116 學年度優先入園。",
+      "readScope": "115-2 未入園公告正文、申請表及可安置學校名單附件。另核對正式計畫、家長入口與學前鑑定工作時程。",
+      "relatedUrls": [
+        "https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17528/115-2%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92%E7%94%B3%E8%AB%8B%E8%A1%A8%28%E6%9C%AA%E5%85%A5%E5%9C%92%29.docx",
+        "https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17528/116%E5%AD%B8%E5%B9%B4%E5%8F%AF%E5%AE%89%E7%BD%AE%E5%AD%B8%E6%A0%A1%E5%90%8D%E5%96%AE.pdf",
+        "https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17467/%E6%A1%83%E5%9C%92%E5%B8%82115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AD%B8%E5%89%8D%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E5%B9%BC%E5%85%92%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%28%E6%AD%A3%E5%BC%8F%E7%89%88%29.pdf",
+        "https://interspec.tyc.edu.tw/OuterToddlers/Apple",
+        "https://interspec.tyc.edu.tw/OuterPreschoolEdu/WorkSchedule"
+      ],
+      "reason": "原監測入口回傳 403，改連智慧系統。確認受理日期與線上或紙本管道，實際安置依園所缺額。表件公告列線上截止 16:00，系統時程及家長入口列 23:59。正式計畫寫居住本市且出生區間自民國 109/9/2 起，家長入口寫設籍本市且自 110/9/2 起；表件列非設籍者需附居住或工作證明。時間、資格及紙本收件時段待承辦確認。",
+      "checked": "2026-12-04",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-miaoli-116-preschool",
+      "title": "苗栗縣 116 學年度學前特殊教育幼兒優先入園鑑定安置實施計畫",
+      "url": "https://spc.mlc.edu.tw/?p=13241",
+      "authors": "苗栗縣政府教育處、苗栗市福星國小特殊教育資源中心",
+      "date": "2026-10-13 公告",
+      "audience": "苗栗縣 116 學年度符合計畫年齡及特教需求，或經鑑輔會核准暫緩入學的幼兒。",
+      "readScope": "官方公告與計畫附件的安置原則、申請方式，及附件 1、2、4。",
+      "reason": "確認網站與計畫可讀，原收件日期不變。原文允許郵寄，郵戳為準，並區分必填的兩份表與委託出席時使用的委託書。實際缺額依安置分發會議當日公告。",
+      "checked": "2026-12-04",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-kaohsiung-115-2-review",
+      "title": "高雄市 115 學年度第 2 次學前教育階段鑑定安置複審會議時程及配合事項",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=815",
+      "authors": "高雄市身心障礙學生鑑定中心",
+      "date": "2026-12-03 公告及修正",
+      "audience": "高雄市 115 學年度第 2 次學前鑑定安置已進入複審的案件。",
+      "readScope": "公告與修正、附件 1 匿名時程及附件 2 會議通知暨委託書。",
+      "reason": "確認會議分場日期、與會方式和委託程序。只整理共通會議資訊，省略個案資料。公告未提供新申請期限或安置名額。",
+      "checked": "2026-12-04",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
     }
   ],
   "lastResearchRound": "2026-12-03-friendship-parent-experience"
