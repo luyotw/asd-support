@@ -264,7 +264,7 @@ Rhythmic Relating原文屬Hypothesis and Theory類型；S30亦含研究整合與
 | caregiver-start-counseling | S47、S194、S200 | 分開詢問成人個別諮商與親職諮詢。臺灣訪談呈現求助條件，涵蓋不同管道。 |
 | caregiver-after-asd-diagnosis | S202–S208 | 診斷後的自責與反覆回想。臺灣家長經驗、Aspect 自我關懷、研究回顧及小型團體研究分別標示適用範圍。回應念頭的話為編輯示例。 |
 | prevent-problematic-screen-use | S171、S195、S197 | 分開溝通、學校與休閒用途，從一段要保留的作息開始。動機模型與家長回報不作預防療效證據。 |
-| respond-to-problematic-screen-use | S195–S197、S212 | 觀察媒體使用對生活的影響、安排收尾與評估。遊戲障礙的名詞連至 WHO。 |
+| respond-to-problematic-screen-use | S195–S197、S212、S217–S218 | 觀察媒體使用對生活的影響、安排收尾與評估。遊戲障礙的名詞連至 WHO。家長經驗限臺灣親師合作個案與馬爾他家長訪談。 |
 | when-child-hits-family | S24、S101、S209–S211 | 家中動手時的安全、臺灣求助與未滿 2 歲的兒科或早療諮詢。S101 限早期發展評估方向，S24 限事後理解需求。 |
 | when-to-consider-child-psychotherapy | S101、S194、S198、S201、S213 | 自閉症兒少個別或團體的人際練習，以及焦慮治療。臺灣 PEERS 為小型青少年試驗且由跨專業團隊帶領；CBT 綜整限焦慮。 |
 | choose-autism-informed-psychologist | S194、S198、S199、S201 | 依人際、焦慮等目標詢問 ASD 經驗、個別與團體形式、溝通調整及回看方式。附衛福部醫事登記查詢。 |

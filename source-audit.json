@@ -4826,7 +4826,49 @@
         "early-intervention-selective-eating"
       ],
       "permission": "以獨立文字概述已查核的實務建議，署名並附原文連結。"
+    },
+    {
+      "id": "S217",
+      "title": "國小資源班教師實施正向行為支持之個案研究",
+      "url": "https://irlib.ntunhs.edu.tw/handle/987654321/9137",
+      "authors": "陳涵芸",
+      "date": "2023",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-screen-use-parent-experiences",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣一位自閉症國小學生、家長及校內教師。個案另有 ADHD。",
+      "readScope": "校方典藏頁摘要與全文第 87–88、97–98 頁，採教師觀察及母親訪談。",
+      "sections": "第四章「其他介入」及「二、家長習慣用 3C 來安撫小魚的情緒」。",
+      "reason": "家庭使用 3C 的情境由老師回述，媽媽在訪談親自談到把學校觀察帶到原有門診。屬單一個案，門診片段記錄的是孩子整體近況。",
+      "taiwanSource": true,
+      "currency": "可用（限這個家庭當時的經過）。",
+      "articles": [
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "校方典藏標示保留權利。以獨立文字概述案例經過，省略可辨識資訊，署名並附典藏頁連結。"
+    },
+    {
+      "id": "S218",
+      "title": "The role of screen-based media in the development and maintenance of peer relationships in adolescents with and without autism spectrum conditions in Malta",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10054029/",
+      "authors": "Alexia Zammit",
+      "date": "2018",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-screen-use-parent-experiences",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "馬爾他自閉症及非自閉症青少年和家長。本文只取自閉症青少年組的一位家長。",
+      "readScope": "UCL 典藏頁摘要及論文第 4.3.2 節 Restrictive control and non-technology time。",
+      "sections": "一位家長對關掉設備、女兒重新開機及後來採用時段表的回顧。",
+      "reason": "單次質性訪談中的個人主觀回報，並未在此段量測使用時數或生活功能的改變。",
+      "taiwanSource": false,
+      "currency": "可用（限家長的回顧）。",
+      "articles": [
+        "respond-to-problematic-screen-use"
+      ],
+      "permission": "UCL 典藏可公開閱讀。以獨立文字概述個案經驗，署名並附典藏頁連結。"
     }
   ],
-  "lastResearchRound": "2026-12-03-selective-eating-at-home"
+  "lastResearchRound": "2026-12-03-screen-use-parent-experiences"
 }

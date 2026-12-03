@@ -4262,6 +4262,50 @@
       "currencyStatus": "usable",
       "currencyEvidence": "原文列 2027 年 3 月複查。採用範圍為居家用餐的共識建議，進食吞嚥與營養疑慮依個別評估。",
       "sourceAudience": "有食物選擇困難的自閉症孩子及其照顧者。"
+    },
+    "chen-taiwan-school-family-screen-use": {
+      "name": "臺灣家長與老師談手機收尾和回診",
+      "originalTitle": "國小資源班教師實施正向行為支持之個案研究",
+      "authors": "陳涵芸",
+      "publisher": "國立臺北護理健康大學",
+      "version": "2023",
+      "checked": "2026-12-03",
+      "description": "碩士論文記錄一位自閉症國小學生的親師合作，含老師對手機使用的觀察及媽媽的回診經驗。",
+      "rights": "星泊以獨立文字概述個案經過，署名並附原文連結。",
+      "attribution": "陳涵芸，《國小資源班教師實施正向行為支持之個案研究》（國立臺北護理健康大學，2023）。",
+      "url": "https://irlib.ntunhs.edu.tw/handle/987654321/9137",
+      "scope": "asd",
+      "scopeEvidence": "摘要及結果章明確記錄一位也有 ADHD 的自閉症國小學生及其家庭與老師。",
+      "scopeChecked": "2026-12-03",
+      "auditId": "S217",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "論文第 87–88、97–98 頁，限手機使用和親師討論，以及媽媽帶在校觀察回診的經過。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "臺灣一個家庭的訪談與老師觀察，適用於描述當時的處境及家長實際做法。",
+      "sourceAudience": "臺灣一位自閉症國小學生、家長及校內教師。"
+    },
+    "zammit-autistic-teen-screen-schedule": {
+      "name": "馬爾他家長談自閉症青少年的螢幕作息",
+      "originalTitle": "The role of screen-based media in the development and maintenance of peer relationships in adolescents with and without autism spectrum conditions in Malta",
+      "authors": "Alexia Zammit",
+      "publisher": "University College London",
+      "version": "2018",
+      "checked": "2026-12-03",
+      "description": "博士論文訪談中，一位家長描述從直接關掉設備，到採用螢幕使用時段的家庭經驗。",
+      "rights": "星泊以獨立文字概述家長經驗，署名並附原文連結。",
+      "attribution": "Alexia Zammit，University College London 博士論文（2018），家長訪談結果第 4.3.2 節。",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10054029/",
+      "scope": "asd",
+      "scopeEvidence": "研究比較自閉症與非自閉症青少年及其家長，本文只使用自閉症青少年家長的訪談。",
+      "scopeChecked": "2026-12-03",
+      "auditId": "S218",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "第 4.3.2 節 Restrictive control and non-technology time，限一位家長自述改用時段表的經過。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "個別家長回顧。原文在此段只記錄家長感受，沒有提供變更前後的睡眠、上學或螢幕時間資料。",
+      "sourceAudience": "居住在馬爾他的自閉症青少年及其家長，本文限其中一個家庭。"
     }
   },
   "articles": [
@@ -13479,7 +13523,7 @@
       "ageBasis": "editorial-context",
       "ageNote": "6–17 歲是家長和孩子一起回顧作息與求助的情境分組。原研究包含不同年齡、量表與用途；年齡標示不等於診斷條件。",
       "reviewChecked": "2026-12-03",
-      "reviewScope": "自閉症兒少的媒體使用、生活功能與活動轉換。問題、訊息和收尾示例為供家庭討論的原創例子。",
+      "reviewScope": "自閉症兒少的媒體使用、生活功能與活動轉換。家長經驗限公開研究中的個案，問題、訊息和收尾示例為星泊編寫。",
       "sections": [
         {
           "heading": "看日常受影響的程度和頻率",
@@ -13532,6 +13576,25 @@
               "text": "美國兒科學會的家長衛教中，發展行為兒科醫師 Jenny Radesky 建議用看得到剩餘時間的提示，協助自閉症孩子理解 3C 使用何時結束。"
             }
           ]
+        },
+        {
+          "heading": "家長經驗分享",
+          "experiences": [
+            {
+              "id": "chen-taiwan-school-family-screen-use",
+              "title": "收起手機後，孩子很難接著做別的事",
+              "preview": "臺灣一位國小資源班老師和媽媽一起談過，手機收起來後，孩子還能做什麼。",
+              "text": "陳涵芸 2023 年的臺灣個案研究裡，老師提到，孩子心情難以平復時，家人會讓他玩手機或電腦遊戲。老師和媽媽討論過用親子閱讀等活動接替，但在家很難實行。媽媽也在訪談中說，孩子原本就在兒童心智科回診，她會把老師整理的在校觀察帶去和醫師談孩子的近況。",
+              "section": "第 87–88、97–98 頁，老師對家庭用手機的觀察、親師討論，以及媽媽自述如何帶在校紀錄回診。"
+            },
+            {
+              "id": "zammit-autistic-teen-screen-schedule",
+              "title": "家長試著把螢幕使用時段排進作息",
+              "preview": "家長直接關掉設備後，孩子會自己再打開。家裡後來試著先排好使用時段。",
+              "text": "在 Alexia Zammit 2018 年於馬爾他進行的研究訪談裡，一位自閉症青少年的家長說，以前覺得孩子看夠了，就關掉電視或電腦，卻發現孩子會自己再打開。後來家長依建議試用時段表，事先排好什麼時候能用。這位家長回想，時段表對這一家人有幫助。",
+              "section": "第 4.3.2 節 Restrictive control and non-technology time，家長自述改用時段表及對家庭的幫助。"
+            }
+          ]
         }
       ],
       "relatedArticles": [
@@ -13566,7 +13629,9 @@
         "兒童心智科",
         "拒學",
         "遊戲",
-        "手機"
+        "手機",
+        "親師合作",
+        "回診"
       ]
     },
     {
