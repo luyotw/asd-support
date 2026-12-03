@@ -4306,6 +4306,28 @@
       "currencyStatus": "usable",
       "currencyEvidence": "個別家長回顧。原文在此段只記錄家長感受，沒有提供變更前後的睡眠、上學或螢幕時間資料。",
       "sourceAudience": "居住在馬爾他的自閉症青少年及其家長，本文限其中一個家庭。"
+    },
+    "parent-taiwan-shared-activities-friendship": {
+      "name": "澐媽談三個家庭陪孩子一起活動的經驗",
+      "originalTitle": "帶著孩子交到陪伴一輩子的朋友",
+      "authors": "澐媽",
+      "publisher": "未來親子",
+      "version": "2016-02-26",
+      "checked": "2026-12-03",
+      "description": "臺灣家長回顧孩子如何從大人陪著參加共同活動，到青少年時自己和朋友約出門。",
+      "rights": "星泊以獨立文字概述作者的家庭經驗，署名並附原文連結。",
+      "attribution": "澐媽，《帶著孩子交到陪伴一輩子的朋友》（未來親子，2016-02-26）。",
+      "url": "https://futureparenting.cwgv.com.tw/family/content/index/2854",
+      "scope": "asd",
+      "scopeEvidence": "作者明確說明自己的孩子是自閉症，並回顧三個家庭安排共同活動的經過。",
+      "scopeChecked": "2026-12-03",
+      "auditId": "S219",
+      "reuseStatus": "attributed-summary",
+      "reviewChecked": "2026-12-03",
+      "reviewScope": "限作者家中與另外兩個家庭共同活動、初期相處的困難，以及後來孩子自行邀約的回顧。",
+      "currencyStatus": "usable",
+      "currencyEvidence": "可用作作者回顧的家庭經驗。",
+      "sourceAudience": "臺灣自閉症孩子的母親自述。"
     }
   },
   "articles": [
@@ -6516,11 +6538,11 @@
           "heading": "家長經驗分享",
           "experiences": [
             {
-              "id": "parent-malaysia-playdates",
-              "title": "想約一起玩，先遇到的是聯絡和時間問題",
-              "preview": "馬來西亞一位受訪家長想約孩子的同伴見面，兩家人的時間卻搭不上。",
-              "text": "另一位家長說，她認得住附近的孩子，跟對方的父母卻不熟，開口邀約讓她猶豫。兩位家長談的是安排見面的門檻。",
-              "section": "Results，家長訪談的邀約與時間安排。"
+              "id": "parent-taiwan-shared-activities-friendship",
+              "title": "從一起看展，到孩子自己約出門",
+              "preview": "孩子小時候還沒有熟到會約出門的同伴，澐媽便和另外兩個家庭找機會讓孩子一起活動。",
+              "text": "澐媽在《未來親子》回憶，三個家庭有時約去看展，有時讓孩子一起上機器人課。剛開始孩子相處有摩擦，大人得在旁幫忙。這樣一起活動了幾年，到了青少年時期，孩子們已經會自己約出門。",
+              "section": "作者回顧三個家庭安排共同活動、起初的相處情況，以及孩子長大後自行邀約的經驗。"
             }
           ]
         }

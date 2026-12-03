@@ -3200,7 +3200,6 @@
       "reason": "使用星泊自行撰寫的事實摘要並連回原文；限所列家長經歷、質性訪談或公開個案。",
       "currency": "個案經驗限當時情況，制度資訊以文章所列當期官方公告為準。",
       "articles": [
-        "comfortable-friendships",
         "choose-parent-support"
       ],
       "taiwanSource": false
@@ -4868,7 +4867,28 @@
         "respond-to-problematic-screen-use"
       ],
       "permission": "UCL 典藏可公開閱讀。以獨立文字概述個案經驗，署名並附典藏頁連結。"
+    },
+    {
+      "id": "S219",
+      "title": "帶著孩子交到陪伴一輩子的朋友",
+      "url": "https://futureparenting.cwgv.com.tw/family/content/index/2854",
+      "authors": "澐媽",
+      "date": "2016-02-26",
+      "checked": "2026-12-03",
+      "researchRound": "2026-12-03-friendship-parent-experience",
+      "scope": "asd",
+      "decision": "source-note",
+      "audience": "臺灣自閉症孩子的母親自述。",
+      "readScope": "《未來親子》公開刊登的作者原文。限三個家庭一起安排活動，以及孩子後來自己邀約的經過。",
+      "sections": "作者回顧自己孩子從幼兒園到青少年時期的三段文字。",
+      "reason": "家長交代活動安排、初期摩擦及數年後的變化。限這幾個家庭的經驗，不能推論共同活動的交友效果。",
+      "taiwanSource": true,
+      "currency": "可用（限作者回顧的經歷）。",
+      "articles": [
+        "comfortable-friendships"
+      ],
+      "permission": "以獨立文字概述公開家庭經歷，省略孩子姓名，署名並附原文連結。"
     }
   ],
-  "lastResearchRound": "2026-12-03-screen-use-parent-experiences"
+  "lastResearchRound": "2026-12-03-friendship-parent-experience"
 }
