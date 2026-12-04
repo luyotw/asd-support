@@ -105,6 +105,46 @@ class ResourceMonitorTest(unittest.TestCase):
                 self.assertEqual("歐噴公告索引" in joined, not unavailable)
                 self.assertEqual(updated["sources"][document.key]["snapshot"]["hash"], "updated")
 
+    def test_openfun_skips_only_exact_notice_pages_with_usable_content(self):
+        article = monitor.ASSESSMENT
+        covered = monitor.Source(article, "已有本文", "https://example.org/news/1", daily=True)
+        incomplete = monitor.Source(article, "日期見附件", "https://example.org/news/2", daily=True)
+        different_url = monitor.Source(article, "其他來源", "https://example.org/news/3", daily=True)
+        file = monitor.Source(article, "附件", "https://example.org/dates.pdf", daily=True)
+        index = monitor.Source(article, "公告入口", "https://example.org/news", daily=True, index=True)
+        records = {
+            name: {"article": article, "url": source.url, "title": "鑑定安置公告",
+                   "revision": None, "seen_on": "2026-12-07", "details_available": source != incomplete}
+            for name, source in (("covered", covered), ("incomplete", incomplete), ("file", file), ("index", index))
+        }
+        sources = [covered, incomplete, different_url, file, index]
+        with (patch.object(monitor, "sources_from_catalog", return_value=sources),
+              patch.object(monitor, "openfun_records", side_effect=[records, URLError("offline")]),
+              patch.object(monitor, "fetch", return_value=({"kind": "document", "hash": "test"}, None)) as fetch,
+              patch.dict(os.environ, {"OPENFUN_API_TOKEN": "dummy"})):
+            first, report = monitor.scan({}, {}, date(2026, 12, 7))
+            self.assertCountEqual([call.args[0] for call in fetch.call_args_list], sources[1:])
+            self.assertEqual(report["covered_by_openfun"], 1)
+            fetch.reset_mock()
+            _, fallback = monitor.scan({}, first, date(2026, 12, 8))
+            self.assertCountEqual([call.args[0] for call in fetch.call_args_list], sources)
+            self.assertEqual(fallback["covered_by_openfun"], 0)
+
+    def test_openfun_content_detects_changes_and_attachment_only_notices(self):
+        original = {"published_time": "2026-12-07T10:00:00+08:00", "attachments": [],
+                    "content_text": "設籍本市的特教需求幼兒自 2026 年 12 月 8 日起可到戶籍地學校申請。"}
+        before, usable = monitor.openfun_notice_content(original)
+        self.assertTrue(usable)
+        after, usable = monitor.openfun_notice_content({**original, "content_text": original["content_text"].replace("8 日", "9 日")})
+        self.assertTrue(usable)
+        self.assertNotEqual(before, after)
+        attachment_only = {**original, "content_text": original["content_text"] + "報名期限詳如附件。"}
+        self.assertFalse(monitor.openfun_notice_content(attachment_only)[1])
+        no_dates = {**original, "content_text": "設籍本市的特教需求幼兒可申請 116 學年度的鑑定與安置。"}
+        self.assertFalse(monitor.openfun_notice_content(no_dates)[1])
+        self.assertFalse(monitor.openfun_notice_content({**original, "published_time": None})[1])
+        self.assertFalse(monitor.openfun_notice_content({**original, "attachments": None})[1])
+
     def test_issue_creation_can_resume_after_the_final_state_save_fails(self):
         saved = {"version": 1, "sources": {}, "pending": {
             "date": "2026-12-03", "run_url": "https://github.com/starharbor/example/actions/runs/1",

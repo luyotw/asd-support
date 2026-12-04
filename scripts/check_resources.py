@@ -52,6 +52,11 @@ POLICY_FACT = re.compile(
     r"\d{1,2}\s*月\s*\d{1,2}\s*日|\d{1,2}\s*歲|開放報名|報名截止|額滿)"
 )
 DOCUMENT = re.compile(r"\.(?:pdf|docx?|od[st]|xlsx?|pptx?|zip)$|download\.ashx$|files\.php$", re.I)
+NOTICE_DATE_OR_AMOUNT = re.compile(
+    r"\d{1,2}\s*月\s*\d{1,2}\s*日|\d{2,4}[-/.]\d{1,2}[-/.]\d{1,2}"
+    r"|\b\d{1,2}/\d{1,2}\b|\d[\d,]*\s*(?:元|點)"
+)
+ATTACHMENT_DETAILS = re.compile(r"(?:期限|日期|資格|額度|時程|補助方式|報名方式).{0,15}(?:詳[如見]|參閱).{0,12}(?:附件|簡章)|(?:詳[如見]|參閱)\s*[：:]?\s*(?:附件|簡章)")
 
 
 @dataclass(frozen=True)
@@ -255,6 +260,30 @@ def change_for(source, old, new, *, indexed_urls=frozenset()):
     return lines
 
 
+def openfun_notice_content(record):
+    text = record.get("content_text")
+    attachments = record.get("attachments")
+    if not isinstance(text, str) or not isinstance(attachments, list):
+        return None, False
+    text = normalize(text)
+    if not text:
+        return None, False
+    dates = [record.get(field) for field in ("published_time", "modified_time")]
+    attachment_links = sorted(
+        (str(item.get("title") or ""), str(item.get("url") or ""))
+        for item in attachments if isinstance(item, dict)
+    )
+    fingerprint = digest(json.dumps([text, dates, attachment_links], ensure_ascii=False))
+    details_available = (
+        any(isinstance(value, str) and re.match(r"^\d{4}-\d{2}-\d{2}", value) for value in dates)
+        and len(text) >= 25
+        and bool(NOTICE_DATE_OR_AMOUNT.search(text))
+        and not ATTACHMENT_DETAILS.search(text)
+        and len(attachment_links) == len(attachments)
+    )
+    return fingerprint, details_available
+
+
 def openfun_records(token, today):
     cutoff = (today - timedelta(days=45)).isoformat()
     window = (today - timedelta(days=14)).isoformat()
@@ -263,7 +292,8 @@ def openfun_records(token, today):
         query = {
             "size": 100,
             "track_total_hits": True,
-            "_source": ["id", "title", "source_url", "published_time", "modified_time", "index_time"],
+            "_source": ["id", "title", "source_url", "published_time", "modified_time", "index_time",
+                        "content_text", "attachments"],
             "sort": [{"index_time": "asc"}, {"id.keyword": "asc"}],
             "query": {"bool": {
                 "must": [{"bool": {"should": [{"match_phrase": {"title": phrase}} for phrase in phrases],
@@ -291,9 +321,11 @@ def openfun_records(token, today):
                 url = canonical_url(record.get("source_url") or "")
                 if (url and record.get("title") and record.get("id")
                         and relevant_notice(article, normalize(record["title"]))):
+                    content_hash, details_available = openfun_notice_content(record)
                     result[f"{article} {record['id']}"] = {
                         "article": article, "url": url, "title": normalize(record["title"]),
                         "revision": record.get("modified_time"), "seen_on": today.isoformat(),
+                        "content_hash": content_hash, "details_available": details_available,
                     }
             if len(hits) < query["size"]:
                 break
@@ -313,18 +345,20 @@ def section_for(source, lines):
 def scan_openfun(past, today):
     token = os.environ.get("OPENFUN_API_TOKEN")
     if not token:
-        return past, "未設定，已檢查直接來源", [], {}
+        return past, "未設定，已檢查直接來源", [], {}, None
     try:
         records = openfun_records(token, today)
     except (URLError, OSError, ValueError, KeyError, TypeError) as exc:
-        return past, f"查詢失敗（{type(exc).__name__}），已保留上次歐噴檢查結果", [], {}
+        return past, f"查詢失敗（{type(exc).__name__}），已保留上次歐噴檢查結果", [], {}, None
 
     findings = []
     indexed_urls = {}
     if past is not None:
         for key, item in sorted(records.items()):
             old = past.get(key)
-            if old and all(old.get(field) == item[field] for field in ("title", "url", "revision")):
+            content_changed = (old and old.get("content_hash") and item.get("content_hash")
+                               and old["content_hash"] != item["content_hash"])
+            if old and not content_changed and all(old.get(field) == item[field] for field in ("title", "url", "revision")):
                 continue
             urls = indexed_urls.setdefault(item["article"], set())
             if item["url"] in urls:
@@ -333,18 +367,26 @@ def scan_openfun(past, today):
             source = Source(item["article"], "歐噴公告索引", item["url"])
             kind = "公告索引資料有變動" if old else "新索引到的相關公告"
             findings.append(section_for(source, [f"{kind}：{safe_title(item['title'])}"]))
-        cutoff = (today - timedelta(days=60)).isoformat()
-        records = {**{key: item for key, item in past.items() if item["seen_on"] >= cutoff}, **records}
-    return records, f"已檢查，保留 {len(records)} 筆近期待比對公告", findings, indexed_urls
+    cutoff = (today - timedelta(days=60)).isoformat()
+    baseline = {**{key: item for key, item in (past or {}).items() if item["seen_on"] >= cutoff}, **records}
+    return baseline, f"已檢查，保留 {len(baseline)} 筆近期待比對公告", findings, indexed_urls, records
+
+
+def covered_notice_pages(sources, records):
+    complete = {(item["article"], item["url"]) for item in records.values() if item.get("details_available")}
+    return {source.key for source in sources
+            if not source.index and not DOCUMENT.search(urlsplit(source.url).path)
+            and (source.article, source.url) in complete}
 
 
 def scan(catalog, state, today):
-    openfun_state, status, findings, indexed_urls = scan_openfun(state.get("openfun"), today)
+    openfun_state, status, findings, indexed_urls, records = scan_openfun(state.get("openfun"), today)
     monday = (today - timedelta(days=today.weekday())).isoformat()
     previous = state.get("sources", {})
     sources = sources_from_catalog(catalog)
-    selected = [source for source in sources
-                if source.daily or previous.get(source.key, {}).get("week") != monday]
+    due = [source for source in sources if source.daily or previous.get(source.key, {}).get("week") != monday]
+    covered = covered_notice_pages(due, records or {})
+    selected = [source for source in due if source.key not in covered]
     updated = {source.key: previous[source.key] for source in sources if source.key in previous}
     failures = []
     with ThreadPoolExecutor(max_workers=8) as workers:
@@ -373,7 +415,8 @@ def scan(catalog, state, today):
     next_state = {"version": 1, "sources": updated, "openfun": openfun_state}
     return next_state, {
         "checked": len(selected), "success": len(selected) - len(failures),
-        "failed": failures, "openfun": status, "findings": findings,
+        "failed": failures, "openfun": status, "openfun_ok": records is not None,
+        "covered_by_openfun": len(covered), "findings": findings,
     }
 
 

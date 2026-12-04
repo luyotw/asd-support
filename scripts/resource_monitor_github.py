@@ -111,15 +111,16 @@ def deliver_pending(repo, saved, sha):
 def publish(repo, work, today):
     report = json.loads((work / "report.json").read_text())
     state = json.loads((work / "git-state.json").read_text())
-    lines = [f"檢查 {report['checked']} 個來源，成功 {report['success']} 個。",
+    lines = [f"直接檢查 {report['checked']} 個來源，成功 {report['success']} 個。",
              f"歐噴公告索引：{report['openfun']}",
+             f"已從歐噴取得本文及日期線索，略過 {report['covered_by_openfun']} 個重複的公告頁請求。",
              f"待複查項目：{len(report['findings'])}。"]
     if report["failed"]:
         lines += ["", "這次無法讀取的來源", "", *(f"- {item}" for item in report["failed"])]
     with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as summary:
         summary.write("\n".join(lines) + "\n")
-    if report["success"] == 0:
-        raise RuntimeError("沒有任何直接來源檢查成功，保留上次監測基準")
+    if report["success"] == 0 and not report["openfun_ok"]:
+        raise RuntimeError("歐噴與直接來源均無成功結果，保留上次監測基準")
 
     if not state["exists"]:
         api(f"{repo}/git/refs", {"ref": f"refs/heads/{BRANCH}", "sha": os.environ["GITHUB_SHA"]}, "POST")
