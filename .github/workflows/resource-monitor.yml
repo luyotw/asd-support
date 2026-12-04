@@ -60,7 +60,7 @@ jobs:
           catalog = json.loads((ROOT / 'catalog.json').read_text(encoding='utf-8'))
           covered = covered_notice_pages(sources_from_catalog(catalog), records)
           message = (f'歐噴公告 API 查詢成功，取得 {len(records)} 筆待比對公告。'
-                     f'其中 {len(covered)} 個現有公告頁可直接用歐噴結果比對。')
+                     f'其中 {len(covered)} 個現有公告頁在歐噴有同網址的本文及日期線索。')
           print(message)
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
               summary.write(message + '\n')

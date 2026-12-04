@@ -113,8 +113,14 @@ def publish(repo, work, today):
     state = json.loads((work / "git-state.json").read_text())
     lines = [f"直接檢查 {report['checked']} 個來源，成功 {report['success']} 個。",
              f"歐噴公告索引：{report['openfun']}",
-             f"已從歐噴取得本文及日期線索，略過 {report['covered_by_openfun']} 個重複的公告頁請求。",
-             f"待複查項目：{len(report['findings'])}。"]
+             f"官方來源本次偵測到 {report['official_changes']} 個網址有相關變動。"]
+    if report["openfun_ok"]:
+        lines += [
+            f"已成功直查的公告頁中，{report['openfun_with_details']} 頁在歐噴亦有同網址的本文及日期線索。",
+            f"歐噴本次偵測到 {report['openfun_changes']} 個網址有相關變動，"
+            f"其中 {report['shared_changes']} 個網址兩邊都偵測到。",
+        ]
+    lines.append(f"待複查項目：{len(report['findings'])}。")
     if report["failed"]:
         lines += ["", "這次無法讀取的來源", "", *(f"- {item}" for item in report["failed"])]
     with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as summary:

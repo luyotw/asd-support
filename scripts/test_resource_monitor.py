@@ -64,7 +64,7 @@ class ResourceMonitorTest(unittest.TestCase):
         self.assertEqual(fetch.call_count, 3)
         self.assertEqual(len(resumed["findings"]), 1)
 
-    def test_openfun_first_with_official_fallback_and_attachment_monitoring(self):
+    def test_openfun_first_with_official_and_attachment_monitoring(self):
         index = monitor.Source(monitor.CARD, "公告清單", "https://example.org/news", index=True)
         document = monitor.Source(monitor.CARD, "公告附件", "https://example.org/terms.pdf")
         indexed_url = "https://example.org/news/1"
@@ -103,9 +103,12 @@ class ResourceMonitorTest(unittest.TestCase):
                 self.assertIn("愛心卡適用路線異動", joined)
                 self.assertIn("來源檔案內容或格式變動", joined)
                 self.assertEqual("歐噴公告索引" in joined, not unavailable)
+                self.assertEqual(report["official_changes"], 3)
+                self.assertEqual(report["openfun_changes"], 0 if unavailable else 1)
+                self.assertEqual(report["shared_changes"], 0 if unavailable else 1)
                 self.assertEqual(updated["sources"][document.key]["snapshot"]["hash"], "updated")
 
-    def test_openfun_skips_only_exact_notice_pages_with_usable_content(self):
+    def test_openfun_matches_count_without_skipping_official_checks(self):
         article = monitor.ASSESSMENT
         covered = monitor.Source(article, "已有本文", "https://example.org/news/1", daily=True)
         incomplete = monitor.Source(article, "日期見附件", "https://example.org/news/2", daily=True)
@@ -123,20 +126,20 @@ class ResourceMonitorTest(unittest.TestCase):
               patch.object(monitor, "fetch", return_value=({"kind": "document", "hash": "test"}, None)) as fetch,
               patch.dict(os.environ, {"OPENFUN_API_TOKEN": "dummy"})):
             first, report = monitor.scan({}, {"openfun": {}}, date(2026, 12, 7))
-            self.assertCountEqual([call.args[0] for call in fetch.call_args_list], sources[1:])
-            self.assertEqual(report["covered_by_openfun"], 1)
+            self.assertCountEqual([call.args[0] for call in fetch.call_args_list], sources)
+            self.assertEqual(report["openfun_with_details"], 1)
             fetch.reset_mock()
             _, fallback = monitor.scan({}, first, date(2026, 12, 8))
             self.assertCountEqual([call.args[0] for call in fetch.call_args_list], sources)
-            self.assertEqual(fallback["covered_by_openfun"], 0)
+            self.assertEqual(fallback["openfun_with_details"], 0)
 
-    def test_still_checks_the_official_page_while_seeding_openfun_content(self):
+    def test_official_page_updates_remain_visible_when_openfun_is_unchanged(self):
         source = monitor.Source(monitor.CARD, "公告", "https://example.org/card", daily=True)
         record = {"article": source.article, "url": source.url, "title": "愛心卡公告",
                   "revision": None, "seen_on": "2026-12-07", "details_available": True, "content_hash": "complete"}
         old_snapshot = {"kind": "document", "hash": "old"}
         previous = {"sources": {source.key: {"snapshot": old_snapshot}}}
-        for provider_history in (None, {"notice": {**record, "content_hash": None}}):
+        for provider_history in (None, {"notice": {**record, "content_hash": None}}, {"notice": record}):
             with (
                 self.subTest(provider_history=provider_history),
                 patch.object(monitor, "sources_from_catalog", return_value=[source]),
@@ -144,9 +147,12 @@ class ResourceMonitorTest(unittest.TestCase):
                 patch.object(monitor, "fetch", return_value=({"kind": "document", "hash": "new"}, None)),
                 patch.dict(os.environ, {"OPENFUN_API_TOKEN": "dummy"}),
             ):
-                _, report = monitor.scan({}, {**previous, "openfun": provider_history}, date(2026, 12, 7))
-                self.assertEqual(report["covered_by_openfun"], 0)
+                state, report = monitor.scan({}, {**previous, "openfun": provider_history}, date(2026, 12, 7))
+                self.assertEqual(report["openfun_with_details"], 1)
+                self.assertEqual(report["official_changes"], 1)
+                self.assertEqual(report["shared_changes"], 0)
                 self.assertEqual(len(report["findings"]), 1)
+                self.assertEqual(state["sources"][source.key]["snapshot"]["hash"], "new")
 
     def test_openfun_content_detects_changes_and_attachment_only_notices(self):
         original = {"published_time": "2026-12-07T10:00:00+08:00", "attachments": [],

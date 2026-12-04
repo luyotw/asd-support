@@ -237,13 +237,18 @@ def safe_title(title):
     return re.sub(r"[@<>\[\]`!#*_|]", "", normalize(title))[:180]
 
 
+def changed_index_entries(old, new):
+    return {url: title for url, title in new["entries"].items()
+            if old["entries"].get(url) != title}
+
+
 def change_for(source, old, new, *, indexed_urls=frozenset()):
     if old["kind"] == new["kind"] == "index":
         changes = [
             f"{'更新公告標題' if url in old['entries'] else '新出現在公告清單'}："
             f"{safe_title(title)} {public_link(url)}"
-            for url, title in sorted(new["entries"].items())
-            if url not in indexed_urls and old["entries"].get(url) != title
+            for url, title in sorted(changed_index_entries(old, new).items())
+            if url not in indexed_urls
         ]
         return changes
     if old.get("hash") == new.get("hash") and old["kind"] == new["kind"]:
@@ -380,21 +385,17 @@ def covered_notice_pages(sources, records):
 
 
 def scan(catalog, state, today):
-    previous_openfun = state.get("openfun")
-    openfun_state, status, findings, indexed_urls, records = scan_openfun(previous_openfun, today)
+    openfun_state, status, findings, indexed_urls, records = scan_openfun(state.get("openfun"), today)
     monday = (today - timedelta(days=today.weekday())).isoformat()
     previous = state.get("sources", {})
     sources = sources_from_catalog(catalog)
     due = [source for source in sources if source.daily or previous.get(source.key, {}).get("week") != monday]
-    comparable = {key: item for key, item in (records or {}).items()
-                  if previous_openfun is not None
-                  and (key not in previous_openfun or previous_openfun[key].get("content_hash"))}
-    covered = covered_notice_pages(due, comparable)
-    selected = [source for source in due if source.key not in covered]
     updated = {source.key: previous[source.key] for source in sources if source.key in previous}
     failures = []
+    checked_sources = []
+    official_changes = set()
     with ThreadPoolExecutor(max_workers=8) as workers:
-        for source, (snapshot, error) in zip(selected, workers.map(fetch, selected)):
+        for source, (snapshot, error) in zip(due, workers.map(fetch, due)):
             prior = previous.get(source.key, {})
             if error:
                 failures.append(f"{source.name}　{source.url}　{error}")
@@ -407,20 +408,27 @@ def scan(catalog, state, today):
                     findings.append(section_for(source, ["連續兩次檢查無法讀取，請人工確認連結或來源狀態"]))
                     updated[source.key]["error_reported"] = True
                 continue
+            checked_sources.append(source)
             if "snapshot" in prior:
                 old = prior["snapshot"]
                 lines = change_for(source, old, snapshot, indexed_urls=indexed_urls.get(source.article, ()))
                 if lines:
                     findings.append(section_for(source, lines))
                 if old["kind"] == snapshot["kind"] == "index":
+                    official_changes.update(changed_index_entries(old, snapshot))
                     snapshot["entries"] = {**old["entries"], **snapshot["entries"]}
+                elif lines:
+                    official_changes.add(source.url)
             updated[source.key] = {"snapshot": snapshot, "week": monday}
 
+    openfun_changes = {url for urls in indexed_urls.values() for url in urls}
     next_state = {"version": 1, "sources": updated, "openfun": openfun_state}
     return next_state, {
-        "checked": len(selected), "success": len(selected) - len(failures),
+        "checked": len(due), "success": len(checked_sources),
         "failed": failures, "openfun": status, "openfun_ok": records is not None,
-        "covered_by_openfun": len(covered), "findings": findings,
+        "openfun_with_details": len(covered_notice_pages(checked_sources, records or {})),
+        "official_changes": len(official_changes), "openfun_changes": len(openfun_changes),
+        "shared_changes": len(official_changes & openfun_changes), "findings": findings,
     }
 
 
