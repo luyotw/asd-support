@@ -911,10 +911,7 @@ function governmentNoticeTimeline(filters) {
       <p class="government-notice-credit">本頁部分公告資料由<a href="https://gov-radar.data.openfun.app/" target="_blank" rel="noopener noreferrer">歐噴資料庫「全政府公告」資料集</a>彙整提供。</p>
     </header>
     ${filters ? `${governmentNoticeFilterForm(filters)}
-      <div class="government-notice-results-bar">
-        <p class="government-notice-count" role="status" aria-atomic="true"></p>
-        <button type="button" class="text-button government-notice-clear" hidden>清除篩選</button>
-      </div>` : ""}
+      <button type="button" class="text-button government-notice-clear" hidden>清除篩選</button>` : ""}
     <div class="government-notice-results">${filters ? "" : governmentNoticeSections(governmentNoticeEntries({ view: "all" }))}</div>
     ${filters ? `<button type="button" class="button secondary government-notice-more" hidden>顯示更多</button>
       <div class="government-notice-empty" hidden>
@@ -944,7 +941,6 @@ function updateGovernmentNoticeUrl({ county, topic, view }) {
 function mountGovernmentNoticeFilters() {
   const form = app.querySelector(".government-notice-filters");
   const results = app.querySelector(".government-notice-results");
-  const count = app.querySelector(".government-notice-count");
   const clear = app.querySelector(".government-notice-clear");
   const more = app.querySelector(".government-notice-more");
   const empty = app.querySelector(".government-notice-empty");
@@ -963,17 +959,6 @@ function mountGovernmentNoticeFilters() {
     const olderYears = [...years].filter(year => year < currentYear);
     const earliestYear = olderYears[olderYearsShown - 1] ?? currentYear;
     const visibleEntries = entries.filter(({ date }) => date >= `${earliestYear}-01-01`);
-    if (!revealOlderYear) {
-      const announcements = new Set(entries.map(entry => entry.announcement));
-      const total = dateView ? `${entries.length} 個${dateView.label}` : `${announcements.size} 則公告`;
-      const details = [];
-      if (dateView) details.push("30 天內（含今天）");
-      if (view === "all") details.push(`${entries.length - announcements.size} 個重要日期`);
-      if (county && county !== "national" && [...announcements].some(item => item.area === "全國")) {
-        details.push("含全國公告");
-      }
-      count.innerHTML = `<strong>${total}</strong>${details.length ? ` · ${details.join(" · ")}` : ""}`;
-    }
     clear.hidden = !county && !topic && view === "all";
     more.hidden = olderYearsShown >= olderYears.length;
     empty.hidden = entries.length > 0;
