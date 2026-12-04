@@ -719,16 +719,19 @@ function browseTopicOptions(scope, filters, matching) {
   );
 }
 
+function governmentNoticeEntry() {
+  return `<a class="government-notice-entry" href="${pageHref(governmentNoticesPage)}">
+    <span class="government-notice-entry-icon">${icon("megaphone")}</span>
+    <span><strong>${governmentNoticesTitle}</strong><small>查看官方申請時程與資源異動</small></span>
+    ${icon("chevron")}
+  </a>`;
+}
+
 function browsePage(page) {
   const scope = page.split("/")[0];
   const { all, title, intro } = browseScopes[scope];
   const filters = browseStates[scope];
-  const noticeEntry = page === "resources" ? `<a class="government-notice-entry" href="${pageHref(governmentNoticesPage)}">
-    <span class="government-notice-entry-icon">${icon("megaphone")}</span>
-    <span><strong>${governmentNoticesTitle}</strong><small>查看官方申請時程與資源異動</small></span>
-    ${icon("chevron")}
-  </a>` : "";
-  const heading = `<div class="page-heading browse-hero"><div><h1>${title}</h1><p>${intro}</p></div>${photo("browse-photo")}</div>${noticeEntry}`;
+  const heading = `<div class="page-heading browse-hero"><div><h1>${title}</h1><p>${intro}</p></div>${photo("browse-photo")}</div>`;
   if (!app) {
     if (scope === "resources") {
       const active = page === scope ? "" : page.slice(10);
@@ -738,9 +741,9 @@ function browsePage(page) {
       }).join("");
       const groups = active ? [resourceGroupById[active]] : resourceGroups;
       return shell(scope, `${heading}<nav class="filter-chips static-topics" aria-label="資源主題">${links}</nav>
-        ${groups.map(group => `<section class="resource-group" aria-labelledby="resource-group-${group.id}">
+        ${groups.map((group, index) => `<section class="resource-group" aria-labelledby="resource-group-${group.id}">
           <div class="section-heading"><h2 id="resource-group-${group.id}">${group.label}</h2></div>
-          <div class="card-grid">${resourceArticles.filter(article => article.resource.group === group.id).map(article => articleCard(article, page)).join("")}</div>
+          <div class="card-grid">${!active && index === 0 ? governmentNoticeEntry() : ""}${resourceArticles.filter(article => article.resource.group === group.id).map(article => articleCard(article, page)).join("")}</div>
         </section>`).join("")}`);
     }
     return shell(scope, `${heading}<div class="card-grid">${sortBrowseArticles(guideArticles).map(article => articleCard(article, page)).join("")}</div>`);
@@ -1085,8 +1088,10 @@ function refreshBrowse() {
   app.querySelector("#browse-result-title").textContent = filters.topic || filters.tag || terms.length ? "篩選結果" : all;
   app.querySelector("#result-count").textContent = `${matches.length} 篇文章`;
   const results = matches.slice((filters.page - 1) * browsePageSize, filters.page * browsePageSize);
+  const noticeEntry = page === "resources" && filters.page === 1 && !filters.tag && !terms.length
+    ? governmentNoticeEntry() : "";
   app.querySelector("#results").innerHTML = results.length
-    ? `<div class="card-grid">${results.map(article => articleCard(article, page, filters.tag)).join("")}</div>`
+    ? `<div class="card-grid">${noticeEntry}${results.map(article => articleCard(article, page, filters.tag)).join("")}</div>`
     : `<div class="empty">${icon("search")}<h3>目前找不到符合的文章</h3><button class="button secondary" data-action="clear-browse">清除篩選</button></div>`;
   const pager = app.querySelector("#browse-pages");
   pager.hidden = pages === 1;

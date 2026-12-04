@@ -23,7 +23,7 @@ SUBSIDY = "early-intervention-subsidy"
 CARD = "county-disability-transit-cards"
 CST = "early-intervention-caregiver-skills-taiwan"
 TOPICS = {
-    ASSESSMENT: ("特教鑑定安置", ("鑑定安置", "鑑定與安置", "優先入園", "幼小轉銜", "暫緩入學", "入國小鑑定")),
+    ASSESSMENT: ("特教鑑定安置", ("鑑定", "優先入園", "幼小轉銜", "暫緩入學")),
     SUBSIDY: ("早療補助", ("早療補助", "早期療育費", "療育交通費", "療育費用補助", "療育及交通費")),
     CARD: ("愛心卡", ("愛心卡", "博愛卡", "愛心陪伴卡")),
     CST: ("照顧者訓練", ("WHO CST", "照顧者技巧訓練", "照顧者技能訓練")),
@@ -42,7 +42,7 @@ DAILY_INDEXES = (
     (CST, "自閉症基金會課程一覽", "https://www.fact.org.tw/booking/index"),
 )
 MAX_BYTES = 16 * 1024 * 1024
-EXCLUDED_NOTICE = re.compile(r"資優|名[冊單]|榜單|錄取結果|研習|培訓|教師甄選|徵才")
+EXCLUDED_NOTICE = re.compile(r"名[冊單]|榜單|錄取結果|研習|培訓|教師甄選|徵才")
 POLICY_TEXT = re.compile(r"資格|年齡|特殊教育|受理|截止|報名|招生|提報|送件|報到|鑑定|安置|幼兒園|"
                          r"補助|療育|照顧者|申請|交通|點數|額度|搭乘|核銷|兌換|身心障礙|新臺幣|CST", re.I)
 NOISE = re.compile(r"瀏覽人次|瀏覽次數|點閱率|點閱數|點閱次數|到訪人數|今日訪客|累計訪客|跳到主要內容")

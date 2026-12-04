@@ -47,6 +47,35 @@ class ResourceMonitorTest(unittest.TestCase):
         self.assertEqual(len(changed["findings"]), 1)
         self.assertEqual(repeated["findings"], [])
 
+    def test_assessment_tracks_gifted_application_notices(self):
+        titles = [
+            "國小一般智能資優學生鑑定簡章",
+            "學術性向資賦優異學生鑑定",
+            "學前優先入園申請時程",
+            "國小一般智能資優學生鑑定結果名冊",
+            "資賦優異學生鑑定研習活動",
+        ]
+        source = monitor.Source(monitor.ASSESSMENT, "範例", "https://example.org/news", index=True)
+        links = "".join(f'<a href="/{index}">{title}</a>' for index, title in enumerate(titles))
+        official = monitor.inspect_page(source, f"<main>{links}</main>".encode(), "text/html", source.url)
+        expected = {f"https://example.org/{index}": title for index, title in enumerate(titles[:3])}
+        self.assertEqual(official["entries"], expected)
+
+        def query(request):
+            clauses = json.loads(request.data)["query"]["bool"]["must"][0]["bool"]["should"]
+            terms = [clause["match_phrase"]["title"] for clause in clauses]
+            matches = [
+                {"_source": {"id": str(index), "source_url": f"https://example.org/{index}", "title": title}}
+                for index, title in enumerate(titles)
+                if any(term in title for term in terms)
+            ]
+            return json.dumps({"hits": {"hits": matches}}).encode(), "application/json", request.full_url
+
+        with patch.object(monitor, "read_response", side_effect=query):
+            records = monitor.openfun_records("test", date(2026, 12, 4))
+        self.assertTrue(all(record["article"] == monitor.ASSESSMENT for record in records.values()))
+        self.assertEqual({record["url"]: record["title"] for record in records.values()}, expected)
+
     def test_weekly_failure_preserves_the_good_snapshot(self):
         source = monitor.Source(monitor.SUBSIDY, "範例", "https://example.org/grant")
         old = {"kind": "document", "hash": "original"}
