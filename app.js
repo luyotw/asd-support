@@ -86,7 +86,6 @@ const governmentNoticeDateViews = {
   starts: { label: "開始日期", matches: milestone => /開始|開放申請|生效/.test(milestone.label) },
   deadlines: { label: "截止日期", matches: governmentNoticeDeadline },
 };
-const governmentNoticePageSize = 10;
 const taipeiCalendarDate = new Intl.DateTimeFormat("sv-SE", { dateStyle: "short", timeZone: "Asia/Taipei" });
 const navItems = [
   ["home", "home", "首頁"], ["library", "book", guideTitle, "指南"],
@@ -950,16 +949,21 @@ function mountGovernmentNoticeFilters() {
   const more = app.querySelector(".government-notice-more");
   const empty = app.querySelector(".government-notice-empty");
   const emptyAction = empty.querySelector("button");
-  let limit = governmentNoticePageSize;
+  let olderYearsShown = 0;
   const formValues = () => Object.fromEntries(new FormData(form));
 
-  function refresh(announce = true) {
+  function refresh(revealOlderYear = false) {
     const filters = formValues();
     const { county, topic, view } = filters;
     const dateView = governmentNoticeDateViews[view];
     const today = taipeiCalendarDate.format(new Date());
     const entries = governmentNoticeEntries(filters, today);
-    if (announce) {
+    const currentYear = today.slice(0, 4);
+    const years = new Set(entries.map(({ date }) => date.slice(0, 4)));
+    const olderYears = [...years].filter(year => year < currentYear);
+    const earliestYear = olderYears[olderYearsShown - 1] ?? currentYear;
+    const visibleEntries = entries.filter(({ date }) => date >= `${earliestYear}-01-01`);
+    if (!revealOlderYear) {
       const announcements = new Set(entries.map(entry => entry.announcement));
       const total = dateView ? `${entries.length} 個${dateView.label}` : `${announcements.size} 則公告`;
       const details = [];
@@ -971,17 +975,20 @@ function mountGovernmentNoticeFilters() {
       count.innerHTML = `<strong>${total}</strong>${details.length ? ` · ${details.join(" · ")}` : ""}`;
     }
     clear.hidden = !county && !topic && view === "all";
-    more.hidden = limit >= entries.length;
+    more.hidden = olderYearsShown >= olderYears.length;
     empty.hidden = entries.length > 0;
     empty.querySelector("h2").textContent = dateView
       ? `30 天內沒有符合的${dateView.label}`
       : "目前沒有符合的公告或日期";
     emptyAction.textContent = dateView ? "查看全部動態" : "清除篩選";
-    results.innerHTML = governmentNoticeSections(entries.slice(0, limit), view === "all" ? today : "");
+    results.innerHTML = governmentNoticeSections(visibleEntries, view === "all" ? today : "");
+    if (revealOlderYear) {
+      results.querySelector(`#government-notice-year-${earliestYear} + .government-notice-timeline a`)?.focus();
+    }
   }
 
   function apply() {
-    limit = governmentNoticePageSize;
+    olderYearsShown = 0;
     updateGovernmentNoticeUrl(formValues());
     refresh();
   }
@@ -1002,11 +1009,8 @@ function mountGovernmentNoticeFilters() {
   clear.addEventListener("click", () => clearFilters());
   emptyAction.addEventListener("click", () => clearFilters(Boolean(governmentNoticeDateViews[form.elements.view.value])));
   more.addEventListener("click", () => {
-    const firstNewIndex = limit;
-    limit += governmentNoticePageSize;
-    refresh(false);
-    const rows = results.querySelectorAll(".government-notice-row:not(.government-notice-today)");
-    rows[firstNewIndex]?.querySelector("a")?.focus();
+    olderYearsShown += 1;
+    refresh(true);
   });
   refresh();
 }
