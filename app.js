@@ -70,7 +70,24 @@ const brandSubtitle = `ASD ${handbookTitle}`;
 const guideTitle = "成長指南";
 const governmentNoticesPage = "resources/announcements";
 const governmentNoticesTitle = "政府公告彙整";
-const governmentNoticesDescription = "追蹤特教鑑定、早療補助和愛心卡的公告與重要日期。";
+const governmentNoticesDescription = "追蹤特教鑑定、補助和愛心卡的公告與重要日期。";
+const governmentNoticeRegions = {
+  北部: { keelung: "基隆市", taipei: "臺北市", "new-taipei": "新北市", taoyuan: "桃園市",
+    "hsinchu-city": "新竹市", "hsinchu-county": "新竹縣" },
+  中部: { miaoli: "苗栗縣", taichung: "臺中市", changhua: "彰化縣", nantou: "南投縣", yunlin: "雲林縣" },
+  南部: { "chiayi-city": "嘉義市", "chiayi-county": "嘉義縣", tainan: "臺南市", kaohsiung: "高雄市", pingtung: "屏東縣" },
+  東部: { yilan: "宜蘭縣", hualien: "花蓮縣", taitung: "臺東縣" },
+  離島: { penghu: "澎湖縣", kinmen: "金門縣", lienchiang: "連江縣" },
+};
+const governmentNoticeCounties = Object.assign({ national: "全國" }, ...Object.values(governmentNoticeRegions));
+const governmentNoticeTopics = { "special-education": "特教鑑定", subsidy: "補助", "transit-card": "愛心卡" };
+const governmentNoticeViews = { all: "全部動態", starts: "即將開始", deadlines: "即將截止", notices: "只看公告" };
+const governmentNoticeDateViews = {
+  starts: { label: "開始日期", matches: milestone => /開始|開放申請|生效/.test(milestone.label) },
+  deadlines: { label: "截止日期", matches: governmentNoticeDeadline },
+};
+const governmentNoticePageSize = 10;
+const taipeiCalendarDate = new Intl.DateTimeFormat("sv-SE", { dateStyle: "short", timeZone: "Asia/Taipei" });
 const navItems = [
   ["home", "home", "首頁"], ["library", "book", guideTitle, "指南"],
   ["resources", "folder", "資源專區", "資源"], ["saved", "bookmark", "收藏"],
@@ -759,6 +776,14 @@ function browsePage(page) {
     </div>`);
 }
 
+function governmentNoticeTopic(topic) {
+  return topic.endsWith("補助") ? "補助" : topic;
+}
+
+function governmentNoticeDeadline(milestone) {
+  return milestone.label.includes("截止") || milestone.title.includes("截止");
+}
+
 function governmentNoticeRow({ date, announcement, milestone }) {
   const dateText = `<time datetime="${date}">${date.slice(5).replace("-", "/")}</time>`;
   if (!announcement) {
@@ -767,16 +792,18 @@ function governmentNoticeRow({ date, announcement, milestone }) {
     </li>`;
   }
   const officialUrl = escapeMarkup(announcement.url);
+  const topic = governmentNoticeTopic(announcement.topic);
   if (milestone) {
-    return `<li class="government-notice-row government-notice-milestone${milestone.label === "截止" ? " government-notice-deadline" : ""}">
+    return `<li class="government-notice-row government-notice-milestone${governmentNoticeDeadline(milestone) ? " government-notice-deadline" : ""}">
       <span class="government-notice-date">${dateText}<small>${escapeMarkup(milestone.label)}</small></span>
       <a class="government-notice-key-date" href="${officialUrl}" target="_blank" rel="noopener noreferrer">
-        <span><strong>${escapeMarkup(milestone.title)}</strong><small>${escapeMarkup(milestone.detail)}</small></span>
+        <span><span class="government-notice-key-meta">${escapeMarkup([announcement.area, topic].join(" · "))}</span>
+          <strong>${escapeMarkup(milestone.title)}</strong><small>${escapeMarkup(milestone.detail)}</small></span>
         ${icon("external")}
       </a>
     </li>`;
   }
-  const { area, publisher, topic, title, summary, label, resourceId } = announcement;
+  const { area, publisher, title, summary, label, resourceId } = announcement;
   const resourcePage = `article/${resourceId}`;
   const county = articleById[resourceId].resource.countyJump && area !== "全國" ? `county-${area}` : "";
   const resourceUrl = county && siteBase?.protocol === "file:"
@@ -796,21 +823,87 @@ function governmentNoticeRow({ date, announcement, milestone }) {
   </li>`;
 }
 
-function governmentNoticeTimeline() {
-  const entries = governmentNotices.flatMap(announcement => [
-    { date: announcement.date, announcement },
-    ...announcement.dates.map(milestone => ({ date: milestone.date, announcement, milestone })),
-  ]);
-  if (app) {
-    const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Taipei", dateStyle: "short" }).format(new Date());
-    entries.unshift({ date: today });
+function governmentNoticeEntries({ county, topic, view }, today) {
+  const area = governmentNoticeCounties[county];
+  const topicLabel = governmentNoticeTopics[topic];
+  const matches = governmentNotices.filter(announcement =>
+    (!area || announcement.area === area || announcement.area === "全國") &&
+    (!topicLabel || governmentNoticeTopic(announcement.topic) === topicLabel));
+  const dateView = governmentNoticeDateViews[view];
+  if (dateView) {
+    const end = new Date(`${today}T00:00:00Z`);
+    end.setUTCDate(end.getUTCDate() + 29);
+    const cutoff = end.toISOString().slice(0, 10);
+    return matches.flatMap(announcement => announcement.dates
+      .filter(milestone => milestone.date >= today && milestone.date <= cutoff && dateView.matches(milestone))
+      .map(milestone => ({ date: milestone.date, announcement, milestone })))
+      .sort((first, second) => first.date.localeCompare(second.date));
+  }
+  const entries = matches.map(announcement => ({ date: announcement.date, announcement }));
+  if (view === "all") {
+    entries.push(...matches.flatMap(announcement => announcement.dates
+      .map(milestone => ({ date: milestone.date, announcement, milestone }))));
+  }
+  return entries.sort((first, second) => second.date.localeCompare(first.date));
+}
+
+function governmentNoticeSections(entries, today = "") {
+  if (today && entries[0]?.date >= today && entries.at(-1).date < today) {
+    const divide = entries.findIndex(entry => entry.date < today);
+    entries = [...entries.slice(0, divide), { date: today }, ...entries.slice(divide)];
   }
   const years = new Map();
-  for (const entry of entries.sort((first, second) => second.date.localeCompare(first.date))) {
+  for (const entry of entries) {
     const year = entry.date.slice(0, 4);
     if (!years.has(year)) years.set(year, []);
     years.get(year).push(entry);
   }
+  return [...years].map(([year, rows]) => `<section aria-labelledby="government-notice-year-${year}">
+    <h2 id="government-notice-year-${year}">${year} 年</h2>
+    <ol class="government-notice-timeline" role="list">${rows.map(governmentNoticeRow).join("")}</ol>
+  </section>`).join("");
+}
+
+function readGovernmentNoticeFilters(url) {
+  const params = browseParams(url);
+  const read = (name, values, fallback = "") => {
+    const value = params.get(name);
+    return Object.hasOwn(values, value) ? value : fallback;
+  };
+  return {
+    county: read("county", governmentNoticeCounties),
+    topic: read("topic", governmentNoticeTopics),
+    view: read("view", governmentNoticeViews, "all"),
+  };
+}
+
+function governmentNoticeFilterForm({ county, topic, view }) {
+  const options = (values, selected) => Object.entries(values).map(([id, label]) =>
+    `<option value="${id}"${id === selected ? " selected" : ""}>${label}</option>`).join("");
+  return `<form class="government-notice-filters" aria-label="篩選政府公告">
+    <div class="government-notice-pickers">
+      <label>縣市
+        <select name="county">
+          ${options({ "": "全部地區", national: "只看全國" }, county)}
+          ${Object.entries(governmentNoticeRegions).map(([region, values]) =>
+            `<optgroup label="${region}">${options(values, county)}</optgroup>`).join("")}
+        </select>
+      </label>
+      <label>主題
+        <select name="topic">${options({ "": "全部主題", ...governmentNoticeTopics }, topic)}</select>
+      </label>
+    </div>
+    <fieldset class="government-notice-views">
+      <legend class="sr-only">時間線顯示方式</legend>
+      <div class="government-notice-view-options">
+        ${Object.entries(governmentNoticeViews).map(([id, label]) =>
+          `<label><input class="sr-only" type="radio" name="view" value="${id}"${id === view ? " checked" : ""}><span>${label}</span></label>`).join("")}
+      </div>
+    </fieldset>
+  </form>`;
+}
+
+function governmentNoticeTimeline(filters) {
   return shell("resources", `<div class="government-notice-page">
     <a class="text-button back-link" href="${pageHref("resources")}">${icon("back")} 回資源專區</a>
     <header class="page-heading government-notice-heading">
@@ -818,11 +911,104 @@ function governmentNoticeTimeline() {
       <p>${governmentNoticesDescription}</p>
       <p class="government-notice-credit">本頁部分公告資料由<a href="https://gov-radar.data.openfun.app/" target="_blank" rel="noopener noreferrer">歐噴資料庫「全政府公告」資料集</a>彙整提供。</p>
     </header>
-    ${[...years].map(([year, rows]) => `<section aria-labelledby="government-notice-year-${year}">
-      <h2 id="government-notice-year-${year}">${year} 年</h2>
-      <ol class="government-notice-timeline" role="list">${rows.map(governmentNoticeRow).join("")}</ol>
-    </section>`).join("")}
+    ${filters ? `${governmentNoticeFilterForm(filters)}
+      <div class="government-notice-results-bar">
+        <p class="government-notice-count" role="status" aria-atomic="true"></p>
+        <button type="button" class="text-button government-notice-clear" hidden>清除篩選</button>
+      </div>` : ""}
+    <div class="government-notice-results">${filters ? "" : governmentNoticeSections(governmentNoticeEntries({ view: "all" }))}</div>
+    ${filters ? `<button type="button" class="button secondary government-notice-more" hidden>顯示更多</button>
+      <div class="government-notice-empty" hidden>
+        <h2></h2>
+        <button type="button" class="button secondary"></button>
+      </div>` : ""}
   </div>`);
+}
+
+function updateGovernmentNoticeUrl({ county, topic, view }) {
+  const url = new URL(location.href);
+  const hashQuery = url.hash.indexOf("?");
+  const useHash = url.protocol === "file:" || hashQuery !== -1;
+  const params = useHash ? new URLSearchParams(browseParams(url)) : url.searchParams;
+  for (const [name, value] of Object.entries({ county, topic, view: view === "all" ? "" : view })) {
+    if (value) params.set(name, value);
+    else params.delete(name);
+  }
+  if (useHash) {
+    const hashPath = hashQuery === -1 ? `#${governmentNoticesPage}` : url.hash.slice(0, hashQuery);
+    url.hash = `${hashPath}?${params}`;
+  }
+  if (url.href !== location.href) history.pushState(history.state, "", url);
+  renderedUrl = location.href;
+}
+
+function mountGovernmentNoticeFilters() {
+  const form = app.querySelector(".government-notice-filters");
+  const results = app.querySelector(".government-notice-results");
+  const count = app.querySelector(".government-notice-count");
+  const clear = app.querySelector(".government-notice-clear");
+  const more = app.querySelector(".government-notice-more");
+  const empty = app.querySelector(".government-notice-empty");
+  const emptyAction = empty.querySelector("button");
+  let limit = governmentNoticePageSize;
+  const formValues = () => Object.fromEntries(new FormData(form));
+
+  function refresh(announce = true) {
+    const filters = formValues();
+    const { county, topic, view } = filters;
+    const dateView = governmentNoticeDateViews[view];
+    const today = taipeiCalendarDate.format(new Date());
+    const entries = governmentNoticeEntries(filters, today);
+    if (announce) {
+      const announcements = new Set(entries.map(entry => entry.announcement));
+      const total = dateView ? `${entries.length} 個${dateView.label}` : `${announcements.size} 則公告`;
+      const details = [];
+      if (dateView) details.push("30 天內（含今天）");
+      if (view === "all") details.push(`${entries.length - announcements.size} 個重要日期`);
+      if (county && county !== "national" && [...announcements].some(item => item.area === "全國")) {
+        details.push("含全國公告");
+      }
+      count.innerHTML = `<strong>${total}</strong>${details.length ? ` · ${details.join(" · ")}` : ""}`;
+    }
+    clear.hidden = !county && !topic && view === "all";
+    more.hidden = limit >= entries.length;
+    empty.hidden = entries.length > 0;
+    empty.querySelector("h2").textContent = dateView
+      ? `30 天內沒有符合的${dateView.label}`
+      : "目前沒有符合的公告或日期";
+    emptyAction.textContent = dateView ? "查看全部動態" : "清除篩選";
+    results.innerHTML = governmentNoticeSections(entries.slice(0, limit), view === "all" ? today : "");
+  }
+
+  function apply() {
+    limit = governmentNoticePageSize;
+    updateGovernmentNoticeUrl(formValues());
+    refresh();
+  }
+
+  function clearFilters(keepCountyAndTopic = false) {
+    if (keepCountyAndTopic) form.elements.view.value = "all";
+    else {
+      form.elements.county.value = "";
+      form.elements.topic.value = "";
+      form.elements.view.value = "all";
+    }
+    apply();
+    form.elements.county.focus();
+  }
+
+  form.addEventListener("submit", event => event.preventDefault());
+  form.addEventListener("change", apply);
+  clear.addEventListener("click", () => clearFilters());
+  emptyAction.addEventListener("click", () => clearFilters(Boolean(governmentNoticeDateViews[form.elements.view.value])));
+  more.addEventListener("click", () => {
+    const firstNewIndex = limit;
+    limit += governmentNoticePageSize;
+    refresh(false);
+    const rows = results.querySelectorAll(".government-notice-row:not(.government-notice-today)");
+    rows[firstNewIndex]?.querySelector("a")?.focus();
+  });
+  refresh();
 }
 
 const normalizeSearch = value => value.normalize("NFKC").toLowerCase().replaceAll("台", "臺").trim();
@@ -1282,7 +1468,8 @@ function render(focus = false) {
   if (page.startsWith("setup/")) app.innerHTML = onboarding(Number(page.slice(-1)));
   if (page === "home") app.innerHTML = home();
   if (page === governmentNoticesPage) {
-    app.innerHTML = governmentNoticeTimeline();
+    app.innerHTML = governmentNoticeTimeline(readGovernmentNoticeFilters(new URL(location.href)));
+    mountGovernmentNoticeFilters();
   } else if (Object.hasOwn(browseScopes, page.split("/")[0])) {
     readBrowseUrl(page);
     app.innerHTML = browsePage(page);
@@ -1604,7 +1791,7 @@ function publicMetadata(page) {
     description: "查找臺灣的自閉症（ASD）家庭資源，包括早療與交通補助、特教鑑定安置、身心障礙證明、愛心卡和投保資訊。",
   };
   if (page === governmentNoticesPage) return {
-    title: `${governmentNoticesTitle}｜特教鑑定、早療補助與愛心卡 · 星泊`,
+    title: `${governmentNoticesTitle}｜特教鑑定、補助與愛心卡 · 星泊`,
     description: governmentNoticesDescription,
   };
   const group = page.startsWith("resources/") && resourceGroupById[page.slice(10)];
