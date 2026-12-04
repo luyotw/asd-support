@@ -47,6 +47,25 @@
     },
     {
       "date": "2026-12-01",
+      "label": "發布",
+      "area": "臺中市",
+      "publisher": "教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度高中職身心障礙學生適性輔導安置簡章",
+      "summary": "教育局公布高中職、集中式特教班及特殊教育學校的安置簡章。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://spec.tc.edu.tw/page/c0360e1a-e3ec-4d37-a782-04157ab1f386/unit-doc-content?id=1149",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "label": "名額公告",
+          "title": "臺中市高中職適性輔導安置公告開缺",
+          "detail": "教育局與特教資訊網將公布各校實際開缺名額。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "label": "更新",
       "area": "臺中市",
       "publisher": "臺中市政府社會局",
@@ -122,6 +141,25 @@
     {
       "date": "2026-11-13",
       "label": "發布",
+      "area": "桃園市",
+      "publisher": "教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度高中職身心障礙學生適性輔導安置簡章",
+      "summary": "簡章分為高中職、高中職集中式特教班和特殊教育學校三種，請與就讀國中確認適用管道。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.dyjh.tyc.edu.tw/uploads/neilmfdcms/types1/5file/file/5391_4_116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%A1%83%E5%9C%92%E5%B8%82%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%AD%B8%E7%94%9F%E9%81%A9%E6%80%A7%E8%BC%94%E5%B0%8E%E5%AE%89%E7%BD%AE%E7%B0%A1%E7%AB%A0.pdf",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "label": "名額公告",
+          "title": "桃園市高中職適性輔導安置公告開缺",
+          "detail": "本日也是符合簡章資格者完成教育部特殊教育通報網登錄及確認的期限，請向就讀國中核對。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "label": "發布",
       "area": "新竹市",
       "publisher": "國立新竹科學園區實驗高級中等學校國小部",
       "topic": "特教鑑定",
@@ -170,6 +208,18 @@
       ]
     },
     {
+      "date": "2026-11-04",
+      "label": "修正",
+      "area": "臺中市",
+      "publisher": "社會局",
+      "topic": "早療補助",
+      "title": "自費早療單位補助資格審查規定修正",
+      "summary": "社會局修正合格自費早療單位的場域審查及申請規定。家長安排自費療育前可向社會局確認該單位是否可用於申請補助。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL004647",
+      "dates": []
+    },
+    {
       "date": "2026-11-03",
       "label": "發布",
       "area": "苗栗縣",
@@ -185,6 +235,68 @@
           "label": "開始適用",
           "title": "農會小舖折抵上限提高",
           "detail": "指定店家及消費規則見公告海報。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "label": "發布",
+      "area": "新北市",
+      "publisher": "教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前特教優先入園線上報名",
+      "summary": "教育局公布線上報名期間、家長說明會，以及新增的多胞胎一起抽籤分發機制。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.ntpc.edu.tw/home.jsp?act=be4f48068b2b0031&dataserno=e0e1f7127dfe0c0f7ee27c0671fb0989&id=d127e0ce0f4f407b",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "label": "開始",
+          "title": "新北市學前特教優先入園開放報名",
+          "detail": "由家長登入新北市學前特殊教育幼兒鑑定安置作業系統送件。"
+        },
+        {
+          "date": "2026-12-06",
+          "label": "說明會",
+          "title": "新北市學前特教優先入園家長說明會",
+          "detail": "新北市政府 507 會議室有上午和下午兩場，現場可協助操作線上報名。"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "截止",
+          "title": "新北市學前特教優先入園報名截止",
+          "detail": "須在期限內完成線上報名。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "label": "發布",
+      "area": "雲林縣",
+      "publisher": "教育處",
+      "topic": "特教鑑定",
+      "title": "115 學年度幼兒園跨階段鑑定安置",
+      "summary": "供已就讀幼兒園大班、有特教需求的幼兒辦理升小一前的鑑定安置。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://ws.ylc.edu.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTA4NC9yZWxmaWxlLzU4ODc1LzQwNDY1OS8zZmVlN2YzZC1kNzAwLTQ2YzUtYjg1ZS05ZDQ4NDM3MmFmZDAucGRm&n=MTE16Leo5bm85YWS5ZyS6ZGR5a6a5a6J572uLnBkZg%3d%3d&icon=.pdf",
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "label": "提報開始",
+          "title": "雲林縣幼兒園升小一鑑定開始提報",
+          "detail": "由園所透過特教通報網提報。"
+        },
+        {
+          "date": "2026-11-30",
+          "label": "截止",
+          "title": "雲林縣幼兒園升小一鑑定線上提報截止",
+          "detail": "由幼兒園完成線上提報，並依公告準備送審資料。"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "送件審查",
+          "title": "雲林縣幼兒園升小一鑑定紙本送審",
+          "detail": "此為園所送件日，家長應向園所確認應備文件。"
         }
       ]
     },
@@ -233,6 +345,37 @@
       ]
     },
     {
+      "date": "2026-10-16",
+      "label": "發布",
+      "area": "基隆市",
+      "publisher": "市政府／八堵國小轉知",
+      "topic": "特教鑑定",
+      "title": "116 學年度國小及學前身心障礙新生鑑定安置",
+      "summary": "市府計畫適用於符合資格的學前幼兒、國小新生及已暫緩入學的學生。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://badps.kl.edu.tw/%E5%AE%B6%E9%95%B7%E5%B0%88%E5%8D%80/%E5%9F%BA%E9%9A%86%E5%B8%82%E3%80%8C116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8%E5%8F%8A%E5%AD%B8%E5%89%8D%E9%9A%8E%E6%AE%B5%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E6%96%B0%E7%94%9F%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D",
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "label": "說明會",
+          "title": "基隆市新生鑑定安置家長說明會",
+          "detail": "上午 10 時至中午 12 時，在深澳國小辦理。"
+        },
+        {
+          "date": "2026-12-07",
+          "label": "開始",
+          "title": "基隆市學前及國小新生鑑定開放報名",
+          "detail": "平日上午 8 時至下午 4 時，可由就讀學校、學區學校或特教專業服務中心協助報名。"
+        },
+        {
+          "date": "2027-01-04",
+          "label": "截止",
+          "title": "基隆市學前及國小新生鑑定報名截止",
+          "detail": "家長報名至當日下午 4 時。"
+        }
+      ]
+    },
+    {
       "date": "2026-10-13",
       "label": "發布",
       "area": "苗栗縣",
@@ -256,6 +399,37 @@
           "detail": "受理至 2/26，可親送或郵寄。"
         }
       ]
+    },
+    {
+      "date": "2026-10-12",
+      "label": "發布",
+      "area": "新竹市",
+      "publisher": "社會處",
+      "topic": "愛心卡",
+      "title": "愛心卡社福點數可用於 YouBike 2.0E 電輔車",
+      "summary": "市內指定站點開放使用愛心卡社福點數租借 YouBike 2.0E，使用範圍排除新竹科學園區。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.hccg.gov.tw/hccg/app/know/view?module=municipalnews&id=30122&serno=b2bd0d11-c823-4c4d-b5a9-ce2fa841d278",
+      "dates": [
+        {
+          "date": "2026-10-16",
+          "label": "生效",
+          "title": "新竹市愛心卡開始折抵 YouBike 2.0E",
+          "detail": "租借前可先確認站點與扣點方式。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "label": "發布",
+      "area": "新竹縣",
+      "publisher": "縣政府",
+      "topic": "愛心卡",
+      "title": "愛心卡與愛心陪伴卡開放線上申辦",
+      "summary": "民眾可透過新竹縣雲端聯合服務中心送件，依指示上傳身分證明、身心障礙證明及照片。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.hsinchu.gov.tw/News_Content.aspx?n=153&s=357116",
+      "dates": []
     },
     {
       "date": "2026-10-07",
@@ -347,6 +521,25 @@
     {
       "date": "2026-10-01",
       "label": "發布",
+      "area": "彰化縣",
+      "publisher": "社會處",
+      "topic": "愛心卡",
+      "title": "長青幸福卡新增特約農漁會購物折抵",
+      "summary": "縣府開放長青幸福卡在指定農漁會門市扣點，購物每人每月最高折抵 200 點。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=439025",
+      "dates": [
+        {
+          "date": "2026-10-01",
+          "label": "生效",
+          "title": "彰化縣長青幸福卡開始折抵農漁會購物",
+          "detail": "適用門市和可折抵的品項依縣府公告。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "label": "發布",
       "area": "臺南市",
       "publisher": "臺南市身心障礙學生鑑定中心",
       "topic": "特教鑑定",
@@ -403,6 +596,25 @@
     {
       "date": "2026-09-28",
       "label": "發布",
+      "area": "臺中市",
+      "publisher": "交通局",
+      "topic": "愛心卡",
+      "title": "愛心卡搭特約計程車，每趟補助上限提高至 100 元",
+      "summary": "市府將敬老愛心卡的特約計程車單趟補助由 85 元提高至 100 元。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.taichung.gov.tw/3379209/post",
+      "dates": [
+        {
+          "date": "2026-10-01",
+          "label": "生效",
+          "title": "臺中市愛心卡計程車新額度生效",
+          "detail": "搭乘特約計程車刷卡，每趟最高補助 100 元。"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "label": "發布",
       "area": "新竹市",
       "publisher": "新竹市政府",
       "topic": "愛心卡",
@@ -416,6 +628,25 @@
           "label": "生效",
           "title": "新竹市愛心卡調高月額與農會、藥局扣抵上限",
           "detail": "每月 1,200 點內，指定農會與合作藥局每月各最多折抵 300 點。原卡可繼續使用。"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "label": "發布",
+      "area": "桃園市",
+      "publisher": "社會局",
+      "topic": "愛心卡",
+      "title": "116 年敬老愛心卡新制，愛心計程車每趟提高至 90 點",
+      "summary": "市府公告 2027 年起調整愛心計程車點數，並公布農會折抵等新增項目的使用規劃。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://sab.tycg.gov.tw/News_Content.aspx?n=7372&s=1875084&sms=11905",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "label": "生效",
+          "title": "桃園市愛心計程車新額度生效",
+          "detail": "每趟補助提高至 90 點。農會等其他項目的適用對象與使用據點請向社會局確認。"
         }
       ]
     },
@@ -542,6 +773,25 @@
       "resourceId": "disability-certificate-available-services",
       "url": "https://www.kmdn.gov.tw/1117/1271/1272/589738/",
       "dates": []
+    },
+    {
+      "date": "2026-08-14",
+      "label": "發布",
+      "area": "嘉義市",
+      "publisher": "市政府",
+      "topic": "愛心卡",
+      "title": "愛心乘車卡新增計程車車資折抵",
+      "summary": "搭乘合作計程車，每趟可折抵 50 點。叫車前可先確認合作車隊及服務區域。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.cna.com.tw/postwrite/Chi/441656",
+      "dates": [
+        {
+          "date": "2026-08-17",
+          "label": "生效",
+          "title": "嘉義市愛心卡開始折抵合作計程車",
+          "detail": "付款時以愛心乘車卡刷卡扣點，每趟可折抵 50 點。"
+        }
+      ]
     },
     {
       "date": "2026-08-13",
@@ -681,6 +931,18 @@
       ]
     },
     {
+      "date": "2026-07-08",
+      "label": "發布",
+      "area": "嘉義縣",
+      "publisher": "社會局",
+      "topic": "愛心卡",
+      "title": "愛心卡可折抵水上鄉全民運動館入場費",
+      "summary": "自 7 月起，非公益時段可用愛心卡扣 30 點入場，可使用健身房、羽球場或桌球場。場館規定依現場公告。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.cna.com.tw/postwrite/chi/438459",
+      "dates": []
+    },
+    {
       "date": "2026-07-07",
       "label": "更新",
       "area": "花蓮縣",
@@ -696,6 +958,63 @@
           "label": "開始適用",
           "title": "特約計程車補助新額度生效",
           "detail": "持卡家庭無須換卡。"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-30",
+      "label": "發布",
+      "area": "新北市",
+      "publisher": "社會局",
+      "topic": "愛心卡",
+      "title": "愛心卡每月加至 600 點，新增 YouBike 電輔車優惠",
+      "summary": "每月由 480 點提高至 600 點，當月首次使用扣點時自動匯入。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.sw.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=221a2610ef5569526b749d06546e3161&id=6918f79d690935a2",
+      "dates": [
+        {
+          "date": "2026-07-01",
+          "label": "生效",
+          "title": "新北市愛心卡新額度及電輔車優惠生效",
+          "detail": "YouBike 2.0E 電輔車新增前 30 分鐘優惠。"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-11",
+      "label": "修正",
+      "area": "臺中市",
+      "publisher": "社會局",
+      "topic": "早療補助",
+      "title": "早療補助執行計畫修正，增列特殊療育需求例外",
+      "summary": "已領其他機關同性質補助者，如經各區兒童發展社區資源中心社工評估有特殊療育需求，並經社會局專案同意，可適用例外規定。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003447",
+      "dates": [
+        {
+          "date": "2026-07-01",
+          "label": "生效",
+          "title": "臺中市早療補助特殊需求例外條款生效",
+          "detail": "有特殊療育需求的家庭可先聯絡轄區兒童發展社區資源中心。"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-08",
+      "label": "修正",
+      "area": "臺北市",
+      "publisher": "市政府",
+      "topic": "愛心卡",
+      "title": "愛心悠遊卡補助辦法修正，每月加至 600 點",
+      "summary": "市府修正補助辦法，第一類悠遊卡的每月補助點數調為 600 點。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://laws.gov.taipei/law/LawSearch/LawArticleAmend/FL038239",
+      "dates": [
+        {
+          "date": "2026-07-01",
+          "label": "生效",
+          "title": "臺北市愛心悠遊卡新額度生效",
+          "detail": "每點折合新臺幣 1 元，可使用的項目依市府公告。"
         }
       ]
     },
@@ -12185,7 +12504,7 @@
           "heading": "南部",
           "paragraphs": [
             "<span class=\"county-entry\"><strong class=\"county-name\">嘉義市</strong><span class=\"county-budget\">每月 1,200 點</span><span class=\"county-benefit\"><strong>交通</strong><span>愛心乘車卡可折抵指定公車及臺鐵等，自 2026 年 8 月起也可折抵特約計程車車資。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>從同一筆 1,200 點扣抵。嘉義市國民運動中心的游泳池或體適能中心，非公益時段每次可折 30 點。公益時段可依場館規定持卡驗證入場，免扣點。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>同行搭乘適用的大眾運輸享半價。</span></span><span class=\"county-links\"><a href=\"https://www.cna.com.tw/postwrite/chi/433542\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義市政府額度與申辦公告</a> · <a href=\"https://www.cna.com.tw/postwrite/Chi/441656\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義市政府計程車優惠公告</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">嘉義縣</strong><span class=\"county-budget\">每月 1,000 點，阿里山鄉及大埔鄉 1,200 點</span><span class=\"county-benefit\"><strong>交通</strong><span>愛心卡可折抵指定公車、客運、幸福巴士或臺鐵等，依路線和車站規定使用。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>所查縣府愛心卡公告列的是乘車點數，未列運動中心、就醫或購物折抵。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>一名必要陪伴者同行搭乘國內大眾運輸，依法享半價。</span></span><span class=\"county-links\"><a href=\"https://mydata.nat.gov.tw/service/counter/CLI.1tVzkUMako\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣愛心卡申辦</a> · <a href=\"https://www.cna.com.tw/postwrite/chi/347023\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣政府額度公告</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">嘉義縣</strong><span class=\"county-budget\">每月 1,000 點，阿里山鄉及大埔鄉 1,200 點</span><span class=\"county-benefit\"><strong>交通</strong><span>愛心卡可折抵指定公車、客運、幸福巴士或臺鐵等，依路線和車站規定使用。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>水上鄉全民運動館非公益時段可使用愛心卡扣 30 點入場，設施與使用條件依場館規定。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>一名必要陪伴者同行搭乘國內大眾運輸，依法享半價。</span></span><span class=\"county-links\"><a href=\"https://mydata.nat.gov.tw/service/counter/CLI.1tVzkUMako\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣愛心卡申辦</a> · <a href=\"https://www.cna.com.tw/postwrite/chi/347023\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣政府額度公告</a> · <a href=\"https://www.cna.com.tw/postwrite/chi/438459\" target=\"_blank\" rel=\"noopener noreferrer\">運動館折抵公告</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺南市</strong><span class=\"county-benefit\"><strong>交通</strong><span>指定市內公車免費，搭乘次數不限。持市民卡愛心卡刷卡。2026 年公車公告所列的 111 路及雙層巴士除外。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>市民卡說明列有公立景點門票優惠，依各景點規定享優待或免票。這是出示卡片的票價優惠。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>同行搭乘適用市內公車、外縣市公車、捷運或輕軌等享半價。持卡到指定市立景點，也可依景點規定享半票或免費。</span></span><span class=\"county-links\"><a href=\"https://traffic.tainan.gov.tw/PTO/Announcement/trafficcontrolannouncement?PageType=1&amp;id=2d90c844-2215-42e9-94ad-0dfebcf46c7a&amp;pageIndex=11\" target=\"_blank\" rel=\"noopener noreferrer\">臺南市愛心卡乘車優惠</a> · <a href=\"https://sab.tainan.gov.tw/cp.aspx?Create=1&amp;n=21427\" target=\"_blank\" rel=\"noopener noreferrer\">臺南市愛心卡申辦</a> · <a href=\"https://civilcard.tainan.gov.tw/page.asp?orcaid=FCF472C5-17F7-41B9-A29A-B31407EB385C\" target=\"_blank\" rel=\"noopener noreferrer\">臺南市民卡門票優惠</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-budget\">博愛卡每季 2,700 點</span><span class=\"county-benefit\"><strong>交通</strong><span>可折抵指定公車、渡輪、捷運、臺鐵和特約計程車等。自 2026 年 10 月起按季發給。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>從同一筆博愛卡季點數扣抵。指定醫療院所門診掛號費每次最多 50 點，高雄市電影館及內惟戲院電影票每次最多 50 點。特約銀髮健身俱樂部另依各據點服務對象及規則辦理。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>博愛陪伴卡同行搭乘適用的市內公車、渡輪或高雄捷運半價，高雄輕軌免費。</span></span><span class=\"county-links\"><a href=\"https://hsingsin.kcg.gov.tw/cp.aspx?n=E2909B89B7B176B3\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市博愛卡各項扣點</a> · <a href=\"https://mtbu.kcg.gov.tw/FAQs/C004600?id=7473fc7e-d332-4c01-aef8-2ab77b70abd5&amp;pagetype=1\" target=\"_blank\" rel=\"noopener noreferrer\">高雄輕軌票價</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-budget\">博愛卡每月 1,000 點</span><span class=\"county-benefit\"><strong>交通</strong><span>可折抵指定公車、臺鐵、計程車和部分往返小琉球的交通船。舊卡若仍是 500 點，可到公所過卡更新。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>屏東市國民運動中心的指定項目可從博愛卡每月 1,000 點扣抵，入場資格與適用項目以場館公告為準。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>博愛陪伴卡同行搭乘適用的大眾運輸享半價。</span></span><span class=\"county-links\"><a href=\"https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419\" target=\"_blank\" rel=\"noopener noreferrer\">屏東縣博愛卡申辦</a></span></span>"
