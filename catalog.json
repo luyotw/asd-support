@@ -46,6 +46,68 @@
       ]
     },
     {
+      "date": "2026-12-01",
+      "label": "更新",
+      "area": "臺中市",
+      "publisher": "臺中市政府社會局",
+      "topic": "早療補助",
+      "title": "115 年度早療補助第四季申請期限",
+      "summary": "市府更新早期療育補助執行計畫頁面，列出年度申請期程。10–11 月費用於 12 月 7 日前申請，12 月費用另併入下一年度第一季。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://www.society.taichung.gov.tw/461274/post",
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "label": "截止",
+          "title": "10–11 月早療費用申請截止",
+          "detail": "依社會局計畫備妥單據並送件。12 月費用按下一年度第一季時程辦理。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "label": "發布",
+      "area": "雲林縣",
+      "publisher": "雲林縣特教資源中心",
+      "topic": "特教鑑定",
+      "title": "115 學年度下學期幼兒園鑑定安置",
+      "summary": "縣特教資源中心公布下學期期中梯次。孩子已在園時，由幼兒園辦理線上提報和紙本送審。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://serc.ylc.edu.tw/News.aspx?n=125612&sms=58875",
+      "dates": [
+        {
+          "date": "2027-03-02",
+          "label": "開始提報",
+          "title": "幼兒園下學期鑑定開始提報",
+          "detail": "家長先將觀察資料及手上已有的佐證交給幼兒園。"
+        },
+        {
+          "date": "2027-03-05",
+          "label": "截止",
+          "title": "幼兒園線上提報截止",
+          "detail": "由幼兒園完成線上提報。"
+        },
+        {
+          "date": "2027-03-12",
+          "label": "截止",
+          "title": "幼兒園紙本資料送審截止",
+          "detail": "由幼兒園依公告辦理紙本送審。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "label": "發布",
+      "area": "彰化縣",
+      "publisher": "彰化縣花壇鄉公所",
+      "topic": "愛心卡",
+      "title": "長青幸福卡農漁會折抵與代買證明",
+      "summary": "縣府列出簽約農漁會可折抵的消費規則。需要請他人代買的持卡家庭，可依公所公告申請代買證明。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.chcg.gov.tw/TSO/huatan/04bulletin/bulletin02_con.aspx?bull_id=438876",
+      "dates": []
+    },
+    {
       "date": "2026-11-19",
       "label": "發布",
       "area": "全國",
@@ -56,6 +118,31 @@
       "resourceId": "county-special-education-assessment",
       "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=21F1E4CE923BF270",
       "dates": []
+    },
+    {
+      "date": "2026-11-13",
+      "label": "發布",
+      "area": "新竹市",
+      "publisher": "國立新竹科學園區實驗高級中等學校國小部",
+      "topic": "特教鑑定",
+      "title": "116 學年度國小新生特教鑑定安置",
+      "summary": "公告轉知新竹市國小新生特教鑑定安置作業，附申請與暫緩入學表件。可向戶籍所在學區國小輔導處詢問。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://elem.nehs.hc.edu.tw/xoops2/modules/tadnews/index.php?nsn=2669",
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "label": "開放申請",
+          "title": "國小新生特教鑑定開始收件",
+          "detail": "可到戶籍所在學區國小輔導處辦理。"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "截止",
+          "title": "國小新生特教鑑定收件截止",
+          "detail": "當日收件至 16:00，請依簡章備妥申請表、戶籍資料及佐證。"
+        }
+      ]
     },
     {
       "date": "2026-11-06",
@@ -83,6 +170,69 @@
       ]
     },
     {
+      "date": "2026-11-03",
+      "label": "發布",
+      "area": "苗栗縣",
+      "publisher": "苗栗縣通霄鎮公所",
+      "topic": "愛心卡",
+      "title": "敬老愛心卡農會小舖折抵上限調整",
+      "summary": "縣內指定農會小舖可用社福點數消費。11 月起每月最多折 300 點，每週最多折 100 點，從票卡原有點數扣抵。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://www.tungshiau.gov.tw/News_Content.aspx?n=5784&s=1010065&sms=13115",
+      "dates": [
+        {
+          "date": "2026-11-01",
+          "label": "開始適用",
+          "title": "農會小舖折抵上限提高",
+          "detail": "指定店家及消費規則見公告海報。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "label": "修正",
+      "area": "連江縣",
+      "publisher": "連江縣政府",
+      "topic": "乘船補助",
+      "title": "身心障礙者及必要陪伴者小三通船費補助修正",
+      "summary": "新制適用福澳、白沙往琅岐、黃岐的小三通航線。設籍連江且持有身障證明者可依要點申請，證明有必要陪伴者註記的家庭也可查陪伴者補助。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000569",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "label": "開始施行",
+          "title": "小三通船費補助修正施行",
+          "detail": "符合資格者搭船時出示證件，由航運業者查驗。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "label": "發布",
+      "area": "臺南市",
+      "publisher": "臺南市西港區公所",
+      "topic": "特教鑑定",
+      "title": "116 學年度幼兒園大班升小一鑑定與暫緩入學",
+      "summary": "區公所轉知跨階段鑑定安置。已在園的孩子先問園方辦理方式，未入園則依公告直接洽詢鑑定中心。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://sigang.tainan.gov.tw/News_Content.aspx?n=28354&s=8842401",
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "label": "開始收件",
+          "title": "升小一鑑定與暫緩入學收紙本",
+          "detail": "依個案身分確認由誰備妥及遞交表件。"
+        },
+        {
+          "date": "2026-12-11",
+          "label": "截止",
+          "title": "升小一鑑定與暫緩入學紙本截止",
+          "detail": "平日 8:00–12:00、14:00–16:00 收件。"
+        }
+      ]
+    },
+    {
       "date": "2026-10-13",
       "label": "發布",
       "area": "苗栗縣",
@@ -104,6 +254,62 @@
           "label": "開始",
           "title": "苗栗縣學前特教優先入園開始收件",
           "detail": "受理至 2/26，可親送或郵寄。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "label": "更新",
+      "area": "臺中市",
+      "publisher": "臺中市政府教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前鑑定安置與優先入園",
+      "summary": "計畫列出首梯及餘額梯。餘額梯的安置要等首梯分發後有名額，紙本送豐原國小內學前鑑定組。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://spec.tc.edu.tw/page/39728b24-5716-47cf-b3b6-c62bfa1c6b5a/unit-doc-content?id=1132",
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "label": "開放申請",
+          "title": "優先入園餘額梯開始受理",
+          "detail": "平日 9:00–16:00 收件。"
+        },
+        {
+          "date": "2027-01-08",
+          "label": "截止",
+          "title": "優先入園餘額梯收件截止",
+          "detail": "當日 16:00 前依計畫完成送件及補件。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "label": "發布",
+      "area": "嘉義市",
+      "publisher": "嘉義市特殊教育資源中心",
+      "topic": "特教鑑定",
+      "title": "116 學年度幼兒園鑑定安置說明及申請期程",
+      "summary": "市特教資源中心公布家長說明會資訊，並附優先入園海報，家長可查期程、應備資料及諮詢方式。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://eduweb.cy.edu.tw/module/news/index.php?home=paeskid&news_list=62170&sn=44037&sn_ids=56985",
+      "dates": [
+        {
+          "date": "2026-10-21",
+          "label": "說明會",
+          "title": "幼兒園特教鑑定安置說明會",
+          "detail": "向家長或主要照顧者說明期程及應備資料。"
+        },
+        {
+          "date": "2026-11-23",
+          "label": "開放申請",
+          "title": "優先入園開始受理",
+          "detail": "依海報備表，交市特教資源中心或欲就讀的公立、非營利幼兒園。"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "截止",
+          "title": "優先入園收件截止",
+          "detail": "查詢後續梯次可洽市特教資源中心。"
         }
       ]
     },
@@ -139,6 +345,87 @@
       ]
     },
     {
+      "date": "2026-10-01",
+      "label": "發布",
+      "area": "臺南市",
+      "publisher": "臺南市身心障礙學生鑑定中心",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前優先入園鑑定安置",
+      "summary": "市府公布普通班及集中式特教班的優先入園計畫。兩種班型收件時間不同，請依簡章備件。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://serc.tn.edu.tw/116%e5%ad%b8%e5%b9%b4%e5%ba%a6%e8%87%ba%e5%8d%97%e5%b8%82%e5%ad%b8%e5%89%8d%e8%ba%ab%e5%bf%83%e9%9a%9c%e7%a4%99%e5%b9%bc%e5%85%92%e5%84%aa%e5%85%88%e5%85%a5%e5%b9%bc%e5%85%92%e5%9c%92%e9%91%91/",
+      "dates": [
+        {
+          "date": "2027-01-06",
+          "label": "開放申請",
+          "title": "集中式特教班優先入園開始收件",
+          "detail": "按計畫備妥資料寄至永福國小內鑑定中心。"
+        },
+        {
+          "date": "2027-01-15",
+          "label": "截止",
+          "title": "集中式特教班優先入園收件截止",
+          "detail": "掛號送件日期依計畫的郵戳規定，親送前先預約。"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "label": "發布",
+      "area": "花蓮縣",
+      "publisher": "花蓮縣政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前優先入園分區收件",
+      "summary": "縣府公布北、中、南區的送件時程。家長依區域到指定學校，並按公告準備申請及同意文件。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://news.hlc.edu.tw/modules/news/index.php?cate_id=10&id=132573&page=department",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "label": "開放申請",
+          "title": "北區學前入園開始收件",
+          "detail": "北區收件地點為宜昌國中。"
+        },
+        {
+          "date": "2027-01-06",
+          "label": "分區收件",
+          "title": "中區與南區學前入園收件",
+          "detail": "中區上午到萬榮國小，南區下午到玉里國中。"
+        },
+        {
+          "date": "2027-01-08",
+          "label": "截止",
+          "title": "北區學前入園收件截止",
+          "detail": "北區家長請依縣府公告的受理時段送件。"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "label": "發布",
+      "area": "臺東縣",
+      "publisher": "臺東縣特教資源中心",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前優先入園鑑定安置",
+      "summary": "特教資源中心提供未入園幼兒的優先入園計畫及表件。家長可依公告親送、掛號郵寄或用電子郵件送件。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://serc.boe.ttct.edu.tw/identification/detail/1222",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "label": "開放申請",
+          "title": "學前優先入園開始收件",
+          "detail": "家長先填報名表、同意書及申請表，再附手上已有的評估資料。"
+        },
+        {
+          "date": "2027-02-03",
+          "label": "截止",
+          "title": "學前優先入園收件截止",
+          "detail": "親送地點為臺東縣特教資源中心 3 樓。"
+        }
+      ]
+    },
+    {
       "date": "2026-09-11",
       "label": "發布",
       "area": "新竹縣",
@@ -160,6 +447,236 @@
           "label": "生效",
           "title": "新竹縣愛心卡調高每月點數",
           "detail": "由 500 點增為 1,000 點，並新增長照交通接送車資折抵。"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "label": "發布",
+      "area": "臺中市",
+      "publisher": "臺中市政府衛生局",
+      "topic": "特教鑑定",
+      "title": "116 學年度特教幼兒升小一評估",
+      "summary": "衛生局轉知教育局的升小一評估案。一般收件期結束後，新發現有特教需求的個案仍可依規定個別申請。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://cdn.www.taichung.gov.tw/3360649/post",
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "label": "截止",
+          "title": "升小一一般個案收件截止",
+          "detail": "已就讀幼兒園且具特教身分者，先向園方確認送件。"
+        },
+        {
+          "date": "2027-05-14",
+          "label": "截止",
+          "title": "新發現需求的個案補申請期限",
+          "detail": "依公告備妥評估報名表及戶籍資料，洽豐原國小內學前鑑定組。"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "label": "修訂",
+      "area": "南投縣",
+      "publisher": "南投縣政府社會及勞動局",
+      "topic": "早療補助",
+      "title": "發展遲緩兒童早療費用補助計畫修訂",
+      "summary": "縣府修訂早療訓練費和交通費補助計畫。可向縣早療通報轉介暨個案管理中心送件，或用縣府網路 e 櫃檯線上申請。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://welfare.nantou.gov.tw/ViewService/FileDownload.ashx?id=72f4b8dd-eeaa-42fb-ac38-6269de55e65c&name=14E9696C65214DAD8827F1F9E68B69F1&module=File",
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "label": "截止",
+          "title": "9–11 月早療費用申請截止",
+          "detail": "第四季費用請依計畫檢附單據與相關文件。"
+        },
+        {
+          "date": "2027-03-10",
+          "label": "截止",
+          "title": "2026 年 12 月至 2027 年 2 月早療費用申請期限",
+          "detail": "依計畫，上一年度 12 月費用併入隔年第一季。"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "label": "發布",
+      "area": "屏東縣",
+      "publisher": "屏東縣特殊教育資源中心",
+      "topic": "特教鑑定",
+      "title": "115 學年度學前與國教鑑定安置手冊",
+      "summary": "縣特教資源中心公布現行學年度的學前及國中小鑑定安置手冊。園所與學校可從附件下載電子檔及相關表件。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.sped.ptc.edu.tw/web/board/item/984",
+      "dates": []
+    },
+    {
+      "date": "2026-08-28",
+      "label": "發布",
+      "area": "金門縣",
+      "publisher": "金門縣政府社會處（縣府報導）",
+      "topic": "療育補助",
+      "title": "6 歲至未滿 18 歲弱勢兒少療育訓練費補助",
+      "summary": "縣府說明符合資格的身障、罕見疾病或重大傷病兒少，可向戶籍地鄉鎮公所申請。每次最高 600 元，每月最高 4,000 元，列冊低收入戶或中低收入戶每月最高 6,000 元。",
+      "resourceId": "disability-certificate-available-services",
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/589738/",
+      "dates": []
+    },
+    {
+      "date": "2026-08-13",
+      "label": "發布",
+      "area": "臺東縣",
+      "publisher": "臺東縣特教資源中心",
+      "topic": "特教鑑定",
+      "title": "115 學年度學前鑑定與幼小轉銜計畫",
+      "summary": "計畫包括在園幼兒的跨階段鑑定。已有學前特教身分、升小一仍需支持的孩子，由幼兒園取得家長同意後提報。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://serc.boe.ttct.edu.tw/identification/detail/1178",
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "label": "開始提報",
+          "title": "幼小轉銜鑑定開始提報",
+          "detail": "請先把同意書及既有鑑定資料交給幼兒園，並確認預定就讀國小。"
+        },
+        {
+          "date": "2027-01-08",
+          "label": "截止",
+          "title": "幼小轉銜鑑定提報截止",
+          "detail": "由幼兒園依計畫與預定國小聯繫及提報。"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "label": "發布",
+      "area": "宜蘭縣",
+      "publisher": "宜蘭縣特教資源中心",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前優先入園鑑定安置",
+      "summary": "縣特教資源中心公布優先入園宣導海報，列出家長說明會及申請時間。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://2blog.ilc.edu.tw/26151/2026/08/11/%E5%AE%A3%E5%B0%8E%E6%B5%B7%E5%A0%B1%E5%AE%9C%E8%98%AD%E7%B8%A3116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AD%B8%E5%89%8D%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92/",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "label": "說明會",
+          "title": "學前優先入園家長說明會",
+          "detail": "場次與地點見公告海報。"
+        },
+        {
+          "date": "2027-01-11",
+          "label": "開放申請",
+          "title": "學前優先入園開始收件",
+          "detail": "向宜蘭縣特教資源中心送件。"
+        },
+        {
+          "date": "2027-01-22",
+          "label": "截止",
+          "title": "學前優先入園收件截止",
+          "detail": "平日受理時間為 8:00–12:00、13:00–16:00。"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "label": "發布",
+      "area": "嘉義縣",
+      "publisher": "嘉義縣特殊教育資源中心",
+      "topic": "特教鑑定",
+      "title": "115 學年度各教育階段鑑定暨安置工作計畫",
+      "summary": "計畫列出大班升小一、優先入園及在園幼兒提報時程。以下為計畫暫列日期，送件前請向縣特教資源中心確認。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://spcedu.cyc.edu.tw/spcedu/pub/msg_dsp.php?msg_no=6473&pg=loc.php",
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "label": "暫定開始",
+          "title": "大班跨階段鑑定開始提報",
+          "detail": "由幼兒園提報，家長先把同意書及佐證交給園方。"
+        },
+        {
+          "date": "2026-12-11",
+          "label": "暫定截止",
+          "title": "大班跨階段鑑定提報截止",
+          "detail": "由園方完成提報與紙本送件。"
+        },
+        {
+          "date": "2026-12-28",
+          "label": "暫定開始",
+          "title": "學前優先入園開始收件",
+          "detail": "未入園且未曾提報者，先向縣特教資源中心確認如何送件。"
+        },
+        {
+          "date": "2027-01-05",
+          "label": "暫定截止",
+          "title": "學前優先入園收件截止",
+          "detail": "由縣特教資源中心確認當梯提報及紙本收件日期。"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "label": "發布",
+      "area": "苗栗縣",
+      "publisher": "苗栗縣政府社會處",
+      "topic": "早療補助",
+      "title": "115 年兒童早療費用補助實施計畫",
+      "summary": "縣府公布 7 月起適用的療育費和交通費補助計畫，並附申請表及補助說明。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://www.miaoli.gov.tw/social_affairs/News_Content.aspx?n=682&s=975712",
+      "dates": [
+        {
+          "date": "2026-07-01",
+          "label": "開始實施",
+          "title": "新版早療補助計畫實施",
+          "detail": "7 月起的療育及交通費用請核對新版計畫。"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "label": "更新",
+      "area": "基隆市",
+      "publisher": "基隆市政府兒童及少年事務處",
+      "topic": "早療補助",
+      "title": "115 年度早療費用補助計畫與表件更新",
+      "summary": "市府更新補助計畫及申請表。家長向戶籍地區公所送件，一般戶按季，低收入戶另可按月申請。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://www.klcg.gov.tw/tw/children/4302-311970.html",
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "label": "截止",
+          "title": "低收入戶 11 月療育費用按月送件",
+          "detail": "採按月申請者，向戶籍地區公所送件。"
+        },
+        {
+          "date": "2027-01-11",
+          "label": "截止",
+          "title": "第四季早療費用送件",
+          "detail": "10–12 月費用向戶籍地區公所申請。低收入戶採按月申請者，12 月費用也是這天前送件。"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-07",
+      "label": "更新",
+      "area": "花蓮縣",
+      "publisher": "花蓮縣政府社會處",
+      "topic": "愛心卡",
+      "title": "愛心卡特約計程車補助提高至每月 1,500 點",
+      "summary": "持卡搭乘特約敬老愛心計程車，每趟可補助車資七成，月額 1,500 點。調額後原卡可繼續使用。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://sa.hl.gov.tw/Detail_sp/4257cd2ac3d64f259b7b27c1b6d93de5",
+      "dates": [
+        {
+          "date": "2026-06-01",
+          "label": "開始適用",
+          "title": "特約計程車補助新額度生效",
+          "detail": "持卡家庭無須換卡。"
         }
       ]
     },
@@ -10025,7 +10542,7 @@
             "text": "下面的做法參考澳洲昆士蘭州衛生部的營養團隊建議。先讓孩子知道這餐有他熟悉的食物，再讓他自己決定要不要接觸新的味道或口感，讓用餐少一點壓力。若孩子吃喝時常嗆咳、咀嚼費力，或你已經擔心吃得夠不夠，可以先看兒科。",
             "sourceIds": [
               "queensland-autistic-selective-eating",
-            "aap-autism-feeding-section"
+              "aap-autism-feeding-section"
             ]
           }
         ]
