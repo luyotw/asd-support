@@ -108,4 +108,6 @@ python3 build-content.py --check
 
 第一次取得來源時建立比較基準。後續發現公告新條目、頁面或文件內容變動，或來源連續兩次讀取失敗，會建立標有 `resource-update` 的 Issue，列出原文與對應的星泊文章。確認期限、額度或資格後，再從原文更新網站。每次成功與失敗的來源記在工作流程摘要，抓取失敗會保留上次可用的基準。`resource-monitor-state` 分支保存比較資料。
 
+資源專區的「政府公告彙整」使用 `catalog.json` 的 `governmentNotices`。以各資源已收錄的官方資料為起點，確認新公告或勘誤後補上原文日期、連結和對應資源。`dates` 記錄公告內有明確日期的申請、截止和生效等事件。頁面依每筆日期倒序排列，預定日期保留原有措辭。
+
 可在 GitHub Actions 的 repository secrets 加入 `OPENFUN_API_TOKEN`，讓工作流程一併搜尋歐噴資料庫近期特教、早療補助、愛心卡與 CST 公告。未設定時依原始來源繼續監測。整個工作流程不需要 OpenAI API。

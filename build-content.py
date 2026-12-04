@@ -1,15 +1,46 @@
 """Validate the catalog and generate the browser bundle and public pages."""
 
 from argparse import ArgumentParser
+from datetime import date
 from pathlib import Path
 import json
 import subprocess
+from urllib.parse import urlsplit
 
 
 def distinct_labels(values):
     return (isinstance(values, list) and bool(values)
             and all(isinstance(value, str) and value and value == value.strip() for value in values)
             and len(set(values)) == len(values))
+
+
+def is_iso_date(value):
+    if not isinstance(value, str):
+        return False
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
+def validate_government_notices(parser, catalog):
+    resource_ids = {article["id"] for article in catalog["articles"] if article.get("resource")}
+    urls = set()
+    for item in catalog["governmentNotices"]:
+        url = urlsplit(item["url"])
+        if (url.scheme != "https" or not url.hostname or url.username or url.password
+                or item["url"] in urls or item.get("resourceId") not in resource_ids):
+            parser.error("Government notices need a unique HTTPS source and a published resource.")
+        urls.add(item["url"])
+        if (not is_iso_date(item.get("date"))
+                or not all(isinstance(item.get(field), str) and item[field].strip()
+                           for field in ("label", "area", "publisher", "topic", "title", "summary"))):
+            parser.error(f"Government notice {item['url']} needs a verified date and complete description.")
+        for milestone in item["dates"]:
+            if (not is_iso_date(milestone.get("date"))
+                    or not all(isinstance(milestone.get(field), str) and milestone[field].strip()
+                               for field in ("label", "title", "detail"))):
+                parser.error(f"Government notice {item['url']} has an incomplete milestone.")
 
 
 def main():
@@ -19,6 +50,7 @@ def main():
 
     folder = Path(__file__).resolve().parent
     catalog = json.loads((folder / "catalog.json").read_text(encoding="utf-8"))
+    validate_government_notices(parser, catalog)
     audit = json.loads((folder / "source-audit.json").read_text(encoding="utf-8"))
     approved = {item["id"]: item for item in audit["sources"]}
     reuse_statuses = {
@@ -183,7 +215,7 @@ def main():
     path = folder / "guide.js"
     content = (
         "// Generated from catalog.json by build-content.py.\n"
-        "const { categories, resourceGroups, situations, sources, articles, withdrawnArticles, tagSettings } = "
+        "const { categories, resourceGroups, situations, sources, articles, withdrawnArticles, tagSettings, governmentNotices } = "
         + json.dumps(catalog, ensure_ascii=False, indent=2)
         + ";\n"
     )

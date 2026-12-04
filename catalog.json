@@ -1,5 +1,181 @@
 {
   "version": 1,
+  "governmentNotices": [
+    {
+      "date": "2026-12-03",
+      "label": "勘誤",
+      "area": "新北市",
+      "publisher": "教育局",
+      "topic": "特教鑑定",
+      "title": "116 年第 1 梯身心障礙學生鑑定安置時程勘誤",
+      "summary": "修正國教派案、學前入小一一般案審議與申復時間，以及在家教育案的校方送件期限。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://sec.ntpc.edu.tw/p/405-1004-13960%2Cc947.php",
+      "dates": [
+        {
+          "date": "2027-04-26",
+          "label": "截止",
+          "title": "新北市小一鑑定一般案初審申復截止",
+          "detail": "如對初審有疑義，請聯絡學校於當日下午 3 點前線上填報。"
+        },
+        {
+          "date": "2027-01-15",
+          "label": "校方提報",
+          "title": "新北市第 1 梯國教階段派案截止",
+          "detail": "此為學校線上作業期限，家長先向就讀學校確認校內收件日。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "發布",
+      "area": "高雄市",
+      "publisher": "身心障礙學生鑑定中心",
+      "topic": "特教鑑定",
+      "title": "第 2 次學前鑑定安置複審會議時程",
+      "summary": "已進入複審的家庭可向送件園校確認場次及實體或視訊方式。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=815",
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "label": "複審開始",
+          "title": "高雄市學前鑑定安置複審分場辦理",
+          "detail": "場次分布在 12/10 與 12/14 至 12/16，請依通知確認自己的場次。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "label": "發布",
+      "area": "全國",
+      "publisher": "教育部國教署",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前特教鑑定陸續開放申請",
+      "summary": "各縣市分批受理優先入園鑑定安置，收件日期及方式依所在地公告。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=21F1E4CE923BF270",
+      "dates": []
+    },
+    {
+      "date": "2026-11-06",
+      "label": "發布",
+      "area": "桃園市",
+      "publisher": "身心障礙學生鑑定中心",
+      "topic": "特教鑑定",
+      "title": "115-2 梯次未入園幼兒優先入園申請表件",
+      "summary": "未入園幼兒申請 116 學年度優先入園，可透過特教智慧系統線上送件，或依公告送紙本。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://interspec.tyc.edu.tw/OuterPreschoolEdu/WorkSchedule",
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "label": "截止",
+          "title": "桃園市未入園幼兒優先入園收件截止",
+          "detail": "公告與系統列的線上截止時間不同，宜於下午 4 點前完成。紙本時段請向承辦確認。"
+        },
+        {
+          "date": "2026-11-23",
+          "label": "開始",
+          "title": "桃園市未入園幼兒優先入園開始收件",
+          "detail": "本梯次受理至 12/4。請查桃園市特教智慧系統的學前鑑定資訊。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "label": "發布",
+      "area": "苗栗縣",
+      "publisher": "特殊教育資源中心",
+      "topic": "特教鑑定",
+      "title": "116 學年度學前特教幼兒優先入園鑑定安置計畫",
+      "summary": "可親送或郵寄申請資料至福星國小內的特教資源中心，郵寄以郵戳為準。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://spc.mlc.edu.tw/?p=13241",
+      "dates": [
+        {
+          "date": "2027-02-26",
+          "label": "截止",
+          "title": "苗栗縣學前特教優先入園收件截止",
+          "detail": "親送至下午 3 點 30 分，郵寄以郵戳為準。"
+        },
+        {
+          "date": "2027-02-15",
+          "label": "開始",
+          "title": "苗栗縣學前特教優先入園開始收件",
+          "detail": "受理至 2/26，可親送或郵寄。"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "label": "更新",
+      "area": "臺北市",
+      "publisher": "教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度小一特教鑑定與安置",
+      "summary": "原則上到戶籍地學區國小報名。簡章附報名表和應備文件。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.doe.gov.taipei/News_Content.aspx?n=D7A845296605A830&s=B24A283601F18E52&sms=69B4E6B26379EE4E",
+      "dates": [
+        {
+          "date": "2027-04-07",
+          "label": "通知期限",
+          "title": "臺北市小一特教鑑定結果通知",
+          "detail": "工作計畫列 4/7 前發出鑑定及安置結果。"
+        },
+        {
+          "date": "2026-12-11",
+          "label": "截止",
+          "title": "臺北市小一特教鑑定報名截止",
+          "detail": "最後一天下午 4 點截止，原則上到戶籍地學區國小報名。"
+        },
+        {
+          "date": "2026-11-30",
+          "label": "開始",
+          "title": "臺北市小一特教鑑定開始報名",
+          "detail": "11/30 至 12/11 的平日，上午 9 點至下午 4 點受理。"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "label": "發布",
+      "area": "新竹縣",
+      "publisher": "高齡長照處",
+      "topic": "愛心卡",
+      "title": "愛心卡每月增為 1,000 點",
+      "summary": "縣府分階段調整額度與適用項目，包含長照交通接送和生活用途。",
+      "resourceId": "county-disability-transit-cards",
+      "url": "https://longcare.hsinchu.gov.tw/News_Video_Content.aspx?n=3552&s=350572",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "label": "預定生效",
+          "title": "新竹縣愛心卡擴大折抵範圍",
+          "detail": "依 9/11 公告，預計新增指定農會、藥局及診所掛號費折抵。"
+        },
+        {
+          "date": "2026-10-01",
+          "label": "生效",
+          "title": "新竹縣愛心卡調高每月點數",
+          "detail": "由 500 點增為 1,000 點，並新增長照交通接送車資折抵。"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-19",
+      "label": "發布",
+      "area": "澎湖縣",
+      "publisher": "衛生局",
+      "topic": "早療補助",
+      "title": "修正早療費用與交通補助計畫",
+      "summary": "療育費依每月總額度核實補助，交通補助按就醫地點與身分查閱。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://www.penghu.gov.tw/phchb/home.jsp?act=view&dataserno=202605190001&id=45",
+      "dates": []
+    }
+  ],
   "categories": [
     {
       "id": "routines",
