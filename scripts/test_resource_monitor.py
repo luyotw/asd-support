@@ -3,6 +3,7 @@ import json
 import os
 import unittest
 from datetime import date
+from urllib.error import URLError
 from unittest.mock import patch
 
 import check_resources as monitor
@@ -62,6 +63,47 @@ class ResourceMonitorTest(unittest.TestCase):
         self.assertEqual(outage["success"], 0)
         self.assertEqual(fetch.call_count, 3)
         self.assertEqual(len(resumed["findings"]), 1)
+
+    def test_openfun_first_with_official_fallback_and_attachment_monitoring(self):
+        index = monitor.Source(monitor.CARD, "公告清單", "https://example.org/news", index=True)
+        document = monitor.Source(monitor.CARD, "公告附件", "https://example.org/terms.pdf")
+        indexed_url = "https://example.org/news/1"
+        direct_url = "https://example.org/news/2"
+        matching_record = {"article": monitor.CARD, "url": indexed_url, "title": "愛心卡點數調整",
+                           "revision": None, "seen_on": "2026-12-07"}
+        state = {"openfun": {}, "sources": {
+            index.key: {"snapshot": {"kind": "index", "entries": {}}},
+            document.key: {"snapshot": {"kind": "document", "hash": "old"}},
+        }}
+        for unavailable in (False, True):
+            with self.subTest(unavailable=unavailable):
+                order = []
+
+                def query(*_):
+                    order.append("openfun")
+                    if unavailable:
+                        raise URLError("offline")
+                    return {"record": matching_record}
+
+                def fetch(source):
+                    order.append("direct")
+                    if source.index:
+                        return {"kind": "index", "entries": {indexed_url: "愛心卡點數調整",
+                                                             direct_url: "愛心卡適用路線異動"}}, None
+                    return {"kind": "document", "hash": "updated"}, None
+
+                with (patch.object(monitor, "sources_from_catalog", return_value=[index, document]),
+                      patch.object(monitor, "openfun_records", side_effect=query),
+                      patch.object(monitor, "fetch", side_effect=fetch),
+                      patch.dict(os.environ, {"OPENFUN_API_TOKEN": "dummy"})):
+                    updated, report = monitor.scan({}, state, date(2026, 12, 7))
+                self.assertEqual(order, ["openfun", "direct", "direct"])
+                joined = "\n".join("\n".join(lines) for lines in report["findings"])
+                self.assertEqual(joined.count("愛心卡點數調整"), 1)
+                self.assertIn("愛心卡適用路線異動", joined)
+                self.assertIn("來源檔案內容或格式變動", joined)
+                self.assertEqual("歐噴公告索引" in joined, not unavailable)
+                self.assertEqual(updated["sources"][document.key]["snapshot"]["hash"], "updated")
 
     def test_issue_creation_can_resume_after_the_final_state_save_fails(self):
         saved = {"version": 1, "sources": {}, "pending": {

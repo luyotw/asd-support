@@ -110,4 +110,4 @@ python3 build-content.py --check
 
 資源專區的「政府公告彙整」使用 `catalog.json` 的 `governmentNotices`。以各資源已收錄的官方資料為起點，確認新公告或勘誤後補上原文日期、連結和對應資源。`dates` 記錄公告內有明確日期的申請、截止和生效等事件。頁面依每筆日期倒序排列，預定日期保留原有措辭。
 
-可在 GitHub Actions 的 repository secrets 加入 `OPENFUN_API_TOKEN`，讓工作流程一併搜尋歐噴資料庫近期特教、早療補助、愛心卡與 CST 公告。未設定時依原始來源繼續監測。整個工作流程不需要 OpenAI API。
+GitHub Actions 設有 `OPENFUN_API_TOKEN` 時，先從歐噴索引搜尋近期特教、早療補助、愛心卡與 CST 公告。再比對機關公告入口，補上同次歐噴結果未提示的公告，並繼續檢查現有官方頁面及附件的變動。未設定或查詢失敗時，照常檢查原始來源。手動執行時可選「只驗證歐噴公告 API 連線」。整個工作流程不需要 OpenAI API。

@@ -232,13 +232,13 @@ def safe_title(title):
     return re.sub(r"[@<>\[\]`!#*_|]", "", normalize(title))[:180]
 
 
-def change_for(source, old, new):
+def change_for(source, old, new, *, indexed_urls=frozenset()):
     if old["kind"] == new["kind"] == "index":
         changes = [
             f"{'更新公告標題' if url in old['entries'] else '新出現在公告清單'}："
             f"{safe_title(title)} {public_link(url)}"
             for url, title in sorted(new["entries"].items())
-            if old["entries"].get(url) != title
+            if url not in indexed_urls and old["entries"].get(url) != title
         ]
         return changes
     if old.get("hash") == new.get("hash") and old["kind"] == new["kind"]:
@@ -310,14 +310,43 @@ def section_for(source, lines):
             *(f"- {line}" for line in lines)]
 
 
+def scan_openfun(past, today):
+    token = os.environ.get("OPENFUN_API_TOKEN")
+    if not token:
+        return past, "未設定，已檢查直接來源", [], {}
+    try:
+        records = openfun_records(token, today)
+    except (URLError, OSError, ValueError, KeyError, TypeError) as exc:
+        return past, f"查詢失敗（{type(exc).__name__}），已保留上次歐噴檢查結果", [], {}
+
+    findings = []
+    indexed_urls = {}
+    if past is not None:
+        for key, item in sorted(records.items()):
+            old = past.get(key)
+            if old and all(old.get(field) == item[field] for field in ("title", "url", "revision")):
+                continue
+            urls = indexed_urls.setdefault(item["article"], set())
+            if item["url"] in urls:
+                continue
+            urls.add(item["url"])
+            source = Source(item["article"], "歐噴公告索引", item["url"])
+            kind = "公告索引資料有變動" if old else "新索引到的相關公告"
+            findings.append(section_for(source, [f"{kind}：{safe_title(item['title'])}"]))
+        cutoff = (today - timedelta(days=60)).isoformat()
+        records = {**{key: item for key, item in past.items() if item["seen_on"] >= cutoff}, **records}
+    return records, f"已檢查，保留 {len(records)} 筆近期待比對公告", findings, indexed_urls
+
+
 def scan(catalog, state, today):
+    openfun_state, status, findings, indexed_urls = scan_openfun(state.get("openfun"), today)
     monday = (today - timedelta(days=today.weekday())).isoformat()
     previous = state.get("sources", {})
     sources = sources_from_catalog(catalog)
     selected = [source for source in sources
                 if source.daily or previous.get(source.key, {}).get("week") != monday]
     updated = {source.key: previous[source.key] for source in sources if source.key in previous}
-    findings, failures = [], []
+    failures = []
     with ThreadPoolExecutor(max_workers=8) as workers:
         for source, (snapshot, error) in zip(selected, workers.map(fetch, selected)):
             prior = previous.get(source.key, {})
@@ -334,35 +363,14 @@ def scan(catalog, state, today):
                 continue
             if "snapshot" in prior:
                 old = prior["snapshot"]
-                lines = change_for(source, old, snapshot)
+                lines = change_for(source, old, snapshot, indexed_urls=indexed_urls.get(source.article, ()))
                 if lines:
                     findings.append(section_for(source, lines))
                 if old["kind"] == snapshot["kind"] == "index":
                     snapshot["entries"] = {**old["entries"], **snapshot["entries"]}
             updated[source.key] = {"snapshot": snapshot, "week": monday}
 
-    next_state = {"version": 1, "sources": updated, "openfun": state.get("openfun")}
-    token = os.environ.get("OPENFUN_API_TOKEN")
-    status = "未設定，已檢查直接來源"
-    if token:
-        try:
-            records = openfun_records(token, today)
-        except (URLError, OSError, ValueError, KeyError, TypeError) as exc:
-            status = f"查詢失敗（{type(exc).__name__}），已保留上次歐噴檢查結果"
-        else:
-            past = state.get("openfun")
-            if past is not None:
-                for key, item in sorted(records.items()):
-                    old = past.get(key)
-                    if old and all(old.get(field) == item[field] for field in ("title", "url", "revision")):
-                        continue
-                    source = Source(item["article"], "歐噴公告索引", item["url"])
-                    kind = "公告索引資料有變動" if old else "新索引到的相關公告"
-                    findings.append(section_for(source, [f"{kind}：{safe_title(item['title'])}"]))
-                cutoff = (today - timedelta(days=60)).isoformat()
-                records = {**{key: item for key, item in past.items() if item["seen_on"] >= cutoff}, **records}
-            next_state["openfun"] = records
-            status = f"已檢查，保留 {len(records)} 筆近期待比對公告"
+    next_state = {"version": 1, "sources": updated, "openfun": openfun_state}
     return next_state, {
         "checked": len(selected), "success": len(selected) - len(failures),
         "failed": failures, "openfun": status, "findings": findings,

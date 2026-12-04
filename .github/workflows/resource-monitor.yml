@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '23 23 * * *'
   workflow_dispatch:
+    inputs:
+      verify_openfun:
+        description: '只驗證歐噴公告 API 連線'
+        type: boolean
+        default: false
 
 concurrency:
   group: starharbor-resource-monitor
@@ -31,15 +36,43 @@ jobs:
           echo "MONITOR_DATE=$(TZ=Asia/Taipei date +%F)" >> "$GITHUB_ENV"
       - name: Test change detection and issue recovery
         run: python -B -m unittest discover -s scripts
+      - name: Verify OpenFun announcements API
+        if: ${{ inputs.verify_openfun }}
+        env:
+          OPENFUN_API_TOKEN: ${{ secrets.OPENFUN_API_TOKEN }}
+        run: |
+          PYTHONPATH=scripts python -B - <<'PY'
+          import os
+          from datetime import date
+          from urllib.error import HTTPError
+          from check_resources import openfun_records
+
+          token = os.environ.get('OPENFUN_API_TOKEN')
+          if not token:
+              raise SystemExit('歐噴公告 API 未設定 Token')
+          try:
+              records = openfun_records(token, date.fromisoformat(os.environ['MONITOR_DATE']))
+          except HTTPError as error:
+              raise SystemExit(f'歐噴公告 API 回傳 HTTP {error.code}') from None
+          except (OSError, ValueError, KeyError, TypeError) as error:
+              raise SystemExit(f'歐噴公告 API 查詢失敗（{type(error).__name__}）') from None
+          message = f'歐噴公告 API 查詢成功，取得 {len(records)} 筆待比對公告。'
+          print(message)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write(message + '\n')
+          PY
       - name: Load the last saved comparison baseline
+        if: ${{ !inputs.verify_openfun }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/resource_monitor_github.py load "$MONITOR_DIR"
       - name: Check resource sources
+        if: ${{ !inputs.verify_openfun }}
         env:
           OPENFUN_API_TOKEN: ${{ secrets.OPENFUN_API_TOKEN }}
         run: python scripts/check_resources.py --date "$MONITOR_DATE" --state "$MONITOR_DIR/previous.json" --output "$MONITOR_DIR"
       - name: Open review issues and save the baseline
+        if: ${{ !inputs.verify_openfun }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/resource_monitor_github.py publish "$MONITOR_DIR"
