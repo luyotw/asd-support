@@ -380,12 +380,16 @@ def covered_notice_pages(sources, records):
 
 
 def scan(catalog, state, today):
-    openfun_state, status, findings, indexed_urls, records = scan_openfun(state.get("openfun"), today)
+    previous_openfun = state.get("openfun")
+    openfun_state, status, findings, indexed_urls, records = scan_openfun(previous_openfun, today)
     monday = (today - timedelta(days=today.weekday())).isoformat()
     previous = state.get("sources", {})
     sources = sources_from_catalog(catalog)
     due = [source for source in sources if source.daily or previous.get(source.key, {}).get("week") != monday]
-    covered = covered_notice_pages(due, records or {})
+    comparable = {key: item for key, item in (records or {}).items()
+                  if previous_openfun is not None
+                  and (key not in previous_openfun or previous_openfun[key].get("content_hash"))}
+    covered = covered_notice_pages(due, comparable)
     selected = [source for source in due if source.key not in covered]
     updated = {source.key: previous[source.key] for source in sources if source.key in previous}
     failures = []
