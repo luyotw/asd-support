@@ -813,7 +813,11 @@ function governmentNoticeTimeline() {
   }
   return shell("resources", `<div class="government-notice-page">
     <a class="text-button back-link" href="${pageHref("resources")}">${icon("back")} 回資源專區</a>
-    <header class="page-heading government-notice-heading"><h1>${governmentNoticesTitle}</h1><p>${governmentNoticesDescription}</p></header>
+    <header class="page-heading government-notice-heading">
+      <h1>${governmentNoticesTitle}</h1>
+      <p>${governmentNoticesDescription}</p>
+      <p class="government-notice-credit">本頁部分公告資料由<a href="https://gov-radar.data.openfun.app/" target="_blank" rel="noopener noreferrer">歐噴資料庫「全政府公告」資料集</a>彙整提供。</p>
+    </header>
     ${[...years].map(([year, rows]) => `<section aria-labelledby="government-notice-year-${year}">
       <h2 id="government-notice-year-${year}">${year} 年</h2>
       <ol class="government-notice-timeline" role="list">${rows.map(governmentNoticeRow).join("")}</ol>

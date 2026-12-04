@@ -151,6 +151,8 @@ img { display: block; max-width: 100%; }
 .government-notice-entry > .icon { margin-left: auto; color: var(--green); }
 .government-notice-page { max-width: 700px; margin-inline: auto; }
 .government-notice-heading { background: #ebefe2; border-radius: 16px; padding: clamp(17px, 4vw, 28px); }
+.government-notice-credit { margin-top: 9px; font-size: .88rem; }
+.government-notice-credit a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
 .government-notice-page section + section { margin-top: 19px; }
 .government-notice-page section > h2 { margin-bottom: 11px; font-size: 1.1rem; letter-spacing: 0; }
 .government-notice-timeline { --notice-date-width: 54px; --notice-gap: clamp(20px, 4vw, 28px); list-style: none; margin: 0; padding: 0; }
