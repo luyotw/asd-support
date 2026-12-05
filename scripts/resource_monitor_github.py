@@ -121,6 +121,9 @@ def publish(repo, work, today):
             f"其中 {report['shared_changes']} 個網址兩邊都偵測到。",
         ]
     lines.append(f"待複查項目：{len(report['findings'])}。")
+    if report.get("indexes"):
+        lines += ["", "各公告入口本次讀取結果", ""]
+        lines.extend(f"- {name}：{result}" for name, result in report["indexes"].items())
     if report["failed"]:
         lines += ["", "這次無法讀取的來源", "", *(f"- {item}" for item in report["failed"])]
     with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as summary:

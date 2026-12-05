@@ -11,6 +11,41 @@ import resource_monitor_github as github
 
 
 class ResourceMonitorTest(unittest.TestCase):
+    def test_catalog_daily_coverage(self):
+        catalog = json.loads((monitor.ROOT / "catalog.json").read_text())
+        sources = monitor.sources_from_catalog(catalog)
+        daily = {s.key for s in sources if s.daily}
+        counties = {s.name[:3] for s in sources if s.article == monitor.ASSESSMENT and s.index}
+        self.assertEqual(counties, set("基隆市 臺北市 新北市 桃園市 新竹市 新竹縣 宜蘭縣 苗栗縣 臺中市 彰化縣 南投縣 "
+                                       "雲林縣 嘉義市 嘉義縣 臺南市 高雄市 屏東縣 花蓮縣 臺東縣 澎湖縣 金門縣 連江縣".split()))
+        for notice in catalog["governmentNotices"]:
+            self.assertIn(f"{notice['resourceId']} {monitor.canonical_url(notice['url'])}", daily)
+
+    def test_text_only_listing_and_existing_state_migration(self):
+        source = monitor.Source(monitor.ASSESSMENT, "新竹市", "https://special.hc.edu.tw/Outer/Index", True, True)
+        html = "<main>學前特教公告欄與歷年計畫<a onclick='ShowNews(123)'>115學年度優先入園鑑定安置簡章</a></main>"
+        snapshot = monitor.inspect_page(source, html.encode(), "text/html", source.url)
+        self.assertEqual(snapshot["titles"], ["115學年度優先入園鑑定安置簡章"])
+        with (patch.object(monitor, "sources_from_catalog", return_value=[source]),
+              patch.object(monitor, "fetch", return_value=(snapshot, None)),
+              patch.dict(os.environ, {"OPENFUN_API_TOKEN": ""})):
+            prior = {"sources": {source.key: {"snapshot": {"kind": "page", "hash": "old"}}}}
+            state, first = monitor.scan({}, prior, date(2026, 12, 5))
+            _, second = monitor.scan({}, state, date(2026, 12, 6))
+        self.assertIn("既有清單首次盤點", "\n".join(first["findings"][0]))
+        self.assertEqual(second["findings"], [])
+        self.assertIn("1 筆", second["indexes"]["新竹市"])
+
+    def test_official_notice_attachment_scope(self):
+        item = {"resourceId": monitor.ASSESSMENT, "url": "https://agency.gov.tw/news", "area": "範例", "title": "簡章"}
+        file = "https://school.edu.tw/form.pdf"
+        state = {f"{monitor.ASSESSMENT} {item['url']}": {"snapshot": {"attachments": [
+            file, file, "https://invalid.example/form.pdf", "https://agency.gov.tw/archive/"
+        ]}}}
+        files = list(monitor.notice_attachments({"governmentNotices": [item]}, state, []))
+        self.assertEqual([s.url for s in files], [file])
+        self.assertEqual(list(monitor.notice_attachments({"governmentNotices": [item]}, state, files)), [])
+
     def test_relevant_policy_change_and_unrelated_news(self):
         source = monitor.Source(monitor.CARD, "範例", "https://example.org/card")
 

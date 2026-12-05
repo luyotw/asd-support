@@ -23,13 +23,14 @@ SUBSIDY = "early-intervention-subsidy"
 CARD = "county-disability-transit-cards"
 CST = "early-intervention-caregiver-skills-taiwan"
 TOPICS = {
-    ASSESSMENT: ("特教鑑定安置", ("鑑定", "優先入園", "幼小轉銜", "暫緩入學")),
+    ASSESSMENT: ("特教鑑定安置", ("鑑定", "優先入園", "幼小轉銜", "暫緩入學", "跨階段轉銜", "適性輔導安置")),
     SUBSIDY: ("早療補助", ("早療補助", "早期療育費", "療育交通費", "療育費用補助", "療育及交通費")),
     CARD: ("愛心卡", ("愛心卡", "博愛卡", "愛心陪伴卡")),
     CST: ("照顧者訓練", ("WHO CST", "照顧者技巧訓練", "照顧者技能訓練")),
 }
 DAILY_INDEXES = (
     (ASSESSMENT, "基隆市特教資源中心", "https://kse.kl.edu.tw/447"),
+    (ASSESSMENT, "桃園市教育局最新消息", "https://www.tyc.edu.tw/News.aspx?n=5143&sms=10535"),
     (ASSESSMENT, "桃園市學前特教資源中心", "https://preschool.special.tyc.edu.tw/web.php?Fid=20147&html=article2"),
     (ASSESSMENT, "宜蘭縣學前特教資源中心", "https://2blog.ilc.edu.tw/26151/"),
     (ASSESSMENT, "苗栗縣特教資源中心", "https://spc.mlc.edu.tw/"),
@@ -39,8 +40,28 @@ DAILY_INDEXES = (
     (ASSESSMENT, "新北市特教資訊網", "https://sec.ntpc.edu.tw/p/412-1004-947.php"),
     (ASSESSMENT, "彰化縣特教資源中心", "https://rcse.chc.edu.tw/identification.php"),
     (ASSESSMENT, "花蓮縣教育處", "https://news.hlc.edu.tw/modules/news/index.php?cate_id=10&page=department"),
+    (ASSESSMENT, "新竹市特教資源中心", "https://special.hc.edu.tw/Outer/Index"),
+    (ASSESSMENT, "新竹縣特教資源中心", "https://serc.hcc.edu.tw/p/403-1145-11-1.php?Lang=zh-tw"),
+    (ASSESSMENT, "臺中市入公幼鑑定安置", "https://spec.tc.edu.tw/page/76343905-9015-4f83-aa42-86f26f7e78c5"),
+    (ASSESSMENT, "南投縣教育處公開文件", "https://sso.ntct.edu.tw/bulletin/respublication.aspx"),
+    (ASSESSMENT, "雲林縣特教資源中心鑑定公告", "https://serc.ylc.edu.tw/News.aspx?n=125612&sms=58875"),
+    (ASSESSMENT, "雲林縣優先入園專區", "https://serc.ylc.edu.tw/cl.aspx?n=130089"),
+    (ASSESSMENT, "嘉義市博愛國小學前特教公告", "https://eduweb.cy.edu.tw/module/news/index.php?home=paeskid&sn=44037&sn_ids=56985"),
+    (ASSESSMENT, "嘉義縣特教資訊網", "https://spcedu.cyc.edu.tw/spcedu/pub/msg_list.php"),
+    (ASSESSMENT, "屏東縣教育處特殊及學前教育科", "https://portal.ptc.edu.tw/bulletin/ajax_public.php?school=0&sort=2&department=H&page=0"),
+    (ASSESSMENT, "屏東縣特教資源中心", "https://www.sped.ptc.edu.tw/"),
+    (ASSESSMENT, "臺東縣身障鑑定安置作業", "https://serc.boe.ttct.edu.tw/identification/disability"),
+    (ASSESSMENT, "澎湖縣石泉國小校務公告", "https://scps.phc.edu.tw/p/403-1019-84-1.php?Lang=zh-tw"),
+    (ASSESSMENT, "金門縣特教資源中心", "https://spe.km.edu.tw/news.php"),
+    (ASSESSMENT, "連江縣特教資源中心", "https://www.spec.matsu.edu.tw/cgi-bin/clip-news/clip-m.cgi"),
     (CST, "自閉症基金會課程一覽", "https://www.fact.org.tw/booking/index"),
 )
+# These listings open notices in a dialog or submit a form instead of linking to a detail URL.
+TEXT_LISTINGS = {
+    "special.hc.edu.tw": "a[onclick^='ShowNews']",
+    "www.spec.matsu.edu.tw": ".technology h2",
+    "sso.ntct.edu.tw": "tr:has(td:nth-of-type(3)) > td:nth-of-type(3)",
+}
 MAX_BYTES = 16 * 1024 * 1024
 EXCLUDED_NOTICE = re.compile(r"名[冊單]|榜單|錄取結果|研習|培訓|教師甄選|徵才")
 POLICY_TEXT = re.compile(r"資格|年齡|特殊教育|受理|截止|報名|招生|提報|送件|報到|鑑定|安置|幼兒園|"
@@ -51,7 +72,7 @@ POLICY_FACT = re.compile(
     r"|\d{2,4}\s*學年度|(?:新臺幣\s*)?\d[\d,]*(?:\.\d+)?\s*(?:元|點)|"
     r"\d{1,2}\s*月\s*\d{1,2}\s*日|\d{1,2}\s*歲|開放報名|報名截止|額滿)"
 )
-DOCUMENT = re.compile(r"\.(?:pdf|docx?|od[st]|xlsx?|pptx?|zip)$|download\.ashx$|files\.php$", re.I)
+DOCUMENT = re.compile(r"\.(?:pdf|docx?|od[st]|xlsx?|pptx?|zip|7z|rar)$|download\.ashx$|files\.php$", re.I)
 NOTICE_DATE_OR_AMOUNT = re.compile(
     r"\d{1,2}\s*月\s*\d{1,2}\s*日|\d{2,4}[-/.]\d{1,2}[-/.]\d{1,2}"
     r"|\b\d{1,2}/\d{1,2}\b|\d[\d,]*\s*(?:元|點)"
@@ -99,7 +120,7 @@ def sources_from_catalog(catalog):
         sources[source.key] = source
     articles = {item["id"]: item for item in catalog["articles"]}
     for article_id in (ASSESSMENT, SUBSIDY, CARD):
-        county_count = 0
+        counties = set()
         for section in articles[article_id]["sections"]:
             for paragraph in section.get("paragraphs", []):
                 if "county-entry" not in paragraph:
@@ -108,20 +129,29 @@ def sources_from_catalog(catalog):
                 county = node.select_one(".county-name")
                 if not county:
                     raise ValueError(f"{article_id} 的縣市列缺少名稱")
-                county_count += 1
+                county_name = county.get_text(strip=True)
+                if county_name in counties:
+                    raise ValueError(f"{article_id} 縣市重複：{county_name}")
+                counties.add(county_name)
                 for anchor in node.select("a[href]"):
                     url = canonical_url(anchor["href"])
                     if url:
-                        source = Source(article_id, county.get_text(strip=True), url)
+                        source = Source(article_id, county_name, url, daily=True)
                         sources.setdefault(source.key, source)
-        if county_count != 22:
-            raise ValueError(f"{article_id} 應有 22 筆縣市資料，實際 {county_count} 筆")
+        if len(counties) != 22:
+            raise ValueError(f"{article_id} 應有 22 筆縣市資料，實際 {len(counties)} 筆")
     for source_id in articles[CST]["resource"]["officialSources"]:
         url = canonical_url(catalog["sources"][source_id]["url"])
         if not url:
             raise ValueError(f"CST 來源網址無效：{source_id}")
         source = Source(CST, "自閉症基金會", url, daily=True)
-        sources[source.key] = source
+        sources.setdefault(source.key, source)
+    for notice in catalog.get("governmentNotices", []):
+        url = canonical_url(notice["url"])
+        if not url:
+            raise ValueError(f"公告原文網址無效：{notice['title']}")
+        source = Source(notice["resourceId"], notice["area"], url, daily=True)
+        sources.setdefault(source.key, source)
     return list(sources.values())
 
 
@@ -134,7 +164,11 @@ def read_response(request):
 
 
 def select_html(body):
-    soup = BeautifulSoup(body, "html.parser")
+    try:
+        markup = body.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        markup = body  # Let BeautifulSoup detect legacy encodings such as Big5.
+    soup = BeautifulSoup(markup, "html.parser")
     for node in soup.select("script, style, template, noscript, iframe, nav, footer, "
                             ".breadcrumb, .breadcrumbs, [hidden], [aria-hidden='true']"):
         node.decompose()
@@ -152,9 +186,11 @@ def relevant_notice(article, title):
 def index_entries(source, root, url):
     entries = {}
     for link in root.select("a[href]"):
-        title = normalize(link.get_text())
+        title = normalize(link.get("title") or link.get_text(" ", strip=True))
+        if not relevant_notice(source.article, title):
+            title = normalize(link.get_text(" ", strip=True))
         href = link["href"].strip()
-        if not 7 <= len(title) <= 180 or not href or href.startswith(("#", "javascript:")):
+        if not 4 <= len(title) <= 180 or not href or href.startswith(("#", "javascript:")):
             continue
         if not relevant_notice(source.article, title):
             continue
@@ -175,7 +211,7 @@ def inspect_page(source, body, media_type, url):
     if media_type not in {"text/html", "application/xhtml+xml"}:
         if source.index:
             raise ValueError("公告入口未回傳 HTML 清單")
-        if not (body.startswith((b"%PDF-", b"PK\x03\x04", b"\xd0\xcf\x11\xe0"))
+        if not (body.startswith((b"%PDF-", b"PK\x03\x04", b"7z\xbc\xaf\x27\x1c", b"Rar!\x1a\x07", b"\xd0\xcf\x11\xe0"))
                 or media_type.startswith("image/")):
             raise ValueError(f"來源檔案格式無法確認（{media_type}）")
         return {"hash": digest(body), "kind": "document"}
@@ -187,6 +223,13 @@ def inspect_page(source, body, media_type, url):
         raise ValueError("來源回應是空白、錯誤或驗證頁")
     if source.index:
         hostname = urlsplit(url).hostname
+        if selector := TEXT_LISTINGS.get(hostname):
+            titles = [normalize(node.get_text(" ", strip=True)) for node in root.select(selector)]
+            if hostname != urlsplit(source.url).hostname or not titles:
+                raise ValueError("公告入口缺少可辨識的標題列")
+            return {"kind": "index", "entries": {}, "titles": sorted({
+                title for title in titles if relevant_notice(source.article, title)
+            })}
         links = [node for node in root.select("a[href]") if len(normalize(node.get_text())) >= 6]
         if hostname != urlsplit(source.url).hostname or len(links) < 5:
             raise ValueError("公告入口已轉址或回應缺少可辨識的清單")
@@ -213,7 +256,7 @@ def inspect_page(source, body, media_type, url):
         "kind": "page",
         "hash": digest(json.dumps([title, lines, sorted(attachments)], ensure_ascii=False)),
         "facts": facts[:80],
-        "attachments": sorted(attachments)[:40],
+        "attachments": sorted(attachments),
     }
 
 
@@ -245,11 +288,13 @@ def changed_index_entries(old, new):
 def change_for(source, old, new, *, indexed_urls=frozenset()):
     if old["kind"] == new["kind"] == "index":
         changes = [
-            f"{'更新公告標題' if url in old['entries'] else '新出現在公告清單'}："
+            f"{'更新公告標題' if url in old['entries'] else '清單首次發現（原發布日待核）'}："
             f"{safe_title(title)} {public_link(url)}"
             for url, title in sorted(changed_index_entries(old, new).items())
             if url not in indexed_urls
         ]
+        changes.extend(f"清單首次發現（原發布日待核）：{safe_title(title)}"
+                       for title in sorted(set(new.get("titles", [])) - set(old.get("titles", []))))
         return changes
     if old.get("hash") == new.get("hash") and old["kind"] == new["kind"]:
         return []
@@ -329,6 +374,7 @@ def openfun_records(token, today):
                     content_hash, details_available = openfun_notice_content(record)
                     result[f"{article} {record['id']}"] = {
                         "article": article, "url": url, "title": normalize(record["title"]),
+                        "published": record.get("published_time"),
                         "revision": record.get("modified_time"), "seen_on": today.isoformat(),
                         "content_hash": content_hash, "details_available": details_available,
                     }
@@ -341,7 +387,7 @@ def openfun_records(token, today):
 
 
 def section_for(source, lines):
-    label = TOPICS[source.article][0]
+    label = TOPICS[source.article][0] if source.article in TOPICS else source.article
     return [f"**{label} · {source.name}**", f"原始來源 {public_link(source.url)}",
             f"星泊文章 {public_link(f'{BASE}/article/{source.article}/')}",
             *(f"- {line}" for line in lines)]
@@ -370,8 +416,12 @@ def scan_openfun(past, today):
                 continue
             urls.add(item["url"])
             source = Source(item["article"], "歐噴公告索引", item["url"])
-            kind = "公告索引資料有變動" if old else "新索引到的相關公告"
-            findings.append(section_for(source, [f"{kind}：{safe_title(item['title'])}"]))
+            kind = "公告索引資料有變動" if old else "索引首次發現（原發布日待核）"
+            lines = [f"{kind}：{safe_title(item['title'])}"]
+            published = item.get("published")
+            if isinstance(published, str) and re.match(r"^\d{4}-\d{2}-\d{2}", published):
+                lines.append(f"索引所列原發布日 {published[:10]}，請與機關原文核對")
+            findings.append(section_for(source, lines))
     cutoff = (today - timedelta(days=60)).isoformat()
     baseline = {**{key: item for key, item in (past or {}).items() if item["seen_on"] >= cutoff}, **records}
     return baseline, f"已檢查，保留 {len(baseline)} 筆近期待比對公告", findings, indexed_urls, records
@@ -384,19 +434,47 @@ def covered_notice_pages(sources, records):
             and (source.article, source.url) in complete}
 
 
+def notice_attachments(catalog, previous, sources):
+    # Only follow direct file links from editorially selected government notices.
+    # Never recurse into newly downloaded documents or fetch arbitrary linked hosts.
+    known = {source.key for source in sources}
+    for notice in catalog.get("governmentNotices", []):
+        article = notice["resourceId"]
+        parent = canonical_url(notice["url"])
+        snapshot = previous.get(f"{article} {parent}", {}).get("snapshot", {})
+        for url in snapshot.get("attachments", []):
+            parts = urlsplit(url)
+            if (parts.scheme != "https" or not parts.hostname
+                    or not parts.netloc.endswith((".gov.tw", ".edu.tw"))
+                    or not canonical_url(url) or not DOCUMENT.search(parts.path)):
+                continue
+            source = Source(article, f"{notice['area']} · {notice['title']}附件", url)
+            if source.key not in known:
+                known.add(source.key)
+                yield source
+
+
 def scan(catalog, state, today):
     openfun_state, status, findings, indexed_urls, records = scan_openfun(state.get("openfun"), today)
     monday = (today - timedelta(days=today.weekday())).isoformat()
     previous = state.get("sources", {})
     sources = sources_from_catalog(catalog)
+    sources.extend(list(notice_attachments(catalog, previous, sources)))
     due = [source for source in sources if source.daily or previous.get(source.key, {}).get("week") != monday]
     updated = {source.key: previous[source.key] for source in sources if source.key in previous}
     failures = []
     checked_sources = []
     official_changes = set()
+    index_status = {}
     with ThreadPoolExecutor(max_workers=8) as workers:
         for source, (snapshot, error) in zip(due, workers.map(fetch, due)):
             prior = previous.get(source.key, {})
+            if source.index:
+                if error:
+                    index_status[source.name] = "讀取失敗"
+                else:
+                    count = len(snapshot.get("entries", {})) + len(snapshot.get("titles", []))
+                    index_status[source.name] = f"本頁符合條件 {count} 筆"
             if error:
                 failures.append(f"{source.name}　{source.url}　{error}")
                 # Retry weekly checks on their regular cadence. Keep the last good snapshot.
@@ -409,12 +487,25 @@ def scan(catalog, state, today):
                     updated[source.key]["error_reported"] = True
                 continue
             checked_sources.append(source)
-            if "snapshot" in prior:
+            if snapshot["kind"] == "index" and prior.get("snapshot", {}).get("kind") != "index":
+                # Surface existing items when expanding a deployed monitor. A fresh installation
+                # still starts quietly. Page-to-index migrations need the same treatment.
+                if previous:
+                    lines = change_for(source, {"kind": "index", "entries": {}}, snapshot,
+                                       indexed_urls=indexed_urls.get(source.article, ()))
+                    if lines:
+                        findings.append(section_for(source, ["既有清單首次盤點，請核對站內是否漏收", *lines]))
+            elif "snapshot" in prior:
                 old = prior["snapshot"]
                 lines = change_for(source, old, snapshot, indexed_urls=indexed_urls.get(source.article, ()))
                 if lines:
                     findings.append(section_for(source, lines))
                 if old["kind"] == snapshot["kind"] == "index":
+                    if set(snapshot.get("titles", [])) - set(old.get("titles", [])):
+                        official_changes.add(source.url)
+                    titles = sorted(set(snapshot.get("titles", [])) | set(old.get("titles", [])))
+                    if titles:
+                        snapshot["titles"] = titles
                     official_changes.update(changed_index_entries(old, snapshot))
                     snapshot["entries"] = {**old["entries"], **snapshot["entries"]}
                 elif lines:
@@ -425,7 +516,7 @@ def scan(catalog, state, today):
     next_state = {"version": 1, "sources": updated, "openfun": openfun_state}
     return next_state, {
         "checked": len(due), "success": len(checked_sources),
-        "failed": failures, "openfun": status, "openfun_ok": records is not None,
+        "indexes": index_status, "failed": failures, "openfun": status, "openfun_ok": records is not None,
         "openfun_with_details": len(covered_notice_pages(checked_sources, records or {})),
         "official_changes": len(official_changes), "openfun_changes": len(openfun_changes),
         "shared_changes": len(official_changes & openfun_changes), "findings": findings,
