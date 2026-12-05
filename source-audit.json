@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -4963,6 +4963,307 @@
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-keelung-116-new-students",
+      "title": "基隆市 116 學年度國民小學及學前階段身心障礙新生鑑定安置工作實施計畫",
+      "url": "https://badps.kl.edu.tw/%E5%AE%B6%E9%95%B7%E5%B0%88%E5%8D%80/%E5%9F%BA%E9%9A%86%E5%B8%82%E3%80%8C116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8%E5%8F%8A%E5%AD%B8%E5%89%8D%E9%9A%8E%E6%AE%B5%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E6%96%B0%E7%94%9F%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D",
+      "authors": "基隆市政府；基隆市八堵國小轉知並附原函計畫",
+      "date": "2026-10-13 計畫函；2026-10-16 校方轉知",
+      "audience": "基隆市 116 學年度學前及國小新生，以及 115 學年度已核定暫緩入學者。",
+      "relatedUrls": [
+        "https://kse.kl.edu.tw/537",
+        "https://kse.kl.edu.tw/540",
+        "https://kse.kl.edu.tw/510"
+      ],
+      "readScope": "市府計畫第 1–5 頁、受理資格、報名資訊、家長說明會及基隆市特教中心公開表件頁。另核對 #5 點名的鑑輔會與鑑評資源頁。",
+      "reason": "核實家長報名 2026/12/7–2027/1/4、時間、資格、受理單位與免報名費。海報概括的 1–2 月時程由當期計畫精確報名日取代。計畫部分段落的 3 月校方繳件年份與期程表不一致，待承辦確認。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-taipei-116-preschool",
+      "title": "臺北市 116 學年度學前身心障礙幼兒入幼兒園鑑定及安置簡章",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=B1167F83E1FE0CD9&s=F13755BE9523893A&sms=9D72E82EC16F3E64",
+      "authors": "臺北市政府教育局；臺北市士林區健康服務中心於市府入口轉知並附簡章",
+      "date": "2026-12-04 市府入口公告",
+      "audience": "申請臺北市 116 學年度公立或非營利幼兒園安置的身心障礙或發展遲緩幼兒。",
+      "relatedUrls": [
+        "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvNTMyL3JlbGZpbGUvMzE4MTEvOTc1MjY5MS8yNmVkNmEwZC1kZmQ5LTQ5ZjQtOWVlMi1jZjM5NGQwYTljNDAucGRm&n=6ZmE5Lu2MS7oh7rljJfluIIxMTblrbjlubTluqblrbjliY3ouqvlv4PpmpznpJnlubzlhZLlhaXlnJLpkZHlrprlj4rlronnva7nsKHnq6AucGRm&icon=..pdf"
+      ],
+      "readScope": "市府公告與簡章第 1–4 頁、附件 1-1 報名檢核表及附件 11 時程表。",
+      "reason": "核實限時掛號郵寄、郵戳截止、資格、報名資料及預計缺額公布日。#5 所列 115 學年度文件是前一學年度。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-yilan-115-annual",
+      "title": "宜蘭縣 115 學年度各教育階段身心障礙學生及幼兒鑑定就學安置工作計畫",
+      "url": "https://2blog.ilc.edu.tw/26151/2026/07/13/%e5%ae%9c%e8%98%ad%e7%b8%a3115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%90%84%e6%95%99%e8%82%b2%e9%9a%8e%e6%ae%b5%e8%ba%ab%e5%bf%83%e9%9a%9c%e7%a4%99%e5%ad%b8%e7%94%9f%e5%8f%8a%e5%b9%bc%e5%85%92%e9%91%91/",
+      "authors": "宜蘭縣政府、宜蘭縣特殊教育學生鑑定及就學輔導會、宜蘭縣特教資源中心",
+      "date": "2026-07-13 公告",
+      "audience": "宜蘭縣 115 學年度在園及在校學生，另含 116 學年度學前入園及暫緩入學。",
+      "relatedUrls": [
+        "https://drive.google.com/file/d/1x6fEJq6k3dFwRhQeCFbiG-KkYOEy7Du2/view",
+        "https://drive.google.com/file/d/11r91QevKF-UOxQXRut9UFqevnXuvEiAR/view",
+        "https://drive.google.com/file/d/1Vr3dbO2mnaLl8P76qd_145odmIn2TGt_/view"
+      ],
+      "readScope": "公告、各階段計畫附件。文章採學前計畫肆之一、二、四、五，以及國中小計畫送件梯次和附表一。",
+      "reason": "核實家長與園校送件角色，以及暫緩、大班轉銜、在園和國中小各自的時間。優先入園日期與既有海報一致。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-new-taipei-116-outside-county",
+      "title": "新北市 116 年度鑑定安置表件（外縣市文號身分重鑑適用）",
+      "url": "https://sec.ntpc.edu.tw/p/405-1004-13986,c948.php",
+      "authors": "新北市特殊教育資訊網",
+      "date": "116 年度表件；公告頁未標發布日",
+      "audience": "新北市由就讀學校協助辦理外縣市文號身分重鑑的國教及高中階段個案。",
+      "relatedUrls": [
+        "https://sec.ntpc.edu.tw/p/412-1004-948.php"
+      ],
+      "readScope": "資格重審專區、116 年度表件頁及壓縮附件的國教與高中申請表、書審會議紀錄、資料表件清單。",
+      "reason": "確認外縣市文號重鑑有專用表件。專區亦連到書審 IEP 重點與逾期處理規定；沒有因入口新增而改動既有收件期限。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-changhua-115-transition-forms",
+      "title": "彰化縣 115 學年度學前屆齡大班跨階段鑑定安置表 2-1、2-2",
+      "url": "https://rcse.chc.edu.tw/identification.php",
+      "authors": "彰化縣特殊教育資源中心",
+      "date": "115 學年度表件；入口未標表件發布日",
+      "audience": "設籍彰化縣、需跨階段鑑定安置的學前屆齡大班幼兒及園方。",
+      "relatedUrls": [
+        "https://rcse.chc.edu.tw/files.php?file=b6bb28f5b153b54a5e6729c92750bde7",
+        "https://rcse.chc.edu.tw/files.php?file=ef414e9a8dde65d3bfe134b4790a5a5d"
+      ],
+      "readScope": "學前階段第二類的工作時程、紙本檢核與表 2-1、2-2。",
+      "reason": "核實第 4 次新提報與第 5 次已確認個案的線上區間，及疑似新案需加送表 2-2。各梯紙本期限依公文，入口只列線上區間。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-hsinchu-county-vacancies-116",
+      "title": "116 學年度學前與國小集中式特教班預估缺額",
+      "url": "https://serc.hcc.edu.tw/p/406-1145-569072,r11.php?Lang=zh-tw",
+      "authors": "新竹縣特殊教育資源中心",
+      "date": "2026-12-03 更新",
+      "audience": "新竹縣相關申請家庭與承辦園校。",
+      "readScope": "入口所附五份預估表：二歲專班、三歲以上公幼及非營利、公共化、學前集中式與國小集中式。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-miaoli-gifted-116",
+      "title": "116 學年度資優鑑定初選報名",
+      "url": "https://spc.mlc.edu.tw/?p=13336",
+      "authors": "苗栗縣特殊教育資源中心",
+      "date": "2026-12-01",
+      "audience": "苗栗縣相關申請家庭與承辦園校。",
+      "readScope": "12/1 開放申請公告與縣中心各類鑑定計畫、報名事項總表。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://spc.mlc.edu.tw/?p=13133"
+      ]
+    },
+    {
+      "id": "resource-pingtung-gifted-116",
+      "title": "116 學年度各類資優鑑定預定時程",
+      "url": "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003942",
+      "authors": "屏東縣政府教育處",
+      "date": "2026-12-03",
+      "audience": "屏東縣相關申請家庭與承辦園校。",
+      "readScope": "公告 B115003942 與所附五類預定時程表。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-taoyuan-early-gifted-116",
+      "title": "116 學年度未足齡資賦優異兒童提早入國小",
+      "url": "https://www.tyc.edu.tw/News_Content.aspx?n=5143&s=1985864",
+      "authors": "桃園市政府教育局",
+      "date": "2026-11-17",
+      "audience": "桃園市相關申請家庭與承辦園校。",
+      "readScope": "教育局列出的三項資格、網報期間與表件。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-chiayi-county-gifted-116",
+      "title": "116 學年度提早入學、國中小資優鑑定與跳級簡章",
+      "url": "https://spcedu.cyc.edu.tw/spcedu/pub/msg_dsp.php?msg_no=6552&pg=msg_list.php",
+      "authors": "嘉義縣特殊教育資源中心",
+      "date": "2026-11-03",
+      "audience": "嘉義縣相關申請家庭與承辦園校。",
+      "readScope": "縣中心公告列表日期、六份當期簡章；核對提早入學、國小一般智能及國中學術性向管道一的報名人與期限。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-hualien-placement-briefing-116",
+      "title": "116 學年度花蓮區高中職適性安置說明會與參訪",
+      "url": "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=134090",
+      "authors": "花蓮縣政府教育處",
+      "date": "2026-12-04",
+      "audience": "花蓮縣相關申請家庭與承辦園校。",
+      "readScope": "教育處公告 134090 的活動日期及校方交通分工。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-ntpc-grade-six-transition-115",
+      "title": "115 學年度小六升國中跨階段轉銜時程",
+      "url": "https://sec.ntpc.edu.tw/p/405-1004-13649,c947.php",
+      "authors": "新北市特教資訊網",
+      "date": "115 學年度，11/5 修正",
+      "audience": "新北市相關申請家庭與承辦園校。",
+      "readScope": "核對時程表的期末 IEP 與 12/30–12/31 學校收件對象及戶籍分流。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-penghu-shiquan-gifted-116",
+      "title": "石泉國小 116 學年度資優鑑定校內收件",
+      "url": "https://scps.phc.edu.tw/p/406-1019-11790,r84.php?Lang=zh-tw",
+      "authors": "澎湖縣石泉國民小學",
+      "date": "116 學年度校內通知",
+      "audience": "澎湖縣相關申請家庭與承辦園校。",
+      "readScope": "校方原文的類別、收件日和承辦人；不作全縣通用截止日。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-kinmen-preschool-defer-115",
+      "title": "115 學年度學前鑑定說明會簡報",
+      "url": "https://spe.km.edu.tw/newsin.php?c=npncp6DPj8%2BdopZuaw%3D%3D",
+      "authors": "金門縣特殊教育資源中心",
+      "date": "2026-10-06",
+      "audience": "金門縣相關申請家庭與承辦園校。",
+      "readScope": "鑑定安置簡報暫緩入學章節；優先入園的年度收件日仍待查。",
+      "reason": "核對文章新增的適用對象、程序與期程。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-taichung-secondary-placement-116-schedule",
+      "title": "臺中市 116 學年度身心障礙學生適性輔導安置高級中等學校簡章",
+      "url": "https://www.tc.edu.tw/cms-file/6b0e123b609ad50d7f0f86eb.pdf",
+      "authors": "臺中市政府教育局",
+      "date": "2026-12-01 函核定",
+      "audience": "欲依本簡章申請高中職適性安置的國中學生及就讀學校。",
+      "readScope": "重要日程表與高級中等學校簡章的網路報名、送件程序。",
+      "reason": "分別列出校方網路報名、送件審查日期。",
+      "checked": "2026-12-05",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方程序、日期並連結原文。",
       "taiwanSource": true,
       "articles": [
         "county-special-education-assessment"
