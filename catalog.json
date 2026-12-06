@@ -39,7 +39,7 @@
       "publisher": "花蓮縣政府教育處",
       "topic": "特教鑑定",
       "title": "116 學年度花蓮區高中職適性安置說明會與參訪",
-      "summary": "12/8 已安排說明會及參訪。上午前往花蓮高農或花蓮特殊教育學校的交通由各校自行安排；已參加的學生請先向帶隊老師確認集合地點及返程時間。",
+      "summary": "九年級身心障礙學生及家長的說明會於 12/8 舉辦。新版報名表已於 11/24 16:00 截止。上午選擇參訪花蓮高農或花蓮特殊教育學校者，由各校自行安排前往。接駁的集合地點和返程時間請向帶隊老師確認。",
       "resourceId": "county-special-education-assessment",
       "url": "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=134090",
       "dates": [
@@ -47,7 +47,7 @@
           "date": "2026-12-08",
           "label": "說明會",
           "title": "花蓮區適性安置說明會及參訪",
-          "detail": "由學校確認接駁與集合安排。"
+          "detail": "已報名者於 13:00–13:20 到國立花蓮特殊教育學校報到。15:00 起依各校安排前往花蓮高農參訪。"
         }
       ]
     },
@@ -125,6 +125,43 @@
           "detail": "請核對正式簡章後，再依規定向承辦學校報名。"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "label": "發布",
+      "area": "高雄市",
+      "publisher": "高雄市政府教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度高中職適性輔導安置宣導說明會",
+      "summary": "國中特教承辦、教師與家長可依計畫參加。全國特殊教育資訊網報名期限為 12/4 中午 12:00。已報名者請確認錄取及場次，12/19 線上場另有表單，限 200 人。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=433",
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "label": "說明會",
+          "title": "高雄市適性安置說明會第一場",
+          "detail": "13:00–17:00 於鳳山商工圖書館 3 樓實體辦理。"
+        },
+        {
+          "date": "2026-12-19",
+          "label": "說明會",
+          "title": "高雄市適性安置說明會第二場",
+          "detail": "08:00–12:00，實體場在鳳山商工圖書館 3 樓，並有線上場。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "label": "發布",
+      "area": "高雄市",
+      "publisher": "高雄市身心障礙學生鑑定中心",
+      "topic": "特教鑑定",
+      "title": "115 學年度第 2 次學前集中式特教班預估缺額",
+      "summary": "學前集中式特教班第 2 次公告的預估缺額共 102 名。已參加 115-2 梯次的家庭可與送件園校核對各校的預估缺額。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=814",
+      "dates": []
     },
     {
       "date": "2026-12-01",
@@ -236,6 +273,18 @@
       "summary": "縣府列出簽約農漁會可折抵的消費規則。需要請他人代買的持卡家庭，可依公所公告申請代買證明。",
       "resourceId": "county-disability-transit-cards",
       "url": "https://www.chcg.gov.tw/TSO/huatan/04bulletin/bulletin02_con.aspx?bull_id=438876",
+      "dates": []
+    },
+    {
+      "date": "2026-11-21",
+      "label": "發布",
+      "area": "高雄市",
+      "publisher": "高雄市身心障礙學生鑑定中心",
+      "topic": "特教鑑定",
+      "title": "116 學年度優先入園普通班首次預估缺額",
+      "summary": "公布公立與非營利幼兒園普通班初次預估缺額。家長可依園所及 2 歲班、3–5 歲班分表查詢，並向鑑定中心確認最新名額與收件方式。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=812",
       "dates": []
     },
     {
@@ -11706,14 +11755,14 @@
             "<span class=\"county-entry\"><strong class=\"county-name\">嘉義市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度已公告的優先入園梯次為 2026/11/23–11/27，現已截止。原梯次由家長帶申請表與同意書，交市特教資源中心或欲就讀的公立、非營利幼兒園。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已在園或使用學前社福服務，請把跨階段鑑定申請暨同意書、戶籍和市府認可的佐證文件交原機構轉送特教資源中心。未入園可先聯絡市教育處特幼教育科，確認如何送件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>孩子已在園校，可把老師看到的學習及適應困難交園校承辦。若已有特教資格，先提供原鑑定有效期限和目前支持，並向市教育處特幼教育科確認梯次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>升國中要延續特教服務，先向原國小提出召開轉銜會議的需求，帶孩子目前的個別化教育計畫供新校接續。國三要走適性安置，讓原國中特教承辦先核對確認身分。</span></span><span class=\"county-links\"><a href=\"https://eduweb.cy.edu.tw/module/news/index.php?home=paeskid&amp;news_list=62170&amp;sn=44037&amp;sn_ids=56985\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園附海報</a> · <a href=\"https://early.chiayi.gov.tw/cp.aspx?n=6429\" target=\"_blank\" rel=\"noopener noreferrer\">市府幼小轉銜資訊</a> · <a href=\"tel:052254321\">學前諮詢 05-2254321 轉 333</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">嘉義縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>年度計畫暫列優先入園提報和紙本收件為 2026/12/28–2027/1/5。未入園且未曾提報者先備報名暨同意書、幼兒發展及家庭概況表和戶籍資料，向縣中心確認收件方式。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>計畫暫列大班跨階段由園方於 2026/12/7–12/11 提報並送紙本。家長先填跨階段申請暨同意書，附戶籍及手上評估或觀察資料；園方提供入小學準備能力評估。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>在園幼兒下學期新提報暫列 2027/3/2–3/10，由園方線上提報及送紙本。國小以上找學校承辦；疑似生要確認或辦跨階段轉銜時，縣府計畫要求附個別化教育計畫。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>先找原校開轉銜會議，留下班型意願及目前有效的支持方式；請原校按年度工作計畫送交鑑定資料。國三適性安置要另由原國中辦志願及報名。</span></span><span class=\"county-links\"><a href=\"https://spcedu.cyc.edu.tw/spcedu/pub/msg_dsp.php?msg_no=6473&amp;pg=loc.php\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣 115 學年度各階段計畫</a> · <a href=\"tel:052217484\">學前諮詢 05-2217484</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺南市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度普通班首梯 2026/11/2–11/13 已截止，集中式特教班 2027/1/6–1/15。依簡章備件，通常掛號寄到永福國小內鑑定中心，親送請先預約。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>用「幼大升小一鑑定安置」專用表件。已入園請園方確認孩子是原有身分轉銜，還是新提報；暫緩入學另用專用表。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>市府把自閉症與智能及生理障礙列在高國中小第 1、7、8、12 次的提報作業。把原鑑定結果或手上的診斷資料交特教承辦，由學校確認符合哪一次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六跨階段由原國小提報，先談需求、班型及接收學校。國三則另按 116 學年度適性安置簡章，由原國中辦理報名。</span></span><span class=\"county-links\"><a href=\"https://serc.tn.edu.tw/category/%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE/%E5%90%84%E5%BC%8F%E9%91%91%E5%AE%9A%E7%9B%B8%E9%97%9C%E8%B3%87%E6%96%99/%E5%AD%B8%E5%89%8D%E9%91%91%E5%AE%9A%E5%90%AB%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92/\" target=\"_blank\" rel=\"noopener noreferrer\">入園班型及申請期限</a> · <a href=\"https://sigang.tainan.gov.tw/News_Content.aspx?n=28354&amp;s=8842401\" target=\"_blank\" rel=\"noopener noreferrer\">幼大升小一及暫緩入學</a> · <a href=\"https://serc.tn.edu.tw/115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%87%BA%E5%8D%97%E5%B8%82%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E4%BB%A5%E4%B8%8B%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%BC%E5%85%92%E5%9C%92%E8%BA%AB%E5%BF%83%E9%9A%9C/\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度各類作業及期程</a> · <a href=\"tel:062412734\">學前諮詢 06-2412734</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-benefit\"><strong>入園</strong><span>已公開 116 學年度優先入園家長說明資料；收件日期尚未查到。未入園可向學前鑑定組拿學前報名及志願表。已在園的孩子若現在有支持需求，先請園方提報。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>幼兒園大班家庭先交園方希望就讀的學區及特教需求，請園方接幼小轉銜。未在園可找戶籍地學區國小輔導處，向鑑定中心確認新生提報的表件及日期。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>若收到 115 學年度第 2 次學前鑑定安置複審通知，會議在 2026/12/10、12/14–12/16 分場辦理。請向送件園校確認場次及實體或視訊方式；法定代理人無法出席時，依會議通知填委託書。國教階段仍由家長向就讀學校提出，校方依新提報、重評或重新安置類型送件。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>原國小在小六確認升國中是否要調整安置，轉達到接收學校。國三若走市辦適性安置，請原國中協助查資格、選填志願並核對市辦簡章。</span></span><span class=\"county-links\"><a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=801\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園說明</a> · <a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=815\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市 115-2 學前複審時程及委託書</a> · <a href=\"https://www.fly.kh.edu.tw/upload/165/101_8968/115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E7%AC%AC1%E6%AC%A1%E5%9C%8B%E6%B0%91%E6%95%99%E8%82%B2%E9%9A%8E%E6%AE%B5%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">國教在校與跨階段工作計畫</a> · <a href=\"tel:072624900\">學前諮詢 07-2624900 轉 59</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-benefit\"><strong>入園</strong><span>已公開 116 學年度優先入園家長說明資料；填志願前可先查公立和非營利幼兒園 2 歲班、3–5 歲班的首批普通班預估缺額。收件日期請向學前鑑定組確認，未入園可一併索取申請表和志願表。已在園的孩子若現在有支持需求，先請園方提報。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>幼兒園大班家庭先交園方希望就讀的學區及特教需求，請園方接幼小轉銜。未在園可找戶籍地學區國小輔導處，向鑑定中心確認新生提報的表件及日期。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>若收到 115 學年度第 2 次學前鑑定安置複審通知，會議在 2026/12/10、12/14–12/16 分場辦理。請向送件園校確認場次、出席方式及該梯次集中式特教班預估缺額；法定代理人無法出席時，依會議通知填委託書。國教階段仍由家長向就讀學校提出，校方依新提報、重評或重新安置類型送件。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>原國小在小六確認升國中是否要調整安置，轉達到接收學校。國三若走市辦適性安置，請原國中協助核對市辦簡章及報名資格。選填普通班或實用技能學程志願前，可一起查教育局公布的能力參考表，按校科找課程和所需能力。</span></span><span class=\"county-links\"><a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=801\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園說明</a> · <a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=814\" target=\"_blank\" rel=\"noopener noreferrer\">115-2 學前集中式特教班預估缺額</a> · <a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=812\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度公立與非營利幼兒園普通班預估缺額</a> · <a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=815\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市 115-2 學前複審時程及委託書</a> · <a href=\"https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=430\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市 116 學年度選科參考表</a> · <a href=\"https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=433\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市適性安置說明會計畫</a> · <a href=\"https://www.fly.kh.edu.tw/upload/165/101_8968/115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E7%AC%AC1%E6%AC%A1%E5%9C%8B%E6%B0%91%E6%95%99%E8%82%B2%E9%9A%8E%E6%AE%B5%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">國教在校與跨階段工作計畫</a> · <a href=\"tel:072624900\">學前諮詢 07-2624900 轉 59</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園時間尚未查到。家長可向教育處特殊教育科詢問入園簡章；已在園可先請園方用學前鑑定安置手冊的在園表件提報。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方找學前手冊的跨階段表件，整理大班目前能力、家長同意及小一學區資料；未在園請問學區國小或縣特教資源中心能由誰協助提報。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>首次鑑定或更改障礙類別用新提報表件，跨階段或續評用重新評估表件。需要考試服務調整的家庭，可在學校提報時一併提出。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>自 115 學年度起，國中跨階段重新評估改在九年級上學期辦。若要銜接高中職，國三上即向特教承辦核對效期、跨階段重評及適性安置。</span></span><span class=\"county-links\"><a href=\"https://www.sped.ptc.edu.tw/web/board/item/984\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度學前與國教鑑定手冊</a> · <a href=\"https://www.sped.ptc.edu.tw/web/board/item/305\" target=\"_blank\" rel=\"noopener noreferrer\">身障鑑定表件</a> · <a href=\"tel:087320415\">學前諮詢 08-7320415 轉 3633</a></span></span>"
           ]
         },
         {
           "heading": "東部",
           "paragraphs": [
-            "<span class=\"county-entry\"><strong class=\"county-name\">花蓮縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>北區 2027/1/4–1/8 到宜昌國中；中區 1/6 上午到萬榮國小；南區同日下午到玉里國中。備入園申請及家長同意資料，依縣府公告核對收件時段及可選班型。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>大班已在園可向園方申請幼小轉銜，先交預定學區及已有的評估。園方有縣資源中心的學前轉銜說明，可和家長談新生鑑定及需要延續的在園支持。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>鑑定由就讀園校依縣府每梯次公文提報。若已取得資格，先給承辦鑑定文號、期限，及目前支持不夠的具體情況，供重新鑑定或重新安置用。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三想申請適性安置，縣中心已發布 116 學年度花蓮區說明。家長先與國中特教承辦核對資格、三種簡章與選填志願；由原國中協助報名。</span></span><span class=\"county-links\"><a href=\"https://news.hlc.edu.tw/modules/news/index.php?cate_id=10&amp;id=132573&amp;page=department\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度入園分區收件</a> · <a href=\"https://srec.hlc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心在校鑑定、學前轉銜及花蓮區安置</a> · <a href=\"tel:038462860\">學前諮詢 03-8462860 轉 261</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">花蓮縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>北區 2027/1/4–1/8 到宜昌國中；中區 1/6 上午到萬榮國小；南區同日下午到玉里國中。備入園申請及家長同意資料，依縣府公告核對收件時段及可選班型。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>大班已在園可向園方申請幼小轉銜，先交預定學區及已有的評估。園方有縣資源中心的學前轉銜說明，可和家長談新生鑑定及需要延續的在園支持。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>鑑定由就讀園校依縣府每梯次公文提報。若已取得資格，先給承辦鑑定文號、期限，及目前支持不夠的具體情況，供重新鑑定或重新安置用。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三想申請適性安置，縣中心已發布 116 學年度花蓮區說明。家長先與國中特教承辦核對資格、三種簡章與選填志願；由原國中協助報名。已報名 12/8 說明會的家庭於 13:00–13:20 到國立花蓮特殊教育學校報到，接駁安排請向帶隊老師確認。</span></span><span class=\"county-links\"><a href=\"https://news.hlc.edu.tw/modules/news/index.php?cate_id=10&amp;id=132573&amp;page=department\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度入園分區收件</a> · <a href=\"https://srec.hlc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心在校鑑定、學前轉銜及花蓮區安置</a> · <a href=\"https://news.hlc.edu.tw/modules/news/index.php?page=department&amp;cate_id=10&amp;id=133700\" target=\"_blank\" rel=\"noopener noreferrer\">12/8 花蓮區適性安置說明會修正計畫</a> · <a href=\"tel:038462860\">學前諮詢 03-8462860 轉 261</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園 2027/1/4–2/3。未入園、滿兩歲至未滿六歲的孩子，家長可送或郵寄特教資源中心 3 樓（臺東市四維路二段 23 號），也可用公告信箱寄掃描檔。附報名表、同意書、申請表及手上評估資料。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已有學前特教身分且需要小一支持，家長同意後由幼兒園提報。此批為 2026/12/14–2027/1/8，園方須與預定國小聯絡。未入園直接聯絡縣特教中心問新生提報管道。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>家長同意後，請學校特教承辦線上提報。115 學年度國中小計畫一年有 9、12、3、5 月四梯；初次、疑似轉確認、資格到期或換班型分開填。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三考慮走適性安置，縣府要求九年級鑑定申請配合 9 月第一梯。若現在還沒辦，應盡快找原國中特教承辦確認補辦及是否來得及符合安置資格。</span></span><span class=\"county-links\"><a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1222\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園與申請表</a> · <a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1178\" target=\"_blank\" rel=\"noopener noreferrer\">學前及小一跨階段計畫</a> · <a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1202\" target=\"_blank\" rel=\"noopener noreferrer\">在校各梯及國三期限</a> · <a href=\"tel:089361107\">學前諮詢 089-361107 轉 29</a></span></span>"
           ]
         },
@@ -11743,7 +11792,7 @@
         ],
         "countyJump": true
       },
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-07",
       "tags": [
         "特教鑑定",
         "特教安置",
@@ -12643,7 +12692,7 @@
       ],
       "time": 8,
       "summary": "查孩子戶籍地的愛心卡、博愛卡或關懷卡。逐縣市列出交通、農會或藥局等其他用途，以及愛心陪伴卡優惠和官方查詢入口。",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-07",
       "related": "taiwan-disability-rights-act",
       "situations": [
         "local-support"
@@ -12730,8 +12779,8 @@
             "<span class=\"county-entry\"><strong class=\"county-name\">嘉義市</strong><span class=\"county-budget\">每月 1,200 點</span><span class=\"county-benefit\"><strong>交通</strong><span>愛心乘車卡可折抵指定公車及臺鐵等，自 2026 年 8 月起也可折抵特約計程車車資。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>從同一筆 1,200 點扣抵。嘉義市國民運動中心的游泳池或體適能中心，非公益時段每次可折 30 點。公益時段可依場館規定持卡驗證入場，免扣點。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>同行搭乘適用的大眾運輸享半價。</span></span><span class=\"county-links\"><a href=\"https://www.cna.com.tw/postwrite/chi/433542\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義市政府額度與申辦公告</a> · <a href=\"https://www.cna.com.tw/postwrite/Chi/441656\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義市政府計程車優惠公告</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">嘉義縣</strong><span class=\"county-budget\">每月 1,000 點，阿里山鄉及大埔鄉 1,200 點</span><span class=\"county-benefit\"><strong>交通</strong><span>愛心卡可折抵指定公車、客運、幸福巴士或臺鐵等，依路線和車站規定使用。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>水上鄉全民運動館非公益時段可使用愛心卡扣 30 點入場，設施與使用條件依場館規定。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>一名必要陪伴者同行搭乘國內大眾運輸，依法享半價。</span></span><span class=\"county-links\"><a href=\"https://mydata.nat.gov.tw/service/counter/CLI.1tVzkUMako\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣愛心卡申辦</a> · <a href=\"https://www.cna.com.tw/postwrite/chi/347023\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣政府額度公告</a> · <a href=\"https://www.cna.com.tw/postwrite/chi/438459\" target=\"_blank\" rel=\"noopener noreferrer\">運動館折抵公告</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺南市</strong><span class=\"county-benefit\"><strong>交通</strong><span>指定市內公車免費，搭乘次數不限。持市民卡愛心卡刷卡。2026 年公車公告所列的 111 路及雙層巴士除外。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>市民卡說明列有公立景點門票優惠，依各景點規定享優待或免票。這是出示卡片的票價優惠。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>同行搭乘適用市內公車、外縣市公車、捷運或輕軌等享半價。持卡到指定市立景點，也可依景點規定享半票或免費。</span></span><span class=\"county-links\"><a href=\"https://traffic.tainan.gov.tw/PTO/Announcement/trafficcontrolannouncement?PageType=1&amp;id=2d90c844-2215-42e9-94ad-0dfebcf46c7a&amp;pageIndex=11\" target=\"_blank\" rel=\"noopener noreferrer\">臺南市愛心卡乘車優惠</a> · <a href=\"https://sab.tainan.gov.tw/cp.aspx?Create=1&amp;n=21427\" target=\"_blank\" rel=\"noopener noreferrer\">臺南市愛心卡申辦</a> · <a href=\"https://civilcard.tainan.gov.tw/page.asp?orcaid=FCF472C5-17F7-41B9-A29A-B31407EB385C\" target=\"_blank\" rel=\"noopener noreferrer\">臺南市民卡門票優惠</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-budget\">博愛卡每季 2,700 點</span><span class=\"county-benefit\"><strong>交通</strong><span>可折抵指定公車、渡輪、捷運、臺鐵和特約計程車等。自 2026 年 10 月起按季發給。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>從同一筆博愛卡季點數扣抵。指定醫療院所門診掛號費每次最多 50 點，高雄市電影館及內惟戲院電影票每次最多 50 點。特約銀髮健身俱樂部另依各據點服務對象及規則辦理。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>博愛陪伴卡同行搭乘適用的市內公車、渡輪或高雄捷運半價，高雄輕軌免費。</span></span><span class=\"county-links\"><a href=\"https://hsingsin.kcg.gov.tw/cp.aspx?n=E2909B89B7B176B3\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市博愛卡各項扣點</a> · <a href=\"https://mtbu.kcg.gov.tw/FAQs/C004600?id=7473fc7e-d332-4c01-aef8-2ab77b70abd5&amp;pagetype=1\" target=\"_blank\" rel=\"noopener noreferrer\">高雄輕軌票價</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-budget\">博愛卡每月 1,000 點</span><span class=\"county-benefit\"><strong>交通</strong><span>可折抵指定公車、臺鐵、計程車和部分往返小琉球的交通船。舊卡若仍是 500 點，可到公所過卡更新。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>屏東市國民運動中心的指定項目可從博愛卡每月 1,000 點扣抵，入場資格與適用項目以場館公告為準。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>博愛陪伴卡同行搭乘適用的大眾運輸享半價。</span></span><span class=\"county-links\"><a href=\"https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419\" target=\"_blank\" rel=\"noopener noreferrer\">屏東縣博愛卡申辦</a></span></span>"
+            "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-budget\">博愛卡每季 2,700 點</span><span class=\"county-benefit\"><strong>交通</strong><span>可折抵指定公車、渡輪、捷運、臺鐵和特約計程車等。自 2026 年 10 月起按季發給。輕軌、公車式小黃與幸福巴士免費，仍須依規定刷卡。同一筆季點數也可全額折抵 MeNGo 定期票，公車暢遊為月票 199 點、季票 597 點，市區通勤為月票 399 點、季票 1,197 點。先註冊 MeNGo，再帶身分證和博愛卡至區公所或社會局辦理。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>從同一筆博愛卡季點數扣抵。指定醫療院所門診掛號費每次最多 50 點，高雄市電影館及內惟戲院電影票每次最多 50 點。特約銀髮健身俱樂部另依各據點服務對象及規則辦理。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>博愛陪伴卡同行搭乘適用的市內公車、渡輪或高雄捷運半價，高雄輕軌免費。</span></span><span class=\"county-links\"><a href=\"https://hsingsin.kcg.gov.tw/cp.aspx?n=E2909B89B7B176B3\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市博愛卡各項扣點</a> · <a href=\"https://mtbu.kcg.gov.tw/FAQs/C004600?id=7473fc7e-d332-4c01-aef8-2ab77b70abd5&amp;pagetype=1\" target=\"_blank\" rel=\"noopener noreferrer\">高雄輕軌票價</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-budget\">博愛卡每月 1,000 點</span><span class=\"county-benefit\"><strong>交通</strong><span>可折抵指定公車、臺鐵、計程車、YouBike、復康巴士及指定往返小琉球航線。臺鐵須有一端為屏東縣內車站，並符合公告車種限制。舊卡若仍是 500 點，可到公所過卡更新。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>屏東市國民運動中心的指定項目可從博愛卡每月 1,000 點扣抵，入場資格與適用項目以場館公告為準。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>身障證明須有大眾運輸必要陪伴者註記才可申辦，搭車時接續博愛卡刷卡享半價。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>設籍屏東且持身障證明者可向縣內鄉鎮市公所或線上平台申請。臨櫃備身分證與身障證明正本及影本、兩張 2 吋照片，並簽名或蓋章。未滿 14 歲可用戶口名簿影本代替身分證。代辦另備委託書與代辦人身分證影本。</span></span><span class=\"county-links\"><a href=\"https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419\" target=\"_blank\" rel=\"noopener noreferrer\">屏東縣博愛卡申辦</a> · <a href=\"https://gov.tw/KMJ\" target=\"_blank\" rel=\"noopener noreferrer\">屏東縣線上申辦</a></span></span>"
           ]
         },
         {
@@ -12746,7 +12795,7 @@
           "paragraphs": [
             "<span class=\"county-entry\"><strong class=\"county-name\">澎湖縣</strong><span class=\"county-benefit\"><strong>交通</strong><span>愛心卡乘車優惠，官方未列固定月額。澎湖 iPASS 愛心卡適用公告所列運具的優待。設籍澎湖的孩子另可查縣民 TPASS 公車或車船方案，由縣府補助月票。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>iPASS 愛心卡可用自行儲值的金額支付指定通路小額消費，也可依收費單位規定用於景點或行政規費。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>同行搭乘適用的公車、客運、捷運或臺鐵享半價。</span></span><span class=\"county-links\"><a href=\"https://www.penghu.gov.tw/society/home.jsp?act=view&amp;dataserno=201606080001&amp;id=247\" target=\"_blank\" rel=\"noopener noreferrer\">澎湖縣愛心卡申辦</a> · <a href=\"https://penghu.tpass.tw/notice-citizen\" target=\"_blank\" rel=\"noopener noreferrer\">澎湖縣民 TPASS</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">金門縣</strong><span class=\"county-benefit\"><strong>交通</strong><span>縣民卡可搭指定縣內公車免費，官方未列固定月額。愛心卡屬實體縣民卡。與必要陪伴者一起使用優惠時，依縣府說明使用兩張實體卡刷卡。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>實體縣民卡可用於圖書借閱，先向圖書館辦理開通。持卡也可依店家規定使用縣民卡特約優惠，官方未另列愛心卡購物點數。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>同行可依縣府票價規定享車船半價優惠。</span></span><span class=\"county-links\"><a href=\"https://www.kinmen.gov.tw/kmcard/cp.aspx?n=461C44FEA65C6DC8\" target=\"_blank\" rel=\"noopener noreferrer\">金門縣愛心卡申辦</a> · <a href=\"https://www.kinmen.gov.tw/kmcard/cp.aspx?n=9302AD93AAD536B4\" target=\"_blank\" rel=\"noopener noreferrer\">金門縣民卡使用問答</a> · <a href=\"https://kmtd.kinmen.gov.tw/News_Content.aspx?Create=1&amp;n=CE79EFB4EF1F256C&amp;s=0688CF796622D509&amp;sms=A2C62D68901B977C\" target=\"_blank\" rel=\"noopener noreferrer\">金門縣民搭車優惠</a> · <a href=\"https://www.kinmen.gov.tw/kmcard/\" target=\"_blank\" rel=\"noopener noreferrer\">金門縣民卡功能與特約優惠</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">連江縣</strong><span class=\"county-benefit\"><strong>交通</strong><span>縣民卡搭縣內公車免費，官方未列固定月額。愛心卡是連江縣民卡的一種。搭船時查該航線的票價及縣民海運補助規則。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>縣民卡含電子錢包功能，可依票證規定自行儲值付款。所查公告未列愛心卡非交通補助點數。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>持縣民愛心陪伴卡搭縣內公車免費。同行搭乘南竿至北竿交通船可享優待票。</span></span><span class=\"county-links\"><a href=\"https://www.matsu.gov.tw/chhtml/content/371050000A0001MC/6073\" target=\"_blank\" rel=\"noopener noreferrer\">連江縣縣民卡申辦</a> · <a href=\"https://www.thb.gov.tw/News_Content_Table.aspx?n=10738&amp;s=212598\" target=\"_blank\" rel=\"noopener noreferrer\">公路局縣民乘車說明</a> · <a href=\"https://www.matsu.gov.tw/chhtml/content/371050000A0001MC/1948\" target=\"_blank\" rel=\"noopener noreferrer\">連江縣愛心卡功能</a> · <a href=\"https://www.matsu.gov.tw/chhtml/content/371050000A0001MC/1953\" target=\"_blank\" rel=\"noopener noreferrer\">連江縣車船優惠</a></span></span>"
+            "<span class=\"county-entry\"><strong class=\"county-name\">連江縣</strong><span class=\"county-benefit\"><strong>交通</strong><span>縣民卡搭縣內公車免費，官方未列固定月額。愛心卡是連江縣民卡的一種。搭船時查該航線的票價及縣民海運補助規則。</span></span><span class=\"county-benefit\"><strong>其他</strong><span>縣民卡含電子錢包功能，可依票證規定自行儲值付款。所查公告未列愛心卡非交通補助點數。</span></span><span class=\"county-benefit\"><strong>愛陪卡</strong><span>持縣民愛心陪伴卡搭縣內公車免費。南竿至北竿交通船可享優待票，陪伴卡須緊接愛心卡刷卡。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>設籍連江且持身障證明者可跨區到縣內戶政事務所申辦。本人帶身分證與身障證明正本，並備一張 2 吋照片或在現場拍照。陪伴卡由愛心卡本人申請，須有大眾運輸必要陪伴者註記。代辦愛心卡的表件見縣府申請流程。</span></span><span class=\"county-links\"><a href=\"https://www.matsu.gov.tw/chhtml/content/371050000A0001MC/6073\" target=\"_blank\" rel=\"noopener noreferrer\">連江縣縣民卡申辦</a> · <a href=\"https://www.thb.gov.tw/News_Content_Table.aspx?n=10738&amp;s=212598\" target=\"_blank\" rel=\"noopener noreferrer\">公路局縣民乘車說明</a> · <a href=\"https://www.matsu.gov.tw/chhtml/content/371050000A0001MC/1948\" target=\"_blank\" rel=\"noopener noreferrer\">連江縣愛心卡功能</a> · <a href=\"https://www.matsu.gov.tw/Chhtml/Content/371050000A0001MC/1953\" target=\"_blank\" rel=\"noopener noreferrer\">連江縣車船優惠</a></span></span>"
           ]
         },
         {

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-07",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -5182,9 +5182,9 @@
       "authors": "花蓮縣政府教育處",
       "date": "2026-12-04",
       "audience": "花蓮縣相關申請家庭與承辦園校。",
-      "readScope": "教育處公告 134090 的活動日期及校方交通分工。",
+      "readScope": "教育處公告 134090 與 133700，並核對修正實施計畫的參與對象、報名、報到、交通與參訪安排。",
       "reason": "核對文章新增的適用對象、程序與期程。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5192,7 +5192,9 @@
       "articles": [
         "county-special-education-assessment"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=133700"
+      ]
     },
     {
       "id": "resource-ntpc-grade-six-transition-115",
@@ -5268,6 +5270,143 @@
       "articles": [
         "county-special-education-assessment"
       ]
+    },
+    {
+      "id": "resource-kaohsiung-placement-course-reference-116",
+      "title": "高雄市 116 學年度適性安置各科能力參考表及頁碼對照表",
+      "url": "https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=430",
+      "authors": "高雄市政府教育局",
+      "date": "2026-11-17",
+      "audience": "擬報名高雄市 116 學年度高中職適性輔導安置的學生、家長及承辦學校。",
+      "readScope": "公告及兩份 PDF，核對使用目的、普通班及實用技能學程適用範圍、校科索引。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-kaohsiung-placement-briefing-116",
+      "title": "高雄市 116 學年度適性輔導安置宣導說明會實施計畫",
+      "url": "https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=433",
+      "authors": "高雄市政府教育局",
+      "date": "2026-12-02",
+      "audience": "相關國中（含特殊學校）承辦、教師及家長。",
+      "readScope": "實施計畫第 1–2 頁，核對場次、地點、對象、線上場名額及報名方式和期限。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-pingtung-love-card-application",
+      "title": "屏東縣身心障礙者乘車博愛卡及申辦方式",
+      "url": "https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419",
+      "authors": "屏東縣政府社會處",
+      "date": "官網業務說明，原文未標發布日",
+      "audience": "設籍屏東且持有身心障礙證明的縣民及其必要陪伴者。",
+      "readScope": "業務說明的折抵工具、點數、陪伴卡、臨櫃及線上申辦、證件與代辦。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://gov.tw/KMJ"
+      ]
+    },
+    {
+      "id": "resource-kaohsiung-love-card-period-pass",
+      "title": "高雄市博愛卡暨博陪卡申辦",
+      "url": "https://hsingsin.kcg.gov.tw/cp.aspx?n=E2909B89B7B176B3",
+      "authors": "高雄市新興區公所",
+      "date": "2026-12-03 頁尾更新",
+      "audience": "高雄市持博愛卡的身心障礙者。",
+      "readScope": "服務內容的免費運具與 MeNGo 月季票各方案點數、證件、申辦窗口與足額扣點規則。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-lienchiang-love-card-application",
+      "title": "連江縣縣民卡申請流程與車船優惠",
+      "url": "https://www.matsu.gov.tw/chhtml/content/371050000A0001MC/6073",
+      "authors": "連江縣政府",
+      "date": "官網業務說明，原文未標發布日",
+      "audience": "設籍連江且持有身心障礙證明的縣民及其必要陪伴者。",
+      "readScope": "縣民卡申請流程、本人證件與照片、陪伴卡條件，及連江縣內公車與南北竿交通船刷卡優惠。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.matsu.gov.tw/Chhtml/Content/371050000A0001MC/1953"
+      ]
+    },
+    {
+      "id": "resource-kaohsiung-preschool-vacancies-814",
+      "title": "115 學年度第 2 次學前集中式特教班預估缺額",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=814",
+      "authors": "高雄市身心障礙學生鑑定中心",
+      "date": "2026-12-02",
+      "audience": "高雄市相關學前鑑定安置家庭與園校。",
+      "readScope": "公告及 12/2 缺額清冊，確認為 115-2 學前集中式特教班，合計預估 102 名。",
+      "reason": "核對文章提供的缺額查詢入口與適用梯次。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-kaohsiung-preschool-vacancies-812",
+      "title": "116 學年度優先入園普通班首次預估缺額",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=812",
+      "authors": "高雄市身心障礙學生鑑定中心",
+      "date": "2026-11-21",
+      "audience": "高雄市相關學前鑑定安置家庭與園校。",
+      "readScope": "公告及 11/23 製表的公立、非營利幼兒園附件，核對 2 歲與 3–5 歲班分欄與預估性質。",
+      "reason": "核對文章提供的缺額查詢入口與適用梯次。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
     }
   ],
   "lastResearchRound": "2026-12-03-friendship-parent-experience"
