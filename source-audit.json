@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-07",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -5258,15 +5258,59 @@
       "authors": "臺中市政府教育局",
       "date": "2026-12-01 函核定",
       "audience": "欲依本簡章申請高中職適性安置的國中學生及就讀學校。",
-      "readScope": "重要日程表與高級中等學校簡章的網路報名、送件程序。",
+      "readScope": "核對高中簡章第 2–4 頁及附表五，確認資格、志願試探、網報及紙本送件與兩項測驗報表。",
       "reason": "分別列出校方網路報名、送件審查日期。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方程序、日期並連結原文。",
       "taiwanSource": true,
       "articles": [
         "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://spec.tc.edu.tw/page/c0360e1a-e3ec-4d37-a782-04157ab1f386/unit-doc-content?id=1149",
+        "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003836"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-secondary-placement-116-schedule",
+      "title": "桃園市 116 學年度身心障礙學生適性輔導安置日程",
+      "url": "https://tyshse.special.tyc.edu.tw/index1-2.asp",
+      "authors": "桃園市政府教育局",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "核對重要日程表第 2–7 項，包含通報網確認、模擬選填、正式網報和本市／跨區校方紙本期限。",
+      "reason": "補足家長與原國中在高中職適性安置前需準備的資料與時程。",
+      "permission": "以獨立文字整理官方辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://tyshse.special.tyc.edu.tw/",
+        "https://tyshse.special.tyc.edu.tw/index3-1.asp"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-secondary-placement-116-booklets",
+      "title": "桃園市 116 學年度身心障礙學生適性輔導安置簡章",
+      "url": "https://tyshse.special.tyc.edu.tw/index3-1.asp",
+      "authors": "桃園市政府教育局",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "核對三類簡章下載入口，並讀取高級中等學校簡章第 3-3、3-5 至 3-7 頁及附表五，確認班型資格、表件及職涯測驗要求。",
+      "reason": "補足家長與原國中在高中職適性安置前需準備的資料與時程。",
+      "permission": "以獨立文字整理官方辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.dyjh.tyc.edu.tw/uploads/neilmfdcms/types1/5file/file/5391_4_116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%A1%83%E5%9C%92%E5%B8%82%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%AD%B8%E7%94%9F%E9%81%A9%E6%80%A7%E8%BC%94%E5%B0%8E%E5%AE%89%E7%BD%AE%E7%B0%A1%E7%AB%A0.pdf",
+        "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003837"
       ]
     }
   ],
