@@ -1302,6 +1302,175 @@
       "resourceId": "early-intervention-subsidy",
       "url": "https://www.penghu.gov.tw/phchb/home.jsp?act=view&dataserno=202605190001&id=45",
       "dates": []
+    },
+    {
+      "date": "2026-12-07",
+      "label": "查核",
+      "area": "彰化縣",
+      "publisher": "彰化縣政府社會處",
+      "topic": "早療補助",
+      "title": "10–11 月早療費用請款",
+      "summary": "2026/12/5 適逢週六，依縣府遇假日順延規則推算至 12/7。向服務孩子的兒童發展通報轉介中心或社區資源服務中心送件，當日收件時間請洽中心。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://www.chcg.gov.tw/DTO/social/07other/other01_con.aspx?data_id=14526&topsn=3308",
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "label": "截止",
+          "title": "彰化縣10–11 月早療費用請款截止",
+          "detail": "2026/12/5 適逢週六，依縣府遇假日順延規則推算至 12/7。向服務孩子的兒童發展通報轉介中心或社區資源服務中心送件，當日收件時間請洽中心。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "查核",
+      "area": "宜蘭縣",
+      "publisher": "宜蘭縣政府社會處",
+      "topic": "早療補助",
+      "title": "第四季早療費用請款",
+      "summary": "2026/12/1–12/10 收取 9–11 月費用的申請資料；12 月費用併次年第一季。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://sntroot.e-land.gov.tw/cp.aspx?n=10389&s=1774",
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "label": "截止",
+          "title": "宜蘭縣9–11 月早療費用請款截止",
+          "detail": "2026/12/1–12/10 收取 9–11 月費用的申請資料；12 月費用併次年第一季。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "查核",
+      "area": "新竹市",
+      "publisher": "新竹市政府",
+      "topic": "早療補助",
+      "title": "10–11 月早療費用請款",
+      "summary": "已通過資格審查者，10–11 月份的療育費用於 2026/12/15 截止收件。可線上辦理，臨櫃或郵寄依戶籍地分區受理。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://dg-srv.hccg.gov.tw/serviceNotice.do?id=1007&rule=guest",
+      "dates": [
+        {
+          "date": "2026-12-15",
+          "label": "截止",
+          "title": "新竹市10–11 月早療費用請款截止",
+          "detail": "已通過資格審查者，10–11 月份的療育費用於 2026/12/15 截止收件。可線上辦理，臨櫃或郵寄依戶籍地分區受理。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "查核",
+      "area": "花蓮縣",
+      "publisher": "花蓮縣政府",
+      "topic": "早療補助",
+      "title": "第四季早療費用分兩期請款",
+      "summary": "10/1–12/14 的療育於 2026/12/15 前送件；12/15–31 的療育於 2027/1/5 前送件。送花蓮縣兒童發展通報轉介暨個案管理中心，郵寄以郵戳為準。",
+      "resourceId": "early-intervention-subsidy",
+      "url": "https://sa.hl.gov.tw/Upload/202601221134209439161.pdf#page=7",
+      "dates": [
+        {
+          "date": "2026-12-15",
+          "label": "截止",
+          "title": "花蓮縣10/1–12/14 療育費用請於 12/15 前送件",
+          "detail": "10/1–12/14 的療育於 2026/12/15 前送件；12/15–31 的療育於 2027/1/5 前送件。送花蓮縣兒童發展通報轉介暨個案管理中心，郵寄以郵戳為準。"
+        },
+        {
+          "date": "2027-01-05",
+          "label": "截止",
+          "title": "花蓮縣12/15–31 療育費用請於 1/5 前送件",
+          "detail": "10/1–12/14 的療育於 2026/12/15 前送件；12/15–31 的療育於 2027/1/5 前送件。送花蓮縣兒童發展通報轉介暨個案管理中心，郵寄以郵戳為準。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "查核",
+      "area": "彰化縣",
+      "publisher": "彰化縣特殊教育資源中心",
+      "topic": "特教鑑定",
+      "title": "大班升小一提報及學前優先入園",
+      "summary": "大班跨階段與學前優先入園分屬不同梯次。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://rcse.chc.edu.tw/identification.php",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "label": "開始",
+          "title": "彰化縣大班升小一園方提報開始",
+          "detail": "由幼兒園在特教通報網提報；紙本依當梯公文辦理。"
+        },
+        {
+          "date": "2026-12-10",
+          "label": "截止",
+          "title": "彰化縣大班升小一園方提報截止",
+          "detail": "由幼兒園在特教通報網提報；紙本依當梯公文辦理。"
+        },
+        {
+          "date": "2026-12-14",
+          "label": "開始",
+          "title": "彰化縣學前優先入園申請開始",
+          "detail": "116 學年度公立及非營利幼兒園使用第四類表件；依是否已在園確認送件方式。"
+        },
+        {
+          "date": "2027-01-08",
+          "label": "截止",
+          "title": "彰化縣學前優先入園申請截止",
+          "detail": "116 學年度公立及非營利幼兒園使用第四類表件；依是否已在園確認送件方式。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "查核",
+      "area": "新北市",
+      "publisher": "新北市教育局／頭前國小轉知",
+      "topic": "特教鑑定",
+      "title": "小一鑑定安置或暫緩入學",
+      "summary": "設籍新北市且將於 116 學年度屆齡入學的孩子，由家長向學區國小申請。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.tcps.ntpc.edu.tw/p/406-1000-8703%2Cr55.php",
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "label": "開始",
+          "title": "新北市小一鑑定或暫緩入學家長送件開始",
+          "detail": "學校上班時間，由家長持紙本送戶籍地學區國小輔導處或特教承辦。"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "截止",
+          "title": "新北市小一鑑定或暫緩入學家長送件截止",
+          "detail": "學校上班時間，由家長持紙本送戶籍地學區國小輔導處或特教承辦。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "查核",
+      "area": "新北市",
+      "publisher": "新北市教育局",
+      "topic": "特教鑑定",
+      "title": "小六升國中特定案件學校送件",
+      "summary": "普通班改安置集中式特教班或特教學校、在家教育及延長修業等特定案件，由原國小依計畫送件。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://sec.ntpc.edu.tw/p/405-1004-13649,c947.php",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "label": "開始",
+          "title": "新北市小六轉銜特定案件國小送件開始",
+          "detail": "由原國小送件；本市戶籍依計畫送學區國中，外縣市戶籍送第一特殊教育資源中心。"
+        },
+        {
+          "date": "2026-12-31",
+          "label": "截止",
+          "title": "新北市小六轉銜特定案件國小送件截止",
+          "detail": "由原國小送件；本市戶籍依計畫送學區國中，外縣市戶籍送第一特殊教育資源中心。"
+        }
+      ]
     }
   ],
   "categories": [
@@ -9831,7 +10000,7 @@
       "status": "trial",
       "ageBasis": "editorial-context",
       "ageNote": "未滿 2 歲、2–5 歲為學前家庭適讀分組，實際補助的年齡條件請查各地方案。",
-      "reviewChecked": "2026-12-05",
+      "reviewChecked": "2026-12-07",
       "reviewScope": "以自閉症學前兒童可適用的方案為範圍，核對各縣市的療育費、交通費、受理資訊及原始公告。部分金額與期限須依各地最新計畫再確認。",
       "sections": [
         {
@@ -9872,9 +10041,9 @@
             "<span class=\"county-entry\"><strong class=\"county-name\">臺北市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的指定自費項目可依收據申請；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>符合規定的健保療育每次 250 元，同日同處算一次，須附治療紀錄。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向社會局申請，有線上入口。療育月份的次月起三個月內送件。</span></span><span class=\"county-links\"><a href=\"https://dosw.gov.taipei/cp.aspx?n=8F97E5D532EE9C35\" target=\"_blank\" rel=\"noopener noreferrer\">臺北市社會局申請說明</a> · <a href=\"https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL077603\" target=\"_blank\" rel=\"noopener noreferrer\">現行補助計畫</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">新北市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>全額自費療育可按符合規定的實支申請；與交通合計每月上限 4,000 元（低收入戶及符合規定的安置兒童 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>健保療育每次 200 元，同日同處算一次。全額自費療育的交通與療育費擇一。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>雲端櫃台申辦，或送市府社會局兒童托育科。同月份各院所費用合併送一次，期限見公告對照表。</span></span><span class=\"county-links\"><a href=\"https://www.sw.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&amp;dataserno=490876a2ea5230f5ed8daaf4598cc80c&amp;id=af6b347895e3de2c\" target=\"_blank\" rel=\"noopener noreferrer\">新北市補助公告及表件</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">桃園市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>六歲以下符合資格者，自費療育依實支，與交通合計每月上限 4,000 元（低收入戶 6,000 元）。七歲以上未滿十八歲另有資格和額度。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>健保療育每次 200 元。指定復健站或婦幼衛生所每次 100 元、每月上限 400 元。同日同一單位的兩項費用擇一。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>六歲以下由兒童發展通報轉介中心受理，也可線上申辦。每季次月 1–15 日送件。</span></span><span class=\"county-links\"><a href=\"https://dowcd.tycg.gov.tw/News_Content.aspx?n=16390&amp;s=1595024\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市補助公告及表件</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">新竹市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>符合規定的自費療育憑收據；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，同一天跑不同院所也只算一天，紀錄須有治療師職名章。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>先申請資格審查，再按市府計畫期限領取補助。可線上送件，或找戶籍地分區早療社區資源服務中心。</span></span><span class=\"county-links\"><a href=\"https://dgservice.hccg.gov.tw/serviceNotice.do?id=1005&amp;rule=guest\" target=\"_blank\" rel=\"noopener noreferrer\">資格審查</a> · <a href=\"https://dg-srv.hccg.gov.tw/serviceNotice.do?id=1007&amp;rule=guest\" target=\"_blank\" rel=\"noopener noreferrer\">交通申辦</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新竹市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>符合規定的自費療育憑收據；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，同一天跑不同院所也只算一天，紀錄須有治療師職名章。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>已通過資格審查者，10–11 月份的療育費用於 2026/12/15 截止收件。可線上辦理，臨櫃或郵寄依戶籍地分區受理。</span></span><span class=\"county-links\"><a href=\"https://dgservice.hccg.gov.tw/serviceNotice.do?id=1005&amp;rule=guest\" target=\"_blank\" rel=\"noopener noreferrer\">資格審查</a> · <a href=\"https://dg-srv.hccg.gov.tw/serviceNotice.do?id=1007&amp;rule=guest\" target=\"_blank\" rel=\"noopener noreferrer\">交通申辦</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">新竹縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>單堂上限 1,000 元（設籍尖石、五峰 1,100 元）；療育與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每天 200 元，一天限一次。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>送縣通報轉介暨個案管理中心或線上申辦。每雙數月 25 日至下個月 8 日，不能跨年度補申請。</span></span><span class=\"county-links\"><a href=\"https://social.hsinchu.gov.tw/News_Content.aspx?n=203&amp;s=3726\" target=\"_blank\" rel=\"noopener noreferrer\">新竹縣補助公告及表件</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">宜蘭縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格的非健保療育費與指定委辦課程自付額可申請。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>蘇澳鎮公所列縣內每月 1,000 元、縣外每月 2,000 元。送件前請按當期方案核對。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>先通報，可由通報轉介中心、個管中心或戶籍地／實際居住地公所社會課收件。每年 3、6、9、12 月 1–10 日收件，12 月費用併次年第一季。</span></span><span class=\"county-links\"><a href=\"https://sntroot.e-land.gov.tw/cp.aspx?n=10389&amp;s=1774\" target=\"_blank\" rel=\"noopener noreferrer\">縣府申請方式</a> · <a href=\"https://www.suao.gov.tw/News_Content.aspx?n=9172&amp;s=178157\" target=\"_blank\" rel=\"noopener noreferrer\">蘇澳鎮公所補助說明</a></span></span>"
+            "<span class=\"county-entry\"><strong class=\"county-name\">宜蘭縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格的非健保療育費與指定委辦課程自付額可申請。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>蘇澳鎮公所列縣內每月 1,000 元、縣外每月 2,000 元。送件前請按當期方案核對。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>先通報，可由通報轉介中心、個管中心或戶籍地／實際居住地公所社會課收件。每年 3、6、9、12 月 1–10 日收件。2026/12/1–12/10 收取 9–11 月費用的申請資料；12 月費用併次年第一季。</span></span><span class=\"county-links\"><a href=\"https://sntroot.e-land.gov.tw/cp.aspx?n=10389&amp;s=1774\" target=\"_blank\" rel=\"noopener noreferrer\">縣府申請方式</a> · <a href=\"https://www.suao.gov.tw/News_Content.aspx?n=9172&amp;s=178157\" target=\"_blank\" rel=\"noopener noreferrer\">蘇澳鎮公所補助說明</a></span></span>"
           ]
         },
         {
@@ -9882,7 +10051,7 @@
           "paragraphs": [
             "<span class=\"county-entry\"><strong class=\"county-name\">苗栗縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格自費療育按實支；社區據點或到宅療育每次上限 1,000 元，不能與同時段療育或交通重複請領。各項合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次最高 200 元，依實際次數及紀錄申請。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向苗栗縣兒童發展通報轉介中心申請。每兩個月請款一次，單數月 5 日截止，遇假日順延。</span></span><span class=\"county-links\"><a href=\"https://www.miaoli.gov.tw/social_affairs/News_Content.aspx?n=682&amp;s=975712\" target=\"_blank\" rel=\"noopener noreferrer\">苗栗縣補助公告及表件</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺中市</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的自費療育按實支，合資格到宅訓練每次上限 1,000 元；各項合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次最高 200 元，每月最多 12 次（低收入戶不限次數，仍有合計上限）。同日同處算一次。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向戶籍地區公所申請，依社會局按季公告送件，12 月費用看跨年規定。</span></span><span class=\"county-links\"><a href=\"https://www.society.taichung.gov.tw/461274/post\" target=\"_blank\" rel=\"noopener noreferrer\">臺中市補助公告及表件</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">彰化縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>核實補助合資格療育與到宅費，縣府方案也列健保部分負擔。各項合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，每日一趟，須附核章紀錄。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>按季申請。10–11 月費用於 12 月 5 日前送件（遇假日順延），12 月併次年第一季。公告附表件及受理方式。</span></span><span class=\"county-links\"><a href=\"https://dearbaby.chcg.gov.tw/cp.aspx?n=9\" target=\"_blank\" rel=\"noopener noreferrer\">彰化縣補助公告及表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">彰化縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>核實補助合資格療育與到宅費，縣府方案也列健保部分負擔。各項合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，每日一趟，須附核章紀錄。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>按季申請。2026/12/5 適逢週六，依縣府遇假日順延規則推算至 12/7。向服務孩子的兒童發展通報轉介中心或社區資源服務中心送件，當日收件時間請洽中心。12 月費用併次年第一季。</span></span><span class=\"county-links\"><a href=\"https://www.chcg.gov.tw/DTO/social/07other/other01_con.aspx?data_id=14526&amp;topsn=3308\" target=\"_blank\" rel=\"noopener noreferrer\">彰化縣補助公告及表件</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">南投縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的自費療育按實支，與交通合計每月上限原則為 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次最高 200 元，一天只算一次。已用復康巴士或長照交通接送者不能再請領這項交通費。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>交縣早療通報轉介暨個案管理中心或線上申辦。每年 3、6、9、12 月 10 日截止，遇假日順延。</span></span><span class=\"county-links\"><a href=\"https://eservice.nantou.gov.tw/eservice/apply_mode_directions2?itemId=1210\" target=\"_blank\" rel=\"noopener noreferrer\">縣府網路申辦</a> · <a href=\"https://welfare.nantou.gov.tw/ViewService/FileDownload.ashx?id=72f4b8dd-eeaa-42fb-ac38-6269de55e65c&amp;name=14E9696C65214DAD8827F1F9E68B69F1&amp;module=File\" target=\"_blank\" rel=\"noopener noreferrer\">115 年 9 月起的補助計畫</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">雲林縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可單位的合資格自費療育可申請；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>每次 200 元，一天一趟。免費搭復康巴士或長照交通車，以及在家或幼兒園接受療育者，不能請領這項交通費。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>按季送件，期限為 4 月 5 日、7 月 5 日、10 月 5 日、次年 1 月 5 日（遇假日順延）。</span></span><span class=\"county-links\"><a href=\"https://social.yunlin.gov.tw/News_Content.aspx?n=5414&amp;s=454225\" target=\"_blank\" rel=\"noopener noreferrer\">雲林縣補助公告及表件</a></span></span>"
           ]
@@ -9900,7 +10069,7 @@
         {
           "heading": "東部",
           "paragraphs": [
-            "<span class=\"county-entry\"><strong class=\"county-name\">花蓮縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可療育項目按自費實支；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>依居住地與院所的路線分類及次數核算。先查 115 年手冊的對照表，別用單一金額估算。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>各地有指定受理窗口。10 月至 12 月 14 日費用與 12 月 15–31 日費用分兩次送，查當年度收件表。</span></span><span class=\"county-links\"><a href=\"https://sa.hl.gov.tw/Detail_sp/d0564bb2d83141688962ae789a8a96da\" target=\"_blank\" rel=\"noopener noreferrer\">受理窗口和期限</a> · <a href=\"https://sa.hl.gov.tw/Upload/202601221134209439161.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">115 年補助手冊</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">花蓮縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>認可療育項目按自費實支；與交通合計每月上限 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>依居住地與院所的路線分類及次數核算。先查 115 年手冊的對照表，別用單一金額估算。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>10/1–12/14 的療育於 2026/12/15 前送件；12/15–31 的療育於 2027/1/5 前送件。送花蓮縣兒童發展通報轉介暨個案管理中心，郵寄以郵戳為準。</span></span><span class=\"county-links\"><a href=\"https://sa.hl.gov.tw/Detail_sp/d0564bb2d83141688962ae789a8a96da\" target=\"_blank\" rel=\"noopener noreferrer\">受理窗口和期限</a> · <a href=\"https://sa.hl.gov.tw/Upload/202601221134209439161.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">115 年補助手冊</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺東縣</strong><span class=\"county-benefit\"><strong>療育費</strong><span>合資格的非健保或全額自費療育依單據核銷，每月最高 4,000 元（低收入戶 6,000 元）。</span></span><span class=\"county-benefit\"><strong>交通費</strong><span>縣府作業要點列有交通紀錄卡，未列統一補助金額。請先問承辦孩子的就醫路線與方式是否適用。</span></span><span class=\"county-benefit\"><strong>申請</strong><span>向縣兒童發展通報轉介暨個管中心申請，以月份為單位，同一月份只申請一次。</span></span><span class=\"county-links\"><a href=\"https://ttbaby.taitung.gov.tw/articles/338/\" target=\"_blank\" rel=\"noopener noreferrer\">療育補助申請表</a> · <a href=\"https://taisoc.taitung.gov.tw/WebSite/Service/serviceDetail.aspx?menuid=lW%2bfKiAxClc%3d&amp;page=1&amp;id=qn0c8NC!0!fVY%3d\" target=\"_blank\" rel=\"noopener noreferrer\">社會處補助說明</a></span></span>"
           ]
         },
@@ -9942,7 +10111,7 @@
         ],
         "countyJump": true
       },
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-07",
       "tags": [
         "早療",
         "交通補助",

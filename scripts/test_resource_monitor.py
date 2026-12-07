@@ -11,6 +11,25 @@ import resource_monitor_github as github
 
 
 class ResourceMonitorTest(unittest.TestCase):
+    def test_timeline_review_finds_missing_same_day_and_cross_year_deadlines(self):
+        catalog = json.loads((monitor.ROOT / "catalog.json").read_text())
+        today = date(2026, 12, 7)
+        before = monitor.timeline_gaps(catalog, today)
+        for area, article, day, field in [
+            ("新北市", monitor.ASSESSMENT, "2026-12-15", "小一"),
+            ("花蓮縣", monitor.SUBSIDY, "2027-01-05", "申請"),
+        ]:
+            key = f"{article}:{area}:{field}:{day}"
+            self.assertNotIn(key, before)
+            for notice in catalog["governmentNotices"]:
+                if notice["area"] == area and notice["resourceId"] == article and "入園" not in notice["title"]:
+                    notice["dates"] = [m for m in notice["dates"] if m["date"] != day]
+            self.assertIn(key, monitor.timeline_gaps(catalog, today))
+        december = {k for k in before if ":monthly:" in k}
+        self.assertEqual(len(december), 22)
+        january = monitor.timeline_gaps(catalog, date(2027, 1, 1))
+        self.assertTrue(december.isdisjoint(january))
+
     def test_catalog_daily_coverage(self):
         catalog = json.loads((monitor.ROOT / "catalog.json").read_text())
         sources = monitor.sources_from_catalog(catalog)

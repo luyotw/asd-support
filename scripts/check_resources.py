@@ -454,6 +454,88 @@ def notice_attachments(catalog, previous, sources):
                 yield source
 
 
+# These checks produce editorial leads only. A date in prose may describe a
+# service period, school task or holiday rule, rather than a family deadline.
+ARTICLE_DATE = re.compile(
+    r"(?<![\d/])(?:(?P<year>20\d\d|1\d\d)\s*[/年]\s*)?"
+    r"(?P<month>\d{1,2})\s*(?:/|月)\s*(?P<day>\d{1,2})(?:\s*日)?(?![\d/])"
+)
+FIELD_WORDS = {
+    "入園": ("入園", "入公幼"), "小一": ("小一", "入國小", "國小新生"),
+    "升學": ("小六", "升國中", "升高中", "高中職", "適性安置", "國三"),
+    "在校": ("在校", "國教", "重新鑑定", "重鑑", "派案"),
+}
+
+
+def nearby_dates(match, prose, today, end):
+    month, first = int(match["month"]), int(match["day"])
+    days = [first]
+    # Short ranges such as 12/30–31 and 12 月 1–10 日 omit the month at the end.
+    tail = re.match(r"\s*[–—~～至-]\s*(\d{1,2})(?![\d/月])", prose[match.end():])
+    if tail:
+        days.append(int(tail[1]))
+    year = match["year"]
+    years = [int(year) + (1911 if len(year) == 3 else 0)] if year else range(today.year, end.year + 1)
+    for y in years:
+        for actual_day in days:
+            try:
+                day = date(y, month, actual_day)
+            except ValueError:
+                continue
+            if today <= day <= end:
+                yield day
+
+
+def timeline_gaps(catalog, today):
+    """Reconcile upcoming article dates and periodically review external-only rules."""
+    notices = catalog.get("governmentNotices", [])
+    end = today + timedelta(days=45)
+    gaps = {}
+    for article in catalog.get("articles", []):
+        article_id = article["id"]
+        if article_id not in (SUBSIDY, ASSESSMENT, CARD):
+            continue
+        for section in article["sections"]:
+            for paragraph in section.get("paragraphs", []):
+                if "county-entry" not in paragraph:
+                    continue
+                node = BeautifulSoup(paragraph, "html.parser")
+                area = node.select_one(".county-name").get_text(strip=True)
+                links = [a["href"] for a in node.select('.county-links a[href^="https://"]')]
+                if not links:
+                    continue
+                milestones = [(m["date"], m["title"] + m["detail"])
+                              for n in notices if n["resourceId"] == article_id and n["area"] == area
+                              for m in n["dates"]]
+                source = Source(article_id, area, links[0])
+                for field in node.select(".county-benefit"):
+                    label = field.strong.get_text(strip=True)
+                    words = FIELD_WORDS.get(label, ())
+                    prose = field.get_text(" ", strip=True)
+                    for match in ARTICLE_DATE.finditer(prose):
+                        for day in nearby_dates(match, prose, today, end):
+                            iso = day.isoformat()
+                            if any(dt == iso and (not words or any(w in text for w in words))
+                                   for dt, text in milestones):
+                                continue
+                            key = f"{article_id}:{area}:{label}:{iso}"
+                            gaps[key] = section_for(source, [
+                                f"站內時程待核對：{label}內文提到 {iso}，時間軸未找到相符項目。",
+                                prose, "核對適用對象、家長／園校送件人，以及此日是費用所屬日、開始日或截止日。",
+                            ])
+                # Some counties publish deadlines only in attachments or as recurring
+                # formulas. Review those calendars even when the source hash is stable.
+                if article_id == SUBSIDY:
+                    month = today.strftime("%Y-%m")
+                    key = f"{article_id}:{area}:monthly:{month}"
+                    gaps[key] = section_for(source, [
+                        f"{month} 例行核對：請查未來 45 天的早療請款期限，含跨年、分期、遇假日順延及附件。",
+                        "逐期比對費用期間、受理窗口與時間軸；原文未載固定期限時不新增日期。",
+                        *(f"其他官方來源 {public_link(link)}" for link in links[1:]),
+                    ])
+    return gaps
+
+
 def scan(catalog, state, today):
     openfun_state, status, findings, indexed_urls, records = scan_openfun(state.get("openfun"), today)
     monday = (today - timedelta(days=today.weekday())).isoformat()
@@ -514,6 +596,10 @@ def scan(catalog, state, today):
 
     openfun_changes = {url for urls in indexed_urls.values() for url in urls}
     next_state = {"version": 1, "sources": updated, "openfun": openfun_state}
+    gaps = timeline_gaps(catalog, today)
+    reported = set(state.get("timeline_reviews", []))
+    findings.extend(lines for key, lines in gaps.items() if key not in reported)
+    next_state["timeline_reviews"] = sorted(gaps)
     return next_state, {
         "checked": len(due), "success": len(checked_sources),
         "indexes": index_status, "failed": failures, "openfun": status, "openfun_ok": records is not None,
