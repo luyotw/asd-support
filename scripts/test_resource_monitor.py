@@ -11,100 +11,81 @@ import resource_monitor_github as github
 
 
 class ResourceMonitorTest(unittest.TestCase):
-    def test_timeline_review_finds_missing_same_day_and_cross_year_deadlines(self):
-        catalog = json.loads((monitor.ROOT / "catalog.json").read_text())
-        today = date(2026, 12, 7)
-        before = monitor.timeline_gaps(catalog, today)
-        for area, article, day, field in [
-            ("新北市", monitor.ASSESSMENT, "2026-12-15", "小一"),
-            ("花蓮縣", monitor.SUBSIDY, "2027-01-05", "申請"),
-        ]:
-            key = f"{article}:{area}:{field}:{day}"
-            self.assertNotIn(key, before)
-            for notice in catalog["governmentNotices"]:
-                if notice["area"] == area and notice["resourceId"] == article and "入園" not in notice["title"]:
-                    notice["dates"] = [m for m in notice["dates"] if m["date"] != day]
-            self.assertIn(key, monitor.timeline_gaps(catalog, today))
-        december = {k for k in before if ":monthly:" in k}
-        self.assertEqual(len(december), 22)
-        january = monitor.timeline_gaps(catalog, date(2027, 1, 1))
-        self.assertTrue(december.isdisjoint(january))
+    def test_daily_attachment_replacement_and_index_baseline(self):
+        parent = monitor.Source(monitor.ASSESSMENT, "學前公告", "https://county.gov.tw/plan", daily=True)
+        link = "https://school.edu.tw/date.pdf"
+        notice = {"resourceId": parent.article, "url": parent.url, "area": "範例", "title": "鑑定公告"}
+        page = {"kind": "page", "attachments": [link], "hash": "same"}
+        calls = []
 
-    def test_notice_summary_and_detail_find_different_actions_and_groups(self):
-        today = date(2026, 12, 8)
-        end = date(2027, 1, 22)
-        item = {
-            "area": "新竹縣", "resourceId": monitor.ASSESSMENT, "url": "https://school.edu.tw/plan",
-            "date": "2026-11-13", "title": "鑑定安置簡章",
-            "summary": "園方送件為 12/7–12/8。費用期間 12/10–12/12，送件時間另行公告。",
-            "dates": [
-                {"date": "2026-12-08", "title": "家長開始送件", "label": "開始", "detail": ""},
-                {"date": "2026-12-31", "title": "公告名額", "label": "公告",
-                 "detail": "本日也是完成通報網登錄及確認的期限。"},
-                {"date": "2027-01-21", "title": "網報開始", "label": "校方報名", "detail": ""},
-                {"date": "2027-02-18", "title": "網報截止", "label": "截止",
-                 "detail": "本市國中紙本於 2/22–26 送達；外縣市國中於 2/24 前掛號郵寄。"},
-            ],
-        }
-        gaps = monitor.notice_timeline_reviews([item], today, end)
-        actions = [k.split(":action:", 1)[1] for k in gaps if ":action:" in k]
-        self.assertCountEqual(actions, ["送件:園方:截止:2026-12-08", "資格確認::截止:2026-12-31",
-                                        "送件:本地國中:開始:2027-02-22", "送件:本地國中:截止:2027-02-26",
-                                        "送件:跨區:截止:2027-02-24"])
-        self.assertEqual(sum(":filter:" in k for k in gaps), 1)
-        self.assertEqual(sum(":plan:" in k for k in gaps), 1)
-        # The manual plan review cannot infer the dates of any unquoted stages.
-        self.assertFalse(any("志願試探" in key for key in actions))
+        def fetch(source, previous=None):
+            calls.append(source.url)
+            if source == parent:
+                return page, None
+            return {"kind": "document", "hash": "old" if previous is None else "new"}, None
 
-        item["dates"].append({"date": "2026-12-08", "label": "開始", "title": "園方開始送件", "detail": ""})
-        self.assertTrue(any(":送件:園方:截止:" in k for k in monitor.notice_timeline_reviews([item], today, end)))
-        for iso, title in [("2027-02-22", "本市國中紙本送件開始"), ("2026-12-08", "園方送件截止"), ("2026-12-31", "資格確認截止"),
-                           ("2027-02-26", "本市國中紙本送件截止"), ("2027-02-24", "外縣市國中送件截止")]:
-            item["dates"].append({"date": iso, "label": title[-2:], "title": title, "detail": ""})
-        item["dates"][2]["label"] = "校方報名開始"
-        remaining = monitor.notice_timeline_reviews([item], today, end)
-        self.assertEqual([k for k in remaining if ":plan:" not in k], [])
+        catalog = {"governmentNotices": [notice]}
+        with (patch.object(monitor, "sources_from_catalog", return_value=[parent]),
+              patch.object(monitor, "fetch", side_effect=fetch),
+              patch.dict(os.environ, {"OPENFUN_API_TOKEN": ""})):
+            state, first = monitor.scan(catalog, {}, date(2026, 12, 7))
+            state, second = monitor.scan(catalog, state, date(2026, 12, 8))
+            _, third = monitor.scan(catalog, state, date(2026, 12, 9))
+        self.assertEqual(calls, [parent.url, link] * 3)
+        self.assertEqual(first["findings"], [])
+        self.assertEqual(len(second["findings"]), 1)
+        self.assertEqual(third["findings"], [])
 
-    def test_notice_dates_do_not_recur_or_turn_service_period_into_filing(self):
-        today = date(2026, 12, 8)
-        self.assertEqual(list(monitor.notice_dates("11/30–12/1，翌年 1/4–8", today)), [
-            date(2026, 11, 30), date(2026, 12, 1), date(2027, 1, 4), date(2027, 1, 8),
-        ])
-        self.assertEqual(list(monitor.notice_action_dates(
-            "這一梯次已完成送件，鑑輔會將 12 月 11 日列為結果寄發期限", today, False)), [])
-        dates = list(monitor.notice_action_dates("1/4 模擬選填，1/25 開始網報", today, False))
-        self.assertEqual([(action, day) for action, _, _, day, _ in dates], [
-            ("志願試探", date(2027, 1, 4)), ("網路報名", date(2027, 1, 25)),
-        ])
-        dates = list(monitor.notice_action_dates("10/1–12/14 的療育於 12/15 前送件", today, False))
-        self.assertEqual([day for _, _, _, day, _ in dates], [date(2026, 12, 15)])
-        item = {"date": "2025-12-08", "summary": "12/15 前送件", "dates": [],
-                "resourceId": monitor.ASSESSMENT, "area": "基隆市", "title": "年度簡章",
-                "url": "https://school.edu.tw/previous"}
-        self.assertEqual(monitor.notice_timeline_reviews([item], today, date(2027, 1, 22)), {})
-    def test_service_period_does_not_hide_same_day_filing(self):
-        prose = "10/1–12/14 的療育於 12/15 前送件；12/15–31 的療育於 1/5 前送件。"
-        today = date(2026, 12, 7)
-        found = [day for context, match in monitor.article_date_contexts(prose, monitor.SUBSIDY)
-                 for day in monitor.nearby_dates(match, context, today, date(2027, 1, 21))]
-        self.assertEqual(found, [date(2026, 12, 15), date(2027, 1, 5)])
-        # A service description without a separate deadline still needs review.
-        self.assertTrue(list(monitor.article_date_contexts("12/14 的療育另查受理期限。", monitor.SUBSIDY)))
+    def test_notice_table_attachment_and_footer_diffs(self):
+        source = monitor.Source(monitor.ASSESSMENT, "公告", "https://county.gov.tw/news", notice=True)
+        def page(school, parent, file, footer):
+            html = (f"<title>特教公告</title><main><p>申請辦法與受理期限如下</p><table>"
+                    f"<tr><th>申請人</th><th>截止日</th></tr><tr><td>園方</td><td>{school}</td></tr>"
+                    f"<tr><td>家長</td><td>{parent}</td></tr></table><a href='/{file}' download>申請表</a>"
+                    f"<footer>更新日期 {footer}</footer></main>")
+            return monitor.inspect_page(source, html.encode(), "text/html", source.url)
+        old = page("12/10", "12/15", "old", "昨日")
+        self.assertEqual(monitor.change_for(source, old, page("12/10", "12/15", "old", "今天")), [])
+        change = "\n".join(monitor.change_for(source, old, page("12/15", "12/10", "new", "今天")))
+        for expected in ("園方", "12/10", "12/15", "新增附件 申請表", "/new>", "撤下附件 申請表", "/old>"):
+            self.assertIn(expected, change)
+        self.assertEqual(monitor.change_for(source, {"kind": "page", "hash": old["hash"]}, old), [])
 
-    def test_article_matches_stage_action_and_sender_on_same_day(self):
-        def listed(field, text, title, detail=""):
-            milestone = {"title": title, "detail": detail, "label": "截止"}
-            return monitor.article_milestone_matches(field, text, milestone)
+    def test_same_url_pdf_text_forms_metadata_and_unreadable_replacement(self):
+        from io import BytesIO
+        from pypdf import PdfWriter
+        from pypdf.generic import ArrayObject, DictionaryObject, DecodedStreamObject, NameObject, TextStringObject
 
-        self.assertTrue(listed("小一", "大班跨階段由園方於 12/7 送件", "大班跨階段鑑定提報截止", "由園方完成提報。"))
-        self.assertTrue(listed("入園", "學前及小一新生鑑定", "學前及國小新生鑑定報名截止"))
-        self.assertFalse(listed("申請", "療育費於 12/7 前送件", "補助新制生效"))
-        self.assertFalse(listed("入園", "學前及小一新生鑑定", "國小新生鑑定報名截止"))
-        self.assertFalse(listed("小一", "由學校於 1/8 送件", "小一家長送件截止", "請詢問學校。"))
-        self.assertFalse(listed("小一", "由學校於 1/8 送件", "小一送件截止", "請向學校詢問。"))
-        self.assertFalse(listed("升學", "通報網資格確認至 12/31", "高中職適性安置開缺", "本日一併辦理資格確認。"))
-        self.assertFalse(listed("在校", "學前鑑定複審在 12/10", "國中小在校鑑定複審"))
-        self.assertTrue(listed("在校", "學前鑑定複審在 12/10", "學前鑑定安置複審分場辦理"))
+        def pdf(day, metadata, field):
+            writer = PdfWriter()
+            page = writer.add_blank_page(width=200, height=200)
+            font = DictionaryObject({NameObject("/Type"): NameObject("/Font"),
+                                     NameObject("/Subtype"): NameObject("/Type1"),
+                                     NameObject("/BaseFont"): NameObject("/Helvetica")})
+            page[NameObject("/Resources")] = DictionaryObject({
+                NameObject("/Font"): DictionaryObject({NameObject("/F1"): font})})
+            stream = DecodedStreamObject()
+            stream.set_data(f"BT /F1 12 Tf 10 100 Td (School deadline {day}) Tj ET".encode())
+            page[NameObject("/Contents")] = writer._add_object(stream)
+            widget = DictionaryObject({NameObject("/FT"): NameObject("/Tx"), NameObject("/T"): TextStringObject(field)})
+            writer.root_object[NameObject("/AcroForm")] = DictionaryObject({
+                NameObject("/Fields"): ArrayObject([writer._add_object(widget)])})
+            writer.add_metadata({"/Producer": metadata})
+            output = BytesIO()
+            writer.write(output)
+            return output.getvalue()
+
+        source = monitor.Source(monitor.SUBSIDY, "同網址附件", "https://county.gov.tw/form.pdf")
+        def snapshot(body):
+            return monitor.inspect_page(source, body, "application/pdf", source.url)
+        old = snapshot(pdf("12/10", "one", "name"))
+        self.assertTrue(old["pdf"]["structure"])
+        self.assertEqual(monitor.change_for(source, old, snapshot(pdf("12/10", "two", "name"))), [])
+        changed = snapshot(pdf("12/15", "two", "signature"))
+        report = "\n".join(monitor.change_for(source, old, changed))
+        for part in ("p.1 School deadline 12/10", "p.1 School deadline 12/15", "表單欄位", "signature"):
+            self.assertIn(part, report)
+        self.assertIn("人工核對", "\n".join(monitor.change_for(source, changed, snapshot(b"%PDF-broken"))))
 
     def test_catalog_daily_coverage(self):
         catalog = json.loads((monitor.ROOT / "catalog.json").read_text())
@@ -127,7 +108,7 @@ class ResourceMonitorTest(unittest.TestCase):
             prior = {"sources": {source.key: {"snapshot": {"kind": "page", "hash": "old"}}}}
             state, first = monitor.scan({}, prior, date(2026, 12, 5))
             _, second = monitor.scan({}, state, date(2026, 12, 6))
-        self.assertIn("既有清單首次盤點", "\n".join(first["findings"][0]))
+        self.assertEqual(first["findings"], [])
         self.assertEqual(second["findings"], [])
         self.assertIn("1 筆", second["indexes"]["新竹市"])
 
@@ -262,7 +243,7 @@ class ResourceMonitorTest(unittest.TestCase):
                         raise URLError("offline")
                     return {"record": matching_record}
 
-                def fetch(source):
+                def fetch(source, previous=None):
                     order.append("direct")
                     if source.index:
                         return {"kind": "index", "entries": {indexed_url: "愛心卡點數調整",
@@ -336,6 +317,8 @@ class ResourceMonitorTest(unittest.TestCase):
                     "content_text": "設籍本市的特教需求幼兒自 2026 年 12 月 8 日起可到戶籍地學校申請。"}
         before, usable = monitor.openfun_notice_content(original)
         self.assertTrue(usable)
+        reordered_time = {**original, "modified_time": "2026-12-08T08:00:00"}
+        self.assertEqual(before, monitor.openfun_notice_content(reordered_time)[0])
         after, usable = monitor.openfun_notice_content({**original, "content_text": original["content_text"].replace("8 日", "9 日")})
         self.assertTrue(usable)
         self.assertNotEqual(before, after)

@@ -1,9 +1,12 @@
 """Check public sources for changes that may warrant an update to Starharbor."""
 import argparse
+from difflib import SequenceMatcher
 import hashlib
 import json
 import os
 import re
+import subprocess
+import sys
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
@@ -91,6 +94,7 @@ class Source:
     url: str
     daily: bool = False
     index: bool = False
+    notice: bool = False
 
     @property
     def key(self):
@@ -154,8 +158,9 @@ def sources_from_catalog(catalog):
         url = canonical_url(notice["url"])
         if not url:
             raise ValueError(f"公告原文網址無效：{notice['title']}")
-        source = Source(notice["resourceId"], notice["area"], url, daily=True)
-        sources.setdefault(source.key, source)
+        source = Source(notice["resourceId"], notice["area"], url, daily=True, notice=True)
+        if source.key not in sources or not sources[source.key].index:
+            sources[source.key] = source
     return list(sources.values())
 
 
@@ -209,7 +214,7 @@ def index_entries(source, root, url):
     return entries
 
 
-def inspect_page(source, body, media_type, url):
+def inspect_page(source, body, media_type, url, previous=None):
     if not body:
         raise ValueError("來源回應沒有內容")
     if media_type not in {"text/html", "application/xhtml+xml"}:
@@ -218,7 +223,19 @@ def inspect_page(source, body, media_type, url):
         if not (body.startswith((b"%PDF-", b"PK\x03\x04", b"7z\xbc\xaf\x27\x1c", b"Rar!\x1a\x07", b"\xd0\xcf\x11\xe0"))
                 or media_type.startswith("image/")):
             raise ValueError(f"來源檔案格式無法確認（{media_type}）")
-        return {"hash": digest(body), "kind": "document"}
+        snapshot = {"hash": digest(body), "kind": "document"}
+        if body.startswith(b"%PDF-"):
+            if previous and previous.get("hash") == snapshot["hash"] and "pdf" in previous:
+                return previous
+            try:
+                result = subprocess.run(
+                    [sys.executable, str(ROOT / "scripts" / "pdf_revision.py")],
+                    input=body, capture_output=True, timeout=15, check=True,
+                )
+                snapshot["pdf"] = json.loads(result.stdout)
+            except (subprocess.SubprocessError, OSError, ValueError):
+                snapshot["pdf"] = {}
+        return snapshot
     title, root = select_html(body)
     text = normalize(root.get_text(" ", strip=True))
     if len(text) < 25 or re.search(
@@ -240,15 +257,16 @@ def inspect_page(source, body, media_type, url):
         return {"kind": "index", "entries": index_entries(source, root, url)}
     for node in root.select("h1, h2, h3, h4, h5, h6, p, li, tr, br, div, section, dt, dd"):
         node.append("\n")
-    lines = sorted({
+    ordered = [
         line for part in root.get_text(" ").splitlines()
         if (line := normalize(part)) and not NOISE.search(line)
         and not EXCLUDED_NOTICE.search(line) and (POLICY_TEXT.search(line) or POLICY_FACT.search(line))
         and len(line) <= 2000
-    })
-    if not lines:
+    ]
+    lines = sorted(set(ordered))
+    if not lines and not (source.notice and (POLICY_TEXT.search(title) or POLICY_TEXT.search(text))):
         raise ValueError("來源頁面未找到可辨識的申請、期限或額度資訊")
-    attachments = set()
+    attachments = {}
     page_url = urlsplit(url)
     taitung_notice = page_url.scheme == "https" and page_url.netloc.lower() == "serc.boe.ttct.edu.tw"
     for node in root.select("a[href]"):
@@ -258,23 +276,62 @@ def inspect_page(source, body, media_type, url):
             if modal := TAITUNG_PDF_MODAL.fullmatch(node.get("onclick", "")):
                 href = modal["path"]
         target = canonical_url(urljoin(url, href))
-        if (target and DOCUMENT.search(urlsplit(target).path)
-                and not EXCLUDED_NOTICE.search(normalize(node.get_text()))):
-            attachments.add(target)
+        name = normalize(node.get_text(" ", strip=True) or node.get("title", ""))[:120]
+        if (target and (DOCUMENT.search(urlsplit(target).path) or node.has_attr("download")
+                        or DOCUMENT.search(name) or re.search(r"/api/file/[^/]+/display$", urlsplit(target).path))
+                and not EXCLUDED_NOTICE.search(name)):
+            attachments[target] = name
     # Numbers are review hints, so the editor still compares them against the original page.
     facts = sorted({normalize(match) for line in lines for match in POLICY_FACT.findall(line)})
+    # Keep table headers and cells together even when only a date or a place changes.
+    rows = []
+    for table in root.find_all("table"):
+        table_text = table.get_text(" ", strip=True)
+        if POLICY_TEXT.search(table_text):
+            for row in table.find_all("tr"):
+                if row.find_parent("table") is table:
+                    cells = [normalize(c.get_text(" ", strip=True)) for c in row.find_all(["td", "th"], recursive=False)]
+                    if cells and not NOISE.search(" ".join(cells)):
+                        rows.append(" ｜ ".join(cells))
+    if source.notice:
+        ordered = [normalize(part) for part in root.get_text(" ").splitlines() if normalize(part)]
+    form_fields = []
+    if source.notice:
+        for field in root.select("form input, form select, form textarea"):
+            if field.get("type", "").lower() != "hidden":
+                caption = root.find("label", attrs={"for": field["id"]}) if field.get("id") else None
+                name = caption.get_text(" ", strip=True) if caption else field.get("name", "")
+                options = [normalize(o.get_text(" ", strip=True)) for o in field.select("option")]
+                form_fields.append(f"表單欄位 {name} {field.get('type', field.name)} "
+                                   f"{'必填' if field.has_attr('required') else '選填'} {' / '.join(options)}")
+    layout = [title, *(line for line in ordered if not NOISE.search(line)
+                       and not re.match(r"^(?:網頁)?(?:最後)?更新日期[：:]?\s*[\d./年月日-]+$", line)), *rows, *form_fields]
     return {
         "kind": "page",
+        "revision": digest(json.dumps([layout, sorted(attachments.items())], ensure_ascii=False)),
+        "excerpt": bounded_excerpt(layout),
+        "attachment_names": attachments,
         "hash": digest(json.dumps([title, lines, sorted(attachments)], ensure_ascii=False)),
         "facts": facts[:80],
         "attachments": sorted(attachments),
     }
 
 
-def fetch(source):
+def bounded_excerpt(lines):
+    result = []
+    size = 0
+    for line in lines:
+        if size + len(line) > 16000:
+            break
+        result.append(line)
+        size += len(line) + 1
+    return result
+
+
+def fetch(source, previous=None):
     request = Request(source.url, headers={"User-Agent": "Starharbor resource monitor (+https://starharbor.fyi)"})
     try:
-        return inspect_page(source, *read_response(request)), None
+        return inspect_page(source, *read_response(request), previous), None
     except HTTPError as exc:
         return None, f"HTTP {exc.code}"
     except URLError as exc:
@@ -296,6 +353,22 @@ def changed_index_entries(old, new):
             if old["entries"].get(url) != title}
 
 
+def excerpt_changes(old, new):
+    if "excerpt" not in old or "excerpt" not in new:
+        return []
+    before, after = old["excerpt"], new["excerpt"]
+    changes = []
+    for action, i, j, k, l in SequenceMatcher(None, before, after, autojunk=False).get_opcodes():
+        if action == "equal":
+            continue
+        for label, rows in [("原文", before[i:j]), ("新版", after[k:l])]:
+            if rows:
+                changes.append(f"{label}：{safe_title(' ／ '.join(rows))}")
+        if len(changes) >= 8:
+            break
+    return changes
+
+
 def change_for(source, old, new, *, indexed_urls=frozenset()):
     if old["kind"] == new["kind"] == "index":
         changes = [
@@ -307,21 +380,35 @@ def change_for(source, old, new, *, indexed_urls=frozenset()):
         changes.extend(f"清單首次發現（原發布日待核）：{safe_title(title)}"
                        for title in sorted(set(new.get("titles", [])) - set(old.get("titles", []))))
         return changes
-    if old.get("hash") == new.get("hash") and old["kind"] == new["kind"]:
+    key = "revision" if "revision" in old and "revision" in new else "hash"
+    if old.get(key) == new.get(key) and old["kind"] == new["kind"]:
         return []
     if "document" in {old["kind"], new["kind"]}:
-        return ["來源檔案內容或格式變動，請核對原檔"]
+        old_pdf, new_pdf = old.get("pdf", {}), new.get("pdf", {})
+        if old_pdf.get("structure") and old_pdf["structure"] == new_pdf.get("structure"):
+            return []
+        changes = excerpt_changes(old_pdf, new_pdf)
+        return ["來源檔案內容或格式變動，請核對原檔", *(changes or ["未能定位文字或欄位差異，請人工核對圖像、表件與版面。"])]
     lines = ["來源頁面內容有變動"]
     before = sorted(set(old.get("facts", [])) - set(new.get("facts", [])))
     after = sorted(set(new.get("facts", [])) - set(old.get("facts", [])))
     if before or after:
         lines.append(f"頁面摘出的日期／額度線索：原有 {'、'.join(before[:12]) or '—'} → 新見 {'、'.join(after[:12]) or '—'}")
-    if old.get("attachments") != new.get("attachments"):
-        lines.append("頁面的附件連結有變動")
+    lines.extend(excerpt_changes(old, new))
+    old_files, new_files = set(old.get("attachments", [])), set(new.get("attachments", []))
+    for label, files, snap in [("撤下附件", old_files - new_files, old), ("新增附件", new_files - old_files, new)]:
+        for url in sorted(files):
+            name = snap.get("attachment_names", {}).get(url, "")
+            lines.append(f"{label} {safe_title(name)} {public_link(url)}")
+    for url in sorted(old_files & new_files):
+        before = old.get("attachment_names", {}).get(url)
+        after = new.get("attachment_names", {}).get(url)
+        if before is not None and after is not None and before != after:
+            lines.append(f"附件名稱：{safe_title(before)} → {safe_title(after)} {public_link(url)}")
     return lines
 
 
-def openfun_notice_content(record):
+def openfun_notice_content(record, *, legacy=False):
     text = record.get("content_text")
     attachments = record.get("attachments")
     if not isinstance(text, str) or not isinstance(attachments, list):
@@ -334,7 +421,8 @@ def openfun_notice_content(record):
         (str(item.get("title") or ""), str(item.get("url") or ""))
         for item in attachments if isinstance(item, dict)
     )
-    fingerprint = digest(json.dumps([text, dates, attachment_links], ensure_ascii=False))
+    payload = [text, dates, attachment_links] if legacy else [text, attachment_links]
+    fingerprint = digest(json.dumps(payload, ensure_ascii=False))
     details_available = (
         any(isinstance(value, str) and re.match(r"^\d{4}-\d{2}-\d{2}", value) for value in dates)
         and len(text) >= 25
@@ -387,7 +475,9 @@ def openfun_records(token, today):
                         "article": article, "url": url, "title": normalize(record["title"]),
                         "published": record.get("published_time"),
                         "revision": record.get("modified_time"), "seen_on": today.isoformat(),
-                        "content_hash": content_hash, "details_available": details_available,
+                        "content_hash": content_hash, "hash_version": 2,
+                        "legacy_hash": openfun_notice_content(record, legacy=True)[0],
+                        "details_available": details_available,
                     }
             if len(hits) < query["size"]:
                 break
@@ -418,10 +508,17 @@ def scan_openfun(past, today):
     if past is not None:
         for key, item in sorted(records.items()):
             old = past.get(key)
-            content_changed = (old and old.get("content_hash") and item.get("content_hash")
-                               and old["content_hash"] != item["content_hash"])
-            if old and not content_changed and all(old.get(field) == item[field] for field in ("title", "url", "revision")):
-                continue
+            new_hash = item.get("content_hash")
+            comparable = new_hash
+            if old and old.get("hash_version") != item.get("hash_version"):
+                comparable = item.get("legacy_hash")
+            if old and old["title"] == item["title"] and old["url"] == item["url"]:
+                if old.get("content_hash") and comparable:
+                    unchanged = old["content_hash"] == comparable
+                else:
+                    unchanged = old.get("revision") == item.get("revision")
+                if unchanged:
+                    continue
             urls = indexed_urls.setdefault(item["article"], set())
             if item["url"] in urls:
                 continue
@@ -456,308 +553,13 @@ def notice_attachments(catalog, previous, sources):
         for url in snapshot.get("attachments", []):
             parts = urlsplit(url)
             if (parts.scheme != "https" or not parts.hostname
-                    or not parts.netloc.endswith((".gov.tw", ".edu.tw"))
-                    or not canonical_url(url) or not DOCUMENT.search(parts.path)):
+                    or not parts.hostname.endswith((".gov.tw", ".edu.tw"))
+                    or not canonical_url(url) or not (DOCUMENT.search(parts.path) or url in snapshot.get("attachment_names", {}))):
                 continue
-            source = Source(article, f"{notice['area']} · {notice['title']}附件", url)
+            source = Source(article, f"{notice['area']} · {notice['title']}附件", url, daily=True)
             if source.key not in known:
                 known.add(source.key)
                 yield source
-
-
-# These checks produce editorial leads only. A date in prose may describe a
-# service period, school task or holiday rule, rather than a family deadline.
-ARTICLE_DATE = re.compile(
-    r"(?<![\d/])(?:(?P<year>20\d\d|1\d\d)\s*[/年]\s*)?"
-    r"(?P<month>\d{1,2})\s*(?:/|月)\s*(?P<day>\d{1,2})(?:\s*日)?(?![\d/])"
-)
-FIELD_WORDS = {
-    "申請": ("申請", "請款", "送件", "收件", "核銷"),
-    "入園": ("入園", "入公幼", "學前及國小新生"),
-    "小一": ("小一", "入國小", "國小新生", "幼小轉銜", "大班跨階段", "暫緩入學"),
-    "升學": ("小六", "升國中", "升高中", "高中職", "適性安置", "國三"),
-    "在校": ("在校", "國教", "重新鑑定", "重鑑", "派案"),
-}
-
-
-# Some article fields span two education stages. Use a specific procedure in
-# the dated sentence when possible, and compare it with the milestone itself.
-# Other actions mentioned in a milestone's detail are not separate time slots.
-ARTICLE_PROCEDURES = (
-    re.compile(r"在家教育"), re.compile(r"暫緩入學"), re.compile(r"複審"),
-    re.compile(r"國小(?:和|及|與)國中第二梯|國中小第二梯"),
-    re.compile(r"回條"), re.compile(r"安置(?:通知|結果)"), re.compile(r"初判結果"),
-    re.compile(r"補件"), re.compile(r"申復"), re.compile(r"在園幼兒"), re.compile(r"學前鑑定"),
-    re.compile(r"通報網.{0,12}確認|資格確認"), re.compile(r"試探|模擬選填"),
-    re.compile(r"資優|資賦優異|一般智能"), re.compile(r"說明會"),
-)
-ARTICLE_ACTORS = {
-    "家長": "家長", "法定代理人": "家長", "園方": "園方", "幼兒園": "園方",
-    "校方": "校方", "學校": "校方", "國中端": "校方", "國小端": "校方",
-}
-ACTOR_NAME = "|".join(ARTICLE_ACTORS)
-SUBJECT_ACTOR = re.compile(rf"由({ACTOR_NAME})|({ACTOR_NAME})(?=於|將[^。，；]{{0,25}}[送交寄]|(?:須)?(?:送件|交件|提報))")
-ARTICLE_STAGES = (
-    re.compile(r"學前|幼兒|入園|公幼"), re.compile(r"小一|入國小|國小新生|幼小轉銜|大班跨階段"),
-    re.compile(r"國三|高中職|適性(?:輔導)?安置"), re.compile(r"國教|在校|在讀國小|國中小|國小(?:及|與|和)國中"),
-)
-SERVICE_END = re.compile(
-    r"\s*(?:[~～—–至-]\s*[\d/年月日 ]+)?\s*(?:的|期間的?)療育(?:費用|費|服務)?"
-    r"\s*(?:於|，?請於|，?須於)"
-)
-
-
-def article_milestone_matches(label, context, milestone):
-    heading = milestone["title"] + " " + milestone["label"]
-    actor = SUBJECT_ACTOR.search(context)
-    if actor:
-        actor_kind = ARTICLE_ACTORS[actor[1] or actor[2]]
-        # An explicit actor on the heading takes precedence over people only
-        # mentioned in instructions (e.g. a school's deadline after parents submit).
-        senders = {kind for name, kind in ARTICLE_ACTORS.items() if name in heading}
-        if not senders:
-            # The detail may name the sender explicitly while also mentioning
-            # other people who supply documents or receive the result.
-            senders = {ARTICLE_ACTORS[m[1] or m[2]] for m in SUBJECT_ACTOR.finditer(milestone["detail"])}
-        if actor_kind not in senders:
-            return False
-    procedures = [pattern for pattern in ARTICLE_PROCEDURES if pattern.search(context)]
-    if procedures:
-        stages = {pattern for pattern in ARTICLE_STAGES if pattern.search(context)}
-        listed = {pattern for pattern in ARTICLE_STAGES if pattern.search(heading)}
-        if stages and listed and stages.isdisjoint(listed):
-            return False
-        return all(pattern.search(heading) for pattern in procedures)
-    words = FIELD_WORDS.get(label, ())
-    return not words or any(word in heading for word in words)
-
-
-def article_date_contexts(prose, article_id):
-    # Keep the date's subject and agent, splitting a comma only when it
-    # introduces a second dated action in the same sentence.
-    for sentence in re.split(r"[。；;！？]", prose):
-        contexts = [""]
-        for clause in re.split(r"(?<=[，,])", sentence):
-            # A list of session times may continue after a comma with just a
-            # date and time, inheriting the preceding meeting's subject.
-            continuation = ARTICLE_DATE.match(clause.lstrip()) and not (
-                SUBJECT_ACTOR.search(clause) or any(p.search(clause) for p in ARTICLE_PROCEDURES))
-            if ARTICLE_DATE.search(contexts[-1]) and ARTICLE_DATE.search(clause) and not continuation:
-                contexts.append("")
-            contexts[-1] += clause
-        for context in contexts:
-            for match in ARTICLE_DATE.finditer(context):
-                if article_id == SUBSIDY:
-                    service = SERVICE_END.match(context, match.end())
-                    if service and ARTICLE_DATE.search(context, service.end()):
-                        continue
-                yield context, match
-
-
-def nearby_dates(match, prose, today, end):
-    month, first = int(match["month"]), int(match["day"])
-    days = [first]
-    # Short ranges such as 12/30–31 and 12 月 1–10 日 omit the month at the end.
-    tail = re.match(r"\s*[–—~～至-]\s*(\d{1,2})(?![\d/月])", prose[match.end():])
-    if tail:
-        days.append(int(tail[1]))
-    year = match["year"]
-    years = [int(year) + (1911 if len(year) == 3 else 0)] if year else range(today.year, end.year + 1)
-    for y in years:
-        for actual_day in days:
-            try:
-                day = date(y, month, actual_day)
-            except ValueError:
-                continue
-            if today <= day <= end:
-                yield day
-
-
-# Match the action on the timeline heading. A second action mentioned only in its
-# detail must not count as covered (e.g. vacancies and qualification on 12/31).
-NOTICE_ACTIONS = {
-    "資格確認": re.compile(r"通報網.{0,20}確認|確認個案|資格確認"),
-    "志願試探": re.compile(r"志願試探|模擬選填"),
-    "網路報名": re.compile(r"網路報名|網報|線上報名"),
-    "送件": re.compile(r"送件|收件|送達|函送|郵寄|寄件|交件|繳交紙本|請款"),
-}
-NOTICE_PHASES = {"截止": re.compile(r"截止|期限|最遲"), "開始": re.compile(r"開始|開放|生效")}
-SAME_DAY = re.compile(r"本日|同日|當日|這天")
-PLAN_TITLE = re.compile(r"簡章|手冊|(?:工作|作業)(?:計畫|時程)|實施計畫")
-# Qualifiers matter when different groups share a date or a delivery channel.
-NOTICE_GROUPS = {
-    "園方": re.compile(r"幼兒園承辦|園方"),
-    "家長": re.compile(r"家長(?:親|送件|交件|開始送件)"),
-    "跨區": re.compile(r"跨區|外縣市"),
-    "本地國中": re.compile(r"(?:本[縣市]|[縣市]內)(?:各)?國中"),
-    "大班新案": re.compile(r"大班新案|轉銜重新評估"),
-}
-
-
-def notice_dates(clause, anchor):
-    # Bare month/day in a dated notice belongs to that cycle. Do not turn an
-    # archived notice into an annually recurring deadline.
-    for matched in ARTICLE_DATE.finditer(clause):
-        if matched["year"]:
-            year = int(matched["year"]) + (1911 if len(matched["year"]) == 3 else 0)
-        else:
-            year = anchor.year
-            if int(matched["month"]) - anchor.month > 6:
-                year -= 1
-            elif anchor.month - int(matched["month"]) > 6:
-                year += 1
-        start, end = date(year, 1, 1), date(year, 12, 31)
-        for day in nearby_dates(matched, clause, start, end):
-            yield day
-            anchor = day
-
-
-def notice_action_dates(text, anchor, is_detail):
-    clauses = []
-    for sentence in re.split(r"[。；;!?！？]", text):
-        parts = re.split(r"[，,]", sentence)
-        # Keep dates next to their verbs ("12/8，由園方送件"), but separate
-        # independently dated procedures in the same sentence.
-        dated_actions = sum(bool(ARTICLE_DATE.search(part) and any(
-            pattern.search(part) for pattern in NOTICE_ACTIONS.values())) for part in parts)
-        clauses.extend(parts if dated_actions > 1 else [sentence])
-    for clause in clauses:
-        # "已完成送件，12 月 11 日寄發結果" describes the later notification.
-        clause = re.sub(r"^[^，,。]*已(?:經)?(?:完成|結束)[^，,。]{0,12}[，,]", "", clause)
-        actions = [action for action, pattern in NOTICE_ACTIONS.items() if pattern.search(clause)]
-        if len(actions) != 1:
-            # A date near multiple distinct actions needs the original timetable.
-            continue
-        action = actions[0]
-        dated_text = clause
-        if action == "送件" and re.search(r"的療育|的費用|療育期間|費用期間", clause):
-            filing = re.search(r"(?:的療育|的費用)[^；。]*?(?:於|須在)(.+)", clause)
-            if not filing:
-                continue
-            dated_text = filing[1]
-        days = list(notice_dates(dated_text, anchor))
-        if not days and is_detail and SAME_DAY.search(clause):
-            days = [anchor]
-        if not days:
-            continue
-        groups = [name for name, pattern in NOTICE_GROUPS.items() if pattern.search(clause)]
-        is_range = len(days) == 2 and any(
-            re.match(r"\s*[–—~～至-]\s*\d", dated_text[m.end():]) for m in ARTICLE_DATE.finditer(dated_text))
-        if is_range:
-            yield action, groups, "開始", days[0], clause.strip()
-            yield action, groups, "截止", days[1], clause.strip()
-        else:
-            phase = ""
-            if re.search(r"截止|期限|最遲|結束|\d\s*日?\s*前|(?:至|到)\s*\d{1,2}[/月]", clause):
-                phase = "截止"
-            elif re.search(r"開始|開放", clause):
-                phase = "開始"
-            for day in days:
-                yield action, groups, phase, day, clause.strip()
-
-
-
-def notice_timeline_reviews(notices, today, end):
-    reviews = {}
-    for notice in notices:
-        published = date.fromisoformat(notice["date"])
-        if not (today - timedelta(days=45) <= published <= today or any(
-                today.isoformat() <= m["date"] <= end.isoformat() for m in notice["dates"])):
-            continue
-        source = Source(notice["resourceId"], notice["area"], notice["url"])
-        prefix = f"{source.article}:{source.name}:{digest(source.url + notice['title'])[:16]}"
-        # When a current plan first enters the review window, check all of its
-        # phases together, including delivery after the 45-day discovery window.
-        if source.article == ASSESSMENT and PLAN_TITLE.search(notice["title"]):
-            reviews[f"{prefix}:plan:{published}"] = section_for(source, [
-                f"簡章時程表待人工逐列核對：{notice['title']}。",
-                "請開啟機關原文及附件，核對適用對象、資格確認、模擬選填、正式報名、紙本送件及跨區規定。",
-                "逐項比對開始、截止與校內作業；無法讀取或日期不明時保留待確認。此提醒未判定有漏項。",
-            ])
-
-        texts = [(notice["summary"], published, False)]
-        for milestone in notice["dates"]:
-            texts.append((milestone["detail"], date.fromisoformat(milestone["date"]), True))
-            # Keep these checks aligned with governmentNoticeViews in app.js.
-            title, label = milestone["title"], milestone["label"]
-            if milestone["date"] >= today.isoformat():
-                view = None
-                if "開始" in title and not re.search(r"開始|開放申請|開放報名|生效", label):
-                    view = "即將開始"
-                elif (re.search(r"(?:申請|報名|網報|資格確認|通報網確認|送件|補件|繳件|寄件|"
-                                r"報到|選填)(?:作業)?期限|最後送件日", title) and "截止" not in label + title):
-                    view = "即將截止"
-                if view:
-                    reviews[f"{prefix}:filter:{milestone['date']}:{title}"] = section_for(source, [
-                        f"「{title}」已有 {milestone['date']} 時程，標籤「{label}」未列入「{view}」篩選。",
-                    ])
-        for text, anchor, is_detail in texts:
-            for action, groups, phase, day, clause in notice_action_dates(text, anchor, is_detail):
-                if day < today:
-                    continue
-                for milestone in notice["dates"]:
-                    heading = milestone["label"] + milestone["title"]
-                    local_heading = heading.replace(source.name + "國中端", "本市國中端")
-                    if (milestone["date"] == day.isoformat() and NOTICE_ACTIONS[action].search(heading)
-                            and (not phase or NOTICE_PHASES[phase].search(heading))
-                            and all(NOTICE_GROUPS[group].search(local_heading) for group in groups)):
-                        break
-                else:
-                    key = f"{prefix}:action:{action}:{','.join(groups)}:{phase}:{day}"
-                    reviews[key] = section_for(source, [
-                        f"公告「{notice['title']}」的{action}{phase}待核對：{day} 未見相符的獨立時程。",
-                        clause, "請按對象與原文核實日期，確認是否需要列在時間軸。",
-                    ])
-    return reviews
-
-
-def timeline_gaps(catalog, today):
-    """Reconcile upcoming article dates and periodically review external-only rules."""
-    notices = catalog.get("governmentNotices", [])
-    end = today + timedelta(days=45)
-    gaps = notice_timeline_reviews(notices, today, end)
-    for article in catalog.get("articles", []):
-        article_id = article["id"]
-        if article_id not in (SUBSIDY, ASSESSMENT, CARD):
-            continue
-        for section in article["sections"]:
-            for paragraph in section.get("paragraphs", []):
-                if "county-entry" not in paragraph:
-                    continue
-                node = BeautifulSoup(paragraph, "html.parser")
-                area = node.select_one(".county-name").get_text(strip=True)
-                links = [a["href"] for a in node.select('.county-links a[href^="https://"]')]
-                if not links:
-                    continue
-                milestones = [m
-                              for n in notices if n["resourceId"] == article_id and n["area"] == area
-                              for m in n["dates"]]
-                source = Source(article_id, area, links[0])
-                for field in node.select(".county-benefit"):
-                    label = field.strong.get_text(strip=True)
-                    prose = field.get_text(" ", strip=True)
-                    for context, match in article_date_contexts(prose.removeprefix(label).lstrip(), article_id):
-                        for day in nearby_dates(match, context, today, end):
-                            iso = day.isoformat()
-                            if any(m["date"] == iso and article_milestone_matches(label, context, m)
-                                   for m in milestones):
-                                continue
-                            key = f"{article_id}:{area}:{label}:{iso}"
-                            gaps[key] = section_for(source, [
-                                f"站內時程待核對：{label}內文提到 {iso}，時間軸未找到相符項目。",
-                                prose, "核對適用對象、家長／園校送件人，以及此日是費用所屬日、開始日或截止日。",
-                            ])
-                # Some counties publish deadlines only in attachments or as recurring
-                # formulas. Review those calendars even when the source hash is stable.
-                if article_id == SUBSIDY:
-                    month = today.strftime("%Y-%m")
-                    key = f"{article_id}:{area}:monthly:{month}"
-                    gaps[key] = section_for(source, [
-                        f"{month} 例行核對：請查未來 45 天的早療請款期限，含跨年、分期、遇假日順延及附件。",
-                        "逐期比對費用期間、受理窗口與時間軸；原文未載固定期限時不新增日期。",
-                        *(f"其他官方來源 {public_link(link)}" for link in links[1:]),
-                    ])
-    return gaps
 
 
 def scan(catalog, state, today):
@@ -765,15 +567,23 @@ def scan(catalog, state, today):
     monday = (today - timedelta(days=today.weekday())).isoformat()
     previous = state.get("sources", {})
     sources = sources_from_catalog(catalog)
-    sources.extend(list(notice_attachments(catalog, previous, sources)))
     due = [source for source in sources if source.daily or previous.get(source.key, {}).get("week") != monday]
     updated = {source.key: previous[source.key] for source in sources if source.key in previous}
     failures = []
     checked_sources = []
     official_changes = set()
     index_status = {}
+    def results(workers):
+        # Seed new attachments in the same run as their parent notice.
+        for round_number in range(2):
+            batch = due if round_number == 0 else list(notice_attachments(catalog, updated, sources))
+            if round_number == 1:
+                due.extend(batch)
+            snapshots = [previous.get(s.key, {}).get("snapshot") for s in batch]
+            yield from zip(batch, workers.map(fetch, batch, snapshots))
+
     with ThreadPoolExecutor(max_workers=8) as workers:
-        for source, (snapshot, error) in zip(due, workers.map(fetch, due)):
+        for source, (snapshot, error) in results(workers):
             prior = previous.get(source.key, {})
             if source.index:
                 if error:
@@ -793,15 +603,7 @@ def scan(catalog, state, today):
                     updated[source.key]["error_reported"] = True
                 continue
             checked_sources.append(source)
-            if snapshot["kind"] == "index" and prior.get("snapshot", {}).get("kind") != "index":
-                # Surface existing items when expanding a deployed monitor. A fresh installation
-                # still starts quietly. Page-to-index migrations need the same treatment.
-                if previous:
-                    lines = change_for(source, {"kind": "index", "entries": {}}, snapshot,
-                                       indexed_urls=indexed_urls.get(source.article, ()))
-                    if lines:
-                        findings.append(section_for(source, ["既有清單首次盤點，請核對站內是否漏收", *lines]))
-            elif "snapshot" in prior:
+            if "snapshot" in prior and not (snapshot["kind"] == "index" and prior["snapshot"]["kind"] != "index"):
                 old = prior["snapshot"]
                 lines = change_for(source, old, snapshot, indexed_urls=indexed_urls.get(source.article, ()))
                 if lines:
@@ -820,10 +622,6 @@ def scan(catalog, state, today):
 
     openfun_changes = {url for urls in indexed_urls.values() for url in urls}
     next_state = {"version": 1, "sources": updated, "openfun": openfun_state}
-    gaps = timeline_gaps(catalog, today)
-    reported = set(state.get("timeline_reviews", []))
-    findings.extend(lines for key, lines in gaps.items() if key not in reported)
-    next_state["timeline_reviews"] = sorted(gaps)
     return next_state, {
         "checked": len(due), "success": len(checked_sources),
         "indexes": index_status, "failed": failures, "openfun": status, "openfun_ok": records is not None,
