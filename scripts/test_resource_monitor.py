@@ -11,6 +11,82 @@ import resource_monitor_github as github
 
 
 class ResourceMonitorTest(unittest.TestCase):
+    def test_daily_attachment_replacement_and_index_baseline(self):
+        parent = monitor.Source(monitor.ASSESSMENT, "學前公告", "https://county.gov.tw/plan", daily=True)
+        link = "https://school.edu.tw/date.pdf"
+        notice = {"resourceId": parent.article, "url": parent.url, "area": "範例", "title": "鑑定公告"}
+        page = {"kind": "page", "attachments": [link], "hash": "same"}
+        calls = []
+
+        def fetch(source, previous=None):
+            calls.append(source.url)
+            if source == parent:
+                return page, None
+            return {"kind": "document", "hash": "old" if previous is None else "new"}, None
+
+        catalog = {"governmentNotices": [notice]}
+        with (patch.object(monitor, "sources_from_catalog", return_value=[parent]),
+              patch.object(monitor, "fetch", side_effect=fetch),
+              patch.dict(os.environ, {"OPENFUN_API_TOKEN": ""})):
+            state, first = monitor.scan(catalog, {}, date(2026, 12, 7))
+            state, second = monitor.scan(catalog, state, date(2026, 12, 8))
+            _, third = monitor.scan(catalog, state, date(2026, 12, 9))
+        self.assertEqual(calls, [parent.url, link] * 3)
+        self.assertEqual(first["findings"], [])
+        self.assertEqual(len(second["findings"]), 1)
+        self.assertEqual(third["findings"], [])
+
+    def test_notice_table_attachment_and_footer_diffs(self):
+        source = monitor.Source(monitor.ASSESSMENT, "公告", "https://county.gov.tw/news", notice=True)
+        def page(school, parent, file, footer):
+            html = (f"<title>特教公告</title><main><p>申請辦法與受理期限如下</p><table>"
+                    f"<tr><th>申請人</th><th>截止日</th></tr><tr><td>園方</td><td>{school}</td></tr>"
+                    f"<tr><td>家長</td><td>{parent}</td></tr></table><a href='/{file}' download>申請表</a>"
+                    f"<footer>更新日期 {footer}</footer></main>")
+            return monitor.inspect_page(source, html.encode(), "text/html", source.url)
+        old = page("12/10", "12/15", "old", "昨日")
+        self.assertEqual(monitor.change_for(source, old, page("12/10", "12/15", "old", "今天")), [])
+        change = "\n".join(monitor.change_for(source, old, page("12/15", "12/10", "new", "今天")))
+        for expected in ("園方", "12/10", "12/15", "新增附件 申請表", "/new>", "撤下附件 申請表", "/old>"):
+            self.assertIn(expected, change)
+        self.assertEqual(monitor.change_for(source, {"kind": "page", "hash": old["hash"]}, old), [])
+
+    def test_same_url_pdf_text_forms_metadata_and_unreadable_replacement(self):
+        from io import BytesIO
+        from pypdf import PdfWriter
+        from pypdf.generic import ArrayObject, DictionaryObject, DecodedStreamObject, NameObject, TextStringObject
+
+        def pdf(day, metadata, field):
+            writer = PdfWriter()
+            page = writer.add_blank_page(width=200, height=200)
+            font = DictionaryObject({NameObject("/Type"): NameObject("/Font"),
+                                     NameObject("/Subtype"): NameObject("/Type1"),
+                                     NameObject("/BaseFont"): NameObject("/Helvetica")})
+            page[NameObject("/Resources")] = DictionaryObject({
+                NameObject("/Font"): DictionaryObject({NameObject("/F1"): font})})
+            stream = DecodedStreamObject()
+            stream.set_data(f"BT /F1 12 Tf 10 100 Td (School deadline {day}) Tj ET".encode())
+            page[NameObject("/Contents")] = writer._add_object(stream)
+            widget = DictionaryObject({NameObject("/FT"): NameObject("/Tx"), NameObject("/T"): TextStringObject(field)})
+            writer.root_object[NameObject("/AcroForm")] = DictionaryObject({
+                NameObject("/Fields"): ArrayObject([writer._add_object(widget)])})
+            writer.add_metadata({"/Producer": metadata})
+            output = BytesIO()
+            writer.write(output)
+            return output.getvalue()
+
+        source = monitor.Source(monitor.SUBSIDY, "同網址附件", "https://county.gov.tw/form.pdf")
+        def snapshot(body):
+            return monitor.inspect_page(source, body, "application/pdf", source.url)
+        old = snapshot(pdf("12/10", "one", "name"))
+        self.assertTrue(old["pdf"]["structure"])
+        self.assertEqual(monitor.change_for(source, old, snapshot(pdf("12/10", "two", "name"))), [])
+        changed = snapshot(pdf("12/15", "two", "signature"))
+        report = "\n".join(monitor.change_for(source, old, changed))
+        for part in ("p.1 School deadline 12/10", "p.1 School deadline 12/15", "表單欄位", "signature"):
+            self.assertIn(part, report)
+        self.assertIn("人工核對", "\n".join(monitor.change_for(source, changed, snapshot(b"%PDF-broken"))))
+
     def test_catalog_daily_coverage(self):
         catalog = json.loads((monitor.ROOT / "catalog.json").read_text())
         sources = monitor.sources_from_catalog(catalog)
@@ -32,7 +108,7 @@ class ResourceMonitorTest(unittest.TestCase):
             prior = {"sources": {source.key: {"snapshot": {"kind": "page", "hash": "old"}}}}
             state, first = monitor.scan({}, prior, date(2026, 12, 5))
             _, second = monitor.scan({}, state, date(2026, 12, 6))
-        self.assertIn("既有清單首次盤點", "\n".join(first["findings"][0]))
+        self.assertEqual(first["findings"], [])
         self.assertEqual(second["findings"], [])
         self.assertIn("1 筆", second["indexes"]["新竹市"])
 
@@ -45,6 +121,24 @@ class ResourceMonitorTest(unittest.TestCase):
         files = list(monitor.notice_attachments({"governmentNotices": [item]}, state, []))
         self.assertEqual([s.url for s in files], [file])
         self.assertEqual(list(monitor.notice_attachments({"governmentNotices": [item]}, state, files)), [])
+
+    def test_taitung_notice_pdf_viewer_tracks_only_literal_local_files(self):
+        url = "https://serc.boe.ttct.edu.tw/identification/detail/1178"
+        source = monitor.Source(monitor.ASSESSMENT, "臺東縣", url)
+        html = """<main><p>臺東縣學前特殊教育鑑定安置實施計畫，園方依附件公告的期限提出申請。</p>
+        <a href="javascript:void(0)" onclick="openPdfModal('/files/plan115.pdf', '實施計畫(含跨教育階段鑑定).pdf')">鑑定安置計畫</a>
+        <a href="javascript:void(0)" onclick="openPdfModal('https://other.example/form.pdf', '表件')">其他表件</a>
+        <a href="javascript:void(0)" onclick="openPdfModal(filePath, '附件')">其他附件</a>
+        <a href="javascript:void(0)" onclick="openPdfModal('/files/list.pdf', '名冊')">學生名冊</a></main>"""
+        snapshot = monitor.inspect_page(source, html.encode(), "text/html", url)
+        file = "https://serc.boe.ttct.edu.tw/files/plan115.pdf"
+        self.assertEqual(snapshot["attachments"], [file])
+        item = {"resourceId": monitor.ASSESSMENT, "url": url, "area": "臺東縣", "title": "學前鑑定計畫"}
+        state = {source.key: {"snapshot": snapshot}}
+        files = monitor.notice_attachments({"governmentNotices": [item]}, state, [])
+        self.assertEqual([entry.url for entry in files], [file])
+        elsewhere = monitor.inspect_page(source, html.encode(), "text/html", "https://other.example/page")
+        self.assertEqual(elsewhere["attachments"], [])
 
     def test_relevant_policy_change_and_unrelated_news(self):
         source = monitor.Source(monitor.CARD, "範例", "https://example.org/card")
@@ -149,7 +243,7 @@ class ResourceMonitorTest(unittest.TestCase):
                         raise URLError("offline")
                     return {"record": matching_record}
 
-                def fetch(source):
+                def fetch(source, previous=None):
                     order.append("direct")
                     if source.index:
                         return {"kind": "index", "entries": {indexed_url: "愛心卡點數調整",
@@ -223,6 +317,8 @@ class ResourceMonitorTest(unittest.TestCase):
                     "content_text": "設籍本市的特教需求幼兒自 2026 年 12 月 8 日起可到戶籍地學校申請。"}
         before, usable = monitor.openfun_notice_content(original)
         self.assertTrue(usable)
+        reordered_time = {**original, "modified_time": "2026-12-08T08:00:00"}
+        self.assertEqual(before, monitor.openfun_notice_content(reordered_time)[0])
         after, usable = monitor.openfun_notice_content({**original, "content_text": original["content_text"].replace("8 日", "9 日")})
         self.assertTrue(usable)
         self.assertNotEqual(before, after)

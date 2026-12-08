@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-08",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -4898,7 +4898,7 @@
       "audience": "新北市 11601 梯次學前入小一及高級中等以下各階段相關案件。",
       "readScope": "官方勘誤公告及勘誤版 PDF 第 1–2、6、8、10、12 頁。",
       "reason": "確認國教派案期間、學前入小一一般案書面審議及申復時間、學校寄發在家教育案資料，以及重鑑研判不符身分時採書審的送件方式。",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
@@ -4957,9 +4957,9 @@
       "authors": "高雄市身心障礙學生鑑定中心",
       "date": "2026-12-03 公告及修正",
       "audience": "高雄市 115 學年度第 2 次學前鑑定安置已進入複審的案件。",
-      "readScope": "公告與修正、附件 1 匿名時程及附件 2 會議通知暨委託書。",
+      "readScope": "公告本文的四天複審時段、園校視訊測試、校方清冊列印及法定代理人出席說明。先前已核對附件 1 匿名時程及附件 2 會議通知暨委託書。",
       "reason": "確認會議分場日期、與會方式和委託程序。只整理共通會議資訊，省略個案資料。公告未提供新申請期限或安置名額。",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
@@ -5026,7 +5026,7 @@
       ],
       "readScope": "公告、各階段計畫附件。文章採學前計畫肆之一、二、四、五，以及國中小計畫送件梯次和附表一。",
       "reason": "核實家長與園校送件角色，以及暫緩、大班轉銜、在園和國中小各自的時間。優先入園日期與既有海報一致。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
@@ -5067,9 +5067,9 @@
         "https://rcse.chc.edu.tw/files.php?file=b6bb28f5b153b54a5e6729c92750bde7",
         "https://rcse.chc.edu.tw/files.php?file=ef414e9a8dde65d3bfe134b4790a5a5d"
       ],
-      "readScope": "學前階段第二類的工作時程、紙本檢核與表 2-1、2-2。",
+      "readScope": "學前階段第二類的工作時程、紙本檢核與表 2-1、2-2。。本次核對：2026-12-01 彰化縣大班升小一園方提報開始；2026-12-10 彰化縣大班升小一園方提報截止；2026-12-14 彰化縣學前優先入園申請開始；2027-01-08 彰化縣學前優先入園申請截止",
       "reason": "核實第 4 次新提報與第 5 次已確認個案的線上區間，及疑似新案需加送表 2-2。各梯紙本期限依公文，入口只列線上區間。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
@@ -5121,13 +5121,13 @@
     {
       "id": "resource-pingtung-gifted-116",
       "title": "116 學年度各類資優鑑定預定時程",
-      "url": "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003942",
+      "url": "https://www.fsps.ptc.edu.tw/uploads/17963676392847dyVyCDM.pdf",
       "authors": "屏東縣政府教育處",
       "date": "2026-12-03",
       "audience": "屏東縣相關申請家庭與承辦園校。",
-      "readScope": "公告 B115003942 與所附五類預定時程表。",
-      "reason": "核對文章新增的適用對象、程序與期程。",
-      "checked": "2026-12-05",
+      "readScope": "縣府預定時程表第 1–4 頁，由屏東縣復興國小於 12/4 轉發。核對五類資優鑑定的報名、初複選、公告、複查及報到。",
+      "reason": "補列預定時程。國小一般智能簡章公告、國中學術性向複查與報到、縮短修業年限初選放榜的日期與星期或年份互見矛盾，待正式簡章。",
+      "checked": "2026-12-08",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5135,7 +5135,10 @@
       "articles": [
         "county-special-education-assessment"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003942",
+        "https://www.fsps.ptc.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/V76IqGp7768/6b126517c3be96bc6809859f?vector=private&static=false"
+      ]
     },
     {
       "id": "resource-taoyuan-early-gifted-116",
@@ -5182,9 +5185,9 @@
       "authors": "花蓮縣政府教育處",
       "date": "2026-12-04",
       "audience": "花蓮縣相關申請家庭與承辦園校。",
-      "readScope": "教育處公告 134090 的活動日期及校方交通分工。",
+      "readScope": "教育處公告 134090 與 133700，並核對修正實施計畫的參與對象、報名、報到、交通與參訪安排。",
       "reason": "核對文章新增的適用對象、程序與期程。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5192,7 +5195,9 @@
       "articles": [
         "county-special-education-assessment"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=133700"
+      ]
     },
     {
       "id": "resource-ntpc-grade-six-transition-115",
@@ -5201,9 +5206,9 @@
       "authors": "新北市特教資訊網",
       "date": "115 學年度，11/5 修正",
       "audience": "新北市相關申請家庭與承辦園校。",
-      "readScope": "核對時程表的期末 IEP 與 12/30–12/31 學校收件對象及戶籍分流。",
+      "readScope": "核對時程表的期末 IEP 與 12/30–12/31 學校收件對象及戶籍分流。。本次核對：2026-12-30 新北市小六轉銜特定案件國小送件開始；2026-12-31 新北市小六轉銜特定案件國小送件截止",
       "reason": "核對文章新增的適用對象、程序與期程。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5218,11 +5223,11 @@
       "title": "石泉國小 116 學年度資優鑑定校內收件",
       "url": "https://scps.phc.edu.tw/p/406-1019-11790,r84.php?Lang=zh-tw",
       "authors": "澎湖縣石泉國民小學",
-      "date": "116 學年度校內通知",
-      "audience": "澎湖縣相關申請家庭與承辦園校。",
-      "readScope": "校方原文的類別、收件日和承辦人；不作全縣通用截止日。",
+      "date": "2026-11-27",
+      "audience": "澎湖縣馬公市石泉國小申請指定資優鑑定的家庭。",
+      "readScope": "校方 11 月 27 日公告的四類鑑定、12 月 31 日校內截止與輔導室收件人。",
       "reason": "核對文章新增的適用對象、程序與期程。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5230,7 +5235,9 @@
       "articles": [
         "county-special-education-assessment"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://scps.phc.edu.tw/p/403-1019-84-1.php?Lang=zh-tw"
+      ]
     },
     {
       "id": "resource-kinmen-preschool-defer-115",
@@ -5258,12 +5265,528 @@
       "authors": "臺中市政府教育局",
       "date": "2026-12-01 函核定",
       "audience": "欲依本簡章申請高中職適性安置的國中學生及就讀學校。",
-      "readScope": "重要日程表與高級中等學校簡章的網路報名、送件程序。",
+      "readScope": "核對高中簡章第 2–4 頁及附表五，確認資格、志願試探、網報及紙本送件與兩項測驗報表。另核對日程及簡章第 5、6 頁，分清原梯次、餘額安置網報與送件、報到及放棄。",
       "reason": "分別列出校方網路報名、送件審查日期。",
-      "checked": "2026-12-05",
+      "checked": "2026-12-08",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方程序、日期並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://spec.tc.edu.tw/page/c0360e1a-e3ec-4d37-a782-04157ab1f386/unit-doc-content?id=1149",
+        "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003836"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-secondary-placement-116-schedule",
+      "title": "桃園市 116 學年度身心障礙學生適性輔導安置日程",
+      "url": "https://tyshse.special.tyc.edu.tw/index1-2.asp",
+      "authors": "桃園市政府教育局",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "核對重要日程表第 2–7 項，包含通報網確認、模擬選填、正式網報和本市／跨區校方紙本期限。另核對三類學校及班型在日程表中的各欄與餘額安置表，區分報到、複查及放棄時程。",
+      "reason": "補足家長與原國中在高中職適性安置前需準備的資料與時程。",
+      "permission": "以獨立文字整理官方辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://tyshse.special.tyc.edu.tw/",
+        "https://tyshse.special.tyc.edu.tw/index3-1.asp"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-secondary-placement-116-booklets",
+      "title": "桃園市 116 學年度身心障礙學生適性輔導安置簡章",
+      "url": "https://tyshse.special.tyc.edu.tw/index3-1.asp",
+      "authors": "桃園市政府教育局",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "核對三類簡章下載入口，並讀取高級中等學校簡章第 3-3、3-5 至 3-7 頁及附表五，確認班型資格、表件及職涯測驗要求。",
+      "reason": "補足家長與原國中在高中職適性安置前需準備的資料與時程。",
+      "permission": "以獨立文字整理官方辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.dyjh.tyc.edu.tw/uploads/neilmfdcms/types1/5file/file/5391_4_116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%A1%83%E5%9C%92%E5%B8%82%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%AD%B8%E7%94%9F%E9%81%A9%E6%80%A7%E8%BC%94%E5%B0%8E%E5%AE%89%E7%BD%AE%E7%B0%A1%E7%AB%A0.pdf",
+        "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003837"
+      ]
+    },
+    {
+      "id": "resource-kaohsiung-placement-course-reference-116",
+      "title": "高雄市 116 學年度適性安置各科能力參考表及頁碼對照表",
+      "url": "https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=430",
+      "authors": "高雄市政府教育局",
+      "date": "2026-11-17",
+      "audience": "擬報名高雄市 116 學年度高中職適性輔導安置的學生、家長及承辦學校。",
+      "readScope": "公告及兩份 PDF，核對使用目的、普通班及實用技能學程適用範圍、校科索引。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-kaohsiung-placement-briefing-116",
+      "title": "高雄市 116 學年度適性輔導安置宣導說明會實施計畫",
+      "url": "https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=433",
+      "authors": "高雄市政府教育局",
+      "date": "2026-12-02",
+      "audience": "相關國中（含特殊學校）承辦、教師及家長。",
+      "readScope": "實施計畫第 1–2 頁，核對場次、地點、對象、線上場名額及報名方式和期限。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-pingtung-love-card-application",
+      "title": "屏東縣身心障礙者乘車博愛卡及申辦方式",
+      "url": "https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419",
+      "authors": "屏東縣政府社會處",
+      "date": "官網業務說明，原文未標發布日",
+      "audience": "設籍屏東且持有身心障礙證明的縣民及其必要陪伴者。",
+      "readScope": "業務說明的折抵工具、點數、陪伴卡、臨櫃及線上申辦、證件與代辦。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://gov.tw/KMJ"
+      ]
+    },
+    {
+      "id": "resource-kaohsiung-love-card-period-pass",
+      "title": "高雄市博愛卡暨博陪卡申辦",
+      "url": "https://hsingsin.kcg.gov.tw/cp.aspx?n=E2909B89B7B176B3",
+      "authors": "高雄市新興區公所",
+      "date": "2026-12-03 頁尾更新",
+      "audience": "高雄市持博愛卡的身心障礙者。",
+      "readScope": "服務內容的免費運具與 MeNGo 月季票各方案點數、證件、申辦窗口與足額扣點規則。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-lienchiang-love-card-application",
+      "title": "連江縣縣民卡申請流程與車船優惠",
+      "url": "https://www.matsu.gov.tw/chhtml/content/371050000A0001MC/6073",
+      "authors": "連江縣政府",
+      "date": "官網業務說明，原文未標發布日",
+      "audience": "設籍連江且持有身心障礙證明的縣民及其必要陪伴者。",
+      "readScope": "縣民卡申請流程、本人證件與照片、陪伴卡條件，及連江縣內公車與南北竿交通船刷卡優惠。",
+      "reason": "核對新增的官方辦理方式及適用條件。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.matsu.gov.tw/Chhtml/Content/371050000A0001MC/1953"
+      ]
+    },
+    {
+      "id": "resource-kaohsiung-preschool-vacancies-814",
+      "title": "115 學年度第 2 次學前集中式特教班預估缺額",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=814",
+      "authors": "高雄市身心障礙學生鑑定中心",
+      "date": "2026-12-02",
+      "audience": "高雄市相關學前鑑定安置家庭與園校。",
+      "readScope": "公告及 12/2 缺額清冊，確認為 115-2 學前集中式特教班，合計預估 102 名。",
+      "reason": "核對文章提供的缺額查詢入口與適用梯次。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-kaohsiung-preschool-vacancies-812",
+      "title": "116 學年度優先入園普通班首次預估缺額",
+      "url": "https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=812",
+      "authors": "高雄市身心障礙學生鑑定中心",
+      "date": "2026-11-21",
+      "audience": "高雄市相關學前鑑定安置家庭與園校。",
+      "readScope": "公告及 11/23 製表的公立、非營利幼兒園附件，核對 2 歲與 3–5 歲班分欄與預估性質。",
+      "reason": "核對文章提供的缺額查詢入口與適用梯次。",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-changhua-therapy-115",
+      "title": "10–11 月早療費用請款",
+      "url": "https://www.chcg.gov.tw/DTO/social/07other/other01_con.aspx?data_id=14526&topsn=3308",
+      "authors": "彰化縣政府社會處",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "2026-12-07 彰化縣10–11 月早療費用請款截止",
+      "reason": "2026/12/5 適逢週六，依縣府遇假日順延規則推算至 12/7。向服務孩子的兒童發展通報轉介中心或社區資源服務中心送件，當日收件時間請洽中心。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ]
+    },
+    {
+      "id": "resource-yilan-therapy-115",
+      "title": "第四季早療費用請款",
+      "url": "https://sntroot.e-land.gov.tw/cp.aspx?n=10389&s=1774",
+      "authors": "宜蘭縣政府社會處",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "2026-12-10 宜蘭縣9–11 月早療費用請款截止",
+      "reason": "2026/12/1–12/10 收取 9–11 月費用的申請資料；12 月費用併次年第一季。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ]
+    },
+    {
+      "id": "resource-hsinchu-city-therapy-115",
+      "title": "10–11 月早療費用請款",
+      "url": "https://dg-srv.hccg.gov.tw/serviceNotice.do?id=1007&rule=guest",
+      "authors": "新竹市政府",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "2026-12-15 新竹市10–11 月早療費用請款截止",
+      "reason": "已通過資格審查者，10–11 月份的療育費用於 2026/12/15 截止收件。可線上辦理，臨櫃或郵寄依戶籍地分區受理。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ]
+    },
+    {
+      "id": "resource-hualien-therapy-115",
+      "title": "第四季早療費用分兩期請款",
+      "url": "https://sa.hl.gov.tw/Upload/202601221134209439161.pdf",
+      "authors": "花蓮縣政府",
+      "checked": "2026-12-07",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "2026-12-15 花蓮縣10/1–12/14 療育費用請於 12/15 前送件；2027-01-05 花蓮縣12/15–31 療育費用請於 1/5 前送件",
+      "reason": "10/1–12/14 的療育於 2026/12/15 前送件；12/15–31 的療育於 2027/1/5 前送件。送花蓮縣兒童發展通報轉介暨個案管理中心，郵寄以郵戳為準。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ]
+    },
+    {
+      "id": "resource-ntpc-first-grade-116",
+      "title": "小一鑑定安置或暫緩入學",
+      "url": "https://www.tcps.ntpc.edu.tw/p/406-1000-8703,r55.php",
+      "authors": "新北市教育局／頭前國小轉知",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "2026-12-01 新北市小一鑑定或暫緩入學家長送件開始；2026-12-15 新北市小一鑑定或暫緩入學家長送件截止",
+      "reason": "設籍新北市且將於 116 學年度屆齡入學的孩子，由家長向學區國小申請。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-taipei-115-enrolled",
+      "title": "臺北市 115 學年度國民小學身心障礙在校學生鑑定及安置工作計畫",
+      "url": "https://www.doe.gov.taipei/News_Content.aspx?n=D7A845296605A830&s=0A30AFBB33F1D92F&sms=69B4E6B26379EE4E",
+      "authors": "臺北市政府教育局",
+      "date": "2026-10-01 函，10-02 網頁更新",
+      "audience": "具有臺北市國小學籍、經長期輔導仍需特教服務的學生及法定代理人。",
+      "readScope": "教育局公告與計畫第 1–2 頁，申請資格、校內申請時間、申請表和意願書。",
+      "reason": "第二學期校內申請以各校輔導室為窗口，法定代理人申請或同意導師轉介。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzQyL3JlbGZpbGUvMzY5NjcvOTcxNTY0Ny8zMzVmNzlkMy1kZGVlLTRhMDItYjcxNS1iODhmNzE1OTI4ODUucGRm&n=6Ie65YyX5biCMTE15a245bm05bqm5Zyo5qCh5a2455Sf6ZGR5a6a5Y%2bK5a6J572u5bel5L2c6KiI55WrKOWFrOWRiueJiCkucGRm&icon=..pdf"
+      ]
+    },
+    {
+      "id": "resource-assessment-taoyuan-115-elementary",
+      "title": "桃園市 115 學年度國民小學特殊教育學生鑑定安置實施計畫",
+      "url": "https://tates.tyc.edu.tw/var/file/2/1002/img/415264549.pdf",
+      "authors": "桃園市政府教育局、桃園市特殊教育資源中心",
+      "date": "115 學年度第一次鑑定評估期程",
+      "audience": "已參加桃園市國小第一次鑑定評估的學生與家庭。",
+      "readScope": "計畫第 3–5 頁，第一次鑑定評估對象、初步安置通知及提報學校回傳回條。",
+      "reason": "確認中心寄發日與提報學校回傳日，家長回覆日期由家庭向學校確認。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-assessment-hsinchu-city-115-round-two",
+      "title": "新竹市 115 年第 2 次鑑定安置作業說明會講義",
+      "url": "https://special.hc.edu.tw/AYFiles/115/Support/807/115%E5%B9%B4%E7%AC%AC2%E6%AC%A1%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E8%AA%AA%E6%98%8E%E6%9C%83(%E8%AC%9B%E7%BE%A9)%E5%85%AC%E5%91%8A.pptx",
+      "authors": "新竹市特殊教育學生鑑定及就學輔導會",
+      "date": "115 年第 2 次鑑定安置",
+      "audience": "已參加該梯次鑑定安置的新竹市學生及家長。",
+      "readScope": "說明會簡報第 8 張，115 年第 2 次鑑定安置作業時程表。",
+      "reason": "依預定作業表列安置結果寄發日期。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方公布的程序和期程，署名並連回原文。未確認改作授權。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ]
+    },
+    {
+      "id": "resource-yunlin-early-115-quarterly",
+      "title": "雲林縣發展遲緩兒童早期療育費用補助實施計畫",
+      "url": "https://social.yunlin.gov.tw/News_Content.aspx?n=5414&s=454225",
+      "authors": "雲林縣政府",
+      "date": "115 年 1 月 1 日起適用",
+      "audience": "已通報、符合資格的雲林縣兒童及其申請人。",
+      "readScope": "縣府公告補助對象、標準、申請文件與「申請方式」第四季期限。",
+      "reason": "確認 10–12 月費用依期限向通報轉介暨個案管理中心送件。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "用獨立文字整理機關公布的條件、日期與送件方式，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://ws.yunlin.gov.tw/Download.ashx?n=5pep5pyf55mC6IKy6LK755So6KOc5Yqp5a%2Bm5pa96KiI55WrKDExNS4xLjHotbfpgannlKgpLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDE0L3JlbGZpbGUvMTkxMDkvNDU0MjI1LzAyYTIyNTcyLTdjN2QtNDI2Ny1iYTM2LTU0NGYxNTU0MDI5ZS5wZGY%3D"
+      ]
+    },
+    {
+      "id": "resource-assessment-miaoli-115-school-referral",
+      "title": "苗栗縣 115 學年度身心障礙鑑定安置實施計畫修正版",
+      "url": "https://spc.mlc.edu.tw/?p=13146",
+      "authors": "苗栗縣政府教育處",
+      "date": "2026-09-17 修正版",
+      "audience": "在校新提報學生、家長與承辦學校。",
+      "readScope": "修正版 PDF 第 9–10 頁（內頁 8–9）國小、國中組網路提報和送件審查，含縣立高中與八年級註記。",
+      "reason": "區分學校線上提報、學校送審與家長提供文件。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "用獨立文字整理機關公布的條件、日期與送件方式，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://spc.mlc.edu.tw/wp-content/uploads/2026/09/1.%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E6%96%B0%E6%8F%90%E5%A0%B1%E3%80%81%E8%B7%A8%E9%9A%8E%E6%AE%B5%E8%BD%89%E9%8A%9C-%E6%9C%80%E6%96%B0%E7%89%88.pdf"
+      ]
+    },
+    {
+      "id": "resource-assessment-changhua-115-school-round-3",
+      "title": "彰化縣 115 學年度高級中等以下學校特殊教育需求學生鑑定安置網路提報與送件時程",
+      "url": "https://rcse.chc.edu.tw/files.php?file=75b143e19ae05c3f6a64f5ae65553bbd",
+      "authors": "彰化縣特殊教育資源中心",
+      "date": "115 學年度",
+      "audience": "設籍彰化縣且符合第三梯條件的在學學生與申辦學校。",
+      "readScope": "縣府時程表第 1 頁的類別與第 1-3、2-3、3-3 梯次。",
+      "reason": "確認特通網提報區間、資格和統一郵寄期限。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "用獨立文字整理機關公布的條件、日期與送件方式，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://rcse.chc.edu.tw/identification.php?cat=2"
+      ]
+    },
+    {
+      "id": "resource-miaoli-early-115-bimonthly",
+      "title": "115 年苗栗縣兒童早期療育費用補助實施計畫",
+      "url": "https://www.miaoli.gov.tw/social_affairs/News_Content.aspx?n=682&s=975712",
+      "authors": "苗栗縣政府社會處",
+      "date": "115 年 7 月 1 日起施行",
+      "audience": "已通報並符合計畫資格的兒童及其申請人。",
+      "readScope": "115 年 7 月起施行版 PDF 第 3 頁第六期收件表與表後註記。",
+      "reason": "確認第六期 11–12 月費用的 1/5 收件期限、郵戳、親送及追溯規定。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "用獨立文字整理機關公布的條件、日期與送件方式，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDEwL3JlbGZpbGUvOTQ2OC85NzU3MTIvODM2YWExNjktMDhiOS00OGU4LTlkZDktYzAxY2FlNzQ4Nzk4LnBkZg%3d%3d&n=MTE15bm06IuX5qCX57ij5YWS56ul5pep5pyf55mC6IKy6LK755So6KOc5Yqp5a%2bm5pa96KiI55WrKDExNeW5tDfmnIgx5pel6LW35pa96KGMKS5wZGY%3d"
+      ]
+    },
+    {
+      "id": "resource-pingtung-therapy-115",
+      "title": "屏東縣發展遲緩兒童療育費用補助實施計畫（115 年 9 月修正）",
+      "url": "https://www-ws.pthg.gov.tw/Upload/2015pthg/18/relfile/6341/6353/47d8f1b1-b589-4228-b702-a2065cf47572.pdf",
+      "authors": "屏東縣政府社會處",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "第 1–4 頁的資格、補助標準、書面及線上管道、學齡前表件與分季收件表。",
+      "reason": "更正書面受理單位，核對 10–11 月費用收件及 12 月費用歸屬的期別。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://www.pthg.gov.tw/planjdp/cp.aspx?n=188084E98532E53D",
+        "https://newonestop.pthg.gov.tw/service/2658"
+      ]
+    },
+    {
+      "id": "resource-lienchiang-assessment-calendar-115",
+      "title": "連江縣 115 學年度上學期特殊教育業務行事曆",
+      "url": "https://www.spec.matsu.edu.tw/download/semester_calendar_115_1.pdf",
+      "authors": "連江縣特教資源中心",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "行事曆 116 年 1、2 月「鑑定安置」欄的身障說明會、身障鑑定及國中小資優鑑定報名。",
+      "reason": "核對適用教育階段、身障與資優兩種程序的起訖日期。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.spec.matsu.edu.tw/"
+      ]
+    },
+    {
+      "id": "resource-taitung-preschool-115",
+      "title": "臺東縣 115 學年度學前教育階段特殊教育需求幼兒鑑定安置實施計畫",
+      "url": "https://serc.boe.ttct.edu.tw/files/8mOcBxunpLjxcrLuw6K825Um8kM3eq0wRGazW9nu.pdf",
+      "authors": "臺東縣政府教育處、臺東縣特教資源中心",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "第 5–6 頁各梯補件、函知初判與家長申復日程，第 18–19 頁跨階段安置對象及幼兒園提報方式。",
+      "reason": "補入學前第二、三、四梯與家長或園方有關的補件及申復時間，註明升小一的紙本送件與適用對象。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://serc.boe.ttct.edu.tw/identification/detail/1178"
+      ]
+    },
+    {
+      "id": "resource-nantou-love-card-faq-11501",
+      "title": "南投縣敬老愛心卡問答集（11501 版）",
+      "url": "https://welfare.nantou.gov.tw/ViewService/FileDownload.ashx?id=ba463229-c393-4427-82f7-e72508e81ed3&module=File&name=8B1486A943B84DAEB36509AA8973ACD4",
+      "authors": "南投縣政府社會及勞動局",
+      "date": "2026 年 1 月版",
+      "readScope": "第 1 頁，核對資格、初辦與補發、窗口、臨櫃證件與每月點數。",
+      "reason": "替換導向首頁的縣府列印頁，核對補助點數及申辦。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方申辦事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://welfare.nantou.gov.tw/1486/1009"
+      ]
+    },
+    {
+      "id": "resource-penghu-welfare-card-handbook",
+      "title": "澎湖縣身心障礙者福利資源手冊",
+      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit01%2F202409181148040.pdf&filedisplay=113%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%E7%A6%8F%E5%88%A9%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A%280918%E4%BF%AE%29.pdf&flag=doc#page=34",
+      "authors": "澎湖縣政府社會處",
+      "date": "113 年修訂版",
+      "readScope": "印刷頁 30（PDF 第 34 頁），核對申請資格、表件、照片規格及戶籍地鄉市公所社會課。",
+      "reason": "表件及窗口與縣府社福卡業務說明一致。手冊與業務說明列出的照片張數有出入，提醒向受理公所確認。",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理官方申辦事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.penghu.gov.tw/society/home.jsp?act=view&dataserno=201606080001&id=247"
+      ]
+    },
+    {
+      "id": "resource-hsinchu-county-preschool-work-schedule-115",
+      "title": "新竹縣學前身心障礙學生鑑定安置工作期程（9/23 更新）",
+      "url": "https://ebdc.hcc.edu.tw/api/file/01a0cd7f-66ed-7c04-97cc-666873fa8a22/display#page=2",
+      "authors": "新竹縣政府教育局",
+      "checked": "2026-12-08",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "readScope": "第 2 至 4 頁。核對幼兒園及家長收件、初步結果通知、下一梯園方送件、申請表件。",
+      "reason": "按送件人及梯次分列申請和通知。",
+      "permission": "獨立整理辦理事實，署名並連結原文。",
       "taiwanSource": true,
       "articles": [
         "county-special-education-assessment"

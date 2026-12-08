@@ -83,7 +83,7 @@ const governmentNoticeCounties = Object.assign({ national: "全國" }, ...Object
 const governmentNoticeTopics = { "special-education": "特教鑑定", subsidy: "補助", "transit-card": "愛心卡" };
 const governmentNoticeViews = { all: "全部動態", starts: "即將開始", deadlines: "即將截止", notices: "只看公告" };
 const governmentNoticeDateViews = {
-  starts: { label: "開始日期", matches: milestone => /開始|開放申請|生效/.test(milestone.label) },
+  starts: { label: "開始日期", matches: milestone => /開始|開放申請|開放報名|生效/.test(milestone.label) },
   deadlines: { label: "截止日期", matches: governmentNoticeDeadline },
 };
 const taipeiCalendarDate = new Intl.DateTimeFormat("sv-SE", { dateStyle: "short", timeZone: "Asia/Taipei" });
