@@ -829,6 +829,7 @@ function governmentNoticeEntries({ county, topic, view }, today) {
   const area = governmentNoticeCounties[county];
   const topicLabel = governmentNoticeTopics[topic];
   const matches = governmentNotices.filter(announcement =>
+    announcement.showOnTimeline !== false &&
     (!area || announcement.area === area || announcement.area === "全國") &&
     (!topicLabel || governmentNoticeTopic(announcement.topic) === topicLabel));
   const dateView = governmentNoticeDateViews[view];
