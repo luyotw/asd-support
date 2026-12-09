@@ -428,8 +428,8 @@ function welcome() {
     <header class="onboarding-top">${brand()}</header>
     <main id="main" tabindex="-1" class="welcome">
       <div class="welcome-copy">
-        <p class="kicker"><span></span> 給自閉症（ASD）孩子的照顧者</p>
-        <h1>每一個擔心，<br>都值得被好好接住。</h1>
+        <p class="kicker"><span></span> 每一個擔心，都值得被好好接住。</p>
+        <h1>星泊<br>自閉症家庭支持手冊</h1>
         <p class="intro">查找自閉症孩子的日常照顧指南，以及臺灣的早療、特教與補助資源。</p>
         <div class="welcome-actions">
           <a class="button primary" href="${pageHref("library")}" data-action="open-library">找指南 ${icon("arrow")}</a>
@@ -1770,7 +1770,7 @@ function publicMetadata(page) {
   const article = page.startsWith("article/") && articleById[page.slice(8)];
   if (article) return { title: `${article.title} · 星泊`, description: article.summary, article };
   if (page === "welcome") return {
-    title: `星泊 · ${brandSubtitle}`,
+    title: "星泊｜自閉症（ASD）家庭支持手冊",
     description: "星泊是給自閉症（ASD）孩子照顧者的家庭支持手冊。查找日常照顧、溝通與情緒支持指南，以及臺灣早療、特教鑑定和補助資源。",
   };
   if (page === "about") return {

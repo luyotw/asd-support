@@ -54,6 +54,7 @@ for (const page of pages) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "星泊",
+    alternateName: "星泊 ASD 家庭支持手冊",
     url: siteUrl,
     description: siteDescription,
     inLanguage: "zh-Hant-TW",
