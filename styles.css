@@ -255,6 +255,8 @@ summary { cursor: pointer; }
 .article-heading { padding: clamp(20px,5vw,43px); border-radius: 20px; background: #ebefe2; }
 .article-heading h1 { margin: 10px 0 9px; }
 .article-heading p { color: var(--muted); max-width: 42ch; }
+.about-intro p { max-width: none; }
+.about-intro p + p { margin-top: 12px; }
 .article-updated { margin-bottom: 8px; font-size: .88rem; }
 .article-summary-link { margin-top: 14px; }
 .resource-facts { margin: 16px 0 0; font-size: .9rem; }

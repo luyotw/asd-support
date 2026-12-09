@@ -1392,9 +1392,10 @@ function sourcesPage() {
 
 function aboutPage() {
   return shell("settings", `<div class="article-page">
-    <header class="article-heading">
+    <header class="article-heading about-intro">
       <h1>關於星泊</h1>
-      <p>我是一位亞斯兒的爸爸。我做了星泊，希望自閉症（ASD）孩子的家長，在孩子每個成長階段都能找到當下用得上的資訊與資源。</p>
+      <p>我是一位亞斯兒的爸爸。從孩子被診斷出自閉症以來，孩子的媽媽用盡所有心力為孩子爭取了許多資源。身為一位豬隊友，我在旁邊看著這一切，除了為老婆感到不捨外，也發現有些知識、經驗和資源並不是這麼容易取得。</p>
+      <p>在孩子漸入佳境的同時，我也開始有了一些餘裕，我希望可以讓更多感到徬徨或無助的家長能找到一些可靠的資訊來源，所以我做了星泊，希望自閉症孩子的家長，在孩子每個成長階段都能在這裡找到當下用得上的資訊與資源。</p>
       <p>星泊免費開放閱讀，目前沒有營利計畫。</p>
     </header>
     <div class="settings-list">
