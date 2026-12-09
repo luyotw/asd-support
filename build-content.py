@@ -106,6 +106,15 @@ def main():
     used_note_sources = set()
     tag_labels = set()
     for article in catalog["articles"]:
+        seo = article.get("seo")
+        if "seo" in article and (
+                not isinstance(seo, dict)
+                or not all(isinstance(seo.get(field), str) and seo[field].strip()
+                           and "<" not in seo[field] and ">" not in seo[field]
+                           for field in ("title", "description"))):
+            parser.error(f"{article['id']} needs a plain-text SEO title and description.")
+        if not all(is_iso_date(article.get(field)) for field in ("updatedAt", "reviewChecked")):
+            parser.error(f"{article['id']} needs valid content update and source check dates.")
         tags = article.get("tags")
         if not distinct_labels(tags):
             parser.error(f"{article['id']} needs distinct nonempty article tags.")

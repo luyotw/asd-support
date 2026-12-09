@@ -1276,6 +1276,11 @@ function articlePage(article) {
         ${icon("chevron")}
       </summary>
       <div class="source-panel-content">
+        <div class="source-editorial">
+          <p><a href="${pageHref("about")}">星泊整理</a></p>
+          ${!article.resource ? `<p>主要資料查核日 <time datetime="${article.reviewChecked}">${articleDate.format(new Date(article.reviewChecked))}</time></p>
+          <p>查核日記錄主要引用資料的核對時間，文章更新日期列在頁首。</p>` : ""}
+        </div>
         ${articleSourceLinks(references)}
         <details class="source-details">
           <summary>引用說明與署名</summary>
@@ -1399,6 +1404,11 @@ function aboutPage() {
       <p>星泊免費開放閱讀，目前沒有營利計畫。</p>
     </header>
     <div class="settings-list">
+      <section class="settings-card">
+        <h2>編輯與查核</h2>
+        <p>星泊由自閉症孩子的家長整理。日常照顧指南參考研究及衛教資料，臺灣早療、特教和補助資源以主管機關公告、申辦資訊與表件為依據。</p>
+        <p>文章更新日期記錄內容調整的時間，資料查核日記錄主要引用資料或官方辦法的核對時間。各篇的「資料來源」可展開查看原文與引用範圍。</p>
+      </section>
       <section class="settings-card">
         <h2>資料來源與授權</h2>
         <p>星泊整理公開資訊，標註出處與原文連結。引用或改寫時，會依各來源的授權條件處理，尊重原作者的著作權。</p>
@@ -1769,14 +1779,18 @@ function handleClick(event) {
 
 function publicMetadata(page) {
   const article = page.startsWith("article/") && articleById[page.slice(8)];
-  if (article) return { title: `${article.title} · 星泊`, description: article.summary, article };
+  if (article) return {
+    title: `${article.seo?.title ?? article.title} · 星泊`,
+    description: article.seo?.description ?? article.summary,
+    article,
+  };
   if (page === "welcome") return {
     title: "星泊｜自閉症（ASD）家庭支持手冊",
     description: "星泊是給自閉症（ASD）孩子照顧者的家庭支持手冊。查找日常照顧、溝通與情緒支持指南，以及臺灣早療、特教鑑定和補助資源。",
   };
   if (page === "about") return {
     title: "關於星泊 · ASD 家庭支持手冊",
-    description: "了解星泊成立的初衷、公開資料的使用與著作權處理方式，以及如何聯絡本站。",
+    description: "了解星泊成立的初衷、文章如何整理與查核、公開資料的使用方式，以及如何聯絡本站。",
   };
   if (page === "library") return {
     title: "自閉症（ASD）成長指南 · 星泊",

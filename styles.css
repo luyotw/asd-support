@@ -355,6 +355,9 @@ summary { cursor: pointer; }
 .source-panel[open] > .source-panel-toggle .icon { transform: rotate(-90deg); }
 .source-count { color: var(--muted); font-size: .8rem; font-weight: 400; }
 .source-panel-content { padding-inline: 17px; }
+.source-editorial { padding: 0 0 10px; font-size: .88rem; }
+.source-editorial p + p { margin-top: 3px; }
+.source-editorial a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
 .source-panel-content > .article-source-links { border-top: 1px solid var(--line); }
 .article-source-links { list-style: none; padding: 0; margin: 0; }
 .article-source-links li + li { border-top: 1px solid var(--line); }
