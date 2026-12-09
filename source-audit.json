@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -5083,11 +5083,11 @@
       "title": "116 學年度學前與國小集中式特教班預估缺額",
       "url": "https://serc.hcc.edu.tw/p/406-1145-569072,r11.php?Lang=zh-tw",
       "authors": "新竹縣特殊教育資源中心",
-      "date": "2026-12-03 更新",
+      "date": "2026-12-08 公告頁更新",
       "audience": "新竹縣相關申請家庭與承辦園校。",
       "readScope": "入口所附五份預估表：二歲專班、三歲以上公幼及非營利、公共化、學前集中式與國小集中式。",
-      "reason": "核對文章新增的適用對象、程序與期程。",
-      "checked": "2026-12-05",
+      "reason": "原頁可重新讀取，已確認標題更新至 12/8，逐份核對五份附件的班型與預估性質。頁上部分附件仍標 12/3，未假定五份 PDF 同日改版。",
+      "checked": "2026-12-09",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5791,6 +5791,124 @@
       "articles": [
         "county-special-education-assessment"
       ]
+    },
+    {
+      "id": "resource-new-taipei-preschool-entry-116",
+      "title": "116 學年度新北市學前特教優先入園線上申請及家長說明",
+      "url": "https://kidedu.ntpc.edu.tw/p/404-1000-14475.php",
+      "authors": "新北市政府教育局、新北市幼兒教育資源網",
+      "date": "簡章 2026-11-02",
+      "readScope": "公告本文、附件 1 簡章第 5、7、8、12–13 頁及附件 4 操作指南及附件 5 內頁第 36 頁。對照附件 6 的申請人說明。",
+      "reason": "核對公開影片於 12/8–15 可觀看、12/16 下架。流程指引示例顯示檢核結果會以簡訊或電子郵件通知，通知範例未列補件截止時間；依簡章須於 12/18 16:00 前完成補件。核對報名資格、身分表件與上傳管道。",
+      "checked": "2026-12-09",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.ntpc.edu.tw/home.jsp?act=be4f48068b2b0031&dataserno=e0e1f7127dfe0c0f7ee27c0671fb0989&id=d127e0ce0f4f407b",
+        "https://www.jges.ntpc.edu.tw/p/406-1000-9664,r63.php",
+        "https://skid.ntpc.edu.tw/"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-love-card-clarification-20261207",
+      "title": "桃園市敬老愛心卡新制與換卡訊息澄清",
+      "url": "https://sab.tycg.gov.tw/News_Content.aspx?n=7303&s=2023612",
+      "authors": "桃園市政府社會局",
+      "date": "2026-12-07",
+      "readScope": "澄清正文及社會局既有新福利公告。",
+      "reason": "核對原卡適用、換卡費及點數累積澄清，並確認愛心計程車新額度。",
+      "checked": "2026-12-09",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://sab.tycg.gov.tw/News_Content.aspx?n=7372&s=1875084&sms=11905"
+      ]
+    },
+    {
+      "id": "resource-miaoli-love-card-clarification-20261207",
+      "title": "苗栗縣敬老愛心卡換卡與點數澄清",
+      "url": "https://www.mlcg.gov.tw/News_Content.aspx?n=2545&s=1024778",
+      "authors": "苗栗縣苗栗市公所",
+      "date": "2026-12-07",
+      "readScope": "澄清正文。",
+      "reason": "核對原卡可繼續使用、當月餘額不往後結轉、不得在便利商店消費。",
+      "checked": "2026-12-09",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-pingtung-love-card-clarification-20261208",
+      "title": "屏東縣敬老卡及博愛卡換卡訊息澄清",
+      "url": "https://www.pthg.gov.tw/TownFto/News_Content.aspx?n=22E2998358FD5C15&sms=CA4AAE6155F7F007&s=F2C547965E43BB4C",
+      "authors": "屏東縣枋寮鄉公所、屏東縣政府社會處",
+      "date": "2026-12-08",
+      "readScope": "公所澄清正文及社會處博愛卡服務頁。",
+      "reason": "核對初辦免費、舊卡過卡、月額及國道客運與交通船用途。",
+      "checked": "2026-12-09",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419"
+      ]
+    },
+    {
+      "id": "resource-hsinchu-city-love-card-youbike-20261016",
+      "title": "新竹市敬老卡與愛心卡 YouBike 電輔車點數折抵",
+      "url": "https://www.hccg.gov.tw/hccg/app/know/view?module=municipalnews&id=30122&serno=b2bd0d11-c823-4c4d-b5a9-ce2fa841d278",
+      "authors": "新竹市政府",
+      "date": "2026-10-12 公告，2026-10-16 開始適用",
+      "readScope": "市府正式公告及社會處 10/31 新聞。",
+      "reason": "電子票證文章補上已生效的電輔車範圍、扣點及投保。10/31 稱超商使用在推動中，沒有公布實施日。",
+      "checked": "2026-12-09",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://society.hccg.gov.tw/ch/home.jsp?id=13&parentpath=0,2&mcustomize=municipalnews_view.jsp&toolsflag=Y&dataserno=79f76826-c502-4ca1-8c65-72cf32327d0e&t=MunicipalNews&mserno=201601300101"
+      ]
+    },
+    {
+      "id": "resource-lienchiang-disability-ferry-20270101",
+      "title": "連江縣身心障礙者及陪伴者赴大陸交通船費補助實施要點",
+      "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000569&kw=",
+      "authors": "連江縣政府",
+      "date": "2026-10-20 修正，2027-01-01 施行",
+      "readScope": "沿革、條文第 2–5 點與申請表連結。",
+      "reason": "核對縣籍條件、路線、登船查驗、每年額度、陪伴者註記及不得重複請領。",
+      "checked": "2026-12-09",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": []
     }
   ],
   "lastResearchRound": "2026-12-03-friendship-parent-experience"
