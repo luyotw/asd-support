@@ -4,7 +4,6 @@ import io
 import json
 import resource
 import sys
-import unicodedata
 
 from pypdf import PdfReader, PdfWriter
 
@@ -21,28 +20,7 @@ def comparison(body):
     serialized = io.BytesIO()
     writer.write(serialized)
     structure = hashlib.sha256(serialized.getbuffer()).hexdigest()
-    lines = []
-    budget = 16000
-    for name, field in (reader.get_fields() or {}).items():
-        value = [str(field.get(k, "")) for k in ("/FT", "/TU", "/Ff", "/V", "/Opt")]
-        line = f"表單欄位 {name} {' '.join(value)}".strip()
-        if len(line) > budget:
-            break
-        lines.append(line)
-        budget -= len(line) + 1
-    for number, page in enumerate(reader.pages, 1):
-        if budget <= 0:
-            break
-        for row in page.extract_text(extraction_mode="layout").splitlines():
-            row = " ".join(unicodedata.normalize("NFKC", row).split())
-            if row:
-                line = f"p.{number} {row}"
-                if len(line) > budget:
-                    budget = 0
-                    break
-                lines.append(line)
-                budget -= len(line) + 1
-    return {"structure": structure, "excerpt": lines}
+    return {"structure": structure}
 
 
 if __name__ == "__main__":

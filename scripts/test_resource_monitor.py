@@ -47,8 +47,8 @@ class ResourceMonitorTest(unittest.TestCase):
         old = page("12/10", "12/15", "old", "昨日")
         self.assertEqual(monitor.change_for(source, old, page("12/10", "12/15", "old", "今天")), [])
         change = "\n".join(monitor.change_for(source, old, page("12/15", "12/10", "new", "今天")))
-        for expected in ("園方", "12/10", "12/15", "新增附件 申請表", "/new>", "撤下附件 申請表", "/old>"):
-            self.assertIn(expected, change)
+        self.assertEqual(set(change.splitlines()),
+                         {"page-updated", "page-link-updated", "attachment-added", "attachment-removed"})
         self.assertEqual(monitor.change_for(source, {"kind": "page", "hash": old["hash"]}, old), [])
 
     def test_same_url_pdf_text_forms_metadata_and_unreadable_replacement(self):
@@ -83,9 +83,8 @@ class ResourceMonitorTest(unittest.TestCase):
         self.assertEqual(monitor.change_for(source, old, snapshot(pdf("12/10", "two", "name"))), [])
         changed = snapshot(pdf("12/15", "two", "signature"))
         report = "\n".join(monitor.change_for(source, old, changed))
-        for part in ("p.1 School deadline 12/10", "p.1 School deadline 12/15", "表單欄位", "signature"):
-            self.assertIn(part, report)
-        self.assertIn("人工核對", "\n".join(monitor.change_for(source, changed, snapshot(b"%PDF-broken"))))
+        self.assertEqual(report, "document-updated")
+        self.assertEqual(monitor.change_for(source, changed, snapshot(b"%PDF-broken")), ["document-updated"])
 
     def test_catalog_daily_coverage(self):
         catalog = json.loads((monitor.ROOT / "catalog.json").read_text())
@@ -95,7 +94,7 @@ class ResourceMonitorTest(unittest.TestCase):
         self.assertEqual(counties, set("基隆市 臺北市 新北市 桃園市 新竹市 新竹縣 宜蘭縣 苗栗縣 臺中市 彰化縣 南投縣 "
                                        "雲林縣 嘉義市 嘉義縣 臺南市 高雄市 屏東縣 花蓮縣 臺東縣 澎湖縣 金門縣 連江縣".split()))
         for notice in catalog["governmentNotices"]:
-            self.assertIn(f"{notice['resourceId']} {monitor.canonical_url(notice['url'])}", daily)
+            self.assertIn(monitor.digest(f"{notice['resourceId']} {monitor.canonical_url(notice['url'])}"), daily)
 
     def test_text_only_listing_and_existing_state_migration(self):
         source = monitor.Source(monitor.ASSESSMENT, "新竹市", "https://special.hc.edu.tw/Outer/Index", True, True)
@@ -115,7 +114,7 @@ class ResourceMonitorTest(unittest.TestCase):
     def test_official_notice_attachment_scope(self):
         item = {"resourceId": monitor.ASSESSMENT, "url": "https://agency.gov.tw/news", "area": "範例", "title": "簡章"}
         file = "https://school.edu.tw/form.pdf"
-        state = {f"{monitor.ASSESSMENT} {item['url']}": {"snapshot": {"attachments": [
+        state = {monitor.digest(f"{monitor.ASSESSMENT} {item['url']}"): {"snapshot": {"attachments": [
             file, file, "https://invalid.example/form.pdf", "https://agency.gov.tw/archive/"
         ]}}}
         files = list(monitor.notice_attachments({"governmentNotices": [item]}, state, []))
@@ -150,7 +149,7 @@ class ResourceMonitorTest(unittest.TestCase):
 
         old = page(300, "開放全新藝文展覽")
         self.assertEqual(monitor.change_for(source, old, page(300, "本週舉辦海邊音樂節")), [])
-        self.assertIn("300 點 → 新見 500 點", monitor.change_for(source, old, page(500, "新聞"))[1])
+        self.assertEqual(monitor.change_for(source, old, page(500, "新聞")), ["page-updated"])
 
     def test_index_ignores_rosters_and_keeps_known_entries_through_rotation(self):
         source = monitor.Source(monitor.ASSESSMENT, "範例", "https://example.org/news", daily=True, index=True)
@@ -223,10 +222,10 @@ class ResourceMonitorTest(unittest.TestCase):
         self.assertEqual(len(resumed["findings"]), 1)
 
     def test_openfun_first_with_official_and_attachment_monitoring(self):
-        index = monitor.Source(monitor.CARD, "公告清單", "https://example.org/news", index=True)
-        document = monitor.Source(monitor.CARD, "公告附件", "https://example.org/terms.pdf")
-        indexed_url = "https://example.org/news/1"
-        direct_url = "https://example.org/news/2"
+        index = monitor.Source(monitor.CARD, "公告清單", "https://county.gov.tw/news", index=True)
+        document = monitor.Source(monitor.CARD, "公告附件", "https://county.gov.tw/terms.pdf")
+        indexed_url = "https://county.gov.tw/news/1"
+        direct_url = "https://county.gov.tw/news/2"
         matching_record = {"article": monitor.CARD, "url": indexed_url, "title": "愛心卡點數調整",
                            "revision": None, "seen_on": "2026-12-07"}
         state = {"openfun": {}, "sources": {
@@ -256,11 +255,11 @@ class ResourceMonitorTest(unittest.TestCase):
                       patch.dict(os.environ, {"OPENFUN_API_TOKEN": "dummy"})):
                     updated, report = monitor.scan({}, state, date(2026, 12, 7))
                 self.assertEqual(order, ["openfun", "direct", "direct"])
-                joined = "\n".join("\n".join(lines) for lines in report["findings"])
-                self.assertEqual(joined.count("愛心卡點數調整"), 1)
-                self.assertIn("愛心卡適用路線異動", joined)
-                self.assertIn("來源檔案內容或格式變動", joined)
-                self.assertEqual("歐噴公告索引" in joined, not unavailable)
+                findings = report["findings"]
+                self.assertIn({"source": index.url, "changes": ["new-index-entry"]}, findings)
+                self.assertIn({"source": "https://county.gov.tw/", "changes": ["document-updated"]}, findings)
+                self.assertEqual({"source": indexed_url, "changes": ["new-provider-entry"]} in findings,
+                                 not unavailable)
                 self.assertEqual(report["official_changes"], 3)
                 self.assertEqual(report["openfun_changes"], 0 if unavailable else 1)
                 self.assertEqual(report["shared_changes"], 0 if unavailable else 1)
@@ -329,10 +328,92 @@ class ResourceMonitorTest(unittest.TestCase):
         self.assertFalse(monitor.openfun_notice_content({**original, "published_time": None})[1])
         self.assertFalse(monitor.openfun_notice_content({**original, "attachments": None})[1])
 
+
+    def test_public_issue_and_baseline_only_use_metadata(self):
+        source = monitor.Source(monitor.ASSESSMENT, "公告", "https://county.gov.tw/notice?id=12",
+                                daily=True, notice=True)
+        old_link = "https://county.gov.tw/video/a"
+        new_link = "https://county.gov.tw/video/b"
+        def inspect(token, link):
+            html = (f'<title>鑑定 {token}</title><main><p>公告與申請說明</p>'
+                    f'<table><tr><td>鑑定</td><td>{token}</td><td>12月31日</td></tr></table>'
+                    f'<a href="{link}">說明影片</a><a href="/{token}.pdf" download>{token}.pdf</a></main>')
+            return monitor.inspect_page(source, html.encode(), "text/html", source.url)
+        old, new, link_only = inspect("OldSyntheticRow", old_link), inspect("NewSyntheticRow", old_link), inspect("NewSyntheticRow", new_link)
+        feed = {"providerRecordSynthetic": {"article": source.article, "url": source.url,
+                 "title": "UnpublishedSyntheticTitle", "published": "2026-12-31", "seen_on": "2026-12-04"}}
+        with (patch.object(monitor, "sources_from_catalog", return_value=[source]),
+              patch.object(monitor, "openfun_records", return_value=feed),
+              patch.object(monitor, "fetch", side_effect=[(old, None), (new, None), (link_only, None), (link_only, None)]),
+              patch.dict(os.environ, {"OPENFUN_API_TOKEN": "test"})):
+            state, _ = monitor.scan({}, {"openfun": {}}, date(2026, 12, 4))
+            state, change = monitor.scan({}, state, date(2026, 12, 5))
+            state, link_change = monitor.scan({}, state, date(2026, 12, 6))
+            state, repeat = monitor.scan({}, state, date(2026, 12, 7))
+        issue = list(github.issue_bodies(change["findings"] + link_change["findings"], "revision",
+                                       "https://github.com/luyotw/asd-support/actions/runs/9"))[0][3]
+        self.assertIn(source.url, issue)
+        for category in ("來源頁面內容有變動", "來源頁面連結有變動", "新增附件", "撤下附件"):
+            self.assertIn(category, issue)
+        for token in ("OldSyntheticRow", "NewSyntheticRow", "UnpublishedSyntheticTitle",
+                      "providerRecordSynthetic", "12月31日", "2026-12-31", ".pdf"):
+            self.assertNotIn(token, issue + github.serialize(state) + json.dumps(change, ensure_ascii=False))
+        self.assertEqual(repeat["findings"], [])
+
+    def test_legacy_baseline_migrates_without_retaining_scraped_data(self):
+        page_url = "https://county.gov.tw/notice"
+        file = "https://county.gov.tw/SyntheticPrivateFilename.pdf"
+        legacy = {"version": 1, "sources": {
+            f"{monitor.ASSESSMENT} {page_url}": {"snapshot": {
+                "kind": "page", "hash": "same", "excerpt": ["SyntheticRow"],
+                "facts": ["12月31日"], "attachments": [file], "attachment_names": {file: "SyntheticName"},
+            }},
+            f"{monitor.ASSESSMENT} {file}": {"snapshot": {
+                "kind": "document", "hash": "pdf", "pdf": {"structure": "structure", "excerpt": ["SyntheticPDFRow"]},
+            }},
+        }}
+        existing = monitor.compact_state(legacy)
+        encoded = github.serialize(existing)
+        self.assertNotIn("Synthetic", encoded)
+        self.assertNotIn("12月31日", encoded)
+        source = monitor.Source(monitor.ASSESSMENT, "公告", page_url)
+        old = existing["sources"][source.key]["snapshot"]
+        self.assertEqual(monitor.change_for(source, old, {"kind": "page", "hash": "same"}), [])
+        self.assertEqual(existing, monitor.compact_state(existing))
+        self.assertEqual(monitor.safe_index_source_url("https://county.gov.tw/news/CasePersonSlug"),
+                         "https://county.gov.tw/")
+        self.assertEqual(monitor.safe_source_url("https://county.gov.tw/notice?id=42&name=CasePerson"),
+                         "https://county.gov.tw/notice?id=42")
+        self.assertIsNone(monitor.safe_source_url("https://unrelated.example/case"))
+
+    def test_legacy_issue_marker_is_preserved_without_republishing_the_excerpt(self):
+        import hashlib
+        legacy = [["原始來源 <https://county.gov.tw/case.pdf>", "- SyntheticPrivateRow 12月31日"]]
+        marker = hashlib.sha256(("pending-sha\n" + "\n".join(legacy[0] + [""])).encode()).hexdigest()
+        batches = list(github.issue_bodies(legacy, "pending-sha",
+                                          "https://github.com/luyotw/asd-support/actions/runs/10"))
+        self.assertIn(marker, batches[0][2])
+        self.assertNotIn("SyntheticPrivateRow", batches[0][3])
+        self.assertNotIn("case.pdf", batches[0][3])
+        old_state = {"version": 1, "sources": {}, "pending": {
+            "date": "2026-12-03", "run_url": "https://github.com/luyotw/asd-support/actions/runs/10",
+            "findings": legacy,
+        }}
+        def api(path, payload=None, method=None, **_kwargs):
+            if "/labels?" in path:
+                return [[{"name": github.LABEL}]]
+            if "/issues?" in path:
+                return [[{"body": batches[0][2]}]]
+            self.fail(f"Already delivered legacy batch was delivered again: {path}")
+        with (patch.object(github, "api", side_effect=api),
+              patch.object(github, "save_state", return_value="final") as save):
+            self.assertEqual(github.deliver_pending("repos/luyotw/asd-support", old_state, "pending-sha"), "final")
+        self.assertNotIn("pending", save.call_args.args[1])
+
     def test_issue_creation_can_resume_after_the_final_state_save_fails(self):
         saved = {"version": 1, "sources": {}, "pending": {
             "date": "2026-12-03", "run_url": "https://github.com/starharbor/example/actions/runs/1",
-            "findings": [["星泊文章及連結", "- 新增受理日期"]],
+            "findings": [{"source": "https://county.gov.tw/notice?id=10", "changes": ["page-updated"]}],
         }}
         posted = []
         persisted = json.dumps(saved)
