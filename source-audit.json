@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -5909,6 +5909,87 @@
         "county-disability-transit-cards"
       ],
       "relatedUrls": []
+    },
+    {
+      "id": "resource-ntpc-first-grade-116-city-guide",
+      "title": "新北市 116 學年度小一鑑定與暫緩入學申請說明",
+      "url": "https://sec.ntpc.edu.tw/p/404-1004-13757.php",
+      "authors": "新北市特殊教育資訊網",
+      "date": "2026-10-08",
+      "readScope": "公告適用對象、資格、申請期間及地點、表件入口。",
+      "reason": "核對 12/15 收件期限的適用範圍、自由學區、學校得評估受理的情形及逾期對暫緩幼兒分發的影響。",
+      "checked": "2026-12-10",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.tcps.ntpc.edu.tw/p/406-1000-8703,r55.php"
+      ]
+    },
+    {
+      "id": "resource-ntpc-high-school-placement-116",
+      "title": "新北市 116 學年度身心障礙學生適性輔導安置簡章",
+      "url": "https://www.sdjh.ntpc.edu.tw/p/406-1000-7757,r91.php?Lang=zh-tw",
+      "authors": "新北市政府教育局／三多國中轉知",
+      "date": "兩類簡章 2026-10-30 簽准",
+      "readScope": "一般類科簡章實施規定第 2–4 節及服務群科簡章實施規定第 2–3 節。",
+      "reason": "核對擇一、資格及原國中辦理管道。簽准一般類科簡章列 12/30 前公開缺額，特教資訊網公告摘要另載 12/31 前。尚未確認上架日期，文章按簽准簡章說明。",
+      "checked": "2026-12-10",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://seapc.ntpc.edu.tw/",
+        "https://sec.ntpc.edu.tw/p/405-1004-13943%2Cc940.php"
+      ]
+    },
+    {
+      "id": "resource-ntpc-high-school-placement-family-briefings-116",
+      "title": "新北市 116 學年度身心障礙學生適性輔導安置宣導說明會",
+      "url": "https://sec.ntpc.edu.tw/p/404-1004-13952.php",
+      "authors": "新北市政府教育局",
+      "date": "2026-11-12",
+      "readScope": "實施計畫第 2–3 頁及附件二第 8 頁，另核對主辦單位報名表。",
+      "reason": "家長自行登記完成報名。核對三個場次、線上或實體、免費與對象，教師場及報到資訊依原文。",
+      "checked": "2026-12-10",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://forms.gle/m5E2qsXgHUKLqKi76"
+      ]
+    },
+    {
+      "id": "resource-pingtung-love-card-clarification-20261209",
+      "title": "屏東縣敬老卡／博愛卡重要訊息澄清",
+      "url": "https://www.pthg.gov.tw/TownJto/News_Content.aspx?n=BC78A249B8766E1D&sms=8631056B3133BC28&s=A83BD9C1878C583E",
+      "authors": "屏東縣佳冬鄉公所",
+      "date": "2026-12-09",
+      "readScope": "澄清正文與縣府社會處博愛卡業務說明。",
+      "reason": "核對網傳換卡、費用與點數規則尚未正式公布。博愛卡申請資格、應備表件與管道另依社會處業務頁。",
+      "checked": "2026-12-10",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419"
+      ]
     }
   ],
   "lastResearchRound": "2026-12-03-friendship-parent-experience"
