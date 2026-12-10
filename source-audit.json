@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "purpose": "免費非商業網站與 App。按查核的使用方式，採有適用授權的整理，或獨立概述原作者的觀點與事實並連結原文。",
   "decisions": {
     "adapt": "可改寫指定範圍",
@@ -5121,13 +5121,13 @@
     {
       "id": "resource-pingtung-gifted-116",
       "title": "116 學年度各類資優鑑定預定時程",
-      "url": "https://www.fsps.ptc.edu.tw/uploads/17963676392847dyVyCDM.pdf",
+      "url": "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003986",
       "authors": "屏東縣政府教育處",
-      "date": "2026-12-03",
+      "date": "2026-12-10 更新",
       "audience": "屏東縣相關申請家庭與承辦園校。",
-      "readScope": "縣府預定時程表第 1–4 頁，由屏東縣復興國小於 12/4 轉發。核對五類資優鑑定的報名、初複選、公告、複查及報到。",
-      "reason": "補列預定時程。國小一般智能簡章公告、國中學術性向複查與報到、縮短修業年限初選放榜的日期與星期或年份互見矛盾，待正式簡章。",
-      "checked": "2026-12-08",
+      "readScope": "教育處 B115003986 公告及更新版 PDF 五類資優鑑定的預定公告簡章、受理報名欄。",
+      "reason": "依更新版更正國中學術性向與國小一般智能的預定報名及簡章公告日期。其餘三類預定報名日期一致。確切期程、資格及表件以各類正式簡章為準。",
+      "checked": "2026-12-11",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5136,8 +5136,8 @@
         "county-special-education-assessment"
       ],
       "relatedUrls": [
-        "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003942",
-        "https://www.fsps.ptc.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/V76IqGp7768/6b126517c3be96bc6809859f?vector=private&static=false"
+        "https://portal.ptc.edu.tw/bulletin/attachment.php?b_sn=B115003986&a_sn=39572",
+        "https://www.fsps.ptc.edu.tw/uploads/17963676392847dyVyCDM.pdf"
       ]
     },
     {
@@ -5989,6 +5989,106 @@
       ],
       "relatedUrls": [
         "https://www.pthg.gov.tw/planjdp/cp.aspx?n=1EDF47490238B419"
+      ]
+    },
+    {
+      "id": "resource-hsinchu-county-love-card-proxy-shopping",
+      "title": "新竹縣敬老卡、愛心卡委託代買開放申請",
+      "url": "https://guanxi.hsinchu.gov.tw/News_Content.aspx?n=1814&s=118406",
+      "authors": "新竹縣政府／關西鎮公所",
+      "date": "2026-12-10",
+      "readScope": "公告申辦窗口、文件與使用通路。",
+      "reason": "自 12/11 開放，由符合資格的持卡人主動申請，核准才可由受託人代買。公告正文列代買申請書及證明種類。",
+      "checked": "2026-12-11",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://longcare.hsinchu.gov.tw/News_Content.aspx?n=3650&s=311698"
+      ]
+    },
+    {
+      "id": "resource-taipei-love-card-replacement-20261210",
+      "title": "臺北市敬老卡、愛心卡換發二代卡",
+      "url": "https://dosw.gov.taipei/News_Content.aspx?n=6CA16D3397A7A302&sms=72544237BBE4C5F6&s=59897BB446AA8D2A",
+      "authors": "臺北市政府社會局",
+      "date": "2026-12-10",
+      "readScope": "市府公告及換卡專區常見問題，核對適用卡片、寄函、表件、管道與舊卡效期。",
+      "reason": "換發採分批通知，南港試辦限收到通知者，換卡期間舊卡依原效期使用。文章說明申請方式及全市啟動時程。",
+      "checked": "2026-12-11",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://ezcard.taipei/faq/",
+        "https://ezcard.taipei/"
+      ]
+    },
+    {
+      "id": "resource-new-taipei-love-card-replacement-20261210",
+      "title": "新北市敬老愛心卡換發二代卡通知",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=1b70c52b3dbe2922d5e22c55759b3e26",
+      "authors": "新北市政府社會局",
+      "date": "2026-12-10",
+      "readScope": "公告正文。",
+      "reason": "預計 2027 年年中主動通知，可繼續使用現有卡片。",
+      "checked": "2026-12-11",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-keelung-care-card-renewal",
+      "title": "基隆市關懷卡申請與展期",
+      "url": "https://www.klcg.gov.tw/tw/klcg1/4143-280928.html",
+      "authors": "基隆市政府社會處",
+      "date": "申請頁 2024-01-04；優待辦法 2024-12-30 修正",
+      "readScope": "申請頁注意事項及優待辦法第十條。",
+      "reason": "關懷卡屆滿前三個月為展期期間，向四大超商或區公所辦理，未展延停止公車票價優待。2027/3/31 為既有年度展期週期的效期日期。",
+      "checked": "2026-12-11",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000607"
+      ]
+    },
+    {
+      "id": "resource-changhua-preschool-priority-entry-116-forms",
+      "title": "彰化縣 116 學年度學前優先入園流程與第四類表件",
+      "url": "https://newboe.chc.edu.tw/upload/show_download/&6&23&43&589&5484&6366",
+      "authors": "彰化縣政府教育處",
+      "date": "表件適用 116 學年度",
+      "readScope": "安置原則第 3–4 點、第四類作業流程圖、送件檢核表第 1 頁及申請表。",
+      "reason": "檢核表確認 2027/1/8 前送達與親送或郵寄窗口，流程圖確認法定代理人及實際照顧者可申請。證明效期依當梯檢核表。",
+      "checked": "2026-12-11",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://newboe.chc.edu.tw/upload/download/&6&23&43&589&5484&6366&9471",
+        "https://rcse.chc.edu.tw/identification.php"
       ]
     }
   ],
