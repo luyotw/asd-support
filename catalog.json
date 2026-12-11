@@ -103,15 +103,15 @@
       "dates": []
     },
     {
-      "date": "2026-12-10",
-      "label": "更新",
+      "date": "2026-12-03",
+      "label": "發布",
       "area": "屏東縣",
       "publisher": "屏東縣政府教育處",
       "topic": "特教鑑定",
       "title": "116 學年度各類資優鑑定預定時程",
-      "summary": "未足齡提早入學預定 2026/12/29–12/31 報名，國中學術性向改為 2027/1/18–1/20、國小一般智能改為 2/23–2/25、縮短修業年限維持 3/24–3/26、國中小藝術才能維持 4/27–4/29。各類由承辦學校受理，資格、表件與確切時程依正式簡章。",
+      "summary": "未足齡提早入學預定 2026/12/29–12/31 報名，國小一般智能為 2027/1/18–1/20、國中學術性向 3/10–3/12、縮短修業年限 3/24–3/26、藝術才能 4/27–4/29。教育處註明各類日期以正式簡章為準。 各類均由承辦學校受理，資格、文件及收件方式請查各類簡章。",
       "resourceId": "county-special-education-assessment",
-      "url": "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003986",
+      "url": "https://www.fsps.ptc.edu.tw/uploads/17963676392847dyVyCDM.pdf",
       "dates": [
         {
           "date": "2026-12-11",
@@ -132,39 +132,33 @@
           "detail": "由承辦學校收件。收件地點、時段及文件依該類正式簡章。"
         },
         {
-          "date": "2027-01-08",
-          "label": "預定公告簡章",
-          "title": "屏東縣國中學術性向資優鑑定預定公告簡章",
-          "detail": "教育處預定於 1/8 前公告。實際時程依正式簡章。"
-        },
-        {
           "date": "2027-01-18",
-          "label": "預定報名開始",
-          "title": "屏東縣國中學術性向資優鑑定預定報名開始",
-          "detail": "由承辦學校收件。收件地點、時段及文件依該類正式簡章。"
-        },
-        {
-          "date": "2027-01-20",
-          "label": "預定報名截止",
-          "title": "屏東縣國中學術性向資優鑑定預定報名截止",
-          "detail": "由承辦學校收件。收件地點、時段及文件依該類正式簡章。"
-        },
-        {
-          "date": "2027-01-20",
-          "label": "預定公告簡章",
-          "title": "屏東縣國小一般智能資優鑑定預定公告簡章",
-          "detail": "教育處預定於 1/20 前公告。實際時程依正式簡章。"
-        },
-        {
-          "date": "2027-02-23",
           "label": "預定報名開始",
           "title": "屏東縣國小一般智能資優鑑定預定報名開始",
           "detail": "由承辦學校收件。收件地點、時段及文件依該類正式簡章。"
         },
         {
-          "date": "2027-02-25",
+          "date": "2027-01-20",
           "label": "預定報名截止",
           "title": "屏東縣國小一般智能資優鑑定預定報名截止",
+          "detail": "由承辦學校收件。收件地點、時段及文件依該類正式簡章。"
+        },
+        {
+          "date": "2027-02-19",
+          "label": "預定公告簡章",
+          "title": "屏東縣國中學術性向資優鑑定預定公告簡章",
+          "detail": "教育處預定於 2/19 前公告。 實際時程依正式簡章。"
+        },
+        {
+          "date": "2027-03-10",
+          "label": "預定報名開始",
+          "title": "屏東縣國中學術性向資優鑑定預定報名開始",
+          "detail": "由承辦學校收件。收件地點、時段及文件依該類正式簡章。"
+        },
+        {
+          "date": "2027-03-12",
+          "label": "預定報名截止",
+          "title": "屏東縣國中學術性向資優鑑定預定報名截止",
           "detail": "由承辦學校收件。收件地點、時段及文件依該類正式簡章。"
         },
         {
@@ -12190,7 +12184,7 @@
             "<span class=\"county-entry\"><strong class=\"county-name\">嘉義縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>年度計畫暫列優先入園提報和紙本收件為 2026/12/28–2027/1/5。未入園且未曾提報者先備報名暨同意書、幼兒發展及家庭概況表和戶籍資料，向縣中心確認收件方式。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>計畫暫列大班跨階段由園方於 2026/12/7–12/11 提報並送紙本。家長先填跨階段申請暨同意書，附戶籍及手上評估或觀察資料；園方提供入小學準備能力評估。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>在園幼兒下學期新提報暫列 2027/3/2–3/10，由園方線上提報及送紙本。國小以上找學校承辦；疑似生要確認或辦跨階段轉銜時，縣府計畫要求附個別化教育計畫。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>先找原校開轉銜會議，留下班型意願及目前有效的支持方式；請原校按年度工作計畫送交鑑定資料。國三適性安置要另由原國中辦志願及報名。</span></span><span class=\"county-links\"><a href=\"https://spcedu.cyc.edu.tw/spcedu/pub/msg_dsp.php?msg_no=6473&amp;pg=loc.php\" target=\"_blank\" rel=\"noopener noreferrer\">嘉義縣 115 學年度各階段計畫</a> · <a href=\"tel:052217484\">學前諮詢 05-2217484</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺南市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度普通班首梯 2026/11/2–11/13 已截止，集中式特教班 2027/1/6–1/15。依簡章備件，通常掛號寄到永福國小內鑑定中心，親送請先預約。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>用「幼大升小一鑑定安置」專用表件。已入園請園方確認孩子是原有身分轉銜，還是新提報；暫緩入學另用專用表。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>市府把自閉症與智能及生理障礙列在高國中小第 1、7、8、12 次的提報作業。把原鑑定結果或手上的診斷資料交特教承辦，由學校確認符合哪一次。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六跨階段由原國小提報，先談需求、班型及接收學校。國三則另按 116 學年度適性安置簡章，由原國中辦理報名。</span></span><span class=\"county-links\"><a href=\"https://serc.tn.edu.tw/category/%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE/%E5%90%84%E5%BC%8F%E9%91%91%E5%AE%9A%E7%9B%B8%E9%97%9C%E8%B3%87%E6%96%99/%E5%AD%B8%E5%89%8D%E9%91%91%E5%AE%9A%E5%90%AB%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92/\" target=\"_blank\" rel=\"noopener noreferrer\">入園班型及申請期限</a> · <a href=\"https://sigang.tainan.gov.tw/News_Content.aspx?n=28354&amp;s=8842401\" target=\"_blank\" rel=\"noopener noreferrer\">幼大升小一及暫緩入學</a> · <a href=\"https://serc.tn.edu.tw/115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%87%BA%E5%8D%97%E5%B8%82%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E4%BB%A5%E4%B8%8B%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%BC%E5%85%92%E5%9C%92%E8%BA%AB%E5%BF%83%E9%9A%9C/\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度各類作業及期程</a> · <a href=\"tel:062412734\">學前諮詢 06-2412734</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">高雄市</strong><span class=\"county-benefit\"><strong>入園</strong><span>已公開 116 學年度優先入園家長說明資料；填志願前可先查公立和非營利幼兒園 2 歲班、3–5 歲班的首批普通班預估缺額。收件日期請向學前鑑定組確認，未入園可一併索取申請表和志願表。已在園的孩子若現在有支持需求，先請園方提報。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>幼兒園大班家庭先交園方希望就讀的學區及特教需求，請園方接幼小轉銜。未在園可找戶籍地學區國小輔導處，向鑑定中心確認新生提報的表件及日期。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>若收到 115 學年度第 2 次學前鑑定安置複審通知，會議分四天：2026/12/10 與 12/15 有上、下午場，12/14 與 12/16 只有上午場。請向送件園校確認場次、出席方式及該梯次集中式特教班預估缺額；法定代理人無法出席時，依會議通知填委託書。國教階段仍由家長向就讀學校提出，校方依新提報、重評或重新安置類型送件。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>原國小在小六確認升國中是否要調整安置，轉達到接收學校。國三若走市辦適性安置，請原國中協助核對市辦簡章及報名資格。選填普通班或實用技能學程志願前，可一起查教育局公布的能力參考表，按校科找課程和所需能力。</span></span><span class=\"county-links\"><a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=801\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園說明</a> · <a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=814\" target=\"_blank\" rel=\"noopener noreferrer\">115-2 學前集中式特教班預估缺額</a> · <a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=812\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度公立與非營利幼兒園普通班預估缺額</a> · <a href=\"https://set.spec.kh.edu.tw/modules/tadnews/index.php?nsn=815\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市 115-2 學前複審時程及委託書</a> · <a href=\"https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=430\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市 116 學年度選科參考表</a> · <a href=\"https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=433\" target=\"_blank\" rel=\"noopener noreferrer\">高雄市適性安置說明會計畫</a> · <a href=\"https://www.fly.kh.edu.tw/upload/165/101_8968/115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E7%AC%AC1%E6%AC%A1%E5%9C%8B%E6%B0%91%E6%95%99%E8%82%B2%E9%9A%8E%E6%AE%B5%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">國教在校與跨階段工作計畫</a> · <a href=\"tel:072624900\">學前諮詢 07-2624900 轉 59</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園時間尚未查到。家長可向教育處特殊教育科詢問入園簡章；已在園可先請園方用學前鑑定安置手冊的在園表件提報。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方找學前手冊的跨階段表件，整理大班目前能力、家長同意及小一學區資料；未在園請問學區國小或縣特教資源中心能由誰協助提報。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>首次鑑定或更改障礙類別用新提報表件，跨階段或續評用重新評估表件。需要考試服務調整的家庭，可在學校提報時一併提出。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>自 115 學年度起，國中跨階段重新評估改在九年級上學期辦。若要銜接高中職，國三上即向特教承辦核對效期、跨階段重評及適性安置。</span></span><span class=\"county-benefit\"><strong>資優鑑定</strong><span>116 學年度暫定由承辦學校受理五類報名。未足齡提早入學為 2026/12/29–12/31，國中學術性向改為 2027/1/18–1/20，國小一般智能改為 2/23–2/25，縮短修業年限為 3/24–3/26，國中小藝術才能為 4/27–4/29。資格、應備資料與確定期程依各類正式簡章。</span></span><span class=\"county-links\"><a href=\"https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003986\" target=\"_blank\" rel=\"noopener noreferrer\">屏東縣教育處 12/10 更新版資優鑑定時程</a> · <a href=\"https://www.sped.ptc.edu.tw/web/board/item/984\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度學前與國教鑑定手冊</a> · <a href=\"https://www.sped.ptc.edu.tw/web/board/item/305\" target=\"_blank\" rel=\"noopener noreferrer\">身障鑑定表件</a> · <a href=\"tel:087320415\">學前諮詢 08-7320415 轉 3633</a></span></span>"
+            "<span class=\"county-entry\"><strong class=\"county-name\">屏東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園時間尚未查到。家長可向教育處特殊教育科詢問入園簡章；已在園可先請園方用學前鑑定安置手冊的在園表件提報。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>請園方找學前手冊的跨階段表件，整理大班目前能力、家長同意及小一學區資料；未在園請問學區國小或縣特教資源中心能由誰協助提報。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>首次鑑定或更改障礙類別用新提報表件，跨階段或續評用重新評估表件。需要考試服務調整的家庭，可在學校提報時一併提出。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>自 115 學年度起，國中跨階段重新評估改在九年級上學期辦。若要銜接高中職，國三上即向特教承辦核對效期、跨階段重評及適性安置。</span></span><span class=\"county-benefit\"><strong>資優鑑定</strong><span>116 學年度暫定由承辦學校受理五類報名。未足齡提早入學為 2026/12/29–12/31，國小一般智能為 2027/1/18–1/20，國中學術性向為 3/10–3/12，縮短修業年限為 3/24–3/26，國中小藝術才能為 4/27–4/29。資格、應備資料與確定期程依各類正式簡章。</span></span><span class=\"county-links\"><a href=\"https://www.fsps.ptc.edu.tw/uploads/17963676392847dyVyCDM.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度五類資優鑑定預定時程表</a> · <a href=\"https://www.sped.ptc.edu.tw/web/board/item/984\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度學前與國教鑑定手冊</a> · <a href=\"https://www.sped.ptc.edu.tw/web/board/item/305\" target=\"_blank\" rel=\"noopener noreferrer\">身障鑑定表件</a> · <a href=\"tel:087320415\">學前諮詢 08-7320415 轉 3633</a></span></span>"
           ]
         },
         {
