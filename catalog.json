@@ -2,6 +2,194 @@
   "version": 1,
   "governmentNotices": [
     {
+      "date": "2026-12-04",
+      "label": "更新",
+      "area": "彰化縣",
+      "publisher": "彰化縣政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度國小五年級資優跳級簡章修正",
+      "summary": "五年級跳級鑑定通過者如另要申請國中學術性向資優初選，依更新版改於 2027/4/12 送件。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://newboe.chc.edu.tw/posts_show/86164",
+      "dates": [
+        {
+          "date": "2027-04-12",
+          "label": "報名",
+          "title": "彰化縣五年級跳級通過者國中資優初選報名",
+          "detail": "持跳級鑑定結果通知單到彰北區彰興國中或彰南區大同國中輔導室申請。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "發布",
+      "area": "新竹縣",
+      "publisher": "新竹縣政府教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度國中學術性向資優鑑定",
+      "summary": "數理或語文擇一，由家長或學生線上送件。備證件照、學習特質檢核表及適用的身分或評量調整證明。初選或書面審查費 1,300 元，按簡章辦理減免。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://paes.hcc.edu.tw/p/406-1045-569949,r2696.php",
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "label": "開始報名",
+          "title": "新竹縣國中學術性向資優鑑定開始報名",
+          "detail": "縣教育局公告自 09:00 開放線上申請。"
+        },
+        {
+          "date": "2026-12-25",
+          "label": "報名截止",
+          "title": "新竹縣國中學術性向資優鑑定報名截止",
+          "detail": "12:00 前於線上完成初步報名。審核通過後依通知繳費，期限為 2027/1/12 15:00。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "發布",
+      "area": "新竹縣",
+      "publisher": "新竹縣政府教育局",
+      "topic": "特教鑑定",
+      "title": "116 學年度國小一般智能資優鑑定暫定期程",
+      "summary": "教育局公開草案列 2027/2/12–16 線上申請。適用符合設籍或在學條件且經推薦的二年級學生。12 月系統操作僅為測試。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://hfes.hcc.edu.tw/p/406-1080-569932,r4.php",
+      "dates": [
+        {
+          "date": "2027-02-12",
+          "label": "預定開始",
+          "title": "新竹縣國小一般智能資優鑑定預定開始報名",
+          "detail": "依縣府公開草案，由家長或學生登入國小資優鑑定系統。"
+        },
+        {
+          "date": "2027-02-16",
+          "label": "預定截止",
+          "title": "新竹縣國小一般智能資優鑑定預定報名截止",
+          "detail": "草案列 16:00 截止。正式期程請以縣府核定簡章為準。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "label": "發布",
+      "area": "基隆市",
+      "publisher": "基隆市政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度資優提早入學及國小一般智能鑑定",
+      "summary": "提早入學須到中和國小現場送件，國小一般智能須使用市府系統完成報名及繳費。兩類初選各 1,000 元，符合低收或中低收資格可依簡章免繳。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.klcg.gov.tw/tw/education/3473-324774.html",
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "label": "報名截止",
+          "title": "基隆市資優提早入學初選報名截止",
+          "detail": "16:00 前到中和國小輔導室現場送件，請先備齊戶籍、照片、檢核表與回郵信封。"
+        },
+        {
+          "date": "2026-12-14",
+          "label": "報名截止",
+          "title": "基隆市國小一般智能資優鑑定初選報名截止",
+          "detail": "16:00 前在線上系統送出申請並依指示繳費，推薦人也須在期限內回填觀察推薦表。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "label": "發布",
+      "area": "基隆市",
+      "publisher": "基隆市政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度國中數理、英語、創造力及校本資優鑑定",
+      "summary": "數理、英語及創造力的能力評量採線上報名。國中學術性向校本方案另有資格及期程。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.klcg.gov.tw/tw/education/3473-324775.html",
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "label": "報名截止",
+          "title": "基隆市國中數理、英語及創造力資優能力評量初選報名截止",
+          "detail": "由家長在線上完成申請及繳費。數理、英語於 16:00 截止。創造力請依報名系統顯示的收件時段。"
+        },
+        {
+          "date": "2027-02-22",
+          "label": "開始報名",
+          "title": "基隆市國中學術性向校本資優書面審查開始申請",
+          "detail": "符合條件的七年級學生，備申請表、照片、獲獎或研究等證明，依簡章向市資優中心現場申請。"
+        },
+        {
+          "date": "2027-02-23",
+          "label": "報名截止",
+          "title": "基隆市國中學術性向校本資優書面審查申請截止",
+          "detail": "向市資優中心現場送件，並在市府系統下載繳費單完成繳費。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "label": "發布",
+      "area": "彰化縣",
+      "publisher": "彰化縣政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度國小三至五年級資優學生跳級鑑定",
+      "summary": "具一般智能資優資格、持續接受資優教育且成績達簡章門檻者，由家長或實際照顧者先向就讀學校報名。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://newboe.chc.edu.tw/posts_show/85187",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "label": "報名截止",
+          "title": "彰化縣國小三至五年級資優跳級鑑定家長送件",
+          "detail": "09:00–12:00 到就讀學校送初選資料。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "label": "發布",
+      "area": "彰化縣",
+      "publisher": "彰化縣政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度國中七年級資優學生跳級鑑定",
+      "summary": "符合現有資優身分、連續接受資優教育服務及成績門檻的七年級學生，向就讀學校申請。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://newboe.chc.edu.tw/posts_show/85188",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "label": "報名截止",
+          "title": "彰化縣國中七年級資優跳級鑑定家長送件",
+          "detail": "09:00–12:00 到就讀學校送初審資料。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "label": "發布",
+      "area": "彰化縣",
+      "publisher": "彰化縣政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度資優提早入學鑑定",
+      "summary": "法定代理人、實際照顧者或幼兒園可為符合條件的幼兒到彰化縣資優中心提出申請。初次送件須含觀察資料及社會適應量表。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://newboe.chc.edu.tw/posts_show/85191",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "label": "開始申請",
+          "title": "彰化縣資優提早入學鑑定開始收件",
+          "detail": "每日 09:00–12:00、13:00–16:00，向彰化縣資優中心現場送件。"
+        },
+        {
+          "date": "2027-02-02",
+          "label": "申請截止",
+          "title": "彰化縣資優提早入學鑑定申請截止",
+          "detail": "16:00 截止。請事前向資優中心索取社會適應量表並備齊簡章表件。"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "label": "發布",
       "area": "基隆市",
@@ -115,13 +303,19 @@
       "date": "2026-12-11",
       "label": "發布",
       "area": "新北市",
-      "publisher": "新北市政府教育局／三重區公所轉知",
+      "publisher": "新北市政府教育局／新北市資優教育資源中心",
       "topic": "特教鑑定",
       "title": "116 學年度未足齡兒童資優提早入學",
-      "summary": "符合資格的幼兒向戶籍行政區承辦國小報名。初選評量費 800 元，可依規定申請費用減免與特殊評量服務。",
+      "summary": "符合資格的幼兒向戶籍行政區承辦國小報名。初選評量費 800 元，可依規定申請費用減免與特殊評量服務。1/15 18:30 有可自行觀看的公開線上說明。",
       "resourceId": "county-special-education-assessment",
-      "url": "https://www.sanchong.ntpc.gov.tw/home.jsp?id=45f19ec62af5557f&act=be4f48068b2b0031&dataserno=7d59c29b2a93791dad616db60c9cc434",
+      "url": "https://gifted.ntpc.edu.tw/outer/news/425",
       "dates": [
+        {
+          "date": "2027-01-15",
+          "label": "說明會",
+          "title": "新北市資優提早入學公開說明影片首播",
+          "detail": "18:30 於新北市資優中心 YouTube 頻道首播，家長可直接觀看。"
+        },
         {
           "date": "2027-02-15",
           "label": "開始報名",
@@ -12349,12 +12543,12 @@
         {
           "heading": "北部",
           "paragraphs": [
-            "<span class=\"county-entry\"><strong class=\"county-name\">基隆市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度學前及小一新生鑑定於 2026/12/7–2027/1/4 受理，例假日除外，8:00–16:00。設籍基隆、有身心障礙或疑似有身心障礙的適齡幼兒，可請本市現就讀園校或未來學區學校協助，也可向中正國小內特教專業服務中心報名。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>與學前新生同一期間收件。家長先備簽名的報名表、全戶戶口名簿正本與影本，其他診斷或評估文件依計畫檢核。115 學年度已暫緩入學者也可報名。家長說明會為 2026/12/5 10:00–12:00，在深澳國小。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>孩子已在園，請園方走「學前暨期初鑑定」的轉介，拿幼兒在園觀察及已試的調整給承辦。國中或市立高中已在學的孩子，請校方走期中轉介作業。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三要走適性安置，可請原國中特教承辦核對通報網資格與志願，市府將這一類鑑定納入國中及市立高中期中轉介計畫。</span></span><span class=\"county-links\"><a href=\"https://badps.kl.edu.tw/%E5%AE%B6%E9%95%B7%E5%B0%88%E5%8D%80/%E5%9F%BA%E9%9A%86%E5%B8%82%E3%80%8C116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8%E5%8F%8A%E5%AD%B8%E5%89%8D%E9%9A%8E%E6%AE%B5%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E6%96%B0%E7%94%9F%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D\" target=\"_blank\" rel=\"noopener noreferrer\">基隆市 116 學年度新生鑑定計畫與表件</a> · <a href=\"https://kse.kl.edu.tw/537\" target=\"_blank\" rel=\"noopener noreferrer\">新生家長說明會和流程</a> · <a href=\"https://kse.kl.edu.tw/459\" target=\"_blank\" rel=\"noopener noreferrer\">學前及期初表件</a> · <a href=\"https://kse.kl.edu.tw/449\" target=\"_blank\" rel=\"noopener noreferrer\">期中鑑定及適性安置</a> · <a href=\"tel:0224255551\">學前諮詢 02-24255551</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">基隆市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度學前及小一新生鑑定於 2026/12/7–2027/1/4 受理，例假日除外，8:00–16:00。設籍基隆、有身心障礙或疑似有身心障礙的適齡幼兒，可請本市現就讀園校或未來學區學校協助，也可向中正國小內特教專業服務中心報名。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>與學前新生同一期間收件。家長先備簽名的報名表、全戶戶口名簿正本與影本，其他診斷或評估文件依計畫檢核。115 學年度已暫緩入學者也可報名。家長說明會為 2026/12/5 10:00–12:00，在深澳國小。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>孩子已在園，請園方走「學前暨期初鑑定」的轉介，拿幼兒在園觀察及已試的調整給承辦。國中或市立高中已在學的孩子，請校方走期中轉介作業。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三要走適性安置，可請原國中特教承辦核對通報網資格與志願，市府將這一類鑑定納入國中及市立高中期中轉介計畫。</span></span><span class=\"county-benefit\"><strong>資優提早入學</strong><span>2026/12/1–14 平日 09:00–16:00，由法定代理人或實際照顧者到中和國小輔導室現場申請。適用 2021/9/2–2022/9/1 出生、與至少一位法定代理人或實際照顧者共同設籍基隆、具資優特質且社會適應符合簡章的幼兒。備全戶戶口名簿正影本、近三個月兩吋照片兩張、家長版檢核表及貼足 35 元郵資的回郵信封。教師版由幼兒園彌封送件，未入園改附切結書。檢核表工本費 30 元，初選費 1,000 元，持區公所低收或中低收證明可免初選費。</span></span><span class=\"county-benefit\"><strong>國小一般智能資優</strong><span>115 學年度在基隆公私立國小讀二或四年級、具資優特質且經家長或教師推薦者，於 2026/12/14 16:00 前用市府系統報名。填申請表、上傳兩吋證件照、請推薦人按系統通知填表，有特殊評量需求附證明及申請表。初選 1,000 元，符合低收或中低收資格可免繳。送出後依系統指示繳費，再到「我的申請」查審核狀態。</span></span><span class=\"county-benefit\"><strong>國中資優</strong><span>數理、英語、創造力能力評量初選至 2026/12/14，家長在線上填表、上傳戶籍或在學等身分證明及照片，請推薦人回填檢核表，需特殊考場服務者加附申請表與證明。初選費 1,000 元，低收或中低收可依簡章免繳。適用有該類特質、設籍基隆或就讀基隆國小的 115 學年度應屆畢業生，以及符合居所及學齡條件的僑生。國中校本另適用 115 學年度就讀基隆未設該類資優資源班學校的七年級學生，依校內初選或書面審查資格申請。書面審查於 2027/2/22–23 到市資優中心送件並完成繳費，費用 1,000 元，低收或中低收依簡章免繳。</span></span><span class=\"county-links\"><a href=\"https://badps.kl.edu.tw/%E5%AE%B6%E9%95%B7%E5%B0%88%E5%8D%80/%E5%9F%BA%E9%9A%86%E5%B8%82%E3%80%8C116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8%E5%8F%8A%E5%AD%B8%E5%89%8D%E9%9A%8E%E6%AE%B5%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E6%96%B0%E7%94%9F%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%E3%80%8D\" target=\"_blank\" rel=\"noopener noreferrer\">基隆市 116 學年度新生鑑定計畫與表件</a> · <a href=\"https://kse.kl.edu.tw/537\" target=\"_blank\" rel=\"noopener noreferrer\">新生家長說明會和流程</a> · <a href=\"https://kse.kl.edu.tw/459\" target=\"_blank\" rel=\"noopener noreferrer\">學前及期初表件</a> · <a href=\"https://kse.kl.edu.tw/449\" target=\"_blank\" rel=\"noopener noreferrer\">期中鑑定及適性安置</a> · <a href=\"tel:0224255551\">學前諮詢 02-24255551</a> · <a href=\"https://www.klcg.gov.tw/tw/education/3473-324774.html\" target=\"_blank\" rel=\"noopener noreferrer\">基隆提早入學及國小資優簡章</a> · <a href=\"https://www.klcg.gov.tw/tw/education/3473-324775.html\" target=\"_blank\" rel=\"noopener noreferrer\">基隆國中資優各類簡章</a> · <a href=\"https://klgti.kl.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">基隆資優鑑定申請系統</a> · <a href=\"https://klgti.kl.edu.tw/Home/AnnDetail/27\" target=\"_blank\" rel=\"noopener noreferrer\">基隆繳費與資格審查說明</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺北市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度於 2026/12/28–2027/1/6 以限時掛號寄到南區特教資源中心（文山區秀明路一段 169 號 3 樓），以郵戳為準。對象為 2021/9/2–2025/9/1 出生、有身心障礙或發展遲緩的幼兒，須符合簡章的設籍、居住或例外條件。按檢核表備報名表、同意書、戶籍資料、居住聲明、回郵信封及一項有效佐證。市府預計 12/23 公布各園缺額。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>116 學年度於 2026/11/30–12/11 平日 9:00–16:00，原則到戶籍地學區國小報名。備報名表、戶籍與簡章列的佐證；隨父母就讀者依簡章向父母任職學校報名。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>在讀國小的孩子，下學期校內申請至 2027/1/8。家長到國小輔導室簽申請及意願書，導師提供介入紀錄；有自閉症診斷可附。已具資格而快到期，可請學校用個別化教育計畫和輔導資料辦重新評估。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六先問原校輔導室是否需在入國中前重新鑑定，並談資源班或集中式特教班。國三若考慮市辦十二年就學安置，請原國中核對市辦簡章資格。</span></span><span class=\"county-benefit\"><strong>國中學術性向資優鑑定</strong><span>2027/2/25 09:00 至 3/10 16:00，用學生單一身分驗證帳號登入第二代國中校務行政系統，在「學生線上／資賦優異報名」填表。限 115 學年度就讀北市國中七年級、校內未設所報類別資優資源班的學生。國文、英語、數理擇一類，須符合附件 1 書審條件，或上學期對應科目定期評量平均達全年級 PR97（數理可採數學或生物）。填妥報名表及觀察推薦表，按檢核表備齊佐證。團體獲獎申請書審者另附共同作者同意書。需要特殊應考服務可附附件 6 及證明。列印後由學生及法定代理人簽章，交回就讀國中特教組才完成。計畫未列報名費金額。</span></span><span class=\"county-links\"><a href=\"https://www.gov.taipei/News_Content.aspx?n=B1167F83E1FE0CD9&amp;s=F13755BE9523893A&amp;sms=9D72E82EC16F3E64\" target=\"_blank\" rel=\"noopener noreferrer\">臺北市 116 學年度學前入園簡章與表件</a> · <a href=\"https://www.doe.gov.taipei/News_Content.aspx?n=D7A845296605A830&amp;s=B24A283601F18E52&amp;sms=69B4E6B26379EE4E\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一簡章</a> · <a href=\"https://www.doe.gov.taipei/News_Content.aspx?n=D7A845296605A830&amp;s=0A30AFBB33F1D92F&amp;sms=69B4E6B26379EE4E\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度國小在校鑑定</a> · <a href=\"https://www.doe.gov.taipei/News_Content.aspx?n=D7A845296605A830&amp;s=E1FE99CC4CFAF965&amp;sms=69B4E6B26379EE4E\" target=\"_blank\" rel=\"noopener noreferrer\">入國中鑑定與安置原則</a> · <a href=\"tel:0286615183\">學前諮詢 02-86615183 轉 706、713 或 721</a> · <a href=\"https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&amp;sms=78D644F2755ACCAA&amp;s=3F031419F632164D\" target=\"_blank\" rel=\"noopener noreferrer\">臺北市國中學術性向資優鑑定公告</a> · <a href=\"https://www.dcsh.tp.edu.tw/wp-content/uploads/doc/dcsh156/%E5%8C%97%E5%B8%82116%E5%9C%8B%E4%B8%AD%E5%AD%B8%E8%A1%93%E6%80%A7%E5%90%91%E8%B3%87%E5%84%AA%E5%AD%B8%E7%94%9F%E5%8F%83%E8%88%87%E7%89%B9%E6%95%99%E6%96%B9%E6%A1%88%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E8%A8%88%E7%95%AB.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">教育局鑑定計畫及報名表件</a> · <a href=\"https://school.tp.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">臺北市線上報名</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">新北市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園於 2026/12/1–12/15 由家長線上報名。對象為 2021/9/2–2025/9/1 出生的身心障礙、發展遲緩或有特教需求幼兒，戶籍及例外資格依簡章。備好幼兒戶口名簿電子檔、依身分須上傳的證明，以及可收簡訊與電子郵件的聯絡資訊。12/8–15 可自行到幼兒教育資源網觀看操作影片。系統會以簡訊或電子郵件通知檢核結果。簡章請家長於 12/16–17 自行登入查看，須補件者務必在 12/18 16:00 前上傳資料並重新送審。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>116 學年度小一鑑定或暫緩入學於 2026/12/1–12/15 學校上班時間收件，請將紙本交戶籍地學區國小輔導處或特教承辦。自由學區擇一校送件。適用設籍且於 116 學年度屆齡入學者，原則備有效身障證明或鑑輔會確認資格。若無上述證明，但有明確診斷的聯評報告且學習適應有顯著困難，可請學校評估是否受理。暫緩入學另備申請表和安置計畫。如打算在暫緩期間就讀市內公立或非營利幼兒園，須在同一期限內申請，逾期無法參與學前分發。學前入小一申請在家教育者，由學校於 2027/1/8 前先以電子郵件送資料。入小一一般個案於 2027/4/1–4/19 書面審議；如對初審有疑義，請聯絡學校於 4/26 15:00 前在鑑定模組填寫申復。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>116 年第 1 梯，國教階段家長可先向就讀學校申請，由學校於 2026/12/1–2027/1/15 線上提報與派案。家長先交意願書與手上資料，詢問校內收件日。重鑑時若學校評估已無特教需求、家長亦同意研判不符身分，採免派案書審者由學校上傳會議紀錄並送審，免送紙本。 若原鑑定文號屬外縣市，請向就讀學校確認重鑑安排，由校方使用 116 年度外縣市文號適用表件。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>115 學年度小六確認生已辦重新鑑定。想升國中時改安置，先在小六上學期期末個別化教育計畫會議表達意願。需另送的案子由國小於 2026/12/30–12/31 送件。這個時段適用於由普通班改安置集中式特教班或特教學校、申請在家教育或延長修業的案件。本市戶籍按計畫送學區國中；外縣市戶籍由國小送第一特殊教育資源中心。</span></span><span class=\"county-benefit\"><strong>國三升高中職</strong><span>116 學年度有一般類科與服務群科，學生只能擇一。應屆生先請原國中核對高中階段的鑑輔會證明與報名資格。自閉症學生若想選服務群科，須符合該簡章的障別條件，例如經鑑輔會安置就讀本市國中集中式特教班，或經指定工作小組審查通過。家長按簡章簽妥表件後交原國中，由國中協助報名。國中受理及網路報名的期間為服務群科 2027/2/15–2/18、一般類科 2027/5/17–5/21。一般類科簡章載明 2026/12/30 前在市特教資訊網及適性安置網公開缺額，實際上架時間以網站為準。</span></span><span class=\"county-benefit\"><strong>高中職適性安置家長說明會</strong><span>國九學生及家長優先。三場均為 8:50–12:40，免費，由家長自行填表。一般類科為 12/12 線上及 12/19 光復高中實體，服務群科為 12/13 光復高中與線上同步。</span></span><span class=\"county-benefit\"><strong>資優提早入小一</strong><span>初選於 2027/2/15–2/16 每天 9:00–12:00、13:00–16:00，向孩子戶籍行政區的承辦國小送件。對象為 2021/9/2–2022/9/1 出生、具資優特質且符合新北設籍及共同設籍條件的本國籍幼兒，完整條件見計畫。帶所有法定代理人或監護人簽名的申請表及戶籍資料正影本。初選費 800 元，資格減免依計畫。符合規定、需調整評量方式者可在初選報名時附證明申請特殊評量服務。</span></span><span class=\"county-links\"><a href=\"https://sec.ntpc.edu.tw/p/405-1004-13649,c947.php\" target=\"_blank\" rel=\"noopener noreferrer\">小六升國中送件對象與窗口</a> · <a href=\"https://kidedu.ntpc.edu.tw/p/404-1000-14475.php\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園</a> · <a href=\"https://www.tcps.ntpc.edu.tw/p/406-1000-8703,r55.php\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一與暫緩入學</a> · <a href=\"https://sec.ntpc.edu.tw/p/405-1004-13960%2Cc947.php\" target=\"_blank\" rel=\"noopener noreferrer\">新北市 116 年第 1 梯勘誤及小六轉銜</a> · <a href=\"https://sec.ntpc.edu.tw/p/412-1004-948.php\" target=\"_blank\" rel=\"noopener noreferrer\">新北市資格重審與外縣市文號表件</a> · <a href=\"tel:0289432041\">學前諮詢 02-89432041</a> · <a href=\"https://skid.ntpc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">新北市優先入園報名及補件系統</a> · <a href=\"https://sec.ntpc.edu.tw/p/404-1004-13757.php\" target=\"_blank\" rel=\"noopener noreferrer\">市特教資訊網小一與暫緩入學說明</a> · <a href=\"https://www.sdjh.ntpc.edu.tw/p/406-1000-7757,r91.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">新北市高中職適性安置兩類簡章</a> · <a href=\"https://seapc.ntpc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">新北市適性安置缺額查詢</a> · <a href=\"https://sec.ntpc.edu.tw/p/404-1004-13952.php\" target=\"_blank\" rel=\"noopener noreferrer\">新北市適性安置說明會實施計畫</a> · <a href=\"https://forms.gle/m5E2qsXgHUKLqKi76\" target=\"_blank\" rel=\"noopener noreferrer\">新北市適性安置說明會家長報名表</a> · <a href=\"https://www.sanchong.ntpc.gov.tw/home.jsp?id=45f19ec62af5557f&amp;act=be4f48068b2b0031&amp;dataserno=7d59c29b2a93791dad616db60c9cc434\" target=\"_blank\" rel=\"noopener noreferrer\">新北市提早入學計畫、申請表及承辦學校</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新北市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園於 2026/12/1–12/15 由家長線上報名。對象為 2021/9/2–2025/9/1 出生的身心障礙、發展遲緩或有特教需求幼兒，戶籍及例外資格依簡章。備好幼兒戶口名簿電子檔、依身分須上傳的證明，以及可收簡訊與電子郵件的聯絡資訊。12/8–15 可自行到幼兒教育資源網觀看操作影片。系統會以簡訊或電子郵件通知檢核結果。簡章請家長於 12/16–17 自行登入查看，須補件者務必在 12/18 16:00 前上傳資料並重新送審。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>116 學年度小一鑑定或暫緩入學於 2026/12/1–12/15 學校上班時間收件，請將紙本交戶籍地學區國小輔導處或特教承辦。自由學區擇一校送件。適用設籍且於 116 學年度屆齡入學者，原則備有效身障證明或鑑輔會確認資格。若無上述證明，但有明確診斷的聯評報告且學習適應有顯著困難，可請學校評估是否受理。暫緩入學另備申請表和安置計畫。如打算在暫緩期間就讀市內公立或非營利幼兒園，須在同一期限內申請，逾期無法參與學前分發。學前入小一申請在家教育者，由學校於 2027/1/8 前先以電子郵件送資料。入小一一般個案於 2027/4/1–4/19 書面審議；如對初審有疑義，請聯絡學校於 4/26 15:00 前在鑑定模組填寫申復。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>116 年第 1 梯，國教階段家長可先向就讀學校申請，由學校於 2026/12/1–2027/1/15 線上提報與派案。家長先交意願書與手上資料，詢問校內收件日。重鑑時若學校評估已無特教需求、家長亦同意研判不符身分，採免派案書審者由學校上傳會議紀錄並送審，免送紙本。 若原鑑定文號屬外縣市，請向就讀學校確認重鑑安排，由校方使用 116 年度外縣市文號適用表件。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>115 學年度小六確認生已辦重新鑑定。想升國中時改安置，先在小六上學期期末個別化教育計畫會議表達意願。需另送的案子由國小於 2026/12/30–12/31 送件。這個時段適用於由普通班改安置集中式特教班或特教學校、申請在家教育或延長修業的案件。本市戶籍按計畫送學區國中；外縣市戶籍由國小送第一特殊教育資源中心。</span></span><span class=\"county-benefit\"><strong>國三升高中職</strong><span>116 學年度有一般類科與服務群科，學生只能擇一。應屆生先請原國中核對高中階段的鑑輔會證明與報名資格。自閉症學生若想選服務群科，須符合該簡章的障別條件，例如經鑑輔會安置就讀本市國中集中式特教班，或經指定工作小組審查通過。家長按簡章簽妥表件後交原國中，由國中協助報名。國中受理及網路報名的期間為服務群科 2027/2/15–2/18、一般類科 2027/5/17–5/21。一般類科簡章載明 2026/12/30 前在市特教資訊網及適性安置網公開缺額，實際上架時間以網站為準。</span></span><span class=\"county-benefit\"><strong>高中職適性安置家長說明會</strong><span>國九學生及家長優先。三場均為 8:50–12:40，免費，由家長自行填表。一般類科為 12/12 線上及 12/19 光復高中實體，服務群科為 12/13 光復高中與線上同步。</span></span><span class=\"county-benefit\"><strong>資優提早入小一</strong><span>2027/1/15 18:30 可直接觀看公開說明影片。初選於 2027/2/15–2/16 每天 9:00–12:00、13:00–16:00，向孩子戶籍行政區的承辦國小送件。對象為 2021/9/2–2022/9/1 出生、具資優特質且符合新北設籍及共同設籍條件的本國籍幼兒，完整條件見計畫。帶所有法定代理人或監護人簽名的申請表及戶籍資料正影本。初選費 800 元，資格減免依計畫。符合規定、需調整評量方式者可在初選報名時附證明申請特殊評量服務。</span></span><span class=\"county-links\"><a href=\"https://sec.ntpc.edu.tw/p/405-1004-13649,c947.php\" target=\"_blank\" rel=\"noopener noreferrer\">小六升國中送件對象與窗口</a> · <a href=\"https://kidedu.ntpc.edu.tw/p/404-1000-14475.php\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園</a> · <a href=\"https://www.tcps.ntpc.edu.tw/p/406-1000-8703,r55.php\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一與暫緩入學</a> · <a href=\"https://sec.ntpc.edu.tw/p/405-1004-13960%2Cc947.php\" target=\"_blank\" rel=\"noopener noreferrer\">新北市 116 年第 1 梯勘誤及小六轉銜</a> · <a href=\"https://sec.ntpc.edu.tw/p/412-1004-948.php\" target=\"_blank\" rel=\"noopener noreferrer\">新北市資格重審與外縣市文號表件</a> · <a href=\"tel:0289432041\">學前諮詢 02-89432041</a> · <a href=\"https://skid.ntpc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">新北市優先入園報名及補件系統</a> · <a href=\"https://sec.ntpc.edu.tw/p/404-1004-13757.php\" target=\"_blank\" rel=\"noopener noreferrer\">市特教資訊網小一與暫緩入學說明</a> · <a href=\"https://www.sdjh.ntpc.edu.tw/p/406-1000-7757,r91.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">新北市高中職適性安置兩類簡章</a> · <a href=\"https://seapc.ntpc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">新北市適性安置缺額查詢</a> · <a href=\"https://sec.ntpc.edu.tw/p/404-1004-13952.php\" target=\"_blank\" rel=\"noopener noreferrer\">新北市適性安置說明會實施計畫</a> · <a href=\"https://forms.gle/m5E2qsXgHUKLqKi76\" target=\"_blank\" rel=\"noopener noreferrer\">新北市適性安置說明會家長報名表</a> · <a href=\"https://gifted.ntpc.edu.tw/outer/news/425\" target=\"_blank\" rel=\"noopener noreferrer\">新北市提早入學計畫、申請表及承辦學校</a> · <a href=\"https://www.youtube.com/@%E6%96%B0%E5%8C%97%E5%B8%82%E8%B3%87%E5%84%AA%E4%B8%AD%E5%BF%83\" target=\"_blank\" rel=\"noopener noreferrer\">新北市資優中心公開說明頻道</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">桃園市</strong><span class=\"county-benefit\"><strong>入園</strong><span>115-2 梯次受理未入園幼兒申請 116 學年度公立或非營利幼兒園優先入園。家長可於 2026/11/23–12/4 用特教智慧系統申請，或備表到東門國小內鑑定中心。12/4 線上截止時間有兩種官方標示（表件公告 16:00、系統時程 23:59），請以 16:00 前完成為宜；若要稍晚送件或確認紙本收件時間，請先問中心。已送件家庭收到鑑定安置會議後的通知書，須依通知期限回覆。未依限回覆視為同意安置結果。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>依國小工作計畫，小一跨階段作業分已有學前特教身分與新申請。已在園先把家長意願交園方；未入園先拿鑑定申請表和手上的佐證向學區國小提報。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>國小鑑定按班級與提報類別安排。系統有學校送件時程。115 學年度國小第一次鑑定評估，市特教資源中心於 2026/12/24 前將初步安置結果寄給學校及法定代理人或實際照顧者。提報學校須於 12/31 前將回條送回中心；家長收到通知後，請向學校確認回覆日期。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六升國中用國中階段 6–9 年級計畫，請原國小在轉銜時一併交家長意願、原鑑定結果和在校支持資料。國三有適性安置需求，先請原國中核對通報網資格，應屆生須於 2026/12/31 前登錄確認。2027/1/4–1/18 由本市國中協助志願試探，外縣市跨區報名免填。1/21–2/18 由國中辦理網報。選高級中等學校簡章者，先與國中安排職涯性向及興趣測驗，報表附入生涯轉銜建議表。6/1 公布結果，特殊教育學校及集中式特教班於 6/8–6/15 報到，高級中等學校簡章的報到期為 7/7–7/8。</span></span><span class=\"county-links\"><a href=\"https://tyshse.special.tyc.edu.tw/index1-2.asp\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市高中職適性安置日程</a> · <a href=\"https://tyshse.special.tyc.edu.tw/index3-1.asp\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市三類適性安置簡章</a> · <a href=\"https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17528/115-2%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92%E7%94%B3%E8%AB%8B%E8%A1%A8%28%E6%9C%AA%E5%85%A5%E5%9C%92%29.docx\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市 115-2 未入園申請表</a> · <a href=\"https://interspec.tyc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市表件公告</a> · <a href=\"https://interspec.tyc.edu.tw/OuterPreschoolEdu/WorkSchedule\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市學前鑑定時程</a> · <a href=\"https://tates.tyc.edu.tw/var/file/2/1002/img/415264549.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度國小計畫與 116 新生作業</a> · <a href=\"https://schoolweb2.tyc.edu.tw/~hfps_www/modules/school/index.php?content_id=177&amp;department_id=5&amp;page_id=35&amp;type=news\" target=\"_blank\" rel=\"noopener noreferrer\">國中鑑定計畫</a> · <a href=\"https://highschool.special.tyc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">高中職適性安置與轉銜</a> · <a href=\"https://interspec.tyc.edu.tw/OuterToddlers/Apple\" target=\"_blank\" rel=\"noopener noreferrer\">桃園市家長線上申請</a> · <a href=\"tel:033322101\">學前諮詢 (03)3322101 轉 7589</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">新竹市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入公幼日期尚未查到。孩子已就讀幼兒園，可請園方填學前鑑定申請表和轉介表，先走在園鑑定。還未入園，先向市特教資源中心確認優先入園收件。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>116 學年度 2026/11/30–12/4 每天 9:00–16:00，到戶籍地學區國小輔導處報名。帶申請表、戶籍資料及符合簡章的證明正副本。第一類身障證明或聯評報告若在 2025/11/30 之後核發，另附心理衡鑑報告。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>初次請就讀學校特教承辦拿「疑似特殊教育需求」申請表；原有資格需重評用「身障學生重新評估」表。115 年第 2 次已由各校送件，安置結果預計 2026/12/11 前寄發。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>市府轉銜期程列小六由國小在 9 月提報，9–10 月邀家長開轉銜會議，12 月通知安置結果。想談下階段的支持，可把現在的個別化教育計畫及有用的調整交給原校。</span></span><span class=\"county-links\"><a href=\"https://special.hc.edu.tw/Outer/Index\" target=\"_blank\" rel=\"noopener noreferrer\">新竹市特教資源中心公告</a> · <a href=\"https://elem.nehs.hc.edu.tw/xoops2/modules/tadnews/index.php?nsn=2669\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一簡章與申請表</a> · <a href=\"https://special.hc.edu.tw/AYFiles/115/Support/639/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AD%B8%E5%89%8D%E7%89%B9%E6%95%99%E9%91%91%E5%AE%9A%E7%94%B3%E8%AB%8B%E8%A1%A811302%E6%9B%B4%E6%96%B0.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">在園學前鑑定申請表</a> · <a href=\"https://special.hc.edu.tw/Outer/Arrange\" target=\"_blank\" rel=\"noopener noreferrer\">在校初次與重評表件</a> · <a href=\"https://special.hc.edu.tw/AYFiles/115/Support/580/%E5%90%84%E6%95%99%E8%82%B2%E9%9A%8E%E6%AE%B5%E8%BD%89%E9%8A%9C%E5%B7%A5%E4%BD%9C%E6%9C%9F%E7%A8%8B.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">國小升國中等轉銜期程</a> · <a href=\"https://special.hc.edu.tw/AYFiles/115/Support/807/115%E5%B9%B4%E7%AC%AC2%E6%AC%A1%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E8%AA%AA%E6%98%8E%E6%9C%83(%E8%AC%9B%E7%BE%A9)%E5%85%AC%E5%91%8A.pptx\" target=\"_blank\" rel=\"noopener noreferrer\">115 年第 2 次在校鑑定時程</a> · <a href=\"tel:035427974\">學前諮詢 03-5427974</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">新竹縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>未入園要申請 116 學年度公幼優先安置，由家長於 2026/12/8–12/9 8:30–15:30 到山崎國小內特教資源中心送件。已在園辦理本梯學前鑑定，由園方於 12/7、12/8 每天 08:30–15:30 親送特教資源中心。填志願前可查縣特教資源中心 12/8 更新的公告。二歲專班、三歲以上公幼及非營利、公共化幼兒園，以及學前與國小集中式特教班分表列示，都是預估缺額。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>未入幼兒園、116 學年度將升小一，也由家長在 2026/12/8–12/9 到山崎國小送件，帶家長意願書和申請表及附件。已在園孩子則由園方接續幼小轉銜。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>國小以上分有鑑評、無鑑評等提報方式。115 學年度第 2 次國小以上初步結果於 2026/11/30 公告，已申請可請學校告知初判及陳述意見流程。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>升國中前請原校拿縣府各教育階段工作期程，核對資格效期、原班型是否續接或需改安置。國三欲走適性安置，請原國中先核對通報網確認身分。</span></span><span class=\"county-links\"><a href=\"https://serc.hcc.edu.tw/p/406-1145-569072,r11.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心各班型預估缺額</a> · <a href=\"https://ebdc.hcc.edu.tw/api/file/01a0cd7f-66ed-7c04-97cc-666873fa8a22/display#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">學前與未入園小一新生時程</a> · <a href=\"https://boe.hcc.edu.tw/contents-page?code=ANNOUNCEMENT&amp;id=50621e4d-843c-4715-b597-e14c409c060f&amp;pageName=ContentsPage\" target=\"_blank\" rel=\"noopener noreferrer\">縣教育局各教育階段鑑定期程</a> · <a href=\"tel:035518101\">學前諮詢 03-5518101 轉 2833</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">新竹縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>未入園要申請 116 學年度公幼優先安置，由家長於 2026/12/8–12/9 8:30–15:30 到山崎國小內特教資源中心送件。已在園辦理本梯學前鑑定，由園方於 12/7、12/8 每天 08:30–15:30 親送特教資源中心。填志願前可查縣特教資源中心 12/8 更新的公告。二歲專班、三歲以上公幼及非營利、公共化幼兒園，以及學前與國小集中式特教班分表列示，都是預估缺額。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>未入幼兒園、116 學年度將升小一，也由家長在 2026/12/8–12/9 到山崎國小送件，帶家長意願書和申請表及附件。已在園孩子則由園方接續幼小轉銜。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>國小以上分有鑑評、無鑑評等提報方式。115 學年度第 2 次國小以上初步結果於 2026/11/30 公告，已申請可請學校告知初判及陳述意見流程。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>升國中前請原校拿縣府各教育階段工作期程，核對資格效期、原班型是否續接或需改安置。國三欲走適性安置，請原國中先核對通報網確認身分。</span></span><span class=\"county-benefit\"><strong>國中學術性向資優</strong><span>115 學年度設籍或在新竹縣公私立國小讀六年級，或在仁愛、博愛及自強等簡章所列尚有資優班餘額的學校讀七年級，並具資優潛能的學生，可擇數理或語文。縣教育局公告 2026/12/16 09:00 至 12/25 12:00 線上申請。上傳證件照、學習特質檢核表，縣籍外校生另附戶籍資料，書審加附成就證明。需求身分、費用減免與試場調整在報名時勾選並附佐證。審核通過後依通知於 2027/1/12 15:00 前完成 1,300 元繳費或費用減免。</span></span><span class=\"county-benefit\"><strong>國小一般智能資優</strong><span>縣府公開草案預定 2027/2/12–16 線上申請，2/16 16:00 截止。適用符合設籍或在學條件的二年級學生，並須觀察推薦、接受校內審查。上傳證件照、特質檢核表及適用的戶籍或身分佐證。需費用減免或考場調整者，於線上填報並上傳證明。草案初選費為 1,200 元，審核通過後依通知辦理。2026/12/9–25 是測試期，測試資料會清除。</span></span><span class=\"county-links\"><a href=\"https://serc.hcc.edu.tw/p/406-1145-569072,r11.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心各班型預估缺額</a> · <a href=\"https://ebdc.hcc.edu.tw/api/file/01a0cd7f-66ed-7c04-97cc-666873fa8a22/display#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">學前與未入園小一新生時程</a> · <a href=\"https://boe.hcc.edu.tw/contents-page?code=ANNOUNCEMENT&amp;id=50621e4d-843c-4715-b597-e14c409c060f&amp;pageName=ContentsPage\" target=\"_blank\" rel=\"noopener noreferrer\">縣教育局各教育階段鑑定期程</a> · <a href=\"tel:035518101\">學前諮詢 03-5518101 轉 2833</a> · <a href=\"https://paes.hcc.edu.tw/p/406-1045-569949,r2696.php\" target=\"_blank\" rel=\"noopener noreferrer\">新竹縣國中資優簡章及檢核表</a> · <a href=\"https://hccgifted.edugov.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">國中線上報名</a> · <a href=\"https://hfes.hcc.edu.tw/p/406-1080-569932,r4.php\" target=\"_blank\" rel=\"noopener noreferrer\">新竹縣國小資優簡章草案</a> · <a href=\"https://hccgifted-e.hcc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">國小線上報名</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">宜蘭縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園 2027/1/11–1/22 於縣特教資源中心收件，平日 8:00–12:00、13:00–16:00。家長說明會在 1/9，送件前可拿當年度的報名資料。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>就讀幼兒園先將評估資料和入學意願交園方，由園方辦幼小轉銜。需辦入小一轉銜的大班新案應在學前第一或第二梯先申請鑑定，再由園方最遲於 2027/1/29 送件辦理轉銜重新評估。已經縣鑑輔會鑑定、116 學年度屆齡入小一的身心障礙幼兒，暫緩入學另於 2027/1/4–1/29 受理。未入園者可向縣中心確認表件與送件方式。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>115 學年度學前在園幼兒的新案及符合條件的重新評估，由園方於第三梯 2027/1/18–2/12 向縣特教資源中心送件。需要辦理入小一轉銜的大班新案須依前述轉銜時程辦理。國小和國中第二梯由學校於 2027/1/8 前送件，適用初次鑑定、重新評估、疑似個案再鑑定、改安置或延長修業等案件。家長先向園校確認校內收件日。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六升國中可由原校召開轉銜會議，把既有服務及需要延續的調整寫入轉銜資料。需要改安置的家庭請先向原校表達班型意願，讓校方選對提報類別。</span></span><span class=\"county-links\"><a href=\"https://2blog.ilc.edu.tw/26151/2026/08/11/%E5%AE%A3%E5%B0%8E%E6%B5%B7%E5%A0%B1%E5%AE%9C%E8%98%AD%E7%B8%A3116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AD%B8%E5%89%8D%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92/\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園海報</a> · <a href=\"https://2blog.ilc.edu.tw/26151/2026/07/13/%E5%AE%9C%E8%98%AD%E7%B8%A3115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%90%84%E6%95%99%E8%82%B2%E9%9A%8E%E6%AE%B5%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%AD%B8%E7%94%9F%E5%8F%8A%E5%B9%BC%E5%85%92%E9%91%91/\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度各教育階段計畫</a> · <a href=\"https://2blog.ilc.edu.tw/26151/2026/06/02/%e5%ae%9c%e8%98%ad%e7%b8%a3115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%ad%b8%e5%89%8d%e6%95%99%e8%82%b2%e5%a4%a7%e7%8f%ad%e8%ba%ab%e5%bf%83%e9%9a%9c%e7%a4%99%e5%b9%bc%e5%85%92%e8%bd%89%e9%8a%9c%e9%87%8d/\" target=\"_blank\" rel=\"noopener noreferrer\">大班升小一重新評估表件</a> · <a href=\"tel:039312385\">學前諮詢 03-9312385 轉 210</a></span></span>"
           ]
         },
@@ -12363,7 +12557,7 @@
           "paragraphs": [
             "<span class=\"county-entry\"><strong class=\"county-name\">苗栗縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度於 2027/2/15–2/26 7:30–15:30 收件，親送或郵寄到福星國小內特教資源中心，郵寄以郵戳為準。先填附件 1 申請表及附件 2 訪視評估表，依計畫檢附佐證；如委託他人出席安置會議，再附附件 4。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>家長把鑑定同意書、安置意願書及戶籍影本交園方。116 學年度手冊將自閉症類的個別智力測驗結果列為必附，可用符合條件的心理衡鑑，或由縣鑑評人員施測。主要收件已於 2026/10/7 完成，尚未申請可向縣中心問後續受理。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>國小、國中第二學期由學校於 2026/12/21–12/25 線上新提報，2027/1/20 前依校內人員配置送審。縣立高中依國中時程；第二學期初次提報的國中八年級改依跨階段時程。家長先向輔導室交同意書和安置意願，學校整理普通班介入與校篩資料。原鑑定證明已過期，也是這項計畫列的提報對象。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六如升國中後想調整班型，先交本次鑑定結果和目前個別化教育計畫給原校談轉銜。國三想走適性安置，由原國中確認可選班型及通報網資格。</span></span><span class=\"county-links\"><a href=\"https://spc.mlc.edu.tw/?p=13241\" target=\"_blank\" rel=\"noopener noreferrer\">苗栗縣 116 學年度入園計畫與表件</a> · <a href=\"https://spc.mlc.edu.tw/2026/09/%e8%8b%97%e6%a0%97%e7%b8%a3116%e5%ad%b8%e5%b9%b4%e5%ba%a6%e5%ad%b8%e5%89%8d%e8%b7%a8%e9%9a%8e%e6%ae%b5%e8%bd%89%e9%8a%9c%e9%91%91%e5%ae%9a-%e5%85%a5%e5%9c%8b%e5%b0%8f%e9%91%91%e5%ae%9a%e5%ae%b6/\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度入國小家長手冊</a> · <a href=\"https://spc.mlc.edu.tw/2026/09/%e8%8b%97%e6%a0%97%e7%b8%a3115%e5%ad%b8%e5%b9%b4%e5%ba%a6%e8%ba%ab%e5%bf%83%e9%9a%9c%e7%a4%99%e9%91%91%e5%ae%9a%e5%ae%89%e7%bd%ae%e5%af%a6%e6%96%bd%e8%a8%88%e7%95%ab/\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度在校與跨階段提報</a> · <a href=\"tel:037558559\">學前諮詢 037-558559</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">臺中市</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度首梯已截止；餘額梯 2026/11/28–2027/1/8，平日 9:00–16:00。把紙本報名表交豐原國小內學前鑑定組，安置要等首梯後有餘額。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已具特教身分由園方送件，其他個案一般收件到 2026/11/27。之後新發現有需求的，仍可個別申請到 2027/5/14 前。填評估報名表、附戶籍資料，送豐原國小內學前鑑定組。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>在園如當期新發現需要特教，請園方分清楚「在園鑑定」和「優先入園」。國小以上找就讀學校輔導室，附原鑑定結果或已嘗試的支持紀錄，讓校方判斷重評或初評。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>需要升國中後延續或更換班型，可先在小六和原國小談需求及交接資料。國三想走市辦適性安置，用市教育局專區的當年度簡章，高級中等學校簡章列 2027/1/25–2/23 由原國中辦理網路報名，另於 2/24–2/25 送件審查。依高級中等學校簡章，須在 2026/12/31 前成為通報網確認個案。2027/1/4–1/20 由國中辦理志願試探。請在正式網報前由學校協助完成職涯性向及興趣測驗，把兩份結果報表附於生涯轉銜建議表。高級中等學校安置結果 5/31 公布，依安置學校指定時段於 7/8 中午前報到。集中式特教班與特殊教育學校另有簡章。</span></span><span class=\"county-links\"><a href=\"https://www.tc.edu.tw/cms-file/6b0e123b609ad50d7f0f86eb.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">教育局高級中等學校安置簡章</a> · <a href=\"https://spec.tc.edu.tw/page/39728b24-5716-47cf-b3b6-c62bfa1c6b5a/unit-doc-content?id=1132\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園報名</a> · <a href=\"https://cdn.www.taichung.gov.tw/3360649/post\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度小一及期後個案收件</a> · <a href=\"https://spec.tc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">在園與在校鑑定資訊</a> · <a href=\"tel:0422289111\">學前諮詢 04-22289111 轉 54612</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">彰化縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度公立或非營利幼兒園優先入園於 2026/12/14–2027/1/8 收件。法定代理人或實際照顧者可直接申請，也可請公立或非營利幼兒園代辦。對象為滿兩足歲至入小學前、有特殊教育需求且符合設籍或合法居留條件的幼兒。備第四類檢核表、申請表和最新戶口名簿或戶籍謄本影本，有相關評估、診斷或優先資格證明也請附上。親送或郵寄至特教資源中心學前特教組（彰化市泰和路二段 145 巷 1 號 5 樓），須在期限內送達。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>115 學年度大班升小一由幼兒園於 2026/12/1–12/10 在特教通報網提報。大班疑似新案由園方用第 4 次，備表 2-1 並加送表 2-2 辦入國小身分；已確認者走第 5 次、用表 2-2。家長簽申請表並提供最新戶籍資料，園方另依當梯公文送紙本。暫緩入學用第 3 次及表 3。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>自閉症屬國教階段「第二大類」。設籍彰化縣的高中以下在學學生，若已有新制身障證明、需要特教且從未經縣鑑輔會鑑定，下一梯由學校於 2027/1/18–1/22 線上提報，並於 1/22 前郵寄至縣特教資源中心 5 樓鑑定安置組。其他初次或重鑑對照第二大類各梯資格。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六升國中，即使鑑定有效期已跨到國中，縣府仍要求提報；這類學生由原國小交家長安置同意書與戶籍資料。有效期屆滿者則依跨階段重新鑑定準備。</span></span><span class=\"county-links\"><a href=\"https://rcse.chc.edu.tw/identification.php\" target=\"_blank\" rel=\"noopener noreferrer\">學前入園、大班與轉銜表件</a> · <a href=\"https://rcse.chc.edu.tw/files.php?file=ef414e9a8dde65d3bfe134b4790a5a5d\" target=\"_blank\" rel=\"noopener noreferrer\">彰化縣大班跨階段表 2-2</a> · <a href=\"https://rcse.chc.edu.tw/identification.php?cat=2\" target=\"_blank\" rel=\"noopener noreferrer\">國教第二大類流程</a> · <a href=\"https://rcse.chc.edu.tw/files.php?file=75b143e19ae05c3f6a64f5ae65553bbd\" target=\"_blank\" rel=\"noopener noreferrer\">各梯日期及適用對象</a> · <a href=\"tel:047273173\">學前諮詢 04-7273173 轉 531</a> · <a href=\"https://newboe.chc.edu.tw/upload/show_download/&amp;6&amp;23&amp;43&amp;589&amp;5484&amp;6366\" target=\"_blank\" rel=\"noopener noreferrer\">彰化縣教育處優先入園流程及第四類表件</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">彰化縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度公立或非營利幼兒園優先入園於 2026/12/14–2027/1/8 收件。法定代理人或實際照顧者可直接申請，也可請公立或非營利幼兒園代辦。對象為滿兩足歲至入小學前、有特殊教育需求且符合設籍或合法居留條件的幼兒。備第四類檢核表、申請表和最新戶口名簿或戶籍謄本影本，有相關評估、診斷或優先資格證明也請附上。親送或郵寄至特教資源中心學前特教組（彰化市泰和路二段 145 巷 1 號 5 樓），須在期限內送達。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>115 學年度大班升小一由幼兒園於 2026/12/1–12/10 在特教通報網提報。大班疑似新案由園方用第 4 次，備表 2-1 並加送表 2-2 辦入國小身分；已確認者走第 5 次、用表 2-2。家長簽申請表並提供最新戶籍資料，園方另依當梯公文送紙本。暫緩入學用第 3 次及表 3。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>自閉症屬國教階段「第二大類」。設籍彰化縣的高中以下在學學生，若已有新制身障證明、需要特教且從未經縣鑑輔會鑑定，下一梯由學校於 2027/1/18–1/22 線上提報，並於 1/22 前郵寄至縣特教資源中心 5 樓鑑定安置組。其他初次或重鑑對照第二大類各梯資格。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六升國中，即使鑑定有效期已跨到國中，縣府仍要求提報；這類學生由原國小交家長安置同意書與戶籍資料。有效期屆滿者則依跨階段重新鑑定準備。</span></span><span class=\"county-benefit\"><strong>資優提早入學</strong><span>2027/2/1–2 每天 09:00–12:00、13:00–16:00 到彰化縣資優中心（彰化市泰和路二段 145 巷 1 號 4 樓）送件。幼兒須設籍彰化、在 2021/9/2–2022/9/1 出生，並有至少半年的資優及社會適應觀察資料。由法定代理人、實際照顧者或幼兒園備申請表、觀察紀錄、入場證及照片、社會適應量表、戶口名簿影本與三個回郵信封。未入園者按簡章附切結書。初審通過後的初選費為 1,000 元，符合減免條件者附證明。</span></span><span class=\"county-benefit\"><strong>在校資優跳級</strong><span>國小三至五年級一般智能資優生及國中七年級資優生，須連續接受資優教育服務，並達到簡章所列同年級成績門檻（正 2.5 個標準差或 PR99）。法定代理人或實際照顧者於 2027/2/1 09:00–12:00 向就讀學校送申請表、成績及觀察推薦資料、入場證、照片與回郵信封。國小評量費 2,000 元，國中初選費 2,000 元，特殊考場服務及免繳資格依各簡章附證明。五年級跳級鑑定通過者若另報國中學術性向資優初選，依修正版於 4/12 持鑑定結果通知單向彰興國中或大同國中輔導室辦理。</span></span><span class=\"county-links\"><a href=\"https://rcse.chc.edu.tw/identification.php\" target=\"_blank\" rel=\"noopener noreferrer\">學前入園、大班與轉銜表件</a> · <a href=\"https://rcse.chc.edu.tw/files.php?file=ef414e9a8dde65d3bfe134b4790a5a5d\" target=\"_blank\" rel=\"noopener noreferrer\">彰化縣大班跨階段表 2-2</a> · <a href=\"https://rcse.chc.edu.tw/identification.php?cat=2\" target=\"_blank\" rel=\"noopener noreferrer\">國教第二大類流程</a> · <a href=\"https://rcse.chc.edu.tw/files.php?file=75b143e19ae05c3f6a64f5ae65553bbd\" target=\"_blank\" rel=\"noopener noreferrer\">各梯日期及適用對象</a> · <a href=\"tel:047273173\">學前諮詢 04-7273173 轉 531</a> · <a href=\"https://newboe.chc.edu.tw/upload/show_download/&amp;6&amp;23&amp;43&amp;589&amp;5484&amp;6366\" target=\"_blank\" rel=\"noopener noreferrer\">彰化縣教育處優先入園流程及第四類表件</a> · <a href=\"https://newboe.chc.edu.tw/posts_show/85191\" target=\"_blank\" rel=\"noopener noreferrer\">彰化資優提早入學簡章</a> · <a href=\"https://newboe.chc.edu.tw/posts_show/85187\" target=\"_blank\" rel=\"noopener noreferrer\">彰化國小資優跳級簡章</a> · <a href=\"https://newboe.chc.edu.tw/posts_show/85188\" target=\"_blank\" rel=\"noopener noreferrer\">彰化國中資優跳級簡章</a> · <a href=\"https://newboe.chc.edu.tw/posts_show/86164\" target=\"_blank\" rel=\"noopener noreferrer\">彰化五年級跳級簡章修正</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">南投縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園收件日尚未查到。孩子已在園可先請園方提供在園觀察並走學前鑑定；尚未入園可打縣特教資源中心詢問新生送件及紙本申請。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>大班升小一用專用鑑定安置申請表，園所另填「大班升小一特殊需求表」。家長把已有的證明和想入學的學區交給園方確認。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>請就讀學校先辨別孩子是初次鑑定、原資格到期，還是想變更安置。若已有資格，帶原鑑定結果和個別化教育計畫給特教承辦核對對應表件。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>若需國中改安置，先在原校開轉銜會議並留下家長意願。縣內巡迴輔導作業依跨階段轉銜名單及會議紀錄辦理，請原校確認資料已送接收學校。</span></span><span class=\"county-links\"><a href=\"https://www.ntct.edu.tw/p/404-1000-233.php\" target=\"_blank\" rel=\"noopener noreferrer\">南投縣學輔特教科</a> · <a href=\"https://spec.ntct.edu.tw/FileDownLoad/FileUpload/2025121914404261918.pdf#page=112\" target=\"_blank\" rel=\"noopener noreferrer\">大班升小一與在校提報表件</a> · <a href=\"tel:0492562609\">學前諮詢 049-2562609</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">雲林縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園日期尚未查到。已入園且滿兩歲有特教需求，請園方用幼兒園期中鑑定提報表；還未入園可向教育處特教科索取優先入園當期表件。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>115 學年度的大班轉小一由幼兒園申請。線上提報 2026/11/25–11/30，園方紙本送審 12/4。園所需交轉銜會議紀錄、個別化教育計畫、戶籍和現況評估。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>幼兒園 115 學年度下學期期中梯次，園方 2027/3/2–3/5 線上提報、3/12 送審。家長有醫療佐證可交園方，無則免附；國中小另用縣版鑑定手冊各類表件。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六要換班型，先在原校轉銜會議留下希望提供的服務及班型意願，請學校用縣版鑑定手冊辦跨階段。國三想走適性安置，由原校整理志願和轉銜紀錄。</span></span><span class=\"county-links\"><a href=\"https://serc.ylc.edu.tw/News.aspx?n=125612&amp;sms=58875\" target=\"_blank\" rel=\"noopener noreferrer\">幼兒園期中及大班跨階段日期、檢核表</a> · <a href=\"https://serc.ylc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度國中小鑑定手冊</a> · <a href=\"tel:055522462\">學前諮詢 05-5522462</a></span></span>"
           ]
@@ -12411,7 +12605,7 @@
         ],
         "countyJump": true
       },
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-13",
       "tags": [
         "特教鑑定",
         "特教安置",

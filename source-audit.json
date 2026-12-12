@@ -10,6 +10,170 @@
   },
   "sources": [
     {
+      "id": "resource-changhua-grade-five-correction-116",
+      "title": "彰化縣 116 學年度國小五年級資優跳級修正版",
+      "url": "https://newboe.chc.edu.tw/posts_show/86164",
+      "authors": "彰化縣政府教育處",
+      "date": "2026-12-04",
+      "readScope": "修正公告、修正版日程及文件表。",
+      "reason": "核對五年級首次報名、評量費及通過後另報國中資優初選改為 4/12。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-changhua-junior-grade-skip-116",
+      "title": "彰化縣 116 學年度國中資優跳級",
+      "url": "https://newboe.chc.edu.tw/posts_show/85188",
+      "authors": "彰化縣政府教育處",
+      "date": "2026-11-03",
+      "readScope": "公告、七年級簡章的初審申請及費用。",
+      "reason": "核對七年級 2/1 家庭申請；八年級 2026/12/2 已截止。七年級簡章的後續複選報名日期，日程表與內文不同，待承辦確認。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-changhua-elementary-grade-skip-116",
+      "title": "彰化縣 116 學年度國小三至五年級資優跳級",
+      "url": "https://newboe.chc.edu.tw/posts_show/85187",
+      "authors": "彰化縣政府教育處",
+      "date": "2026-11-03",
+      "readScope": "公告及三四年級簡章的作業日程、報名辦法及報名表。",
+      "reason": "核對 2/1 家庭向原校報名、2/15 學校向中心送件。五年級另以修正版查核。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-changhua-early-entry-116",
+      "title": "彰化縣 116 學年度資優提早入學",
+      "url": "https://newboe.chc.edu.tw/posts_show/85191",
+      "authors": "彰化縣政府教育處",
+      "date": "2026-11-02",
+      "readScope": "公告及簡章初審、初選、應備表件與減免。",
+      "reason": "核對初審首次申請窗口與資格，初選費適用初審通過後。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-hsinchu-county-gifted-elementary-116",
+      "title": "新竹縣 116 學年度國小一般智能資優鑑定簡章草案",
+      "url": "https://hfes.hcc.edu.tw/p/406-1080-569932,r4.php",
+      "authors": "新竹縣政府教育局",
+      "date": "2026-12-03",
+      "readScope": "教育局正文及草案的日程、申請資格、初選、文件與費用。",
+      "reason": "核對 12 月為測試、正式登錄區間屬公開草案，待鑑輔會備查。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://boe.hcc.edu.tw/api/content/announcement/01a23962-1d36-7d0d-a79c-555d68e8cd0f",
+        "https://hccgifted-e.hcc.edu.tw/"
+      ]
+    },
+    {
+      "id": "resource-hsinchu-county-gifted-junior-116",
+      "title": "新竹縣 116 學年度國中學術性向資優鑑定",
+      "url": "https://paes.hcc.edu.tw/p/406-1045-569949,r2696.php",
+      "authors": "新竹縣政府教育局",
+      "date": "2026-12-03",
+      "readScope": "教育局正文、校方轉載簡章第 4–12 頁及報名檢核表。",
+      "reason": "縣府正文及簡章均列 12/16 09:00 開放。松林國小轉知正文寫中午，所附計畫內文仍列 09:00。保留縣府時間，實際開放以系統為準。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://boe.hcc.edu.tw/api/content/announcement/01a2396a-fad0-7b0b-8f21-a6e618114b0a",
+        "https://hccgifted.edugov.tw/",
+        "https://clps.hcc.edu.tw/p/406-1119-569992,r760.php?Lang=zh-tw"
+      ]
+    },
+    {
+      "id": "resource-keelung-gifted-junior-116",
+      "title": "基隆市 116 學年度國中學術性向、創造力與校本資優鑑定",
+      "url": "https://www.klcg.gov.tw/tw/education/3473-324775.html",
+      "authors": "基隆市政府教育處",
+      "date": "2026-11-20",
+      "readScope": "數理、英語、創造力及校本四份簡章的申請資格、日期與文件。",
+      "reason": "核對能力評量線上申請及校本書面審查現場申請的資格、費用與期限。英語簡章段落星期誤植，日期 12/14 及 16:00 與日程表一致。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794900552469.pdf",
+        "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794900552688.pdf",
+        "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794900552813.pdf",
+        "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794900552938.pdf",
+        "https://klgti.kl.edu.tw/",
+        "https://klgti.kl.edu.tw/Home/AnnDetail/27"
+      ]
+    },
+    {
+      "id": "resource-keelung-gifted-elementary-116",
+      "title": "基隆市 116 學年度提早入學及國小一般智能資優鑑定",
+      "url": "https://www.klcg.gov.tw/tw/education/3473-324774.html",
+      "authors": "基隆市政府教育處",
+      "date": "2026-11-20",
+      "readScope": "兩份附件的申請資格、期程、報名文件和繳費。",
+      "reason": "核對現場及線上管道差異。國小線上截止時間另核對承辦校德和國小公布的 16:00。",
+      "checked": "2026-12-13",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794899946069.pdf",
+        "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794899946319.pdf",
+        "https://klgti.kl.edu.tw/",
+        "https://klgti.kl.edu.tw/Home/AnnDetail/27",
+        "https://dhps.kl.edu.tw/公告區/一般公告-不特定對象/『資優鑑定』基隆市國小一般智能資優鑑定～報名開始囉"
+      ]
+    },
+    {
       "id": "resource-chiayi-county-love-card-no-expiry-20261211",
       "title": "嘉義縣敬老卡及愛心卡無使用期限",
       "url": "https://shueishang.cyhg.gov.tw/News_Content.aspx?n=421&s=1331144",
@@ -71,12 +235,12 @@
     {
       "id": "resource-new-taipei-early-gifted-116",
       "title": "新北市 116 學年度未足齡兒童申請資優提早入學鑑定實施計畫",
-      "url": "https://www.sanchong.ntpc.gov.tw/home.jsp?id=45f19ec62af5557f&act=be4f48068b2b0031&dataserno=7d59c29b2a93791dad616db60c9cc434",
-      "authors": "新北市政府教育局／三重區公所轉知",
+      "url": "https://gifted.ntpc.edu.tw/outer/news/425",
+      "authors": "新北市政府教育局／新北市資優教育資源中心",
       "date": "2026-12-11",
-      "readScope": "計畫實施對象、初選申請與附則，逐項對照檢核表與承辦校。",
-      "reason": "確認家長初次送件、行政區分流、應備文件、費用與減免，以及可申請特殊評量服務。",
-      "checked": "2026-12-12",
+      "readScope": "計畫實施對象、初選申請與附則，逐項對照檢核表與承辦校。另讀新北市資優鑑定系統公告第二點。",
+      "reason": "確認家長初次送件、行政區分流、應備文件、費用與減免，以及可申請特殊評量服務。核對 2027/1/15 18:30 由中心頻道公開首播，家長可直接觀看。",
+      "checked": "2026-12-13",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -84,7 +248,10 @@
       "articles": [
         "county-special-education-assessment"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://www.sanchong.ntpc.gov.tw/home.jsp?id=45f19ec62af5557f&act=be4f48068b2b0031&dataserno=7d59c29b2a93791dad616db60c9cc434",
+        "https://www.youtube.com/@%E6%96%B0%E5%8C%97%E5%B8%82%E8%B3%87%E5%84%AA%E4%B8%AD%E5%BF%83"
+      ]
     },
     {
       "id": "resource-hualien-gifted-schedule-116",
