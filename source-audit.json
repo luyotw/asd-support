@@ -10,6 +10,122 @@
   },
   "sources": [
     {
+      "id": "resource-chiayi-county-love-card-no-expiry-20261211",
+      "title": "嘉義縣敬老卡及愛心卡無使用期限",
+      "url": "https://shueishang.cyhg.gov.tw/News_Content.aspx?n=421&s=1331144",
+      "authors": "嘉義縣水上鄉公所",
+      "date": "2026-12-11",
+      "readScope": "澄清正文。",
+      "reason": "確認現行卡片沒有使用期限及毋須換卡。",
+      "checked": "2026-12-12",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-keelung-therapy-116",
+      "title": "基隆市 116 年度發展遲緩兒童早期療育費用補助實施計畫",
+      "url": "https://www.klcg.gov.tw/tw/children/4302-325313.html",
+      "authors": "基隆市政府兒童及少年事務處",
+      "date": "2026-12-02",
+      "readScope": "計畫第 1–6 頁及四份申請附件。",
+      "reason": "核對 2027 年療育費用、設籍及通報條件、合計額度、表件及各期家長申請期限，區公所另有送件期限。",
+      "checked": "2026-12-12",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://www.klcg.gov.tw/wSite/public/Attachment/03401/f1796181630848.pdf"
+      ]
+    },
+    {
+      "id": "resource-taipei-gifted-junior-116",
+      "title": "臺北市 116 學年度國中學術性向資優鑑定安置公告",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=3F031419F632164D",
+      "authors": "臺北市政府教育局特殊教育科",
+      "date": "2026-12-10",
+      "readScope": "公告正文及教育局編印計畫的資格、報名方式、表件、評量及家長說明（大直高中與永吉國中轉載）。",
+      "reason": "核對兩種資格、各類科門檻、應考服務及紙本簽章送校步驟。計畫報名段落未列收費金額。",
+      "checked": "2026-12-12",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://school.tp.edu.tw/",
+        "https://www.dcsh.tp.edu.tw/wp-content/uploads/doc/dcsh156/%E5%8C%97%E5%B8%82116%E5%9C%8B%E4%B8%AD%E5%AD%B8%E8%A1%93%E6%80%A7%E5%90%91%E8%B3%87%E5%84%AA%E5%AD%B8%E7%94%9F%E5%8F%83%E8%88%87%E7%89%B9%E6%95%99%E6%96%B9%E6%A1%88%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E8%A8%88%E7%95%AB.pdf"
+      ]
+    },
+    {
+      "id": "resource-new-taipei-early-gifted-116",
+      "title": "新北市 116 學年度未足齡兒童申請資優提早入學鑑定實施計畫",
+      "url": "https://www.sanchong.ntpc.gov.tw/home.jsp?id=45f19ec62af5557f&act=be4f48068b2b0031&dataserno=7d59c29b2a93791dad616db60c9cc434",
+      "authors": "新北市政府教育局／三重區公所轉知",
+      "date": "2026-12-11",
+      "readScope": "計畫實施對象、初選申請與附則，逐項對照檢核表與承辦校。",
+      "reason": "確認家長初次送件、行政區分流、應備文件、費用與減免，以及可申請特殊評量服務。",
+      "checked": "2026-12-12",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-hualien-gifted-schedule-116",
+      "title": "花蓮縣 116 學年度國中小資優鑑定安置日程表",
+      "url": "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=134212",
+      "authors": "花蓮縣政府教育處",
+      "date": "2026-12-11",
+      "readScope": "處務公告正文及兩張日程海報。",
+      "reason": "確認公開計畫日期、家長場次及初選受理學校。國中海報沒有印初選報名日期，採公告正文所列兩類共用期限，確切資格及時段待計畫。",
+      "checked": "2026-12-12",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-pingtung-early-gifted-116-final",
+      "title": "屏東縣 116 學年度未足齡資賦優異兒童提早入學鑑定簡章",
+      "url": "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115004005",
+      "authors": "屏東縣政府教育處",
+      "date": "2026-12-11",
+      "readScope": "簡章第 1–2 頁對象、報名期限及方式、費用與表件。核對申請表。",
+      "reason": "以正式簡章取代預定時程中的同梯初選日期，保留已報名者的後續評量與個別通知於原文。",
+      "checked": "2026-12-12",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://portal.ptc.edu.tw/bulletin/attachment.php?b_sn=B115004005&a_sn=39589",
+        "https://portal.ptc.edu.tw/bulletin/attachment.php?b_sn=B115004005&a_sn=39590"
+      ]
+    },
+    {
       "id": "P01",
       "title": "Positive Partnerships｜視覺支持入門",
       "url": "https://www.positivepartnerships.com.au/uploads/Visual-supports_21.03.22.pdf",
@@ -4914,7 +5030,7 @@
       "authors": "桃園市政府、桃園市身心障礙學生鑑定中心",
       "date": "2026-11-06 未入園表件公告",
       "audience": "未入園幼兒申請桃園市 116 學年度優先入園。",
-      "readScope": "115-2 未入園公告正文、申請表及可安置學校名單附件。另核對正式計畫、家長入口與學前鑑定工作時程。",
+      "readScope": "115-2 未入園公告正文、申請表及可安置學校名單附件。另核對正式計畫、家長入口與學前鑑定工作時程。複核未入園申請表內的委託同意書第 3 點。",
       "relatedUrls": [
         "https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17528/115-2%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92%E7%94%B3%E8%AB%8B%E8%A1%A8%28%E6%9C%AA%E5%85%A5%E5%9C%92%29.docx",
         "https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17528/116%E5%AD%B8%E5%B9%B4%E5%8F%AF%E5%AE%89%E7%BD%AE%E5%AD%B8%E6%A0%A1%E5%90%8D%E5%96%AE.pdf",
@@ -4922,8 +5038,8 @@
         "https://interspec.tyc.edu.tw/OuterToddlers/Apple",
         "https://interspec.tyc.edu.tw/OuterPreschoolEdu/WorkSchedule"
       ],
-      "reason": "原監測入口回傳 403，改連智慧系統。確認受理日期與線上或紙本管道，實際安置依園所缺額。表件公告列線上截止 16:00，系統時程及家長入口列 23:59。正式計畫寫居住本市且出生區間自民國 109/9/2 起，家長入口寫設籍本市且自 110/9/2 起；表件列非設籍者需附居住或工作證明。時間、資格及紙本收件時段待承辦確認。",
-      "checked": "2026-12-04",
+      "reason": "原監測入口回傳 403，改連智慧系統。確認受理日期與線上或紙本管道，實際安置依園所缺額。表件公告列線上截止 16:00，系統時程及家長入口列 23:59。正式計畫寫居住本市且出生區間自民國 109/9/2 起，家長入口寫設籍本市且自 110/9/2 起；表件列非設籍者需附居住或工作證明。時間、資格及紙本收件時段待承辦確認。會議後由已申請家庭依通知期限回覆，逾期視同同意安置。表件未把此條與系統 1/29 欄位直接對應。",
+      "checked": "2026-12-12",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
@@ -5121,13 +5237,13 @@
     {
       "id": "resource-pingtung-gifted-116",
       "title": "116 學年度各類資優鑑定預定時程",
-      "url": "https://www.fsps.ptc.edu.tw/uploads/17963676392847dyVyCDM.pdf",
+      "url": "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003986",
       "authors": "屏東縣政府教育處",
-      "date": "2026-12-03",
+      "date": "2026-12-10 更新",
       "audience": "屏東縣相關申請家庭與承辦園校。",
-      "readScope": "縣府預定時程表第 1–4 頁，由屏東縣復興國小於 12/4 轉發。核對五類資優鑑定的報名、初複選、公告、複查及報到。",
-      "reason": "補列預定時程。國小一般智能簡章公告、國中學術性向複查與報到、縮短修業年限初選放榜的日期與星期或年份互見矛盾，待正式簡章。",
-      "checked": "2026-12-08",
+      "readScope": "教育處 B115003986 公告及更新版 PDF 五類資優鑑定的預定公告簡章、受理報名欄。",
+      "reason": "依更新版更正國中學術性向與國小一般智能的預定報名及簡章公告日期。其餘三類預定報名日期一致。確切期程、資格及表件以各類正式簡章為準。",
+      "checked": "2026-12-11",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -5136,8 +5252,8 @@
         "county-special-education-assessment"
       ],
       "relatedUrls": [
-        "https://portal.ptc.edu.tw/bulletin/view.php?sn=B115003942",
-        "https://www.fsps.ptc.edu.tw/nss/main/freeze/5abf2d62aa93092cee58ceb4/V76IqGp7768/6b126517c3be96bc6809859f?vector=private&static=false"
+        "https://portal.ptc.edu.tw/bulletin/attachment.php?b_sn=B115003986&a_sn=39572",
+        "https://www.fsps.ptc.edu.tw/uploads/17963676392847dyVyCDM.pdf"
       ]
     },
     {
@@ -5798,9 +5914,9 @@
       "url": "https://kidedu.ntpc.edu.tw/p/404-1000-14475.php",
       "authors": "新北市政府教育局、新北市幼兒教育資源網",
       "date": "簡章 2026-11-02",
-      "readScope": "公告本文、附件 1 簡章第 5、7、8、12–13 頁及附件 4 操作指南及附件 5 內頁第 36 頁。對照附件 6 的申請人說明。",
+      "readScope": "公告本文、附件 1 簡章第 5、7、8、12–13 頁及附件 4 操作指南及附件 5 內頁第 36 頁。對照附件 6 的申請人說明。補查附件 2 說明手冊 A 的簡章、家長說明會及系統補件操作，與附件 3 資源手冊的教育及早療服務。",
       "reason": "核對公開影片於 12/8–15 可觀看、12/16 下架。流程指引示例顯示檢核結果會以簡訊或電子郵件通知，通知範例未列補件截止時間；依簡章須於 12/18 16:00 前完成補件。核對報名資格、身分表件與上傳管道。",
-      "checked": "2026-12-09",
+      "checked": "2026-12-12",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -5936,9 +6052,9 @@
       "url": "https://www.sdjh.ntpc.edu.tw/p/406-1000-7757,r91.php?Lang=zh-tw",
       "authors": "新北市政府教育局／三多國中轉知",
       "date": "兩類簡章 2026-10-30 簽准",
-      "readScope": "一般類科簡章實施規定第 2–4 節及服務群科簡章實施規定第 2–3 節。",
-      "reason": "核對擇一、資格及原國中辦理管道。簽准一般類科簡章列 12/30 前公開缺額，特教資訊網公告摘要另載 12/31 前。尚未確認上架日期，文章按簽准簡章說明。",
-      "checked": "2026-12-10",
+      "readScope": "一般類科簡章實施規定第 2–4 節及服務群科簡章實施規定第 2–3 節。另核對市特教資訊網 116 學年度宣導手冊的問答及開設群別表（內頁 79）。",
+      "reason": "核對擇一、資格及原國中辦理管道。簽准一般類科簡章列 12/30 前公開缺額，特教資訊網公告摘要另載 12/31 前。尚未確認上架日期，文章按簽准簡章說明。宣導手冊的群別表標示 115 學年度，並指引讀者查市網公告的實際缺額，不能作為 116 學年度名額表。",
+      "checked": "2026-12-12",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -5948,7 +6064,8 @@
       ],
       "relatedUrls": [
         "https://seapc.ntpc.edu.tw/",
-        "https://sec.ntpc.edu.tw/p/405-1004-13943%2Cc940.php"
+        "https://sec.ntpc.edu.tw/p/405-1004-13943%2Cc940.php",
+        "https://sec.ntpc.edu.tw/p/404-1004-8279.php"
       ]
     },
     {
