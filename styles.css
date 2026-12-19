@@ -268,7 +268,7 @@ summary { cursor: pointer; }
 .county-picker > div { display: flex; flex-wrap: wrap; gap: 8px; }
 .county-picker select { min-height: 44px; max-width: 100%; padding: 0 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); font-size: 16px; }
 .county-entry { scroll-margin-top: 16px; }
-.article-share { margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--line); }
+.article-share { margin-top: 24px; }
 .article-share .button { color: var(--green); border-color: #9eafa0; }
 .share-manual { display: grid; gap: 5px; margin: 6px 0 10px; padding: 8px 10px; border-radius: 8px; background: var(--selected); color: var(--green); font-size: .88rem; font-weight: 650; }
 .share-manual input { width: 100%; min-width: 0; min-height: 44px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 16px; font-weight: 400; }
