@@ -10,13 +10,52 @@
   },
   "sources": [
     {
+      "id": "resource-yilan-early-gifted-116",
+      "title": "宜蘭縣 116 學年度未足齡資賦優異兒童提早入學鑑定安置",
+      "url": "https://www.suao.gov.tw/News_Content.aspx?n=9043&s=414481&sms=13359",
+      "authors": "蘇澳鎮公所（鎮立幼兒園轉知）",
+      "date": "2026-12-14",
+      "readScope": "公所公告正文，資格、說明會、索取表件及初選報名時段。",
+      "reason": "確認公開時程、承辦窗口及出生日期；附件下載仍失敗，費用、完整表件及說明會報名方式待核。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-taoyuan-card-agriculture-rule-116",
+      "title": "桃園市政府農業局老人與身心障礙者於農業法人及團體消費補助作業要點",
+      "url": "https://agriculture.tycg.gov.tw/News_Content.aspx?n=10616&s=1956861",
+      "authors": "桃園市政府農業局",
+      "date": "2026-11-06",
+      "readScope": "法規正文、正式公報發布令及 12/18 農業局新聞。",
+      "reason": "確認身障持卡人適用、原額度內每月上限 200 點、2027/1/1 生效及行動不便者代購規定；業者請款日期不列家長時間軸。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://gazette.tycg.gov.tw/TYBulletin/Doc/11521.pdf#page=62",
+        "https://agriculture.tycg.gov.tw/News_Content.aspx?n=10597&s=2071653"
+      ]
+    },
+    {
       "id": "resource-taichung-early-intervention-rule-20261211",
       "title": "臺中市政府社會局辦理發展遲緩兒童早期療育補助執行計畫",
       "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003447",
       "authors": "臺中市政府社會局",
       "date": "2026-12-11",
-      "readScope": "現行法規條文（申請方式、文件、跨年請款、額度）。",
-      "reason": "更新依現行條文可確認之申請管道與跨年規則；不推定修正前後差異或新增未公告截止日。",
+      "readScope": "12/11 現行法規全文與 6/11 歷史法規全文。",
+      "reason": "逐條比對：第四點資格用語、第六點同地點與每日療育計次、同類補助名稱、第七點法定代理人、第九點缺件駁回、第十點機構申請月份有變動。額度及家長跨年季度、申請管道未改；機構內部日期不列時間軸。",
       "checked": "2026-12-20",
       "decision": "source-note",
       "scope": "local-procedure",
@@ -25,7 +64,9 @@
       "articles": [
         "early-intervention-subsidy"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://law.taichung.gov.tw/LawContentHistory.aspx?hid=86979&id=GL003447"
+      ]
     },
     {
       "id": "resource-tainan-gifted-registration-116",
@@ -33,8 +74,8 @@
       "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8851609",
       "authors": "臺南市政府",
       "date": "2026-12-15",
-      "readScope": "市府新聞稿及提早入學正式計畫。",
-      "reason": "核對各類首次報名日期及提早入學資格、文件與費用，國中各類細節待逐份計畫。",
+      "readScope": "市府新聞稿、提早入學計畫及一般智能、數理、英語文三份正式計畫。",
+      "reason": "核對首次報名、繳費、資格、費用、減免、表件、特殊評量及英語文餘額公開公告。",
       "checked": "2026-12-20",
       "decision": "source-note",
       "scope": "local-procedure",
@@ -46,7 +87,10 @@
       "relatedUrls": [
         "https://gerc.tn.edu.tw/images/get/5459",
         "https://gerc.tn.edu.tw/",
-        "https://gti.tn.edu.tw"
+        "https://gti.tn.edu.tw",
+        "https://gerc.tn.edu.tw/images/get/5452",
+        "https://gerc.tn.edu.tw/images/get/5453",
+        "https://gerc.tn.edu.tw/images/get/5454"
       ]
     },
     {
@@ -368,7 +412,8 @@
       ],
       "relatedUrls": [
         "https://www.sanchong.ntpc.gov.tw/home.jsp?id=45f19ec62af5557f&act=be4f48068b2b0031&dataserno=7d59c29b2a93791dad616db60c9cc434",
-        "https://www.youtube.com/@%E6%96%B0%E5%8C%97%E5%B8%82%E8%B3%87%E5%84%AA%E4%B8%AD%E5%BF%83"
+        "https://www.youtube.com/@%E6%96%B0%E5%8C%97%E5%B8%82%E8%B3%87%E5%84%AA%E4%B8%AD%E5%BF%83",
+        "https://www.banqiao.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=357624e1e2ca66977f6bbccbe52b9ee6&id=b6ef2e53ee690ce6&mserno=8b0143b0d38c5d7492a12258a3493b75"
       ]
     },
     {
