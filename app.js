@@ -1391,18 +1391,19 @@ function articlePage(article) {
         </section>`;
       }).join("")}
     </div>
-    ${app ? `<div class="article-share">${shareButton("分享這篇文章", { title: article.title, style: "button secondary" })}</div>` : ""}
+    ${app ? `<div class="article-actions" role="group" aria-label="文章操作">
+      <div class="article-share">
+        ${shareButton("分享這篇文章", { title: article.title, style: "button secondary" })}
+        ${bookmarkButton(article, true)}
+      </div>
+      <button type="button" class="text-button article-recommendation" data-action="toggle-recommendation" data-article="${article.id}">${dismissed ? "恢復推薦" : "不再顯示於推薦"}</button>
+    </div>` : ""}
     ${readerTags(article)}
     ${relatedArticles.length ? `<section class="article-section article-related" aria-labelledby="article-related-title">
       <h2 id="article-related-title">相關文章</h2>
       <ul>${relatedArticles.map(id => `<li><a class="text-button" href="${pageHref(`article/${id}`)}">${articleById[id].title} ${icon("arrow")}</a></li>`).join("")}</ul>
     </section>` : ""}
-    ${app ? `${notesSection(article.id)}
-    <footer class="article-actions">
-      ${bookmarkButton(article, true)}
-      <button class="button secondary" data-action="toggle-recommendation" data-article="${article.id}">${dismissed ? "恢復推薦" : "不再顯示於推薦"}</button>
-    </footer>
-    ${backToTopButton}` : ""}
+    ${app ? `${notesSection(article.id)}${backToTopButton}` : ""}
   </div>`);
 }
 
