@@ -2,6 +2,37 @@
   "version": 1,
   "governmentNotices": [
     {
+      "date": "2026-11-25",
+      "label": "發布",
+      "area": "澎湖縣",
+      "publisher": "澎湖縣政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 學年度國小及學前資優鑑定簡章",
+      "summary": "提早入學對象為設籍澎湖、2021/9/2–2022/9/1 出生的兒童。已入園由家長向幼兒園申請，未入園由家長直接向縣府申請。國小四類先向就讀學校提出。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611240021&mserno=201301280001",
+      "dates": [
+        {
+          "date": "2027-01-07",
+          "label": "申請期限",
+          "title": "澎湖縣已入園兒童提早入學及在校生國小資優家長送件期限",
+          "detail": "縣府請家長於 1/7 前向就讀幼兒園或學校提出。各園校可能提早收件，請先查孩子就讀園校公告。"
+        },
+        {
+          "date": "2027-01-11",
+          "label": "開始收件",
+          "title": "澎湖縣未入園幼兒資優提早入學開始收件",
+          "detail": "09:00–17:00，由法定代理人或實際照顧者至縣府教育處社教特教科送件。"
+        },
+        {
+          "date": "2027-01-14",
+          "label": "申請截止",
+          "title": "澎湖縣未入園幼兒資優提早入學收件截止",
+          "detail": "17:00 前至縣府教育處社教特教科送件。備申請表、戶口名簿正影本及貼足 35 元郵資的回郵信封，現場填家長版檢核表。"
+        }
+      ]
+    },
+    {
       "date": "2026-11-23",
       "label": "發布",
       "area": "宜蘭縣",
@@ -12841,7 +12872,7 @@
         {
           "heading": "離島",
           "paragraphs": [
-            "<span class=\"county-entry\"><strong class=\"county-name\">澎湖縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園已於 2026/10/2 截止。原梯由家長郵寄或親送縣中心（馬公市自立路 21 號）。現在有需求可打公告專線 06-9267902，問後續收件或在園鑑定。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已在園請交戶籍與現有鑑定資料給園方討論幼小轉銜；未入園直接問學區國小輔導室要申請表，確認新生提報時程。學前優先入園收件與小一分開。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>縣中心提供身障鑑定安置申請表單。由就讀園校看孩子屬初次或資格將屆期，再按定期鑑定提報；家長可先交原通知及孩子在園校的具體困難。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六可請原校召開轉銜會議，約國中端一起確認在校支持。國三想走適性安置，請原國中核對澎湖區當年度簡章、通報網確認資格和報名校內期限。另有資優鑑定需求的石泉國小家庭，校方要求於 2026/12/31 前將縮短修業年限、一般智能、領導能力或創造能力的申請資料交輔導室輔導組長。此日期只適用石泉國小。</span></span><span class=\"county-links\"><a href=\"https://scps.phc.edu.tw/p/406-1019-11790,r84.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">石泉國小資優鑑定校內收件</a> · <a href=\"https://scps.phc.edu.tw/p/406-1019-11007%2Cr84.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園流程與窗口</a> · <a href=\"https://sites.google.com/a/mail.phc.edu.tw/phsec/%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE/%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E9%A1%9E\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心在校鑑定及下載表單</a> · <a href=\"tel:069268443\">學前諮詢 06-9268443</a></span></span>",
+            "<span class=\"county-entry\"><strong class=\"county-name\">澎湖縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園已於 2026/10/2 截止。原梯由家長郵寄或親送縣中心（馬公市自立路 21 號）。現在有需求可打公告專線 06-9267902，問後續收件或在園鑑定。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已在園請交戶籍與現有鑑定資料給園方討論幼小轉銜；未入園直接問學區國小輔導室要申請表，確認新生提報時程。學前優先入園收件與小一分開。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>縣中心提供身障鑑定安置申請表單。由就讀園校看孩子屬初次或資格將屆期，再按定期鑑定提報；家長可先交原通知及孩子在園校的具體困難。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六可請原校召開轉銜會議，約國中端一起確認在校支持。國三想走適性安置，請原國中核對澎湖區當年度簡章、通報網確認資格和報名校內期限。另有資優鑑定需求的石泉國小家庭，校方要求於 2026/12/31 前將縮短修業年限、一般智能、領導能力或創造能力的申請資料交輔導室輔導組長。此日期只適用石泉國小。</span></span><span class=\"county-benefit\"><strong>資優提早入學</strong><span>116 學年度適用設籍澎湖、2021/9/2–2022/9/1 出生的兒童。已在園由法定代理人或實際照顧者於 2027/1/7 前向園方提出，並先確認園內收件時間。備申請表、戶口名簿正影本、家長與教師版檢核表、貼足 35 元郵資的回郵信封，由園方審查推薦。未入園由家長或實際照顧者於 1/11–1/14 每日 09:00–17:00 到縣府教育處社教特教科申請，帶申請表、戶口名簿正影本、貼足 35 元郵資的回郵信封，現場填家長版檢核表。</span></span><span class=\"county-benefit\"><strong>國小資優</strong><span>縣府公告請家長於 1/7 前向就讀學校提出。一般智能適用符合設籍或就讀條件的二年級，領導能力與創造能力有各自的四至五年級資格，全部學習領域跳級適用符合成績條件的三至五年級一般智能資優生。依類別填申請表、觀察推薦或學習及競賽等佐證，由學校審查。各校可提早收件，請先問導師或特教承辦。</span></span><span class=\"county-links\"><a href=\"https://scps.phc.edu.tw/p/406-1019-11790,r84.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">石泉國小資優鑑定校內收件</a> · <a href=\"https://www.penghu.gov.tw/edu/home.jsp?id=93&amp;act=view&amp;dataserno=202611240021&amp;mserno=201301280001\" target=\"_blank\" rel=\"noopener noreferrer\">澎湖縣 116 學年度學前及國小資優正式簡章</a> · <a href=\"https://scps.phc.edu.tw/p/406-1019-11007%2Cr84.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園流程與窗口</a> · <a href=\"https://sites.google.com/a/mail.phc.edu.tw/phsec/%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE/%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E9%A1%9E\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心在校鑑定及下載表單</a> · <a href=\"tel:069268443\">學前諮詢 06-9268443</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">金門縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>縣規列持身障證明、發展遲緩證明或經縣鑑輔會鑑定的孩子可申請公幼優先入園。已有其中一種資格可先向目標幼兒園問登記收件；需教育鑑定可找金城國中內縣特教資源中心。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已在園請園方確認由誰做小一轉銜，並備戶籍、原鑑定結果和在園支持資料。未在園可找學區國小或縣中心詢問新生特教鑑定表件。縣中心學前鑑定說明會指出，設籍金門且需申請暫緩入學的家庭，由法定代理人或監護人於每年 3 月底前備件。請和園方核對鑑定文件、轉銜紀錄及暫緩入學輔導計畫。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>初次、期滿重新鑑定或需要改安置，先找就讀學校輔導室。縣特教資源中心在金城鎮民權路 32 號、金城國中資訊教育館 2 樓，可洽 082-323663 轉 55616。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>請原校在升學前把孩子目前有效的支持和班型意願納入轉銜。若為國三，先向原國中確認要報國教署金門區的哪一種適性安置簡章。</span></span><span class=\"county-links\"><a href=\"https://spe.km.edu.tw/newsin.php?c=npncp6DPj8%2BdopZuaw%3D%3D\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心學前鑑定與暫緩入學說明</a> · <a href=\"https://law.kinmen.gov.tw/LawContent.aspx?id=GL000175\" target=\"_blank\" rel=\"noopener noreferrer\">公幼優先入園資格</a> · <a href=\"https://spe.km.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣特教資源中心與鑑定要點</a> · <a href=\"tel:082323663\">學前諮詢 082-323663 轉 55616</a></span></span>",
             "<span class=\"county-entry\"><strong class=\"county-name\">連江縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>滿兩歲、設籍並疑似有特教需求的孩子，由家長或導師轉介；已在園由就讀園校向鑑輔會提出。115 學年度下學期一般身障鑑定報名暫列 2027/2/15–3/8；優先入園日期另向縣中心查。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>已在大班跟原園確認幼小轉銜，交戶籍、預定小一學區與目前特教資料。新申請如要參加下學期身障鑑定，可先請園校在縣行事曆 2/15–3/8 梯次前協助備件。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>學前與國中小 115 學年度下學期鑑定，縣行事曆列 2027/1/9 說明會、2/15–3/8 報名。家長可先把既有鑑定期限和申請原因交就讀園校。國中小資優鑑定另於 2027/1/22–2/26 報名。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>小六、國三由原校辦轉銜並填通報網資料。國三考慮適性安置，請原校在報名前完成轉銜活動、會議及紀錄；相關表件在縣中心「適性安置」頁。</span></span><span class=\"county-links\"><a href=\"https://www.spec.matsu.edu.tw/download/semester_calendar_115_1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">115 學年度鑑定與轉銜行事曆</a> · <a href=\"https://www.spec.matsu.edu.tw/img-clip-news/289.pdf#page=21\" target=\"_blank\" rel=\"noopener noreferrer\">學前鑑定轉介</a> · <a href=\"https://www.spec.matsu.edu.tw/3-5.html\" target=\"_blank\" rel=\"noopener noreferrer\">適性安置</a> · <a href=\"tel:083623422\">學前諮詢 0836-23422 轉 17</a></span></span>"
           ]

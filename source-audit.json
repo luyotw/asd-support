@@ -10,6 +10,26 @@
   },
   "sources": [
     {
+      "id": "resource-penghu-gifted-116-county",
+      "title": "澎湖縣 116 學年度國民小學及學前資賦優異學生鑑定簡章",
+      "url": "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611240021&mserno=201301280001",
+      "authors": "澎湖縣政府教育處",
+      "date": "2026-11-25",
+      "readScope": "教育處公告及提早入學、國小一般智能、縮短修業年限、領導與創造力五份簡章的資格、日期及申請表件。",
+      "reason": "縣府公告明列家長向就讀園校提出的期程，提早入學簡章第四點另明列未入園家長直接送件。區分兩個家長管道及學校送件，並保留石泉國小的個別收件提醒。簡章未列鑑定費，回郵信封需貼 35 元郵資。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://scps.phc.edu.tw/p/406-1019-11790,r84.php?Lang=zh-tw"
+      ]
+    },
+    {
       "id": "resource-yilan-elementary-gifted-116",
       "title": "宜蘭縣 116 學年度國民小學一般智能資賦優異學生鑑定安置簡章",
       "url": "https://ilcmain.ilc.edu.tw/upload/20261123085148_b011168e5fa44ad4aa06311389ce7f80.pdf",
