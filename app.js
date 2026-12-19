@@ -18,6 +18,7 @@ const iconPaths = {
   back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
   chevron: '<path d="m9 6 6 6-6 6"/>',
   external: '<path d="M13 5h6v6m0-6-8 8m7 0v6H5V6h6"/>',
+  share: '<path d="M12 15V3m-4 4 4-4 4 4M8 10H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-2"/>',
   lock: '<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>',
   repeat: '<path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/>',
   message: '<path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.4-3.5A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11h8m-8 4h5"/>',
@@ -86,6 +87,7 @@ const governmentNoticeDateViews = {
   starts: { label: "開始日期", matches: milestone => /開始|開放申請|開放報名|生效/.test(milestone.label) },
   deadlines: { label: "截止日期", matches: governmentNoticeDeadline },
 };
+const governmentNoticeAnchor = /^#(notice-[a-f0-9]{20})(?:-[a-f0-9]{20})?$/;
 const taipeiCalendarDate = new Intl.DateTimeFormat("sv-SE", { dateStyle: "short", timeZone: "Asia/Taipei" });
 const navItems = [
   ["home", "home", "首頁"], ["library", "book", guideTitle, "指南"],
@@ -786,6 +788,10 @@ function governmentNoticeDeadline(milestone) {
   return milestone.label.includes("截止") || milestone.title.includes("截止");
 }
 
+function shareButton(label, { title, text = "", anchor = "", style = "text-button", hidden = false }) {
+  return `<button type="button" class="${style}" data-action="share" data-share-title="${escapeMarkup(title)}"${text ? ` data-share-text="${escapeMarkup(text)}"` : ""}${anchor ? ` data-share-anchor="${anchor}" aria-label="${escapeMarkup(`${label}，${title}`)}"` : ""}${hidden ? " hidden" : ""}>${icon("share")} ${label}</button>`;
+}
+
 function governmentNoticeRow({ date, announcement, milestone }) {
   const dateText = `<time datetime="${date}">${date.slice(5).replace("-", "/")}</time>`;
   if (!announcement) {
@@ -794,15 +800,20 @@ function governmentNoticeRow({ date, announcement, milestone }) {
     </li>`;
   }
   const officialUrl = escapeMarkup(announcement.url);
+  const officialLink = `<a class="text-button official-notice-link" href="${officialUrl}" target="_blank" rel="noopener noreferrer">官方公告 ${icon("external")}</a>`;
   const topic = governmentNoticeTopic(announcement.topic);
   if (milestone) {
-    return `<li class="government-notice-row government-notice-milestone${governmentNoticeDeadline(milestone) ? " government-notice-deadline" : ""}">
+    return `<li id="${milestone.anchorId}" class="government-notice-row government-notice-milestone${governmentNoticeDeadline(milestone) ? " government-notice-deadline" : ""}">
       <span class="government-notice-date">${dateText}<small>${escapeMarkup(milestone.label)}</small></span>
-      <a class="government-notice-key-date" href="${officialUrl}" target="_blank" rel="noopener noreferrer">
-        <span><span class="government-notice-key-meta">${escapeMarkup([announcement.area, topic].join(" · "))}</span>
-          <strong>${escapeMarkup(milestone.title)}</strong><small>${escapeMarkup(milestone.detail)}</small></span>
-        ${icon("external")}
-      </a>
+      <article class="government-notice-record government-notice-key-date">
+        <p class="government-notice-meta">${escapeMarkup([announcement.area, topic].join(" · "))}</p>
+        <h3>${escapeMarkup(milestone.title)}</h3>
+        <p>${escapeMarkup(milestone.detail)}</p>
+        <div class="government-notice-links">
+          ${officialLink}
+          ${app ? shareButton("分享日期", { title: milestone.title, text: `${milestone.title} · ${date} ${milestone.label}`, anchor: milestone.anchorId }) : ""}
+        </div>
+      </article>
     </li>`;
   }
   const { area, publisher, title, summary, label, resourceId } = announcement;
@@ -811,16 +822,17 @@ function governmentNoticeRow({ date, announcement, milestone }) {
   const resourceUrl = county && siteBase?.protocol === "file:"
     ? `${sitePath}index.html?${new URLSearchParams({ county })}#${resourcePage}`
     : pageHref(resourcePage) + (county ? `#${encodeURIComponent(county)}` : "");
-  return `<li class="government-notice-row">
+  return `<li id="${announcement.anchorId}" class="government-notice-row">
     <span class="government-notice-date">${dateText}<small>${escapeMarkup(label)}</small></span>
     <article class="government-notice-record">
       <p class="government-notice-meta">${[area, publisher, topic].map(escapeMarkup).join(" · ")}</p>
       <h3>${escapeMarkup(title)}</h3>
       <p>${escapeMarkup(summary)}</p>
       <div class="government-notice-links">
-        <a class="text-button" href="${officialUrl}" target="_blank" rel="noopener noreferrer">官方公告 ${icon("external")}</a>
-        <a class="text-button secondary-notice-link" href="${escapeMarkup(resourceUrl)}">看星泊資源整理</a>
+        ${officialLink}
+        ${app ? shareButton("分享公告", { title, text: [area, topic].join(" · "), anchor: announcement.anchorId }) : ""}
       </div>
+      <a class="text-button secondary-notice-link" href="${escapeMarkup(resourceUrl)}">看星泊資源整理</a>
     </article>
   </li>`;
 }
@@ -915,7 +927,10 @@ function governmentNoticeTimeline(filters) {
       <p class="government-notice-credit">本頁部分公告資料由<a href="https://gov-radar.data.openfun.app/" target="_blank" rel="noopener noreferrer">歐噴資料庫「全政府公告」資料集</a>彙整提供。</p>
     </header>
     ${filters ? `${governmentNoticeFilterForm(filters)}
-      <button type="button" class="text-button government-notice-clear" hidden>清除篩選</button>` : ""}
+      <div class="government-notice-filter-actions">
+        ${shareButton("分享篩選結果", { title: governmentNoticesTitle, style: "text-button government-notice-share-results", hidden: true })}
+        <button type="button" class="text-button government-notice-clear" hidden>清除篩選</button>
+      </div>` : ""}
     <div class="government-notice-results">${filters ? "" : governmentNoticeSections(governmentNoticeEntries({ view: "all" }))}</div>
     ${filters ? `<button type="button" class="button secondary government-notice-more" hidden>顯示更多</button>
       <div class="government-notice-empty" hidden>
@@ -925,19 +940,23 @@ function governmentNoticeTimeline(filters) {
   </div>`);
 }
 
-function updateGovernmentNoticeUrl({ county, topic, view }) {
+function governmentNoticeQuery({ county, topic, view }) {
+  return { county, topic, view: view === "all" ? "" : view };
+}
+
+function updateGovernmentNoticeUrl(filters) {
   const url = new URL(location.href);
   const hashQuery = url.hash.indexOf("?");
   const useHash = url.protocol === "file:" || hashQuery !== -1;
   const params = useHash ? new URLSearchParams(browseParams(url)) : url.searchParams;
-  for (const [name, value] of Object.entries({ county, topic, view: view === "all" ? "" : view })) {
+  for (const [name, value] of Object.entries(governmentNoticeQuery(filters))) {
     if (value) params.set(name, value);
     else params.delete(name);
   }
   if (useHash) {
     const hashPath = hashQuery === -1 ? `#${governmentNoticesPage}` : url.hash.slice(0, hashQuery);
     url.hash = `${hashPath}?${params}`;
-  }
+  } else if (governmentNoticeAnchor.test(url.hash)) url.hash = "";
   if (url.href !== location.href) history.pushState(history.state, "", url);
   renderedUrl = location.href;
 }
@@ -946,13 +965,14 @@ function mountGovernmentNoticeFilters() {
   const form = app.querySelector(".government-notice-filters");
   const results = app.querySelector(".government-notice-results");
   const clear = app.querySelector(".government-notice-clear");
+  const share = app.querySelector(".government-notice-share-results");
   const more = app.querySelector(".government-notice-more");
   const empty = app.querySelector(".government-notice-empty");
   const emptyAction = empty.querySelector("button");
   let olderYearsShown = 0;
   const formValues = () => Object.fromEntries(new FormData(form));
 
-  function refresh(revealOlderYear = false) {
+  function refresh({ revealOlderYear = false, targetHash = "" } = {}) {
     const filters = formValues();
     const { county, topic, view } = filters;
     const dateView = governmentNoticeDateViews[view];
@@ -961,9 +981,22 @@ function mountGovernmentNoticeFilters() {
     const currentYear = today.slice(0, 4);
     const years = new Set(entries.map(({ date }) => date.slice(0, 4)));
     const olderYears = [...years].filter(year => year < currentYear);
+    const targetNotice = targetHash.match(governmentNoticeAnchor);
+    let targetId;
+    if (targetNotice) {
+      targetId = targetHash.slice(1);
+      const exact = entries.find(({ announcement, milestone }) => (milestone || announcement).anchorId === targetId);
+      // If a date was corrected or removed, the underlying notice can still be opened.
+      const target = exact ?? entries.find(({ announcement, milestone }) => !milestone && announcement.anchorId === targetNotice[1]);
+      if (target) {
+        targetId = (target.milestone || target.announcement).anchorId;
+        olderYearsShown = olderYears.indexOf(target.date.slice(0, 4)) + 1;
+      }
+    }
     const earliestYear = olderYears[olderYearsShown - 1] ?? currentYear;
     const visibleEntries = entries.filter(({ date }) => date >= `${earliestYear}-01-01`);
     clear.hidden = !county && !topic && view === "all";
+    share.hidden = clear.hidden || !entries.length;
     more.hidden = olderYearsShown >= olderYears.length;
     empty.hidden = entries.length > 0;
     empty.querySelector("h2").textContent = dateView
@@ -974,10 +1007,12 @@ function mountGovernmentNoticeFilters() {
     if (revealOlderYear) {
       results.querySelector(`#government-notice-year-${earliestYear} + .government-notice-timeline a`)?.focus();
     }
+    return targetId ? document.getElementById(targetId) : null;
   }
 
   function apply() {
     olderYearsShown = 0;
+    app.querySelector(".share-manual")?.remove();
     updateGovernmentNoticeUrl(formValues());
     refresh();
   }
@@ -999,9 +1034,9 @@ function mountGovernmentNoticeFilters() {
   emptyAction.addEventListener("click", () => clearFilters(Boolean(governmentNoticeDateViews[form.elements.view.value])));
   more.addEventListener("click", () => {
     olderYearsShown += 1;
-    refresh(true);
+    refresh({ revealOlderYear: true });
   });
-  refresh();
+  return refresh({ targetHash: location.hash });
 }
 
 const normalizeSearch = value => value.normalize("NFKC").toLowerCase().replaceAll("台", "臺").trim();
@@ -1208,6 +1243,48 @@ async function copyCountyLink(entry) {
   }
 }
 
+async function sharePage(button) {
+  const page = route();
+  const from = location.href;
+  const url = new URL(publicPath(page), document.body.dataset.publicUrl);
+  const { shareTitle, shareText, shareAnchor } = button.dataset;
+  if (shareAnchor) url.hash = shareAnchor;
+  else if (page === governmentNoticesPage) {
+    const filters = readGovernmentNoticeFilters(new URL(from));
+    for (const [name, value] of Object.entries(governmentNoticeQuery(filters))) {
+      if (value) url.searchParams.set(name, value);
+    }
+  }
+  const shareData = { title: shareTitle, url: url.href, ...(shareText ? { text: shareText } : {}) };
+  app.querySelector(".share-manual")?.remove();
+  if (navigator.share && (!navigator.canShare || navigator.canShare(shareData))) {
+    try {
+      await navigator.share(shareData);
+      return;
+    } catch (error) {
+      if (error.name === "AbortError" || error.name === "InvalidStateError") return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(url.href);
+    if (button.isConnected && location.href === from) notify("已複製連結");
+  } catch {
+    if (!button.isConnected || location.href !== from) return;
+    const label = document.createElement("label");
+    label.className = "share-manual";
+    label.textContent = "請手動複製連結";
+    const field = document.createElement("input");
+    field.type = "url";
+    field.readOnly = true;
+    field.value = url.href;
+    label.append(field);
+    app.querySelector(".share-manual")?.remove();
+    button.parentElement.after(label);
+    field.focus();
+    field.select();
+  }
+}
+
 function readerTags(article) {
   const tags = article.tags || [];
   const total = tags.length + (article.genderTags?.length || 0);
@@ -1314,6 +1391,7 @@ function articlePage(article) {
         </section>`;
       }).join("")}
     </div>
+    ${app ? `<div class="article-share">${shareButton("分享這篇文章", { title: article.title, style: "button secondary" })}</div>` : ""}
     ${readerTags(article)}
     ${relatedArticles.length ? `<section class="article-section article-related" aria-labelledby="article-related-title">
       <h2 id="article-related-title">相關文章</h2>
@@ -1470,12 +1548,13 @@ function render(focus = false) {
   renderedUrl = location.href;
   const page = route();
   let countyTarget;
+  let noticeTarget;
   if (page === "welcome") app.innerHTML = welcome();
   if (page.startsWith("setup/")) app.innerHTML = onboarding(Number(page.slice(-1)));
   if (page === "home") app.innerHTML = home();
   if (page === governmentNoticesPage) {
     app.innerHTML = governmentNoticeTimeline(readGovernmentNoticeFilters(new URL(location.href)));
-    mountGovernmentNoticeFilters();
+    noticeTarget = mountGovernmentNoticeFilters();
   } else if (Object.hasOwn(browseScopes, page.split("/")[0])) {
     readBrowseUrl(page);
     app.innerHTML = browsePage(page);
@@ -1513,7 +1592,11 @@ function render(focus = false) {
   document.querySelector('meta[name="description"]').content = metadata?.description || publicMetadata("welcome").description;
   countPublicPage(page);
   if (countyTarget) jumpToCounty(countyTarget);
-  else if (focus) {
+  else if (noticeTarget) {
+    noticeTarget.tabIndex = -1;
+    noticeTarget.focus({ preventScroll: true });
+    noticeTarget.scrollIntoView({ block: "start" });
+  } else if (focus) {
     window.scrollTo(0, 0);
     app.querySelector("main").focus({ preventScroll: true });
   }
@@ -1655,6 +1738,9 @@ function handleClick(event) {
   }
 
   switch (control.dataset.action) {
+    case "share":
+      sharePage(control);
+      break;
     case "copy-county-link":
       copyCountyLink(control.closest(".county-entry"));
       break;
