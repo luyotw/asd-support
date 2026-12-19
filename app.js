@@ -18,6 +18,8 @@ const iconPaths = {
   back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
   chevron: '<path d="m9 6 6 6-6 6"/>',
   external: '<path d="M13 5h6v6m0-6-8 8m7 0v6H5V6h6"/>',
+  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+  eyeOff: '<path d="m3 3 18 18M10.6 5.1A11.8 11.8 0 0 1 12 5c6.4 0 10 7 10 7a16.4 16.4 0 0 1-3.1 3.8M6.2 6.2A16.6 16.6 0 0 0 2 12s3.6 7 10 7a10 10 0 0 0 4-.8M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
   share: '<path d="M12 15V3m-4 4 4-4 4 4M8 10H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-2"/>',
   lock: '<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>',
   repeat: '<path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/>',
@@ -1395,7 +1397,7 @@ function articlePage(article) {
       <div class="article-share">
         ${shareButton("分享這篇文章", { title: article.title, style: "button secondary" })}
         ${bookmarkButton(article, true)}
-        <button type="button" class="button secondary" data-action="toggle-recommendation" data-article="${article.id}">${dismissed ? "恢復推薦" : "不再顯示於推薦"}</button>
+        <button type="button" class="button secondary" data-action="toggle-recommendation" data-article="${article.id}">${icon(dismissed ? "eye" : "eyeOff")} ${dismissed ? "恢復推薦" : "不再顯示於推薦"}</button>
       </div>
     </div>` : ""}
     ${readerTags(article)}
@@ -1805,7 +1807,7 @@ function handleClick(event) {
       state.dismissed = restore ? state.dismissed.filter(articleId => articleId !== id) : [...state.dismissed, id];
       saveState();
       recommendationRound = null;
-      control.textContent = restore ? "不再顯示於推薦" : "恢復推薦";
+      control.innerHTML = `${icon(restore ? "eyeOff" : "eye")} ${restore ? "不再顯示於推薦" : "恢復推薦"}`;
       notify(restore ? "已恢復推薦" : "已從首頁推薦移除");
       break;
     }
