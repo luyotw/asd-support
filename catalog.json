@@ -2,6 +2,31 @@
   "version": 1,
   "governmentNotices": [
     {
+      "date": "2026-12-07",
+      "label": "發布",
+      "area": "臺東縣",
+      "publisher": "臺東縣政府教育處",
+      "topic": "特教鑑定",
+      "title": "116 年度資優兒童提早入學及國中小資優鑑定",
+      "summary": "未就讀幼兒園的提早入學申請可由家長到東海國小輔導處辦理。已在園、國小一般智能與國中數理資優初次申請，由園校依正式計畫報名。",
+      "resourceId": "county-special-education-assessment",
+      "url": "https://portal.boe.ttct.edu.tw/bulletin/view.php?sn=B115002650",
+      "dates": [
+        {
+          "date": "2027-01-19",
+          "label": "開始報名",
+          "title": "臺東縣未入園幼兒資優提早入學開始報名",
+          "detail": "每日 09:00–16:00，由家長至東海國小輔導處送件。初選費 400 元，依計畫辦理減免。"
+        },
+        {
+          "date": "2027-01-21",
+          "label": "報名截止",
+          "title": "臺東縣未入園幼兒資優提早入學報名截止",
+          "detail": "16:00 前至東海國小輔導處送件。備報名表、鑑定受測證、證件照、戶籍正影本、家長版檢核表、資料檢核表及貼 35 元郵資的回郵信封。"
+        }
+      ]
+    },
+    {
       "date": "2026-11-25",
       "label": "發布",
       "area": "澎湖縣",
@@ -12866,7 +12891,7 @@
           "heading": "東部",
           "paragraphs": [
             "<span class=\"county-entry\"><strong class=\"county-name\">花蓮縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>北區 2027/1/4–1/8 到宜昌國中；中區 1/6 上午到萬榮國小；南區同日下午到玉里國中。備入園申請及家長同意資料，依縣府公告核對收件時段及可選班型。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>大班已在園可向園方申請幼小轉銜，先交預定學區及已有的評估。園方有縣資源中心的學前轉銜說明，可和家長談新生鑑定及需要延續的在園支持。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>鑑定由就讀園校依縣府每梯次公文提報。若已取得資格，先給承辦鑑定文號、期限，及目前支持不夠的具體情況，供重新鑑定或重新安置用。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三想申請適性安置，縣中心已發布 116 學年度花蓮區說明。家長先與國中特教承辦核對資格、三種簡章與選填志願；由原國中協助報名。已報名 12/8 說明會的家庭於 13:00–13:20 到國立花蓮特殊教育學校報到，接駁安排請向帶隊老師確認。</span></span><span class=\"county-benefit\"><strong>國小與國中資優鑑定</strong><span>縣府預告 2026/12/24 公開計畫。依 12/14 說明會公告，國小一般智能說明會 2027/1/8 19:00–21:00 在宜昌國小三樓階梯教室（18:50 開始報到）；國中學術性向說明會 1/9 9:00–12:00 在自強國中五樓視聽教室（8:30 開始報到）。家長及學生均可參加。兩類初選均預定 1/13–1/15 收件。國小二至四年級一般智能到宜昌國小。國小六年級報名國中學術性向，語文類到國風國中、數理類到自強國中。完整資格、表件與時段以 12/24 計畫為準。</span></span><span class=\"county-links\"><a href=\"https://news.hlc.edu.tw/modules/news/index.php?cate_id=10&amp;id=132573&amp;page=department\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度入園分區收件</a> · <a href=\"https://srec.hlc.edu.tw/\" target=\"_blank\" rel=\"noopener noreferrer\">縣中心在校鑑定、學前轉銜及花蓮區安置</a> · <a href=\"https://news.hlc.edu.tw/modules/news/index.php?page=department&amp;cate_id=10&amp;id=133700\" target=\"_blank\" rel=\"noopener noreferrer\">12/8 花蓮區適性安置說明會修正計畫</a> · <a href=\"tel:038462860\">學前諮詢 03-8462860 轉 261</a> · <a href=\"https://news.hlc.edu.tw/modules/news/index.php?page=department&amp;cate_id=10&amp;id=134212\" target=\"_blank\" rel=\"noopener noreferrer\">花蓮縣教育處日程表及說明會</a> · <a href=\"https://news.hlc.edu.tw/index.php?page=department&amp;id=134222\" target=\"_blank\" rel=\"noopener noreferrer\">12/14 資優鑑定說明會公告</a></span></span>",
-            "<span class=\"county-entry\"><strong class=\"county-name\">臺東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園 2027/1/4–2/3。未入園、滿兩歲至未滿六歲的孩子，家長可送或郵寄特教資源中心 3 樓（臺東市四維路二段 23 號），也可用公告信箱寄掃描檔。附報名表、同意書、申請表及手上評估資料。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>欲就讀縣內國小的大班特教幼兒（含確認、疑似及鑑定安置中）有小一支持需求，家長同意後由園方與預定國小聯絡。園方於 2026/12/14–2027/1/8 提報紙本資料，補件至 1/15。第四梯初判於 2/24 函知園校，家長申復期間為 2/25–3/8。未入園直接聯絡縣特教中心問新生提報管道。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>學前鑑定第三梯已提報者，補件至 2026/12/11。第二、三梯初判結果於 12/31 函知園校，家長可於 2027/1/1–1/12 申復。國中小則由學校特教承辦取得家長同意後線上提報。115 學年度國中小計畫一年有 9、12、3、5 月四梯；初次、疑似轉確認、資格到期或換班型分開填。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三考慮走適性安置，縣府要求九年級鑑定申請配合 9 月第一梯。若現在還沒辦，應盡快找原國中特教承辦確認補辦及是否來得及符合安置資格。</span></span><span class=\"county-links\"><a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1222\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園與申請表</a> · <a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1178\" target=\"_blank\" rel=\"noopener noreferrer\">學前及小一跨階段計畫</a> · <a href=\"https://serc.boe.ttct.edu.tw/files/8mOcBxunpLjxcrLuw6K825Um8kM3eq0wRGazW9nu.pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">學前各梯補件與家長申復時程</a> · <a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1202\" target=\"_blank\" rel=\"noopener noreferrer\">在校各梯及國三期限</a> · <a href=\"tel:089361107\">學前諮詢 089-361107 轉 29</a></span></span>"
+            "<span class=\"county-entry\"><strong class=\"county-name\">臺東縣</strong><span class=\"county-benefit\"><strong>入園</strong><span>116 學年度優先入園 2027/1/4–2/3。未入園、滿兩歲至未滿六歲的孩子，家長可送或郵寄特教資源中心 3 樓（臺東市四維路二段 23 號），也可用公告信箱寄掃描檔。附報名表、同意書、申請表及手上評估資料。</span></span><span class=\"county-benefit\"><strong>小一</strong><span>欲就讀縣內國小的大班特教幼兒（含確認、疑似及鑑定安置中）有小一支持需求，家長同意後由園方與預定國小聯絡。園方於 2026/12/14–2027/1/8 提報紙本資料，補件至 1/15。第四梯初判於 2/24 函知園校，家長申復期間為 2/25–3/8。未入園直接聯絡縣特教中心問新生提報管道。</span></span><span class=\"county-benefit\"><strong>在校</strong><span>學前鑑定第三梯已提報者，補件至 2026/12/11。第二、三梯初判結果於 12/31 函知園校，家長可於 2027/1/1–1/12 申復。國中小則由學校特教承辦取得家長同意後線上提報。115 學年度國中小計畫一年有 9、12、3、5 月四梯；初次、疑似轉確認、資格到期或換班型分開填。</span></span><span class=\"county-benefit\"><strong>升學</strong><span>國三考慮走適性安置，縣府要求九年級鑑定申請配合 9 月第一梯。若現在還沒辦，應盡快找原國中特教承辦確認補辦及是否來得及符合安置資格。</span></span><span class=\"county-benefit\"><strong>資優提早入學</strong><span>臺東縣 2021/9/2–2022/9/1 出生且具資優特質、經初步評估適合提早入學的幼兒。未入幼兒園者由家長於 2027/1/19–1/21 09:00–16:00 到東海國小輔導處報名，已入園由園方統一報名。備報名表、受測證、近半年兩吋照片、戶籍正影本、家長版檢核表、報名資料檢核表及貼 35 元郵資的回郵信封。在園者另填教師版，需要評量服務者附證明。初選費 400 元，依計畫辦理減免。</span></span><span class=\"county-benefit\"><strong>國小及國中資優</strong><span>國小一般智能適用就讀臺東公私立國小二、四年級且經推薦及校內審查通過的學生，初選費 400 元，需填特殊需求學生特質檢核表。國中數理適用設籍臺東的應屆小六，依書面審查或測驗評量資格備表及佐證，費用各為 300 元、1,200 元。兩類由原國小於 1/19–1/21 09:00–16:00 統一送件，家長先問校內收件時間。各類低收入戶、中低收入戶、學校認定經濟弱勢、身障學生及身障人士子女可依規定免繳，原住民學生及新住民子女減半。</span></span><span class=\"county-links\"><a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1222\" target=\"_blank\" rel=\"noopener noreferrer\">116 學年度優先入園與申請表</a> · <a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1178\" target=\"_blank\" rel=\"noopener noreferrer\">學前及小一跨階段計畫</a> · <a href=\"https://serc.boe.ttct.edu.tw/files/8mOcBxunpLjxcrLuw6K825Um8kM3eq0wRGazW9nu.pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">學前各梯補件與家長申復時程</a> · <a href=\"https://serc.boe.ttct.edu.tw/identification/detail/1202\" target=\"_blank\" rel=\"noopener noreferrer\">在校各梯及國三期限</a> · <a href=\"https://portal.boe.ttct.edu.tw/bulletin/view.php?sn=B115002650\" target=\"_blank\" rel=\"noopener noreferrer\">臺東縣 116 年度資優公告與三類正式計畫</a> · <a href=\"tel:089361107\">學前諮詢 089-361107 轉 29</a></span></span>"
           ]
         },
         {
