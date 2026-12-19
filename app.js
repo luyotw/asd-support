@@ -1395,8 +1395,8 @@ function articlePage(article) {
       <div class="article-share">
         ${shareButton("分享這篇文章", { title: article.title, style: "button secondary" })}
         ${bookmarkButton(article, true)}
+        <button type="button" class="button secondary" data-action="toggle-recommendation" data-article="${article.id}">${dismissed ? "恢復推薦" : "不再顯示於推薦"}</button>
       </div>
-      <button type="button" class="text-button article-recommendation" data-action="toggle-recommendation" data-article="${article.id}">${dismissed ? "恢復推薦" : "不再顯示於推薦"}</button>
     </div>` : ""}
     ${readerTags(article)}
     ${relatedArticles.length ? `<section class="article-section article-related" aria-labelledby="article-related-title">
