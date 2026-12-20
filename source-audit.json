@@ -16,7 +16,7 @@
       "authors": "臺東縣政府教育處",
       "date": "2026-12-07",
       "readScope": "公告 B115002650 與三份 116 年度正式計畫的資格、初次申請、減免及表件。",
-      "reason": "三類收件均為 2027/1/19–21 09:00–16:00，未入園提早入學可由家長直接申請；已在園提早入學及國中小資優由園校辦理。核對 400 元初選、300 元書審、1,200 元國中評量及減免規定，並區分教師版及家長表件。",
+      "reason": "三類收件均為 2027/1/19–21 09:00–16:00，未入園提早入學可由家長直接申請；已在園提早入學及國中小資優由園校辦理。核對 400 元初選、300 元書審、1,200 元國中評量及減免規定，並區分教師版及家長表件。國中數理可雙報，書審通過退測驗費。",
       "checked": "2026-12-20",
       "decision": "source-note",
       "scope": "local-procedure",
@@ -39,7 +39,7 @@
       "authors": "澎湖縣政府教育處",
       "date": "2026-11-25",
       "readScope": "教育處公告及提早入學、國小一般智能、縮短修業年限、領導與創造力五份簡章的資格、日期及申請表件。",
-      "reason": "縣府公告明列家長向就讀園校提出的期程，提早入學簡章第四點另明列未入園家長直接送件。區分兩個家長管道及學校送件，並保留石泉國小的個別收件提醒。簡章未列鑑定費，回郵信封需貼 35 元郵資。",
+      "reason": "縣府公告明列家長向就讀園校提出的期程，提早入學簡章第四點另明列未入園家長直接送件。區分兩個家長管道及學校送件，並保留石泉國小的個別收件提醒。1/7 前向園校提出依據為公告正文及提早入學簡章第四點，部分國小同日須完成校內審查。簡章未列鑑定費，回郵信封需貼 35 元郵資。",
       "checked": "2026-12-20",
       "decision": "source-note",
       "scope": "local-procedure",
@@ -98,7 +98,7 @@
       "url": "https://department.cych.org.tw/news_detail.aspx?unitNo=Z4&ID=1644",
       "authors": "嘉義縣兒童發展通報轉介中心（嘉義基督教醫院受委託辦理）",
       "date": "2026-05-27",
-      "readScope": "通知圖檔第 1–3 頁、嘉義縣申請表頁及受託中心最新通知清單。",
+      "readScope": "通知第 1–3 頁、申請表、核章表、切結書及中心補助通知清單。",
       "reason": "核對當年度申請人與佐證、中心窗口、補助額度及療育與交通的限制。收件表沒有 2026 年 11–12 月費用，列出的跨年期屬 2025 年費用，故保留確切時期待核。",
       "checked": "2026-12-20",
       "decision": "source-note",
@@ -111,7 +111,9 @@
       "relatedUrls": [
         "https://department.cych.org.tw/item.aspx?unitNo=Z4&cID=1113&ID=1240",
         "https://department.cych.org.tw/upload/images/20260527110510893.png",
-        "https://department.cych.org.tw/upload/images/20260527110525896.png"
+        "https://department.cych.org.tw/upload/images/20260527110525896.png",
+        "https://department.cych.org.tw/upload/images/20260527110543421.png",
+        "https://department.cych.org.tw/news.aspx?unitNo=Z4&cID=1072"
       ]
     },
     {
@@ -121,7 +123,7 @@
       "authors": "宜蘭縣政府，蘇澳鎮公所轉知",
       "date": "2026-12-14",
       "readScope": "宜蘭縣政府正式簡章第 3–6 頁、附件 6、縣資優鑑定系統公告及蘇澳鎮公所轉知。",
-      "reason": "從縣資優鑑定系統取得原簡章，核對說明會報名期限與郵寄、親送、電子郵件管道，以及初複選費用、低收入戶免繳、現場申請和應備表件。",
+      "reason": "從縣資優鑑定系統取得原簡章，核對說明會報名期限與郵寄、親送、電子郵件管道，以及初複選費用、低收入戶免繳、現場申請和應備表件。縣府公告及簡章初選條文均指定羅東國小現場辦理，流程圖另提線上報名，系統目前僅列國小及國中線上入口。未斷言免線上操作。",
       "checked": "2026-12-20",
       "decision": "source-note",
       "scope": "local-procedure",
@@ -6318,8 +6320,8 @@
       "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit01/202610071712160.pdf&filedisplay=115%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%E7%A6%8F%E5%88%A9%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A.pdf&flag=pdf#page=36",
       "authors": "澎湖縣政府社會處",
       "date": "2026-10-07（115 年版）",
-      "readScope": "115 年手冊第 36 頁及縣府現行 iPASS 社福卡業務頁。",
-      "reason": "兩份官方來源均列戶籍地鄉市公所受理；新版手冊仍列近半年二吋半身彩色照 2 張，業務頁列 1 張。已更新手冊連結並明示兩個來源的差異，受理實務待公所確認。",
+      "readScope": "115 年手冊第 36 頁、縣府 iPASS 社福卡業務頁及其所附社福卡申請表第一聯。",
+      "reason": "兩份官方來源均列戶籍地鄉市公所受理；新版手冊仍列近半年二吋半身彩色照 2 張，業務頁列 1 張。業務頁所附申請表有第一、第二張貼照欄，背面須註明姓名及身分證字號。據此建議備 2 張，不推定只帶 1 張一定不受理。",
       "checked": "2026-12-20",
       "decision": "source-note",
       "scope": "local-procedure",
@@ -6329,6 +6331,7 @@
         "county-disability-transit-cards"
       ],
       "relatedUrls": [
+        "https://www.penghu.gov.tw/uploaddowndoc?file=unit02/201606080955450.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E6%95%AC%E8%80%81%E6%84%9B%E5%BF%83%E5%8D%A1%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf&flag=pdf",
         "https://www.penghu.gov.tw/society/home.jsp?id=462&act=view&dataserno=202610070006",
         "https://www.penghu.gov.tw/uploaddowndoc?file=unit01%2F202409181148040.pdf&filedisplay=113%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%E7%A6%8F%E5%88%A9%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A%280918%E4%BF%AE%29.pdf&flag=doc#page=34",
         "https://www.penghu.gov.tw/society/home.jsp?act=view&dataserno=201606080001&id=247"
