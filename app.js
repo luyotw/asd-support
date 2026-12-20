@@ -44,7 +44,7 @@ const notice = globalThis.document?.querySelector("#notice");
 const resetDialog = globalThis.document?.querySelector("#reset-dialog");
 const siteBase = app ? new URL(document.body.dataset.root, location.href) : null;
 const onPublicSite = app && location.origin === new URL(document.body.dataset.publicUrl).origin;
-const analyticsToken = onPublicSite ? document.body.dataset.analyticsToken : null;
+const analyticsId = onPublicSite ? document.body.dataset.analyticsId : null;
 let sitePath = siteBase?.protocol === "file:" ? siteBase.href : siteBase?.pathname || "./";
 const key = "asd-guide-mockup-v1";
 const notesPrefix = `${key}-notes/`;
@@ -134,7 +134,6 @@ let state = app ? loadState() : emptyState();
 let draft = emptyProfile();
 let renderedUrl;
 let lastCountedPath;
-let analyticsFrame;
 let recommendationRound = null;
 let noticeTimer;
 let storageAvailable = true;
@@ -323,23 +322,15 @@ function publicPath(page) {
 }
 
 function countPublicPage(page) {
-  if (!analyticsToken) return;
+  if (!analyticsId) return;
   const path = publicPath(page === "home" ? "welcome" : page);
   if (path === lastCountedPath) return;
   lastCountedPath = path;
   if (path === null) return;
-  const url = new URL("assets/analytics-view.html", siteBase);
-  url.searchParams.set("v", document.body.dataset.analyticsRevision);
-  url.searchParams.set("path", siteBase.pathname + path);
-  url.searchParams.set("token", analyticsToken);
-  const frame = document.createElement("iframe");
-  frame.hidden = true;
-  frame.title = "頁面計數";
-  frame.referrerPolicy = "no-referrer";
-  frame.src = url.href;
-  if (analyticsFrame) analyticsFrame.replaceWith(frame);
-  else document.body.append(frame);
-  analyticsFrame = frame;
+  window.gtag("event", "page_view", {
+    page_location: new URL(path, document.body.dataset.publicUrl).href,
+    page_title: document.title,
+  });
 }
 
 function pageHref(page) {
@@ -1530,10 +1521,10 @@ function privacyPage() {
         <p>星泊使用 GitHub Pages 提供網頁。GitHub 會基於安全目的記錄並保存訪客的 IP 位址。點開文章的原文等外部連結後，瀏覽資訊由你造訪的網站依其隱私政策處理。</p>
         <a class="text-button" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">GitHub Pages 資料蒐集說明 ${icon("external")}</a>
       </section>
-      ${analyticsToken ? `<section class="settings-card">
+      ${analyticsId ? `<section class="settings-card">
         <h2>網站流量統計</h2>
-        <p>星泊使用 Cloudflare Web Analytics 統計公開頁面的瀏覽次數。統計不使用 Cookie，也不建立個人閱讀歷程。送出的頁面網址只有公開路徑，搜尋詞、篩選條件、孩子資料和筆記都留在瀏覽器。</p>
-        <a class="text-button" href="https://developers.cloudflare.com/web-analytics/about/" target="_blank" rel="noopener noreferrer">Cloudflare Web Analytics 資料說明 ${icon("external")}</a>
+        <p>星泊使用 Google Analytics 了解網站流量，Google Analytics 可能使用 Cookie 並收集瀏覽與裝置資訊。孩子的偏好、收藏和筆記儲存在瀏覽器。</p>
+        <a class="text-button" href="https://policies.google.com/technologies/partner-sites?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 資料使用說明 ${icon("external")}</a>
       </section>` : ""}
       <section class="settings-card"><h2>有疑問時</h2>
         <p>歡迎回報網站的隱私或使用問題。GitHub 專案的回報內容會公開，請勿貼上孩子的資料或筆記。</p>
@@ -1911,12 +1902,6 @@ function renderPublicPage(page, root) {
 }
 
 if (app) {
-  if (onPublicSite && document.cookie.includes("_ga")) {
-    for (const name of ["_ga", "_ga_JEXBEYT11D"]) {
-      document.cookie = `${name}=; Max-Age=0; Path=/; Secure`;
-      document.cookie = `${name}=; Max-Age=0; Path=/; Domain=${location.hostname}; Secure`;
-    }
-  }
   document.addEventListener("change", handleChange);
   document.addEventListener("input", handleInput);
   document.addEventListener("submit", handleSubmit);

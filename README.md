@@ -88,7 +88,7 @@ python3 build-content.py --check
 
 推送到 `main` 後，[GitHub Actions](.github/workflows/pages.yml) 會從來源檔重新建置並部署。新增或修改文章時提交 `catalog.json` 及相關來源資料即可，文章頁和 sitemap 由部署流程產生。上面的指令也可用於本機預覽。
 
-正式站的 Cloudflare Web Analytics 由 GitHub Actions 變數 `CLOUDFLARE_WEB_ANALYTICS_TOKEN` 啟用。網站在顯示新的公開頁面時，只把該頁的標準路徑交給計數頁面，無需分析 Cookie。相同頁面內的搜尋、標籤和錨點操作不會增加瀏覽次數。可在 Web Analytics 依 Path 查看 Page views。計數頁面以獨立文件送出資料，報表的載入速度不代表文章本身。
+正式站使用 Google Analytics 評估 ID `G-JEXBEYT11D` 統計流量。網站在公開頁面切換時傳送瀏覽事件，事件使用頁面標準網址。GA 資料串流的加強型評估須關閉「根據瀏覽器記錄變更產生網頁瀏覽事件」，避免與站內頁面瀏覽事件重複計數。
 
 ## 搜尋引擎
 
