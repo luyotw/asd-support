@@ -4,9 +4,13 @@ import base64
 import hashlib
 import json
 import os
+import re
 import subprocess
 import tempfile
 from pathlib import Path
+from datetime import date
+
+from check_resources import CHANGE_LABELS, compact_state, safe_source_url
 
 BRANCH = "resource-monitor-state"
 STATE_FILE = "resource-monitor-state.json"
@@ -60,8 +64,33 @@ def save_state(repo, state, sha):
     return saved["content"]["sha"]
 
 
-def issue_bodies(findings, revision, run_url):
-    # Keep a safety margin below the GitHub body limit, without dropping findings.
+def public_findings(findings):
+    """Use a fixed schema even for a report carried over from another revision."""
+    safe = []
+    legacy = False
+    for finding in findings:
+        if not isinstance(finding, dict):
+            legacy = True
+            continue
+        changes = finding.get("changes")
+        if not isinstance(changes, list):
+            continue
+        allowed = list(dict.fromkeys(c for c in changes if isinstance(c, str) and c in CHANGE_LABELS))
+        if allowed:
+            safe.append({"source": safe_source_url(finding.get("source")), "changes": allowed})
+    if legacy:
+        safe.append({"source": None, "changes": ["legacy-review"]})
+    return safe
+
+
+def finding_lines(finding):
+    url = finding["source"]
+    return [f"原始來源 <{url}>" if url else "原始來源：未提供可安全列出的網址",
+            *(f"- {CHANGE_LABELS[change]}" for change in finding["changes"])]
+
+
+def batch_lines(findings):
+    # Keep the original partitioning so legacy blocked runs keep their markers.
     batches = []
     current = []
     size = 0
@@ -76,14 +105,28 @@ def issue_bodies(findings, revision, run_url):
         current.append("")
     if current:
         batches.append(current)
+    return batches
+
+
+def issue_bodies(findings, revision, run_url):
+    if not isinstance(run_url, str) or not re.fullmatch(
+        r"https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/actions/runs/\d+", run_url
+    ):
+        run_url = "https://github.com/"
+    legacy = bool(findings) and all(isinstance(lines, list) and
+                                    all(isinstance(line, str) for line in lines) for lines in findings)
+    source = findings if legacy else [finding_lines(f) for f in public_findings(findings)]
+    batches = batch_lines(source)
     for index, lines in enumerate(batches, 1):
+        # Hash a legacy batch only for idempotency; do not copy it into a public issue.
         batch = "\n".join(lines)
         fingerprint = hashlib.sha256(f"{revision}\n{batch}".encode()).hexdigest()
         marker = f"<!-- starharbor-resource-monitor:{fingerprint} -->"
+        public_batch = "\n".join(finding_lines({"source": None, "changes": ["legacy-review"]})) if legacy else batch
         body = f"""{marker}
 這是星泊例行監測偵測到的變動，請核對原始公告，再決定是否需要修改文章。
 
-{batch}
+{public_batch}
 [本次 GitHub Actions 紀錄]({run_url})
 """
         yield index, len(batches), marker, body
@@ -99,12 +142,19 @@ def deliver_pending(repo, saved, sha):
     for index, total, marker, body in issue_bodies(pending["findings"], sha, pending["run_url"]):
         if any(marker in other for other in existing):
             continue
-        title = f"資源來源更新待確認｜{pending['date']}"
+        try:
+            checked_on = date.fromisoformat(pending.get("date")).isoformat()
+        except (TypeError, ValueError):
+            checked_on = "例行檢查"
+        title = f"資源來源更新待確認｜{checked_on}"
         if total > 1:
             title += f"（{index}/{total}）"
         issue = api(f"{repo}/issues", {"title": title, "body": body, "labels": [LABEL]}, "POST")
         print(f"已建立待複查 Issue {issue['html_url']}")
-    del saved["pending"]
+    saved.pop("pending", None)
+    state = compact_state(saved)
+    saved.clear()
+    saved.update(state)
     return save_state(repo, saved, sha)
 
 
@@ -120,12 +170,13 @@ def publish(repo, work, today):
             f"歐噴本次偵測到 {report['openfun_changes']} 個網址有相關變動，"
             f"其中 {report['shared_changes']} 個網址兩邊都偵測到。",
         ]
-    lines.append(f"待複查項目：{len(report['findings'])}。")
+    findings = public_findings(report["findings"])
+    lines.append(f"待複查項目：{len(findings)}。")
     if report.get("indexes"):
         lines += ["", "各公告入口本次讀取結果", ""]
         lines.extend(f"- {name}：{result}" for name, result in report["indexes"].items())
     if report["failed"]:
-        lines += ["", "這次無法讀取的來源", "", *(f"- {item}" for item in report["failed"])]
+        lines += ["", f"本次無法讀取的來源：{len(report['failed'])} 個。"]
     with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a") as summary:
         summary.write("\n".join(lines) + "\n")
     if report["success"] == 0 and not report["openfun_ok"]:
@@ -133,10 +184,10 @@ def publish(repo, work, today):
 
     if not state["exists"]:
         api(f"{repo}/git/refs", {"ref": f"refs/heads/{BRANCH}", "sha": os.environ["GITHUB_SHA"]}, "POST")
-    saved = json.loads((work / "state.json").read_text())
-    if report["findings"]:
+    saved = compact_state(json.loads((work / "state.json").read_text()))
+    if findings:
         run_url = f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
-        saved["pending"] = {"date": today, "findings": report["findings"], "run_url": run_url}
+        saved["pending"] = {"date": today, "findings": findings, "run_url": run_url}
         # Persist the exact report before opening issues so retries can replay it unchanged.
         pending_sha = save_state(repo, saved, state["sha"])
         deliver_pending(repo, saved, pending_sha)

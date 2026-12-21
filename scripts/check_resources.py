@@ -1,6 +1,5 @@
 """Check public sources for changes that may warrant an update to Starharbor."""
 import argparse
-from difflib import SequenceMatcher
 import hashlib
 import json
 import os
@@ -95,10 +94,11 @@ class Source:
     daily: bool = False
     index: bool = False
     notice: bool = False
+    landing: str | None = None
 
     @property
     def key(self):
-        return f"{self.article} {self.url}"
+        return digest(f"{self.article} {self.url}")
 
 
 def normalize(value):
@@ -232,7 +232,8 @@ def inspect_page(source, body, media_type, url, previous=None):
                     [sys.executable, str(ROOT / "scripts" / "pdf_revision.py")],
                     input=body, capture_output=True, timeout=15, check=True,
                 )
-                snapshot["pdf"] = json.loads(result.stdout)
+                parsed = json.loads(result.stdout)
+                snapshot["pdf"] = {"structure": parsed["structure"]} if "structure" in parsed else {}
             except (subprocess.SubprocessError, OSError, ValueError):
                 snapshot["pdf"] = {}
         return snapshot
@@ -281,8 +282,6 @@ def inspect_page(source, body, media_type, url, previous=None):
                         or DOCUMENT.search(name) or re.search(r"/api/file/[^/]+/display$", urlsplit(target).path))
                 and not EXCLUDED_NOTICE.search(name)):
             attachments[target] = name
-    # Numbers are review hints, so the editor still compares them against the original page.
-    facts = sorted({normalize(match) for line in lines for match in POLICY_FACT.findall(line)})
     # Keep table headers and cells together even when only a date or a place changes.
     rows = []
     for table in root.find_all("table"):
@@ -309,23 +308,15 @@ def inspect_page(source, body, media_type, url, previous=None):
     return {
         "kind": "page",
         "revision": digest(json.dumps([layout, sorted(attachments.items())], ensure_ascii=False)),
-        "excerpt": bounded_excerpt(layout),
         "attachment_names": attachments,
+        "link_revision": digest(json.dumps(sorted({
+            target for item in root.select("a[href]")
+            if (target := canonical_url(urljoin(url, item["href"])))
+        }), ensure_ascii=False)) if source.notice else None,
         "hash": digest(json.dumps([title, lines, sorted(attachments)], ensure_ascii=False)),
-        "facts": facts[:80],
         "attachments": sorted(attachments),
     }
 
-
-def bounded_excerpt(lines):
-    result = []
-    size = 0
-    for line in lines:
-        if size + len(line) > 16000:
-            break
-        result.append(line)
-        size += len(line) + 1
-    return result
 
 
 def fetch(source, previous=None):
@@ -340,72 +331,161 @@ def fetch(source, previous=None):
         return None, str(exc)[:120]
 
 
-def public_link(url):
-    return "<" + quote(url, safe=":/?&=%#@+,;-._~") + ">"
+# Only these fixed labels may cross the public-report boundary.
+CHANGE_LABELS = {
+    "new-index-entry": "清單首次發現（原發布日待核）",
+    "index-entry-updated": "公告清單項目有變動",
+    "new-provider-entry": "索引首次發現（原發布日待核）",
+    "provider-entry-updated": "公告索引資料有變動",
+    "page-updated": "來源頁面內容有變動",
+    "page-link-updated": "來源頁面連結有變動",
+    "document-updated": "來源檔案內容或格式變動",
+    "attachment-added": "新增附件",
+    "attachment-removed": "撤下附件",
+    "attachment-renamed": "附件名稱有變動",
+    "source-unavailable": "連續兩次檢查無法讀取",
+    "legacy-review": "舊版巡檢待人工核對",
+}
+OFFICIAL_SUFFIXES = (".gov.tw", ".edu.tw")
+TRUSTED_HOSTS = {"www.fact.org.tw"}
+# Keep common public routing parameters, never arbitrary query values or fragments.
+ROUTE_KEYS = {"id", "n", "s", "sms", "mserno", "dataserno", "act", "lang", "mode",
+              "fid", "html", "page", "cate_id", "department", "itemid", "bull_id",
+              "main_id", "home", "sn", "sn_ids", "school", "sort", "qinfoid"}
 
 
-def safe_title(title):
-    return re.sub(r"[@<>\[\]`!#*_|]", "", normalize(title))[:180]
+def safe_source_url(url):
+    if not isinstance(url, str):
+        return None
+    try:
+        url = canonical_url(url)
+        if not url:
+            return None
+        parts = urlsplit(url)
+        host = parts.hostname
+        if not host or not (host.endswith(OFFICIAL_SUFFIXES) or host in TRUSTED_HOSTS):
+            return None
+        if parts.port not in (None, 80, 443):
+            return None
+        path = parts.path or "/"
+        # File paths and text slugs may carry a name; link to the origin instead.
+        if (DOCUMENT.search(path) or "%" in path
+                or not re.fullmatch(r"/[A-Za-z0-9_.,/-]*", path)
+                or any(len(part) > 50 for part in path.split("/"))):
+            path = "/"
+        clean = [(k, v) for k, v in parse_qsl(parts.query)
+                 if k.lower() in ROUTE_KEYS and re.fullmatch(r"[A-Za-z0-9_.-]{1,36}", v)]
+        return urlunsplit((parts.scheme, host, path, urlencode(clean) if path != "/" else "", ""))
+    except ValueError:
+        return None
+
+
+INDEX_DETAIL_PATH = re.compile(
+    r"/(?:(?:news|notice|announcements?|bulletin|detail|item|content|p|modules|tadnews|web|board|"
+    r"04bulletin|bulletin02_con|news_view|News_Content|News|index|home|cp|main)\b[./_-]?)*"
+    r"(?:[0-9A-Fa-f,-]+)?(?:\.(?:php|aspx|jsp|html?))?/?$", re.I
+)
+
+
+def safe_index_source_url(url):
+    link = safe_source_url(url)
+    if not link:
+        return None
+    parts = urlsplit(link)
+    # Discoveries are less trusted than curated landing pages. Do not echo a dynamic text slug.
+    if not INDEX_DETAIL_PATH.fullmatch(parts.path):
+        return urlunsplit((parts.scheme, parts.netloc, "/", "", ""))
+    return link
+
+
+def index_baseline(snapshot):
+    if snapshot.get("keyed"):
+        return snapshot
+    return {**snapshot, "keyed": True,
+            "entries": {digest(url): digest(title) for url, title in snapshot["entries"].items()},
+            "titles": sorted({digest(title) for title in snapshot.get("titles", [])})}
+
+
+def attachment_baseline(snapshot):
+    if "attachment_ids" in snapshot:
+        return snapshot["attachment_ids"]
+    return {digest(url): digest(snapshot.get("attachment_names", {}).get(url, ""))
+            for url in snapshot.get("attachments", [])}
+
+
+def compact_state(state):
+    """The public state branch stores fingerprints, never scraped text or filenames."""
+    sources = {}
+    for key, item in state.get("sources", {}).items():
+        record = {k: item[k] for k in ("week", "errors", "error_day", "error_reported", "attachment")
+                  if k in item}
+        if snapshot := item.get("snapshot"):
+            short = {k: snapshot[k] for k in ("kind", "hash", "revision", "link_revision") if k in snapshot}
+            if snapshot["kind"] == "index":
+                index = index_baseline(snapshot)
+                short.update({k: index[k] for k in ("keyed", "entries", "titles")})
+            if snapshot["kind"] == "page":
+                short["attachment_ids"] = attachment_baseline(snapshot)
+            if "pdf" in snapshot:
+                short["pdf"] = {k: snapshot["pdf"][k] for k in ("structure",)
+                                if k in snapshot["pdf"]}
+            record["snapshot"] = short
+        legacy_url = key.partition(" ")[2]
+        if legacy_url and (DOCUMENT.search(urlsplit(legacy_url).path)):
+            record["attachment"] = True
+        sources[digest(key) if legacy_url else key] = record
+    feed = state.get("openfun")
+    if feed is not None:
+        feed = {
+            (key if len(key) == 64 and re.fullmatch(r"[a-f0-9]{64}", key) else digest(key)):
+            {**{k: item[k] for k in ("seen_on", "content_hash", "hash_version") if k in item},
+             "title_hash": item.get("title_hash") or digest(item.get("title", "")),
+             "url_hash": item.get("url_hash") or digest(item.get("url", "")),
+             "revision_hash": item.get("revision_hash") or digest(str(item.get("revision")))}
+            for key, item in feed.items()
+        }
+    return {"version": 1, "sources": sources, "openfun": feed}
 
 
 def changed_index_entries(old, new):
+    before = index_baseline(old)["entries"]
     return {url: title for url, title in new["entries"].items()
-            if old["entries"].get(url) != title}
-
-
-def excerpt_changes(old, new):
-    if "excerpt" not in old or "excerpt" not in new:
-        return []
-    before, after = old["excerpt"], new["excerpt"]
-    changes = []
-    for action, i, j, k, l in SequenceMatcher(None, before, after, autojunk=False).get_opcodes():
-        if action == "equal":
-            continue
-        for label, rows in [("原文", before[i:j]), ("新版", after[k:l])]:
-            if rows:
-                changes.append(f"{label}：{safe_title(' ／ '.join(rows))}")
-        if len(changes) >= 8:
-            break
-    return changes
+            if before.get(digest(url)) != digest(title)}
 
 
 def change_for(source, old, new, *, indexed_urls=frozenset()):
+    """Return typed changes; never include scraped strings."""
     if old["kind"] == new["kind"] == "index":
+        before = index_baseline(old)
         changes = [
-            f"{'更新公告標題' if url in old['entries'] else '清單首次發現（原發布日待核）'}："
-            f"{safe_title(title)} {public_link(url)}"
-            for url, title in sorted(changed_index_entries(old, new).items())
-            if url not in indexed_urls
+            "index-entry-updated" if digest(url) in before["entries"] else "new-index-entry"
+            for url in changed_index_entries(old, new) if url not in indexed_urls
         ]
-        changes.extend(f"清單首次發現（原發布日待核）：{safe_title(title)}"
-                       for title in sorted(set(new.get("titles", [])) - set(old.get("titles", []))))
-        return changes
+        if {digest(title) for title in new.get("titles", [])} - set(before["titles"]):
+            changes.append("new-index-entry")
+        return sorted(set(changes))
     key = "revision" if "revision" in old and "revision" in new else "hash"
-    if old.get(key) == new.get(key) and old["kind"] == new["kind"]:
-        return []
+    links_changed = bool(old.get("link_revision") and new.get("link_revision")
+                         and old["link_revision"] != new["link_revision"])
+    same_snapshot = old.get(key) == new.get(key) and old["kind"] == new["kind"]
+    if same_snapshot:
+        return ["page-link-updated"] if links_changed else []
     if "document" in {old["kind"], new["kind"]}:
         old_pdf, new_pdf = old.get("pdf", {}), new.get("pdf", {})
         if old_pdf.get("structure") and old_pdf["structure"] == new_pdf.get("structure"):
             return []
-        changes = excerpt_changes(old_pdf, new_pdf)
-        return ["來源檔案內容或格式變動，請核對原檔", *(changes or ["未能定位文字或欄位差異，請人工核對圖像、表件與版面。"])]
-    lines = ["來源頁面內容有變動"]
-    before = sorted(set(old.get("facts", [])) - set(new.get("facts", [])))
-    after = sorted(set(new.get("facts", [])) - set(old.get("facts", [])))
-    if before or after:
-        lines.append(f"頁面摘出的日期／額度線索：原有 {'、'.join(before[:12]) or '—'} → 新見 {'、'.join(after[:12]) or '—'}")
-    lines.extend(excerpt_changes(old, new))
-    old_files, new_files = set(old.get("attachments", [])), set(new.get("attachments", []))
-    for label, files, snap in [("撤下附件", old_files - new_files, old), ("新增附件", new_files - old_files, new)]:
-        for url in sorted(files):
-            name = snap.get("attachment_names", {}).get(url, "")
-            lines.append(f"{label} {safe_title(name)} {public_link(url)}")
-    for url in sorted(old_files & new_files):
-        before = old.get("attachment_names", {}).get(url)
-        after = new.get("attachment_names", {}).get(url)
-        if before is not None and after is not None and before != after:
-            lines.append(f"附件名稱：{safe_title(before)} → {safe_title(after)} {public_link(url)}")
-    return lines
+        return ["document-updated"]
+    before, after = attachment_baseline(old), attachment_baseline(new)
+    changes = ["page-updated"]
+    if links_changed:
+        changes.append("page-link-updated")
+    if after.keys() - before.keys():
+        changes.append("attachment-added")
+    if before.keys() - after.keys():
+        changes.append("attachment-removed")
+    if any(before[url] != after[url] for url in before.keys() & after.keys()):
+        changes.append("attachment-renamed")
+    return changes
 
 
 def openfun_notice_content(record, *, legacy=False):
@@ -487,11 +567,9 @@ def openfun_records(token, today):
     return result
 
 
-def section_for(source, lines):
-    label = TOPICS[source.article][0] if source.article in TOPICS else source.article
-    return [f"**{label} · {source.name}**", f"原始來源 {public_link(source.url)}",
-            f"星泊文章 {public_link(f'{BASE}/article/{source.article}/')}",
-            *(f"- {line}" for line in lines)]
+def section_for(source, changes):
+    url = source.url if source.landing is None else source.landing
+    return {"source": safe_source_url(url), "changes": changes}
 
 
 def scan_openfun(past, today):
@@ -507,31 +585,29 @@ def scan_openfun(past, today):
     indexed_urls = {}
     if past is not None:
         for key, item in sorted(records.items()):
-            old = past.get(key)
+            old = past.get(digest(key))
             new_hash = item.get("content_hash")
             comparable = new_hash
             if old and old.get("hash_version") != item.get("hash_version"):
                 comparable = item.get("legacy_hash")
-            if old and old["title"] == item["title"] and old["url"] == item["url"]:
+            if (old and old["title_hash"] == digest(item["title"])
+                    and old["url_hash"] == digest(item["url"])):
                 if old.get("content_hash") and comparable:
                     unchanged = old["content_hash"] == comparable
                 else:
-                    unchanged = old.get("revision") == item.get("revision")
+                    unchanged = old.get("revision_hash") == digest(str(item.get("revision")))
                 if unchanged:
                     continue
             urls = indexed_urls.setdefault(item["article"], set())
             if item["url"] in urls:
                 continue
             urls.add(item["url"])
-            source = Source(item["article"], "歐噴公告索引", item["url"])
-            kind = "公告索引資料有變動" if old else "索引首次發現（原發布日待核）"
-            lines = [f"{kind}：{safe_title(item['title'])}"]
-            published = item.get("published")
-            if isinstance(published, str) and re.match(r"^\d{4}-\d{2}-\d{2}", published):
-                lines.append(f"索引所列原發布日 {published[:10]}，請與機關原文核對")
-            findings.append(section_for(source, lines))
+            source = Source(item["article"], "歐噴公告索引", item["url"],
+                            landing=safe_index_source_url(item["url"]) or "")
+            findings.append(section_for(source, ["provider-entry-updated" if old else "new-provider-entry"]))
     cutoff = (today - timedelta(days=60)).isoformat()
-    baseline = {**{key: item for key, item in (past or {}).items() if item["seen_on"] >= cutoff}, **records}
+    baseline = {key: item for key, item in (past or {}).items() if item["seen_on"] >= cutoff}
+    baseline.update({digest(key): item for key, item in records.items()})
     return baseline, f"已檢查，保留 {len(baseline)} 筆近期待比對公告", findings, indexed_urls, records
 
 
@@ -549,26 +625,33 @@ def notice_attachments(catalog, previous, sources):
     for notice in catalog.get("governmentNotices", []):
         article = notice["resourceId"]
         parent = canonical_url(notice["url"])
-        snapshot = previous.get(f"{article} {parent}", {}).get("snapshot", {})
+        snapshot = previous.get(digest(f"{article} {parent}"), {}).get("snapshot", {})
         for url in snapshot.get("attachments", []):
             parts = urlsplit(url)
             if (parts.scheme != "https" or not parts.hostname
                     or not parts.hostname.endswith((".gov.tw", ".edu.tw"))
                     or not canonical_url(url) or not (DOCUMENT.search(parts.path) or url in snapshot.get("attachment_names", {}))):
                 continue
-            source = Source(article, f"{notice['area']} · {notice['title']}附件", url, daily=True)
+            source = Source(article, "公告附件", url, daily=True, landing=parent)
             if source.key not in known:
                 known.add(source.key)
                 yield source
 
 
 def scan(catalog, state, today):
+    state = compact_state(state)
     openfun_state, status, findings, indexed_urls, records = scan_openfun(state.get("openfun"), today)
     monday = (today - timedelta(days=today.weekday())).isoformat()
     previous = state.get("sources", {})
     sources = sources_from_catalog(catalog)
     due = [source for source in sources if source.daily or previous.get(source.key, {}).get("week") != monday]
     updated = {source.key: previous[source.key] for source in sources if source.key in previous}
+    # Attachment targets are rediscovered from the current parent page, not public state.
+    # Retain fingerprints briefly while a parent is unavailable.
+    retain_attachments_since = (today - timedelta(days=today.weekday() + 28)).isoformat()
+    for key, item in previous.items():
+        if item.get("attachment") and item.get("week", "") >= retain_attachments_since:
+            updated.setdefault(key, item)
     failures = []
     checked_sources = []
     official_changes = set()
@@ -584,6 +667,7 @@ def scan(catalog, state, today):
 
     with ThreadPoolExecutor(max_workers=8) as workers:
         for source, (snapshot, error) in results(workers):
+            attachment = source.landing is not None
             prior = previous.get(source.key, {})
             if source.index:
                 if error:
@@ -592,14 +676,15 @@ def scan(catalog, state, today):
                     count = len(snapshot.get("entries", {})) + len(snapshot.get("titles", []))
                     index_status[source.name] = f"本頁符合條件 {count} 筆"
             if error:
-                failures.append(f"{source.name}　{source.url}　{error}")
+                failures.append(section_for(source, ["source-unavailable"]))
                 # Retry weekly checks on their regular cadence. Keep the last good snapshot.
                 count = prior.get("errors", 0) + int(prior.get("error_day") != today.isoformat())
                 updated[source.key] = {
                     **prior, "week": monday, "errors": count, "error_day": today.isoformat(),
+                    "attachment": attachment,
                 }
                 if count >= 2 and not prior.get("error_reported"):
-                    findings.append(section_for(source, ["連續兩次檢查無法讀取，請人工確認連結或來源狀態"]))
+                    findings.append(section_for(source, ["source-unavailable"]))
                     updated[source.key]["error_reported"] = True
                 continue
             checked_sources.append(source)
@@ -609,19 +694,18 @@ def scan(catalog, state, today):
                 if lines:
                     findings.append(section_for(source, lines))
                 if old["kind"] == snapshot["kind"] == "index":
-                    if set(snapshot.get("titles", [])) - set(old.get("titles", [])):
+                    before, after = index_baseline(old), index_baseline(snapshot)
+                    if set(after["titles"]) - set(before["titles"]):
                         official_changes.add(source.url)
-                    titles = sorted(set(snapshot.get("titles", [])) | set(old.get("titles", [])))
-                    if titles:
-                        snapshot["titles"] = titles
                     official_changes.update(changed_index_entries(old, snapshot))
-                    snapshot["entries"] = {**old["entries"], **snapshot["entries"]}
+                    snapshot = {**after, "titles": sorted(set(after["titles"]) | set(before["titles"])),
+                                "entries": {**before["entries"], **after["entries"]}}
                 elif lines:
                     official_changes.add(source.url)
-            updated[source.key] = {"snapshot": snapshot, "week": monday}
+            updated[source.key] = {"snapshot": snapshot, "week": monday, "attachment": attachment}
 
     openfun_changes = {url for urls in indexed_urls.values() for url in urls}
-    next_state = {"version": 1, "sources": updated, "openfun": openfun_state}
+    next_state = compact_state({"sources": updated, "openfun": openfun_state})
     return next_state, {
         "checked": len(due), "success": len(checked_sources),
         "indexes": index_status, "failed": failures, "openfun": status, "openfun_ok": records is not None,
