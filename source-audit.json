@@ -10,6 +10,47 @@
   },
   "sources": [
     {
+      "id": "resource-hsinchu-city-preschool-placement-116",
+      "title": "新竹市 116 學年度學前身心障礙幼兒優先入公共化幼兒園鑑定安置",
+      "url": "https://special.hc.edu.tw/AYFiles/115//NoticeBoard/847/%E6%96%B0%E7%AB%B9%E5%B8%82116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AD%B8%E5%89%8D%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%B9%BC%E5%85%92%E5%84%AA%E5%85%88%E5%85%A5%E5%85%AC%E5%85%B1%E5%8C%96%E5%B9%BC%E5%85%92%E5%9C%92%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%28%E5%85%AC%E5%91%8A%29-1211.pdf",
+      "authors": "新竹市政府",
+      "date": "2026-12-07",
+      "readScope": "府教特字第 1150211667 號正式計畫第 1–6 頁及附件報名表件，中心 12/13 公開。",
+      "reason": "核對年齡、設籍及例外、首次報名時段、地點與文件、公開名額與志願更改。計畫未列報名費。評估、安置會議及報到依通知，留在原文。",
+      "checked": "2026-12-21",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://special.hc.edu.tw/Outer/Notice",
+        "https://special.hc.edu.tw/AYFiles/115//NoticeBoard/847/%E5%A0%B1%E5%90%8D%E8%A1%A8%E4%BB%B6%28%E9%99%84%E4%BB%B6%29.pdf"
+      ]
+    },
+    {
+      "id": "resource-miaoli-love-card-20261219",
+      "title": "苗栗敬老愛心卡大湖農會折抵說明",
+      "url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1031286",
+      "authors": "苗栗縣政府",
+      "date": "2026-12-19",
+      "readScope": "縣府大湖草莓季公告之社福卡段落與縣府愛心卡資格、點數業務說明。",
+      "reason": "確認農會每月 300 點與計程車共用。元旦起單次上限 300 點的文字明指長者，身障卡是否同步放寬及新週限待業務公告。",
+      "checked": "2026-12-21",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.miaoli.gov.tw/News_Content2.aspx?n=295&s=404900"
+      ]
+    },
+    {
       "id": "resource-taitung-gifted-116",
       "title": "臺東縣 116 年度資優鑑定線上說明會補充資料及各類實施計畫",
       "url": "https://portal.boe.ttct.edu.tw/bulletin/view.php?sn=B115002650",
@@ -226,12 +267,12 @@
     {
       "id": "resource-taoyuan-elementary-gifted-116",
       "title": "桃園市 116 學年度國民小學一般智能及創造能力資賦優異學生鑑定簡章",
-      "url": "https://www.bade.tycg.gov.tw/News_Content.aspx?n=5601&s=2071754",
-      "authors": "桃園市政府教育局（八德區公所轉知）",
+      "url": "https://www.tyc.edu.tw/News_Content.aspx?n=5143&s=2071650",
+      "authors": "桃園市政府教育局",
       "date": "2026-12-18",
-      "readScope": "官方轉知公告及兩份教育局附件簡章。",
-      "reason": "核對資格、線上及繳費期限、家長說明會、特殊試場文件查驗。",
-      "checked": "2026-12-20",
+      "readScope": "教育局 12/18 正式公告、一般智能與創造能力簡章日程、報名及說明會場次頁。",
+      "reason": "核對兩類首次線上申請、繳費、費用與免繳文件、家長說明會日期、地點，以及書審與特殊試場查驗。保留八德區公所同案轉知。",
+      "checked": "2026-12-21",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -240,7 +281,10 @@
         "county-special-education-assessment"
       ],
       "relatedUrls": [
-        "https://www.elemgiftedness.tyc.edu.tw/"
+        "https://www.elemgiftedness.tyc.edu.tw/",
+        "https://www.bade.tycg.gov.tw/News_Content.aspx?n=5601&s=2071754",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMDUzNS8yMDcxNjUwLzkxMWRlNzMyLTg4MDUtNGI2MS1iMDQwLTdjZTQ2OWQwY2RmZS5wZGY%3d&n=5qGD5ZyS5biCMTE25a245bm05bqm5ZyL5rCR5bCP5a245LiA6Iis5pm66IO96LOH6LOm5YSq55Ww5a2455Sf6ZGR5a6a57Ch56ugKOWFrOWRiueJiCkucGRm",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMDUzNS8yMDcxNjUwLzMzZDQzMGJmLTg3NDktNGUwMy1iMjMxLWU5MmI3YzU5ZmMwYi5wZGY%3d&n=5qGD5ZyS5biCMTE25a245bm05bqm5ZyL5rCR5bCP5a245Ym16YCg6IO95Yqb6LOH6LOm5YSq55Ww5a2455Sf6ZGR5a6a57Ch56ugKOWFrOWRiueJiCkucGRm"
       ]
     },
     {
