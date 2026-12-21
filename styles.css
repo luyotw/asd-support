@@ -164,14 +164,15 @@ img { display: block; max-width: 100%; }
 .government-notice-view-options span { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 30px; font-size: .87rem; font-weight: 650; white-space: nowrap; }
 .government-notice-view-options input:checked + span { border-color: var(--green); background: var(--green); color: #fff; }
 .government-notice-view-options input:focus-visible + span { outline: 2px solid #48745c; outline-offset: 3px; }
-.government-notice-clear { display: flex; margin-left: auto; font-size: .9rem; text-decoration: underline; text-underline-offset: 3px; }
+.government-notice-filter-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; font-size: .9rem; }
+.government-notice-clear { margin-inline-start: auto; text-decoration: underline; text-underline-offset: 3px; }
 .government-notice-more { margin-top: 8px; }
 .government-notice-empty { padding: 24px 12px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); text-align: center; }
 .government-notice-empty h2 { margin-bottom: 12px; font-size: 1.05rem; }
 .government-notice-page section + section { margin-top: 19px; }
 .government-notice-page section > h2 { margin-bottom: 11px; font-size: 1.1rem; letter-spacing: 0; }
 .government-notice-timeline { --notice-date-width: 54px; --notice-gap: clamp(20px, 4vw, 28px); list-style: none; margin: 0; padding: 0; }
-.government-notice-row { display: grid; grid-template-columns: var(--notice-date-width) minmax(0, 1fr); gap: var(--notice-gap); position: relative; padding-bottom: 11px; }
+.government-notice-row { display: grid; grid-template-columns: var(--notice-date-width) minmax(0, 1fr); gap: var(--notice-gap); position: relative; padding-bottom: 11px; scroll-margin-block-start: 16px; }
 .government-notice-row::before { content: ""; position: absolute; z-index: 1; top: 17px; left: calc(var(--notice-date-width) + var(--notice-gap) / 2 - 4px); width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--green); background: var(--paper); }
 .government-notice-row:not(:last-child)::after { content: ""; position: absolute; top: 21px; bottom: -21px; left: calc(var(--notice-date-width) + var(--notice-gap) / 2); background: #c5d2c3; width: 1px; }
 .government-notice-date { padding: 9px 2px 0 0; text-align: right; color: var(--ink); }
@@ -181,19 +182,15 @@ img { display: block; max-width: 100%; }
 .government-notice-record .government-notice-meta { color: var(--muted); font-size: .81rem; font-weight: 650; }
 .government-notice-record h3 { margin: 3px 0; font-size: 1.06rem; }
 .government-notice-record p { color: var(--muted); font-size: .9rem; }
-.government-notice-links { display: flex; flex-wrap: wrap; column-gap: 13px; }
-.government-notice-links a { font-size: .85rem; }
-.government-notice-links .secondary-notice-link { color: var(--muted); }
+.government-notice-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 8px; font-size: .85rem; }
+.government-notice-links [data-action="share"] { margin-inline-start: auto; }
+.official-notice-link { text-decoration: underline; text-underline-offset: 3px; }
+.government-notice-record .secondary-notice-link { color: var(--muted); font-size: .85rem; }
 .government-notice-milestone::before { background: var(--green); }
-.government-notice-key-date { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 9px clamp(10px, 2.6vw, 16px); min-height: 54px; border-radius: 10px; background: var(--selected); color: var(--green); line-height: 1.4; }
-.government-notice-key-date:hover strong { text-decoration: underline; text-underline-offset: 3px; }
-.government-notice-key-meta { display: block; font-size: .8rem; font-weight: 650; }
-.government-notice-key-date strong, .government-notice-key-date small { display: block; }
-.government-notice-key-date small { margin-top: 2px; color: var(--muted); font-size: .85rem; }
-.government-notice-key-date .icon { width: 16px; height: 16px; }
+.government-notice-key-date { border-color: transparent; background: var(--selected); color: var(--green); line-height: 1.4; }
 .government-notice-deadline::before { background: #795322; border-color: #795322; }
 .government-notice-deadline .government-notice-key-date { background: #f4e5cb; color: #654419; }
-.government-notice-deadline .government-notice-date small, .government-notice-deadline .government-notice-key-date small { color: #654419; }
+.government-notice-deadline .government-notice-date small, .government-notice-deadline .government-notice-key-date p { color: #654419; }
 .government-notice-today p { border-bottom: 1px dashed #c5d2c3; padding: 8px 0 7px 4px; font-weight: 750; color: var(--green); }
 @media (max-width: 430px) {
   .government-notice-view-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -271,7 +268,12 @@ summary { cursor: pointer; }
 .county-picker > div { display: flex; flex-wrap: wrap; gap: 8px; }
 .county-picker select { min-height: 44px; max-width: 100%; padding: 0 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); font-size: 16px; }
 .county-entry { scroll-margin-top: 16px; }
-.article-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+.article-actions { margin-top: 24px; }
+.article-share { display: flex; flex-wrap: wrap; gap: 7px; }
+.article-share .button { color: var(--green); border-color: #9eafa0; }
+.article-share .save-button { min-inline-size: 7.75em; }
+.share-manual { display: grid; gap: 5px; margin: 6px 0 10px; padding: 8px 10px; border-radius: 8px; background: var(--selected); color: var(--green); font-size: .88rem; font-weight: 650; }
+.share-manual input { width: 100%; min-width: 0; min-height: 44px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 16px; font-weight: 400; }
 .back-to-top {
   position: fixed;
   z-index: 4;

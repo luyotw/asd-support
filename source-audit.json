@@ -10,6 +10,322 @@
   },
   "sources": [
     {
+      "id": "resource-hsinchu-city-preschool-placement-116",
+      "title": "新竹市 116 學年度學前身心障礙幼兒優先入公共化幼兒園鑑定安置",
+      "url": "https://special.hc.edu.tw/AYFiles/115//NoticeBoard/847/%E6%96%B0%E7%AB%B9%E5%B8%82116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%AD%B8%E5%89%8D%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%B9%BC%E5%85%92%E5%84%AA%E5%85%88%E5%85%A5%E5%85%AC%E5%85%B1%E5%8C%96%E5%B9%BC%E5%85%92%E5%9C%92%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E5%B7%A5%E4%BD%9C%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB%28%E5%85%AC%E5%91%8A%29-1211.pdf",
+      "authors": "新竹市政府",
+      "date": "2026-12-07",
+      "readScope": "府教特字第 1150211667 號正式計畫第 1–6 頁及附件報名表件，中心 12/13 公開。",
+      "reason": "核對年齡、設籍及例外、首次報名時段、地點與文件、公開名額與志願更改。計畫未列報名費。評估、安置會議及報到依通知，留在原文。",
+      "checked": "2026-12-21",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://special.hc.edu.tw/Outer/Notice",
+        "https://special.hc.edu.tw/AYFiles/115//NoticeBoard/847/%E5%A0%B1%E5%90%8D%E8%A1%A8%E4%BB%B6%28%E9%99%84%E4%BB%B6%29.pdf"
+      ]
+    },
+    {
+      "id": "resource-miaoli-love-card-20261219",
+      "title": "苗栗敬老愛心卡大湖農會折抵說明",
+      "url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1031286",
+      "authors": "苗栗縣政府",
+      "date": "2026-12-19",
+      "readScope": "縣府大湖草莓季公告之社福卡段落與縣府愛心卡資格、點數業務說明。",
+      "reason": "確認農會每月 300 點與計程車共用。元旦起單次上限 300 點的文字明指長者，身障卡是否同步放寬及新週限待業務公告。",
+      "checked": "2026-12-21",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.miaoli.gov.tw/News_Content2.aspx?n=295&s=404900"
+      ]
+    },
+    {
+      "id": "resource-taitung-gifted-116",
+      "title": "臺東縣 116 年度資優鑑定線上說明會補充資料及各類實施計畫",
+      "url": "https://portal.boe.ttct.edu.tw/bulletin/view.php?sn=B115002650",
+      "authors": "臺東縣政府教育處",
+      "date": "2026-12-07",
+      "readScope": "公告 B115002650 與三份 116 年度正式計畫的資格、初次申請、減免及表件。",
+      "reason": "三類收件均為 2027/1/19–21 09:00–16:00，未入園提早入學可由家長直接申請；已在園提早入學及國中小資優由園校辦理。核對 400 元初選、300 元書審、1,200 元國中評量及減免規定，並區分教師版及家長表件。國中數理可雙報，書審通過退測驗費。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://portal.boe.ttct.edu.tw/bulletin/attachment.php?b_sn=B115002650&a_sn=72141",
+        "https://portal.boe.ttct.edu.tw/bulletin/attachment.php?b_sn=B115002650&a_sn=72142",
+        "https://portal.boe.ttct.edu.tw/bulletin/attachment.php?b_sn=B115002650&a_sn=72143",
+        "https://serc.boe.ttct.edu.tw/news/detail/1301"
+      ]
+    },
+    {
+      "id": "resource-penghu-gifted-116-county",
+      "title": "澎湖縣 116 學年度國民小學及學前資賦優異學生鑑定簡章",
+      "url": "https://www.penghu.gov.tw/edu/home.jsp?id=93&act=view&dataserno=202611240021&mserno=201301280001",
+      "authors": "澎湖縣政府教育處",
+      "date": "2026-11-25",
+      "readScope": "教育處公告及提早入學、國小一般智能、縮短修業年限、領導與創造力五份簡章的資格、日期及申請表件。",
+      "reason": "縣府公告明列家長向就讀園校提出的期程，提早入學簡章第四點另明列未入園家長直接送件。區分兩個家長管道及學校送件，並保留石泉國小的個別收件提醒。1/7 前向園校提出依據為公告正文及提早入學簡章第四點，部分國小同日須完成校內審查。簡章未列鑑定費，回郵信封需貼 35 元郵資。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://scps.phc.edu.tw/p/406-1019-11790,r84.php?Lang=zh-tw"
+      ]
+    },
+    {
+      "id": "resource-yilan-elementary-gifted-116",
+      "title": "宜蘭縣 116 學年度國民小學一般智能資賦優異學生鑑定安置簡章",
+      "url": "https://ilcmain.ilc.edu.tw/upload/20261123085148_b011168e5fa44ad4aa06311389ce7f80.pdf",
+      "authors": "宜蘭縣政府",
+      "date": "2026-11-23",
+      "readScope": "縣資優鑑定系統公告、正式簡章第 5–6 頁及表件。",
+      "reason": "核對二、四年級資格、初選線上報名和繳費、費用與低收入戶免繳、戶籍、照片及推薦表。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://aff.ilc.edu.tw/spsco/userRead.aspx"
+      ]
+    },
+    {
+      "id": "resource-yilan-junior-gifted-116",
+      "title": "宜蘭縣 116 學年度國民中學學術性向資賦優異學生鑑定安置簡章",
+      "url": "https://ilcmain.ilc.edu.tw/upload/20261126113037_b8e40b868ebe48ada8abee8f31c6a713.pdf",
+      "authors": "宜蘭縣政府",
+      "date": "2026-11-26",
+      "readScope": "縣資優鑑定系統公告、正式簡章流程與第 5–9 頁。",
+      "reason": "核對兩管道共同的線上報名、測驗評量繳費及書面審查現場收件的差異，與資格、費用、表件。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://aff.ilc.edu.tw/spsco/userRead.aspx"
+      ]
+    },
+    {
+      "id": "resource-chiayi-county-early-115-claim",
+      "title": "嘉義縣 115 年度發展遲緩兒童早期療育費用補助通知",
+      "url": "https://department.cych.org.tw/news_detail.aspx?unitNo=Z4&ID=1644",
+      "authors": "嘉義縣兒童發展通報轉介中心（嘉義基督教醫院受委託辦理）",
+      "date": "2026-05-27",
+      "readScope": "通知第 1–3 頁、申請表、核章表、切結書及中心補助通知清單。",
+      "reason": "核對當年度申請人與佐證、中心窗口、補助額度及療育與交通的限制。收件表沒有 2026 年 11–12 月費用，列出的跨年期屬 2025 年費用，故保留確切時期待核。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://department.cych.org.tw/item.aspx?unitNo=Z4&cID=1113&ID=1240",
+        "https://department.cych.org.tw/upload/images/20260527110510893.png",
+        "https://department.cych.org.tw/upload/images/20260527110525896.png",
+        "https://department.cych.org.tw/upload/images/20260527110543421.png",
+        "https://department.cych.org.tw/news.aspx?unitNo=Z4&cID=1072"
+      ]
+    },
+    {
+      "id": "resource-yilan-early-gifted-116",
+      "title": "宜蘭縣 116 學年度未足齡資賦優異兒童提早入學鑑定安置",
+      "url": "https://www.suao.gov.tw/News_Content.aspx?n=9043&s=414481&sms=13359",
+      "authors": "宜蘭縣政府，蘇澳鎮公所轉知",
+      "date": "2026-12-14",
+      "readScope": "宜蘭縣政府正式簡章第 3–6 頁、附件 6、縣資優鑑定系統公告及蘇澳鎮公所轉知。",
+      "reason": "從縣資優鑑定系統取得原簡章，核對說明會報名期限與郵寄、親送、電子郵件管道，以及初複選費用、低收入戶免繳、現場申請和應備表件。縣府公告及簡章初選條文均指定羅東國小現場辦理，流程圖另提線上報名，系統目前僅列國小及國中線上入口。未斷言免線上操作。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://aff.ilc.edu.tw/spsco/userRead.aspx",
+        "https://ilcmain.ilc.edu.tw/upload/20261214100936_0a4f6e69205d42d5a3c6895a70ca6455.pdf"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-card-agriculture-rule-116",
+      "title": "桃園市政府農業局老人與身心障礙者於農業法人及團體消費補助作業要點",
+      "url": "https://agriculture.tycg.gov.tw/News_Content.aspx?n=10616&s=1956861",
+      "authors": "桃園市政府農業局",
+      "date": "2026-11-06",
+      "readScope": "法規正文、正式公報發布令及 12/18 農業局新聞。",
+      "reason": "確認身障持卡人適用、原額度內每月上限 200 點、2027/1/1 生效及行動不便者代購規定；業者請款日期不列家長時間軸。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://gazette.tycg.gov.tw/TYBulletin/Doc/11521.pdf#page=62",
+        "https://agriculture.tycg.gov.tw/News_Content.aspx?n=10597&s=2071653"
+      ]
+    },
+    {
+      "id": "resource-taichung-early-intervention-rule-20261211",
+      "title": "臺中市政府社會局辦理發展遲緩兒童早期療育補助執行計畫",
+      "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003447",
+      "authors": "臺中市政府社會局",
+      "date": "2026-12-11",
+      "readScope": "12/11 現行法規全文與 6/11 歷史法規全文。",
+      "reason": "逐條比對：第四點資格用語、第六點同地點與每日療育計次、同類補助名稱、第七點法定代理人、第九點缺件駁回、第十點機構申請月份有變動。額度及家長跨年季度、申請管道未改；機構內部日期不列時間軸。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://law.taichung.gov.tw/LawContentHistory.aspx?hid=86979&id=GL003447"
+      ]
+    },
+    {
+      "id": "resource-tainan-gifted-registration-116",
+      "title": "臺南市 116 學年度國中資優及未足學齡提早入學鑑定開跑",
+      "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8851609",
+      "authors": "臺南市政府",
+      "date": "2026-12-15",
+      "readScope": "市府新聞稿、提早入學計畫及一般智能、數理、英語文三份正式計畫。",
+      "reason": "核對首次報名、繳費、資格、費用、減免、表件、特殊評量及英語文餘額公開公告。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://gerc.tn.edu.tw/images/get/5459",
+        "https://gerc.tn.edu.tw/",
+        "https://gti.tn.edu.tw",
+        "https://gerc.tn.edu.tw/images/get/5452",
+        "https://gerc.tn.edu.tw/images/get/5453",
+        "https://gerc.tn.edu.tw/images/get/5454"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-junior-gifted-116",
+      "title": "桃園市 116 學年度國民中學學術性向及創造能力資賦優異學生鑑定簡章",
+      "url": "https://www.tyc.edu.tw/News_Content.aspx?n=5143&s=2055665",
+      "authors": "桃園市政府教育局",
+      "date": "2026-12-18",
+      "readScope": "教育局公告及學術性向、創造能力兩份附件。",
+      "reason": "核對首次線上報名、繳費、書面審查與特殊鑑定場證件查驗期間。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.giftedness.tyc.edu.tw"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-elementary-gifted-116",
+      "title": "桃園市 116 學年度國民小學一般智能及創造能力資賦優異學生鑑定簡章",
+      "url": "https://www.tyc.edu.tw/News_Content.aspx?n=5143&s=2071650",
+      "authors": "桃園市政府教育局",
+      "date": "2026-12-18",
+      "readScope": "教育局 12/18 正式公告、一般智能與創造能力簡章日程、報名及說明會場次頁。",
+      "reason": "核對兩類首次線上申請、繳費、費用與免繳文件、家長說明會日期、地點，以及書審與特殊試場查驗。保留八德區公所同案轉知。",
+      "checked": "2026-12-21",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.elemgiftedness.tyc.edu.tw/",
+        "https://www.bade.tycg.gov.tw/News_Content.aspx?n=5601&s=2071754",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMDUzNS8yMDcxNjUwLzkxMWRlNzMyLTg4MDUtNGI2MS1iMDQwLTdjZTQ2OWQwY2RmZS5wZGY%3d&n=5qGD5ZyS5biCMTE25a245bm05bqm5ZyL5rCR5bCP5a245LiA6Iis5pm66IO96LOH6LOm5YSq55Ww5a2455Sf6ZGR5a6a57Ch56ugKOWFrOWRiueJiCkucGRm",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMDUzNS8yMDcxNjUwLzMzZDQzMGJmLTg3NDktNGUwMy1iMjMxLWU5MmI3YzU5ZmMwYi5wZGY%3d&n=5qGD5ZyS5biCMTE25a245bm05bqm5ZyL5rCR5bCP5a245Ym16YCg6IO95Yqb6LOH6LOm5YSq55Ww5a2455Sf6ZGR5a6a57Ch56ugKOWFrOWRiueJiCkucGRm"
+      ]
+    },
+    {
+      "id": "resource-hsinchu-city-junior-gifted-116",
+      "title": "新竹市 116 學年度國中新生學術性向資賦優異鑑定實施計畫",
+      "url": "https://www.hc.edu.tw/edub/basic/Detail_News.aspx?fid=46742",
+      "authors": "新竹市政府教育處",
+      "date": "2026-12-18",
+      "readScope": "公告及鑑定實施計畫、資格、費用、時程、表件。",
+      "reason": "核對首次申請、兩次書審、承辦學校及特殊評量服務。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": []
+    },
+    {
+      "id": "resource-hualien-gifted-briefings-116",
+      "title": "花蓮縣 116 學年度資優鑑定家長說明會",
+      "url": "https://news.hlc.edu.tw/index.php?page=department&id=134222",
+      "authors": "花蓮縣政府教育處",
+      "date": "2026-12-14",
+      "readScope": "處務公告正文。",
+      "reason": "更新公開場次的地點與時間；初選確切資格表件仍待 12/24 計畫。",
+      "checked": "2026-12-20",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=134212"
+      ]
+    },
+    {
       "id": "resource-changhua-grade-five-correction-116",
       "title": "彰化縣 116 學年度國小五年級資優跳級修正版",
       "url": "https://newboe.chc.edu.tw/posts_show/86164",
@@ -254,7 +570,8 @@
       ],
       "relatedUrls": [
         "https://www.sanchong.ntpc.gov.tw/home.jsp?id=45f19ec62af5557f&act=be4f48068b2b0031&dataserno=7d59c29b2a93791dad616db60c9cc434",
-        "https://www.youtube.com/@%E6%96%B0%E5%8C%97%E5%B8%82%E8%B3%87%E5%84%AA%E4%B8%AD%E5%BF%83"
+        "https://www.youtube.com/@%E6%96%B0%E5%8C%97%E5%B8%82%E8%B3%87%E5%84%AA%E4%B8%AD%E5%BF%83",
+        "https://www.banqiao.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=357624e1e2ca66977f6bbccbe52b9ee6&id=b6ef2e53ee690ce6&mserno=8b0143b0d38c5d7492a12258a3493b75"
       ]
     },
     {
@@ -273,7 +590,9 @@
       "articles": [
         "county-special-education-assessment"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://news.hlc.edu.tw/index.php?page=department&id=134222"
+      ]
     },
     {
       "id": "resource-pingtung-early-gifted-116-final",
@@ -6046,12 +6365,12 @@
     {
       "id": "resource-penghu-welfare-card-handbook",
       "title": "澎湖縣身心障礙者福利資源手冊",
-      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit01%2F202409181148040.pdf&filedisplay=113%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%E7%A6%8F%E5%88%A9%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A%280918%E4%BF%AE%29.pdf&flag=doc#page=34",
+      "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit01/202610071712160.pdf&filedisplay=115%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%E7%A6%8F%E5%88%A9%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A.pdf&flag=pdf#page=36",
       "authors": "澎湖縣政府社會處",
-      "date": "113 年修訂版",
-      "readScope": "印刷頁 30（PDF 第 34 頁），核對申請資格、表件、照片規格及戶籍地鄉市公所社會課。",
-      "reason": "表件及窗口與縣府社福卡業務說明一致。手冊與業務說明列出的照片張數有出入，提醒向受理公所確認。",
-      "checked": "2026-12-08",
+      "date": "2026-10-07（115 年版）",
+      "readScope": "115 年手冊第 36 頁、縣府 iPASS 社福卡業務頁及其所附社福卡申請表第一聯。",
+      "reason": "兩份官方來源均列戶籍地鄉市公所受理；新版手冊仍列近半年二吋半身彩色照 2 張，業務頁列 1 張。業務頁所附申請表有第一、第二張貼照欄，背面須註明姓名及身分證字號。據此建議備 2 張，不推定只帶 1 張一定不受理。",
+      "checked": "2026-12-20",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方申辦事實，署名並連結原文。",
@@ -6060,6 +6379,9 @@
         "county-disability-transit-cards"
       ],
       "relatedUrls": [
+        "https://www.penghu.gov.tw/uploaddowndoc?file=unit02/201606080955450.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E6%95%AC%E8%80%81%E6%84%9B%E5%BF%83%E5%8D%A1%E7%94%B3%E8%AB%8B%E8%A1%A8.pdf&flag=pdf",
+        "https://www.penghu.gov.tw/society/home.jsp?id=462&act=view&dataserno=202610070006",
+        "https://www.penghu.gov.tw/uploaddowndoc?file=unit01%2F202409181148040.pdf&filedisplay=113%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%E7%A6%8F%E5%88%A9%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A%280918%E4%BF%AE%29.pdf&flag=doc#page=34",
         "https://www.penghu.gov.tw/society/home.jsp?act=view&dataserno=201606080001&id=247"
       ]
     },

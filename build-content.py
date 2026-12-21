@@ -2,8 +2,10 @@
 
 from argparse import ArgumentParser
 from datetime import date
+from hashlib import sha256
 from pathlib import Path
 import json
+import re
 import subprocess
 from urllib.parse import urlsplit
 
@@ -41,6 +43,27 @@ def validate_government_notices(parser, catalog):
                     or not all(isinstance(milestone.get(field), str) and milestone[field].strip()
                                for field in ("label", "title", "detail"))):
                 parser.error(f"Government notice {item['url']} has an incomplete milestone.")
+
+
+def add_government_notice_anchors(parser, notices):
+    anchors = set()
+
+    def add_anchor(item, prefix, identity):
+        share_id = item.get("shareId", sha256(identity.encode()).hexdigest()[:20])
+        if not isinstance(share_id, str) or not re.fullmatch(r"[a-f0-9]{20}", share_id):
+            parser.error(f"Government notice shareId needs 20 lowercase hexadecimal characters: {identity}")
+        anchor = prefix + share_id
+        if anchor in anchors:
+            parser.error(f"Government notice needs a distinct shareId: {identity}")
+        anchors.add(anchor)
+        item["anchorId"] = anchor
+        return anchor
+
+    for notice in notices:
+        anchor = add_anchor(notice, "notice-", notice["url"])
+        for milestone in notice["dates"]:
+            identity = json.dumps([milestone["label"], milestone["title"]], ensure_ascii=False)
+            add_anchor(milestone, anchor + "-", identity)
 
 
 def main():
@@ -221,6 +244,7 @@ def main():
     if any(tag not in tag_labels or not distinct_labels(aliases)
            for tag, aliases in tag_settings["aliases"].items()):
         parser.error("Tag aliases must reference existing tags and have distinct nonempty values.")
+    add_government_notice_anchors(parser, catalog["governmentNotices"])
     path = folder / "guide.js"
     content = (
         "// Generated from catalog.json by build-content.py.\n"
