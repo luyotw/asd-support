@@ -446,9 +446,9 @@
       "url": "https://www.klcg.gov.tw/tw/education/3473-324775.html",
       "authors": "基隆市政府教育處",
       "date": "2026-11-20",
-      "readScope": "數理、英語、創造力及校本四份簡章的申請資格、日期與文件。",
-      "reason": "核對能力評量線上申請及校本書面審查現場申請的資格、費用與期限。英語簡章段落星期誤植，日期 12/14 及 16:00 與日程表一致。",
-      "checked": "2026-12-13",
+      "readScope": "數理、英語、創造力及校本四份簡章、市府申請系統三類能力評量頁面，以及安樂高中 12/10 創造力報名提醒。",
+      "reason": "核對能力評量線上申請及校本書面審查現場申請的資格、費用與期限。市府系統三類能力評量均於 2026/12/14 16:00 截止。英語簡章段落星期誤植，日期和時刻與日程表一致。安樂高中另確認創造力須上傳健保卡正面，並於期限內送出申請、完成繳費或免繳程序及推薦人回傳。",
+      "checked": "2026-12-14",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -462,7 +462,11 @@
         "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794900552813.pdf",
         "https://www.klcg.gov.tw/wSite/public/Attachment/01007/f1794900552938.pdf",
         "https://klgti.kl.edu.tw/",
-        "https://klgti.kl.edu.tw/Home/AnnDetail/27"
+        "https://klgti.kl.edu.tw/Home/AnnDetail/27",
+        "https://klgti.kl.edu.tw/Apply/ApplyAnn?CID=2&channelType=2",
+        "https://klgti.kl.edu.tw/Apply/ApplyAnn?CID=3&channelType=2",
+        "https://klgti.kl.edu.tw/Apply/ApplyAnn?CID=4&channelType=2",
+        "https://aljh.kl.edu.tw/%E8%A1%8C%E6%94%BF%E5%96%AE%E4%BD%8D/%E8%BC%94%E5%B0%8E%E8%99%95/%E3%80%90%E7%AC%AC2%E6%AC%A1%E5%85%AC%E5%91%8A%E3%80%91%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AB%8B%E5%AE%89%E6%A8%82%E9%AB%98%E4%B8%AD116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%9C%8B%E6%B0%91%E4%B8%AD%E5%AD%B8%E5%89%B5%E9%80%A0%E5%8A%9B%E8%B3%87%E8%B3%A6%E5%84%AA%E7%95%B0%E5%AD%B8%E7%94%9F%E9%91%91%E5%AE%9A%E2%80%94%E7%B7%9A%E4%B8%8A%E5%A0%B1%E5%90%8D%E6%8F%90%E9%86%92%EF%BC%8812-14%E4%B8%8B%E5%8D%884%E6%99%82%E6%88%AA%E6%AD%A2%EF%BC%89)"
       ]
     },
     {
@@ -5516,7 +5520,7 @@
       "authors": "桃園市政府、桃園市身心障礙學生鑑定中心",
       "date": "2026-11-06 未入園表件公告",
       "audience": "未入園幼兒申請桃園市 116 學年度優先入園。",
-      "readScope": "115-2 未入園公告正文、申請表及可安置學校名單附件。另核對正式計畫、家長入口與學前鑑定工作時程。複核未入園申請表內的委託同意書第 3 點。",
+      "readScope": "115-2 未入園公告、申請表及委託同意書第 3 點、可安置學校名單、正式計畫、家長入口、學前鑑定工作時程，以及 11/24 優先入園鑑定安置重要期程公告內文與流程圖。",
       "relatedUrls": [
         "https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17528/115-2%E5%84%AA%E5%85%88%E5%85%A5%E5%9C%92%E7%94%B3%E8%AB%8B%E8%A1%A8%28%E6%9C%AA%E5%85%A5%E5%9C%92%29.docx",
         "https://interspec.tyc.edu.tw/AYFiles/115/NewsFile/17528/116%E5%AD%B8%E5%B9%B4%E5%8F%AF%E5%AE%89%E7%BD%AE%E5%AD%B8%E6%A0%A1%E5%90%8D%E5%96%AE.pdf",
@@ -5524,8 +5528,8 @@
         "https://interspec.tyc.edu.tw/OuterToddlers/Apple",
         "https://interspec.tyc.edu.tw/OuterPreschoolEdu/WorkSchedule"
       ],
-      "reason": "原監測入口回傳 403，改連智慧系統。確認受理日期與線上或紙本管道，實際安置依園所缺額。表件公告列線上截止 16:00，系統時程及家長入口列 23:59。正式計畫寫居住本市且出生區間自民國 109/9/2 起，家長入口寫設籍本市且自 110/9/2 起；表件列非設籍者需附居住或工作證明。時間、資格及紙本收件時段待承辦確認。會議後由已申請家庭依通知期限回覆，逾期視同同意安置。表件未把此條與系統 1/29 欄位直接對應。",
-      "checked": "2026-12-12",
+      "reason": "原監測入口回傳 403，改連智慧系統。確認受理日期與線上或紙本管道，實際安置依園所缺額。表件公告列線上截止 16:00，系統時程及家長入口列 23:59。正式計畫寫居住本市且出生區間自民國 109/9/2 起，家長入口寫設籍本市且自 110/9/2 起；表件列非設籍者需附居住或工作證明。時間、資格及紙本收件時段待承辦確認。11/24 公告流程圖列 2027/1/22 公告缺額，並要求家長於 1/29 前回覆是否同意，可在智慧系統修改志願。公告內文列 1/26 開放家長上網查閱初步結果。工作時程的 1/22 為通知單上傳起日，1/29 與回信截止欄一致。表件載明逾期視同同意安置。",
+      "checked": "2026-12-14",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理官方公布的程序及日期，署名並連回原文。未確認改作授權。",
