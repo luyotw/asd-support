@@ -10,6 +10,92 @@
   },
   "sources": [
     {
+      "id": "resource-taoyuan-disability-assessment-payment-2027",
+      "title": "桃園市 116 年身心障礙者鑑定費用給付標準",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5ZGK44CM5pys5biC6L6m55CG6Lqr5b%2BD6Zqc56SZ6ZGR5a6a6LK755So57Wm5LuY5qiZ5rqW44CNMTE25bm0MeaciDHml6XnlJ%2FmlYgucGRm&u=LzAwMS9VcGxvYWQvMTEvcmVsZmlsZS84MDY3LzIwNDk3MDgvNGNhY2NjY2YtNWNlZi00Mjg2LWI0NzQtNTAxZGQ5NTY1MTY4LnBkZg%3D%3D",
+      "authors": "桃園市政府、桃園市政府衛生局",
+      "date": "2026-12-14",
+      "readScope": "府衛照字第 1150351401 號公告全文、身心障礙者權益保障法第 6 條、桃園市衛生局鑑定申辦流程與衛福部懶人包。",
+      "reason": "核實 2027/1/1 起四種市府鑑定給付標準，並說明掛號、健保就醫及其他自費項目另向院所查詢。",
+      "checked": "2026-12-23",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "what-disability-assessment-checks"
+      ],
+      "relatedUrls": [
+        "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050046&flno=6",
+        "https://care.tycg.gov.tw/cp.aspx?n=427",
+        "https://mohw.gov.tw/dl-74257-67162a01-0501-4db6-9ac2-56b0e62a2e72.html#page=10"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-sports-card-strength-2027",
+      "title": "桃園市敬老愛心卡銀髮肌力運動專班",
+      "url": "https://www.dst.tycg.gov.tw/News_Content.aspx?n=11693&s=2073788",
+      "authors": "桃園市政府體育局",
+      "date": "2026-12-22",
+      "readScope": "體育局公告、優惠政策專區及專班申請資格與課程說明。",
+      "reason": "確認有效敬老愛心卡適用、每堂 200 點與每月 4 堂、本人持卡扣點、自付差額及各場館預約方式。12/25 是各場館預定陸續公布，個別場館截止、年齡與場次仍視場館公告。",
+      "checked": "2026-12-23",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.dst.tycg.gov.tw/News.aspx?n=27837&sms=21240",
+        "https://www.dst.tycg.gov.tw/News_Content.aspx?n=27837&s=2073709"
+      ]
+    },
+    {
+      "id": "resource-new-taipei-high-school-aptitude-accommodation-116",
+      "title": "新北市 116 學年度高中職適性安置一般類科性向測驗",
+      "url": "https://news.hlc.edu.tw/index.php?id=134353&page=department",
+      "authors": "新北市政府教育局（花蓮縣政府教育處轉知）",
+      "date": "2026-12-16",
+      "readScope": "新北教特字第 1152495545 號原函及教育處轉知 134353。",
+      "reason": "補入一般類科常用的測驗及得改採的情形，學校辦理施測，內容保留於文章。",
+      "checked": "2026-12-23",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://news.hlc.edu.tw/index.php?op=tufdl&files_sn=143410&fn=116%25E5%25AD%25B8%25E5%25B9%25B4%25E5%25BA%25A6%25E6%2596%25B0%25E5%258C%2597%25E5%25B8%2582%25E8%25BA%25AB%25E5%25BF%2583%25E9%259A%259C%25E7%25A4%2599%25E5%25AD%25B8%25E7%2594%259F%25E9%2581%25A9%25E6%2580%25A7%25E8%25BC%2594%25E5%25B0%258E%25E5%25AE%2589%25E7%25BD%25AE%25E9%25AB%2598%25E7%25B4%259A%25E4%25B8%25AD%25E7%25AD%2589%25E5%25AD%25B8%25E6%25A0%25A1%25E4%25B8%2580%25E8%2588%25AC%25E9%25A1%259E%25E7%25A7%2591%25E5%258F%2583%25E6%258E%25A1%25E4%25B9%258B%25E6%2580%25A7%25E5%2590%2591%25E6%25B8%25AC%25E9%25A9%2597%25E8%25AA%25AA%25E6%2598%258E.pdf",
+        "https://seapc.ntpc.edu.tw/"
+      ]
+    },
+    {
+      "id": "resource-hualien-deferred-school-entry-briefing-116",
+      "title": "花蓮縣 116 學年度學前身心障礙幼兒暫緩入學說明會",
+      "url": "https://news.hlc.edu.tw/index.php?id=134361&page=department",
+      "authors": "花蓮縣政府教育處",
+      "date": "2026-12-22",
+      "readScope": "教育處 134361、發文版實施計畫第 1–2 頁與暫緩入學辦法第 2–4 條。",
+      "reason": "確認家長須參加、報名方式、日期、地址與 30 名限制。網站沿用公告「1/23 前」用語，辦法及往年公告與今年申請批次分開。",
+      "checked": "2026-12-23",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://news.hlc.edu.tw/modules/news/index.php?op=tufdl&files_sn=143423&fn=%25E8%258A%25B1%25E8%2593%25AE%25E7%25B8%25A3116%25E5%25AD%25B8%25E5%25B9%25B4%25E5%25BA%25A6%25E5%25AD%25B8%25E5%2589%258D%25E8%25BA%25AB%25E5%25BF%2583%25E9%259A%259C%25E7%25A4%2599%25E5%25B9%25BC%25E5%2585%2592%25E6%259A%25AB%25E7%25B7%25A9%25E5%2585%25A5%25E5%25AD%25B8%25E8%25AA%25AA%25E6%2598%258E%25E6%259C%2583-%25E7%2599%25BC%25E6%2596%2587%25E7%2589%2588.pdf",
+        "https://special.moe.gov.tw/study.php",
+        "https://www.tcps.hlc.edu.tw/modules/tadnews/index.php?files_sn=3843&op=tufdl"
+      ]
+    },
+    {
       "id": "resource-kaohsiung-placement-116",
       "title": "116 學年度高雄市高中職適性輔導安置三類簡章",
       "url": "https://www.rwm.kh.edu.tw/news/%E9%AB%98%E9%9B%84%E5%B8%82116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%AD%B8%E7%94%9F%E9%81%A9%E6%80%A7%E8%BC%94%E5%B0%8E%E5%AE%89%E7%BD%AE%E7%B0%A1%E7%AB%A0/",
