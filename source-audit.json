@@ -6014,9 +6014,9 @@
       "authors": "嘉義縣特殊教育資源中心",
       "date": "2026-11-03",
       "audience": "嘉義縣相關申請家庭與承辦園校。",
-      "readScope": "縣中心公告列表日期、六份當期簡章；核對提早入學、國小一般智能及國中學術性向管道一的報名人與期限。",
-      "reason": "核對文章新增的適用對象、程序與期程。",
-      "checked": "2026-12-05",
+      "readScope": "六份核定簡章的首辦日期、報名資格、手續與費用，尤其國中學術性向個人報名及國小五年級跳級初選。",
+      "reason": "核對既有提早入學及國小一般智能。補國中學術性向的家長首次校內申請、個人報名期限及國小五年級跳級可由家長送件的初選。國中七、八年級跳級由原校送資料，保留原簡章。",
+      "checked": "2026-12-24",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "僅以獨立文字整理官方辦理事實及日期，署名並連結原文。",
@@ -6024,7 +6024,14 @@
       "articles": [
         "county-special-education-assessment"
       ],
-      "relatedUrls": []
+      "relatedUrls": [
+        "https://spcedu.cyc.edu.tw/upfile/spcedu/msg_files/16322567015341275.pdf",
+        "https://spcedu.cyc.edu.tw/upfile/spcedu/msg_files/16322567088178418.pdf",
+        "https://spcedu.cyc.edu.tw/upfile/spcedu/msg_files/16322567179134708.pdf",
+        "https://spcedu.cyc.edu.tw/upfile/spcedu/msg_files/16322567251961630.pdf",
+        "https://spcedu.cyc.edu.tw/upfile/spcedu/msg_files/16322567315612555.pdf",
+        "https://spcedu.cyc.edu.tw/upfile/spcedu/msg_files/16322567388471431.pdf"
+      ]
     },
     {
       "id": "resource-hualien-placement-briefing-116",
