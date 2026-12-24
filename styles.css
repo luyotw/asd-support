@@ -166,6 +166,13 @@ img { display: block; max-width: 100%; }
 .government-notice-view-options input:focus-visible + span { outline: 2px solid #48745c; outline-offset: 3px; }
 .government-notice-filter-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; font-size: .9rem; }
 .government-notice-clear { margin-inline-start: auto; text-decoration: underline; text-underline-offset: 3px; }
+.government-notice-future { margin-bottom: 12px; }
+.government-notice-future summary { list-style: none; }
+.government-notice-future summary::-webkit-details-marker { display: none; }
+.government-notice-future summary .icon { transform: rotate(90deg); }
+.government-notice-future[open] summary .icon { transform: rotate(-90deg); }
+.government-notice-future .future-collapse, .government-notice-future[open] .future-expand { display: none; }
+.government-notice-future[open] .future-collapse { display: inline; }
 .government-notice-more { margin-top: 8px; }
 .government-notice-empty { padding: 24px 12px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); text-align: center; }
 .government-notice-empty h2 { margin-bottom: 12px; font-size: 1.05rem; }

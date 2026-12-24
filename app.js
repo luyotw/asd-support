@@ -855,7 +855,7 @@ function governmentNoticeEntries({ county, topic, view }, today) {
   return entries.sort((first, second) => second.date.localeCompare(first.date));
 }
 
-function governmentNoticeSections(entries, today = "") {
+function governmentNoticeSections(entries, today = "", idPrefix = "government-notice-year") {
   if (today && entries[0]?.date >= today && entries.at(-1).date < today) {
     const divide = entries.findIndex(entry => entry.date < today);
     entries = [...entries.slice(0, divide), { date: today }, ...entries.slice(divide)];
@@ -866,8 +866,8 @@ function governmentNoticeSections(entries, today = "") {
     if (!years.has(year)) years.set(year, []);
     years.get(year).push(entry);
   }
-  return [...years].map(([year, rows]) => `<section aria-labelledby="government-notice-year-${year}">
-    <h2 id="government-notice-year-${year}">${year} 年</h2>
+  return [...years].map(([year, rows]) => `<section aria-labelledby="${idPrefix}-${year}">
+    <h2 id="${idPrefix}-${year}">${year} 年</h2>
     <ol class="government-notice-timeline" role="list">${rows.map(governmentNoticeRow).join("")}</ol>
   </section>`).join("");
 }
@@ -924,6 +924,10 @@ function governmentNoticeTimeline(filters) {
         ${shareButton("分享篩選結果", { title: governmentNoticesTitle, style: "text-button government-notice-share-results", hidden: true })}
         <button type="button" class="text-button government-notice-clear" hidden>清除篩選</button>
       </div>` : ""}
+    ${filters ? `<details class="government-notice-future" hidden>
+      <summary class="text-button"><span class="future-expand">顯示半年後的公告與日期</span><span class="future-collapse">收合半年後的公告與日期</span> ${icon("chevron")}</summary>
+      <div class="government-notice-future-results"></div>
+    </details>` : ""}
     <div class="government-notice-results">${filters ? "" : governmentNoticeSections(governmentNoticeEntries({ view: "all" }))}</div>
     ${filters ? `<button type="button" class="button secondary government-notice-more" hidden>顯示更多</button>
       <div class="government-notice-empty" hidden>
@@ -959,6 +963,8 @@ function mountGovernmentNoticeFilters() {
   const results = app.querySelector(".government-notice-results");
   const clear = app.querySelector(".government-notice-clear");
   const share = app.querySelector(".government-notice-share-results");
+  const future = app.querySelector(".government-notice-future");
+  const futureResults = future.querySelector(".government-notice-future-results");
   const more = app.querySelector(".government-notice-more");
   const empty = app.querySelector(".government-notice-empty");
   const emptyAction = empty.querySelector("button");
@@ -971,6 +977,14 @@ function mountGovernmentNoticeFilters() {
     const dateView = governmentNoticeDateViews[view];
     const today = taipeiCalendarDate.format(new Date());
     const entries = governmentNoticeEntries(filters, today);
+    const cutoffDate = new Date(`${today}T00:00:00Z`);
+    const day = cutoffDate.getUTCDate();
+    cutoffDate.setUTCDate(1);
+    cutoffDate.setUTCMonth(cutoffDate.getUTCMonth() + 7);
+    cutoffDate.setUTCDate(0);
+    cutoffDate.setUTCDate(Math.min(day, cutoffDate.getUTCDate()));
+    const cutoff = cutoffDate.toISOString().slice(0, 10);
+    const futureEntries = entries.filter(entry => entry.date > cutoff);
     const currentYear = today.slice(0, 4);
     const years = new Set(entries.map(({ date }) => date.slice(0, 4)));
     const olderYears = [...years].filter(year => year < currentYear);
@@ -984,10 +998,11 @@ function mountGovernmentNoticeFilters() {
       if (target) {
         targetId = (target.milestone || target.announcement).anchorId;
         olderYearsShown = olderYears.indexOf(target.date.slice(0, 4)) + 1;
+        if (target.date > cutoff) future.open = true;
       }
     }
     const earliestYear = olderYears[olderYearsShown - 1] ?? currentYear;
-    const visibleEntries = entries.filter(({ date }) => date >= `${earliestYear}-01-01`);
+    const visibleEntries = entries.filter(({ date }) => date <= cutoff && date >= `${earliestYear}-01-01`);
     clear.hidden = !county && !topic && view === "all";
     share.hidden = clear.hidden || !entries.length;
     more.hidden = olderYearsShown >= olderYears.length;
@@ -996,6 +1011,8 @@ function mountGovernmentNoticeFilters() {
       ? `30 天內沒有符合的${dateView.label}`
       : "目前沒有符合的公告或日期";
     emptyAction.textContent = dateView ? "查看全部動態" : "清除篩選";
+    future.hidden = futureEntries.length === 0;
+    futureResults.innerHTML = governmentNoticeSections(futureEntries, "", "government-notice-future-year");
     results.innerHTML = governmentNoticeSections(visibleEntries, view === "all" ? today : "");
     if (revealOlderYear) {
       results.querySelector(`#government-notice-year-${earliestYear} + .government-notice-timeline a`)?.focus();
@@ -1005,6 +1022,7 @@ function mountGovernmentNoticeFilters() {
 
   function apply() {
     olderYearsShown = 0;
+    future.open = false;
     app.querySelector(".share-manual")?.remove();
     updateGovernmentNoticeUrl(formValues());
     refresh();
