@@ -188,9 +188,9 @@
       "url": "https://xc.hlc.edu.tw/~xc_bulletin/index.php?id=134317&page=department",
       "authors": "花蓮縣政府教育處",
       "date": "2026-12-17",
-      "readScope": "教育處 134317、三類公告版簡章的報名與安置章節、縣區質性佐證資料明細表、國教署正式日程。",
-      "reason": "補齊各類首次申請及書件入口，公開名額與餘額列時間軸。校方提交資料、按通知參加的評估、分發與報到不列入。",
-      "checked": "2026-12-22",
+      "readScope": "教育處 134317、三類公告版簡章的報名與安置章節、縣區質性佐證資料明細表、國教署正式日程。 另讀教育處 134428 公告及報名指引，核對原國中網路報名與家長應確認的資料。",
+      "reason": "簡章核實公開名額與餘額及申請表件。教育處指引確認 2/11–18 為原國中正式網路報名，家長向原校確認交件日並核對志願及簽章。",
+      "checked": "2026-12-26",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -200,7 +200,8 @@
       ],
       "relatedUrls": [
         "https://srec.hlc.edu.tw/modules/tadnews/index.php?nsn=1412",
-        "https://adapt.set.edu.tw/index1-3.asp"
+        "https://adapt.set.edu.tw/index1-3.asp",
+        "https://xc.hlc.edu.tw/~xc_bulletin/modules/news/index.php?cate_id=10&id=134428&page=department"
       ]
     },
     {
@@ -825,10 +826,10 @@
       "title": "花蓮縣 116 學年度國中小資優鑑定安置日程表",
       "url": "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=134212",
       "authors": "花蓮縣政府教育處",
-      "date": "2026-12-11",
-      "readScope": "處務公告正文及兩張日程海報。",
-      "reason": "確認公開計畫日期、家長場次及初選受理學校。國中海報沒有印初選報名日期，採公告正文所列兩類共用期限，確切資格及時段待計畫。",
-      "checked": "2026-12-12",
+      "date": "2026-12-11 發布，12-24 修正",
+      "readScope": "教育處 134212 修正版正文、國中新版日程海報及教育處 134222 國中說明會議程。",
+      "reason": "12/24 修正版正文及海報將國中場地改為自強國中五樓視聽教室，與獨立說明會公告和議程一致。初選條件及表件另依 134408 正式計畫。",
+      "checked": "2026-12-26",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -837,7 +838,8 @@
         "county-special-education-assessment"
       ],
       "relatedUrls": [
-        "https://news.hlc.edu.tw/index.php?page=department&id=134222"
+        "https://news.hlc.edu.tw/index.php?page=department&id=134222",
+        "https://news.hlc.edu.tw/uploads/news/department//2026/img/news_id_134212_2_Flh.jpg"
       ]
     },
     {
@@ -7072,8 +7074,8 @@
       "authors": "花蓮縣政府教育處",
       "date": "2026-12-23 發布，12-24 更新",
       "readScope": "134408 的兩份國中 DOC，日程表、報名資格及方式、應考服務與附件。",
-      "reason": "新版內文確認為 116 學年度，核實初選兩類時段、窗口、資格、費用、共同與個別表件。說明會樓層與獨立公告有歧異，待確認場地。",
-      "checked": "2026-12-25",
+      "reason": "核實 116 學年度兩類初選時段、窗口、資格、費用及表件。數理計畫寫三樓，當天場地採教育處 134212 修正版及 134222 議程所列五樓視聽教室。",
+      "checked": "2026-12-26",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -7084,7 +7086,8 @@
       "relatedUrls": [
         "https://news.hlc.edu.tw/modules/news/index.php?op=tufdl&files_sn=143494&fn=116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%9C%8B%E4%B8%AD%E5%AD%B8%E8%A1%93%E6%80%A7%E5%90%91%E8%AA%9E%E6%96%87%E9%A1%9E%E8%B3%87%E8%B3%A6%E5%84%AA%E7%95%B0%E5%AD%B8%E7%94%9F%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E8%A8%88%E7%95%AB.doc",
         "https://news.hlc.edu.tw/modules/news/index.php?op=tufdl&files_sn=143495&fn=116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%9C%8B%E4%B8%AD%E5%AD%B8%E8%A1%93%E6%80%A7%E5%90%91%E6%95%B8%E7%90%86%E9%A1%9E%E8%B3%87%E8%B3%A6%E5%84%AA%E7%95%B0%E5%AD%B8%E7%94%9F%E9%91%91%E5%AE%9A%E5%AE%89%E7%BD%AE%E8%A8%88%E7%95%AB.doc",
-        "https://news.hlc.edu.tw/index.php?id=134222&page=department"
+        "https://news.hlc.edu.tw/index.php?id=134222&page=department",
+        "https://news.hlc.edu.tw/modules/news/index.php?page=department&cate_id=10&id=134212"
       ]
     },
     {
