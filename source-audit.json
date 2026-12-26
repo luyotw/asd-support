@@ -517,9 +517,9 @@
       "url": "https://www.tyc.edu.tw/News_Content.aspx?n=5143&s=2071650",
       "authors": "桃園市政府教育局",
       "date": "2026-12-18",
-      "readScope": "教育局 12/18 正式公告、一般智能與創造能力簡章日程、報名及說明會場次頁。",
-      "reason": "核對兩類首次線上申請、繳費、費用與免繳文件、家長說明會日期、地點，以及書審與特殊試場查驗。保留八德區公所同案轉知。",
-      "checked": "2026-12-21",
+      "readScope": "教育局 12/18 正式公告、一般智能與創造能力簡章日程、報名及說明會場次頁。 另核對新明國小 12/28 說明會的校方公告。",
+      "reason": "核對兩類首次線上申請、繳費、費用與免繳文件、家長說明會日期、地點，以及書審與特殊試場查驗。保留八德區公所同案轉知。 12/28 兩所一般智能會場依簡章。新明國小創造能力場的事先填表要求見校方公告。",
+      "checked": "2026-12-27",
       "decision": "source-note",
       "scope": "local-procedure",
       "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
@@ -531,7 +531,8 @@
         "https://www.elemgiftedness.tyc.edu.tw/",
         "https://www.bade.tycg.gov.tw/News_Content.aspx?n=5601&s=2071754",
         "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMDUzNS8yMDcxNjUwLzkxMWRlNzMyLTg4MDUtNGI2MS1iMDQwLTdjZTQ2OWQwY2RmZS5wZGY%3d&n=5qGD5ZyS5biCMTE25a245bm05bqm5ZyL5rCR5bCP5a245LiA6Iis5pm66IO96LOH6LOm5YSq55Ww5a2455Sf6ZGR5a6a57Ch56ugKOWFrOWRiueJiCkucGRm",
-        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMDUzNS8yMDcxNjUwLzMzZDQzMGJmLTg3NDktNGUwMy1iMjMxLWU5MmI3YzU5ZmMwYi5wZGY%3d&n=5qGD5ZyS5biCMTE25a245bm05bqm5ZyL5rCR5bCP5a245Ym16YCg6IO95Yqb6LOH6LOm5YSq55Ww5a2455Sf6ZGR5a6a57Ch56ugKOWFrOWRiueJiCkucGRm"
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjYvcmVsZmlsZS8xMDUzNS8yMDcxNjUwLzMzZDQzMGJmLTg3NDktNGUwMy1iMjMxLWU5MmI3YzU5ZmMwYi5wZGY%3d&n=5qGD5ZyS5biCMTE25a245bm05bqm5ZyL5rCR5bCP5a245Ym16YCg6IO95Yqb6LOH6LOm5YSq55Ww5a2455Sf6ZGR5a6a57Ch56ugKOWFrOWRiueJiCkucGRm",
+        "https://www.simps.tyc.edu.tw/modules/school/index.php?content_id=747&department_id=5&from_op=all_news&page_id=46&type=news&zone_id=0"
       ]
     },
     {
@@ -7151,6 +7152,31 @@
       ],
       "relatedUrls": [
         "https://traffic.tainan.gov.tw/uploadplugin/getFile?file=ASO7irEO%2BLzxkmSbW2hLAKhxDUAhMJyV4IpscKt7PyXaM8p3uw8XINTa%2F7m0w0zZNMKX%2F8l4qIsajFJ7B5MgThXXXx%2FNBpTzv8%2BEjMmvhRp7&Caption=116%E5%84%AA%E6%83%A0%E5%85%AC%E5%91%8A.pdf"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-early-intervention-115",
+      "title": "桃園市發展遲緩兒童及少年療育補助計畫（115 年施行）",
+      "url": "https://dowcd.tycg.gov.tw/News_Content.aspx?n=16390&s=1595024",
+      "authors": "桃園市政府婦幼發展局",
+      "date": "2025-11-20",
+      "readScope": "婦幼發展局公告正文、114/11/19 修正計畫與附件一至四。",
+      "reason": "核對 2026 年第四季請款於 2027/1/15 截止、郵戳及線上管道、受理單位、不同年齡層的資格與額度及家庭表件。",
+      "checked": "2026-12-27",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://e-services.tycg.gov.tw/",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTgzL3JlbGZpbGUvMTgwMzcvMTU5NTAyNC8zYjg1OGQzYS02NjNlLTQzZWMtYjg5OS0wOTc1NTlkZWVkNGQucGRm&n=5qGD5ZyS5biC55m85bGV6YGy57ep5YWS56ul55mC6IKy6KOc5Yqp5a%2bm5pa96KiI55WrKDExNDExMTnkv64pLnBkZg%3d%3d",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTgzL3JlbGZpbGUvMTgwMzcvMTU5NTAyNC9kOGY3OGQxNi0wMzVhLTQ1M2YtYTIwZC0yMDUwYTExNzYyNDUucGRm&n=KOmZhOS7tuS4gCnmoYPlnJLlt7%2fnmbzlsZXpgbLnt6nnmYLogrLoo5zliqnnlLPoq4vooagucGRm",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTgzL3JlbGZpbGUvMTgwMzcvMTU5NTAyNC8wNTI0ZDNmMC01ZDZjLTQwMGEtYTQxMi1lM2JmYWFmZmJhNzYucGRm&n=KOmZhOS7tuS6jCnmoYPlnJLluILnmbzlsZXpgbLnt6nlhZLnq6Xlj4rlsJHlubTnmYLogrLoo5zliqnkuqTpgJrosrvnlKjnmYLogrLntIDpjITllq4ucGRm",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTgzL3JlbGZpbGUvMTgwMzcvMTU5NTAyNC8zYWY5NTI2OC0wMjlhLTRjYWQtYTJhYS00MTk0OTEyYzk2YTQucGRm&n=KOmZhOS7tuS4iSnmoYPlnJLluILnmbzlsZXpgbLnt6nlhZLnq6Xlj4rlsJHlubTnmYLogrLoo5zliqnnmYLogrLoqJPnt7TosrvnlKjmlLbmk5rpu4%2fosrzmhpHorYnllq4o5paw5byPKS5wZGY%3d",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTgzL3JlbGZpbGUvMTgwMzcvMTU5NTAyNC8zYmI2YjUxZi01OGU4LTRiYzUtYmRiYS1lNjQ5NGFlNjlmM2IucGRm&n=KOmZhOS7tuWbmynmoYPlnJLluILnmbzlsZXpgbLnt6nlhZLnq6Xlj4rlsJHlubTnmYLogrLoo5zliqnnlLPoq4vmqqLpmYTmlofku7YucGRm"
       ]
     }
   ],
