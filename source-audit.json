@@ -10,6 +10,75 @@
   },
   "sources": [
     {
+      "id": "resource-tainan-primary-gifted-116",
+      "title": "臺南市 116 學年度國小四類資優鑑定安置計畫",
+      "url": "https://gerc.tn.edu.tw/main/news_content/d0b543e0-e89c-11f1-a9ed-b979aa81a091",
+      "authors": "臺南市政府教育局、臺南市資賦優異教育資源中心",
+      "date": "2026-11-25",
+      "readScope": "資優中心總覽、四份核定計畫的期程、報名資格、費用及附件，與報名系統。",
+      "reason": "補原文章與時間軸未收錄的國小四類首次報名；保留國中及提早入學既有期程。",
+      "checked": "2026-12-29",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://gti.tn.edu.tw/modules/identify/index.php",
+        "https://gerc.tn.edu.tw/images/get1/5455",
+        "https://gerc.tn.edu.tw/images/get1/5456",
+        "https://gerc.tn.edu.tw/images/get1/5457",
+        "https://gerc.tn.edu.tw/images/get1/5458"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-love-card-rail-and-application",
+      "title": "桃園愛心卡申辦與臺鐵點數",
+      "url": "https://sab.tycg.gov.tw/News_Content.aspx?n=7467&s=1469762&sms=12017",
+      "authors": "桃園市政府社會局、桃園市市民卡、國營臺灣鐵路股份有限公司",
+      "date": "2026-10-29",
+      "readScope": "社會局使用範圍、申辦資格與應備資料、市民卡申辦說明和臺鐵公告。",
+      "reason": "確認 2026 年起臺鐵每趟 70 點及指定車站。補地方申辦資格、應備資料與入口。",
+      "checked": "2026-12-29",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?subCode=8ae4cac388f3efbd0188f766b49c0709",
+        "https://typass.tycg.gov.tw/citizen-card-intro/view?id=03",
+        "https://sab.tycg.gov.tw/News_Content.aspx?n=7467&s=1469791&sms=12017",
+        "https://e-services.tycg.gov.tw/eservice/app/customize/item/detail?item_no=B0025"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-love-card-medical-116",
+      "title": "桃園市敬老愛心卡醫療費用補助作業要點",
+      "url": "https://tyhma.org.tw/upload/news_files/file_upload/1794991163_3929.pdf#page=2",
+      "authors": "桃園市政府衛生局（桃園市醫師公會轉載函及附件）",
+      "date": "2026-11-12",
+      "readScope": "衛生局發函及修訂要點第 2–6 點，特約醫療院所的衛生局公告索引。",
+      "reason": "確認 2027/1/1 生效、身障持卡人資格、每月 100 點及本人出示卡片扣點。",
+      "checked": "2026-12-29",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://dph.tycg.gov.tw/News.aspx?n=27696&sms=21117",
+        "https://sab.tycg.gov.tw/News_Content.aspx?n=7467&s=1469762&sms=12017",
+        "https://typass.tycg.gov.tw/citizen-card-intro/view?id=03"
+      ]
+    },
+    {
       "id": "resource-taoyuan-disability-assessment-payment-2027",
       "title": "桃園市 116 年身心障礙者鑑定費用給付標準",
       "url": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5ZGK44CM5pys5biC6L6m55CG6Lqr5b%2BD6Zqc56SZ6ZGR5a6a6LK755So57Wm5LuY5qiZ5rqW44CNMTE25bm0MeaciDHml6XnlJ%2FmlYgucGRm&u=LzAwMS9VcGxvYWQvMTEvcmVsZmlsZS84MDY3LzIwNDk3MDgvNGNhY2NjY2YtNWNlZi00Mjg2LWI0NzQtNTAxZGQ5NTY1MTY4LnBkZg%3D%3D",
