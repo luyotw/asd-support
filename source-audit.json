@@ -10,6 +10,90 @@
   },
   "sources": [
     {
+      "id": "resource-new-taipei-116-general-placement-quota",
+      "title": "新北市 116 學年度高中職一般類科適性輔導安置名額表",
+      "url": "https://seapc.ntpc.edu.tw/AYFiles/115//NewsFile/14752/%E6%96%B0%E5%8C%97%E5%B8%82116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E9%A1%9E%E7%A7%91%E7%B0%A1%E7%AB%A0%E5%AE%89%E7%BD%AE%E5%90%8D%E9%A1%8D.pdf",
+      "authors": "新北市政府教育局及第三特殊教育資源中心",
+      "date": "2026-12-31",
+      "readScope": "適性安置網最新公告、附件的九大分區各校科別及總名額。",
+      "reason": "以實際公布日期和正式 PDF 取代原簡章預定期程。",
+      "checked": "2027-01-01",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://seapc.ntpc.edu.tw/",
+        "https://sec.ntpc.edu.tw/p/405-1004-13943%2Cc969.php"
+      ]
+    },
+    {
+      "id": "resource-new-taipei-116-service-placement-revision",
+      "title": "新北市 116 學年度高中職服務群科適性輔導安置修訂簡章",
+      "url": "https://sec.ntpc.edu.tw/p/404-1004-14072.php",
+      "authors": "新北市政府教育局",
+      "date": "2026-12-24",
+      "readScope": "比對 10/30 與 12/24 簽准簡章的資格、報名、文件表、評估試場及餘額安置。",
+      "reason": "補充特殊教育需求家庭應備表件例外與就近評估試場。時間軸列家長可自行查詢的公開餘額日期。",
+      "checked": "2027-01-01",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://sec.ntpc.edu.tw/p/405-1004-13943%2Cc969.php",
+        "https://seapc.ntpc.edu.tw/"
+      ]
+    },
+    {
+      "id": "resource-taichung-116-placement-quota",
+      "title": "臺中市 116 學年度特殊教育學校及高中集中式特教班開缺",
+      "url": "https://spec.tc.edu.tw/page/c0360e1a-e3ec-4d37-a782-04157ab1f386/unit-doc-content?id=1155",
+      "authors": "臺中市政府教育局／臺中市特教資訊網",
+      "date": "2026-12-31",
+      "readScope": "讀取公告及兩份正式開缺附件，核對班型、適用學年度、學校及科別。",
+      "reason": "替換原預定公告，目前確定公開的只有特殊教育學校及高中集中式特教班。",
+      "checked": "2027-01-01",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://spec.tc.edu.tw/doc-file/6b35ab1ed18e2df42a0a9872.pdf",
+        "https://spec.tc.edu.tw/doc-file/6b35ab1ed18e2df42a0a9874.pdf"
+      ]
+    },
+    {
+      "id": "resource-taoyuan-love-card-medical-providers-116",
+      "title": "桃園市愛心卡醫療費用折抵與特約院所名單",
+      "url": "https://dph.tycg.gov.tw/News_Content.aspx?n=27696&s=2029848",
+      "authors": "桃園市政府衛生局",
+      "date": "2026-12-29",
+      "readScope": "12/29 名單 PDF 的兩批開放日期，及 12/30 衛生局說明的折抵項目、點數來源與卡片出示方式。",
+      "reason": "確認醫療共用卡片原有點數及 1/1 首批可使用的院所，方便家庭於就醫前查詢。",
+      "checked": "2027-01-01",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://dph.tycg.gov.tw/News_Content.aspx?n=4218&s=2083221",
+        "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjQvcmVsZmlsZS8yMTExNy8yMDI5ODQ4LzU3NDllNjNhLWQyMjAtNDVmMC1hMjhiLWQ5ZWQyMmM1Zjg2OS5wZGY%3d&n=5pWs6ICB5oSb5b%2bD5Y2h54m557SE6Yar55mC6Zmi5omA5ZCN5ZauICgxMjI5KS5wZGY%3d"
+      ]
+    },
+    {
       "id": "resource-changhua-approved-early-intervention-providers-116",
       "title": "彰化縣 116 年度核可自費療育單位及人力資格彙整表",
       "url": "https://www.chcg.gov.tw/DTO/social/07other/other01_con.aspx?data_id=16525&topsn=3308",
