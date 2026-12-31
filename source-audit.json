@@ -10,6 +10,89 @@
   },
   "sources": [
     {
+      "id": "resource-changhua-approved-early-intervention-providers-116",
+      "title": "彰化縣 116 年度核可自費療育單位及人力資格彙整表",
+      "url": "https://www.chcg.gov.tw/DTO/social/07other/other01_con.aspx?data_id=16525&topsn=3308",
+      "authors": "彰化縣政府社會處",
+      "date": "2026-12-23",
+      "readScope": "縣社會處核可單位專頁及 116 年度版附件的費用補助說明。",
+      "reason": "新增家長可核對 2027 年的單位、人員與核可療育項目之官方入口。",
+      "checked": "2026-12-31",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://www.chcg.gov.tw/DTO/social/getFile.aspx?did=16525&file=2&file_id=593011&type=2"
+      ]
+    },
+    {
+      "id": "resource-kaohsiung-116-high-school-placement-quota",
+      "title": "高雄市 116 學年度普通班、實用技能學程安置學校及名額一覽表",
+      "url": "https://adapt.spec.kh.edu.tw/modules/tadnews/index.php?nsn=439",
+      "authors": "高雄市政府教育局特殊教育科",
+      "date": "2026-12-29",
+      "readScope": "核對安置網公告標示日期、適用班型及所列 PDF 檔名。",
+      "reason": "替換原預定公告的時間軸項目並補正式入口。當次未取得 PDF 內容，不抄列各校名額。",
+      "checked": "2026-12-31",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.rwm.kh.edu.tw/news/%E9%AB%98%E9%9B%84%E5%B8%82116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E5%AD%B8%E7%94%9F%E9%81%A9%E6%80%A7%E8%BC%94%E5%B0%8E%E5%AE%89%E7%BD%AE%E7%B0%A1%E7%AB%A0/"
+      ]
+    },
+    {
+      "id": "resource-chiayi-minxiong-creative-camp-115",
+      "title": "民雄國中第二屆小小智慧鐵人創意挑戰營",
+      "url": "https://www.jsps.cyc.edu.tw/modules/tadnews/index.php?nsn=8676",
+      "authors": "嘉義縣政府教育處、民雄國中（景山國小轉知）",
+      "date": "2026-12-30",
+      "readScope": "核對轉知及民雄國中計畫第 2–4 頁的日期、對象、佐證和報名表。",
+      "reason": "收錄兩來源一致的國小五、六年級家庭首次報名資訊。七年級資格待確認。",
+      "checked": "2026-12-31",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-special-education-assessment"
+      ],
+      "relatedUrls": [
+        "https://www.jsps.cyc.edu.tw/modules/tadnews/index.php?op=tufdl&files_sn=14491&fn=376509608X_1150006257_ATTACH1.pdf",
+        "https://forms.gle/idSrpXQtaJkh6VNZ6"
+      ]
+    },
+    {
+      "id": "resource-hualien-disability-care-fee-rules-116",
+      "title": "花蓮縣身心障礙者日間照顧及住宿式照顧費用補助審核作業規定",
+      "url": "https://ws.hl.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTExL3JlbGZpbGUvMjE1NDgvMjM2MDM4L2ZkNTAxZWI5LTJmNGQtNGM4YS04Yzc4LTRkZWQ0MDAwMDkxNC5wZGY%3d&n=56S%2b56aPMTE1MDI1NzMwMEEucGRm&icon=..pdf",
+      "authors": "花蓮縣政府、花蓮縣政府社會處",
+      "date": "2026-12-24",
+      "readScope": "府社福字第 1150257300A 號發布令、修正全文第 2 至 8、10 至 13 點及申辦頁。",
+      "reason": "補 2027/1/1 生效的照顧費用補助基準、資格、表件及公所送件方式。12/31 年度重查是縣府作業。",
+      "checked": "2026-12-31",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "disability-certificate-available-services"
+      ],
+      "relatedUrls": [
+        "https://csa.hl.gov.tw/hlnews/News.aspx?n=23197&sms=21548",
+        "https://bulletin.hlc.edu.tw/index.php?id=134485&page=department",
+        "https://sa.hl.gov.tw/Detail_sp/4ec7b8804cf044c8987ce30029ba4497"
+      ]
+    },
+    {
       "id": "resource-taoyuan-junior-high-visual-arts-116",
       "title": "桃園市 116 學年度國中藝術才能美術班鑑定招生簡章",
       "url": "https://www.tyc.edu.tw/News_Content.aspx?n=5143&s=2082582",
