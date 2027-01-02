@@ -10,6 +10,68 @@
   },
   "sources": [
     {
+      "id": "resource-hualien-love-card-hualien-bus-116",
+      "title": "花蓮縣敬老愛心卡新增華聯客運路線",
+      "url": "https://www.hl.gov.tw/News_Content.aspx?n=32725&s=236456",
+      "authors": "花蓮縣政府社會處",
+      "date": "2027-01-01",
+      "readScope": "核對縣府元旦公告、路線、資格、縣內外適用範圍；社會處申辦頁的鐵路請款資料及跨年時限。",
+      "reason": "補充可免費搭乘的實際路線及年度鐵路送件提醒，由戶籍地公所提供具體受理日期和時間。",
+      "checked": "2027-01-02",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://sa.hl.gov.tw/Detail_sp/4257cd2ac3d64f259b7b27c1b6d93de5",
+        "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001278"
+      ]
+    },
+    {
+      "id": "resource-new-taipei-love-card-jan-use-116",
+      "title": "新北市敬老愛心卡 116 年元旦擴大使用",
+      "url": "https://www.sw.ntpc.gov.tw/home.jsp?id=6918f79d690935a2&act=be4f48068b2b0031&dataserno=f1213dea95f08a638d6709866da26dcd",
+      "authors": "新北市政府社會局",
+      "date": "2026-12-31",
+      "readScope": "核對社會局公告與愛心卡共用規則、復康巴士資格及預約方式、觀光巴士與溫泉上限。",
+      "reason": "補充已啟用且適用愛心卡的折抵，高齡健檢及尚待營運規則的 7 月購物方案不列為兒少家庭可立即使用。",
+      "checked": "2027-01-02",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "county-disability-transit-cards"
+      ],
+      "relatedUrls": [
+        "https://lkk.ntpc.gov.tw/home.jsp?id=aa967983e02a861f",
+        "https://lkk.ntpc.gov.tw/home.jsp?id=c8529e1525d82126"
+      ]
+    },
+    {
+      "id": "resource-tainan-early-intervention-payment-correction-115",
+      "title": "臺南市 115 年 12 月 31 日早療款撥付補正",
+      "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8854435",
+      "authors": "臺南市政府社會局",
+      "date": "2026-12-31",
+      "readScope": "核對適用 0–6 歲早療補助當日撥款、個別掛號通知、查詢窗口與市府補正進度。",
+      "reason": "補充受影響家庭可核對的官方資訊，補正依個別通知辦理，不新增家長期限。",
+      "checked": "2027-01-02",
+      "decision": "source-note",
+      "scope": "local-procedure",
+      "permission": "以獨立文字整理機關公布的事實，署名並連結原文。",
+      "taiwanSource": true,
+      "articles": [
+        "early-intervention-subsidy"
+      ],
+      "relatedUrls": [
+        "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8854435"
+      ]
+    },
+    {
       "id": "resource-new-taipei-116-general-placement-quota",
       "title": "新北市 116 學年度高中職一般類科適性輔導安置名額表",
       "url": "https://seapc.ntpc.edu.tw/AYFiles/115//NewsFile/14752/%E6%96%B0%E5%8C%97%E5%B8%82116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E9%A1%9E%E7%A7%91%E7%B0%A1%E7%AB%A0%E5%AE%89%E7%BD%AE%E5%90%8D%E9%A1%8D.pdf",
@@ -6645,12 +6707,12 @@
     {
       "id": "resource-ntpc-first-grade-116",
       "title": "小一鑑定安置或暫緩入學",
-      "url": "https://www.tcps.ntpc.edu.tw/p/406-1000-8703,r55.php",
-      "authors": "新北市教育局／頭前國小轉知",
-      "checked": "2026-12-08",
+      "url": "https://sec.ntpc.edu.tw/p/404-1004-13757.php",
+      "authors": "新北市政府教育局／新北市特殊教育資訊網",
+      "checked": "2027-01-02",
       "decision": "source-note",
       "scope": "local-procedure",
-      "readScope": "2026-12-01 新北市小一鑑定或暫緩入學家長送件開始；2026-12-15 新北市小一鑑定或暫緩入學家長送件截止",
+      "readScope": "2026-12-01 新北市小一鑑定或暫緩入學家長送件開始；2026-12-15 新北市小一鑑定或暫緩入學家長送件截止；核對市特教資訊網的 116 學年度作業說明及申請表件。",
       "reason": "設籍新北市且將於 116 學年度屆齡入學的孩子，由家長向學區國小申請。",
       "permission": "獨立整理辦理事實，署名並連結原文。",
       "taiwanSource": true,
@@ -7051,7 +7113,7 @@
         "county-special-education-assessment"
       ],
       "relatedUrls": [
-        "https://www.tcps.ntpc.edu.tw/p/406-1000-8703,r55.php"
+        "https://sec.ntpc.edu.tw/p/404-1004-13757.php"
       ]
     },
     {
